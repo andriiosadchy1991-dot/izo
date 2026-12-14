@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+
+<path d="M30,30 L30,190 Q30,210 50,210 L310,210 Q330,210 330,190 L330,30" fill="none" stroke="#1F2933" stroke-width="2"/>
+<line x1="30" y1="172.5" x2="330" y2="172.5" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="180" y1="172.5" x2="180" y2="210" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="180" y1="14" x2="180" y2="230" stroke="#6B7280" stroke-width="1" stroke-dasharray="6 3 1 3"/>
+<text x="184" y="22" font-size="11" fill="#6B7280">CL</text>
+<line x1="12" y1="210" x2="348" y2="210" stroke="#6B7280" stroke-width="1" stroke-dasharray="6 3 1 3"/>
+<text x="10" y="226" font-size="11" fill="#6B7280">BL</text>
+<text x="60" y="60" font-size="14" font-weight="bold" fill="#1F2933">PS</text>
+<text x="280" y="60" font-size="14" font-weight="bold" fill="#1F2933">SB</text>
+<line x1="180" y1="131" x2="240" y2="131" stroke="#6B7280" stroke-width="0.8" stroke-dasharray="3 2"/>
+<line x1="240" y1="131" x2="240" y2="210" stroke="#6B7280" stroke-width="0.8" stroke-dasharray="3 2"/>
+<circle cx="240" cy="131" r="4" fill="#DC2626"/><text x="246" y="127" font-size="12" font-weight="bold" fill="#DC2626">P</text>
+<line x1="180" y1="100" x2="240" y2="100" stroke="#1D4ED8" stroke-width="1"/><g transform="translate(180,100) rotate(180) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(240,100) rotate(0) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><text x="210" y="95" font-size="11" text-anchor="middle" fill="#1D4ED8">2400</text>
+<line x1="240" y1="104" x2="240" y2="96" stroke="#1D4ED8" stroke-width="0.8"/>
+<line x1="240" y1="131" x2="275" y2="131" stroke="#1D4ED8" stroke-width="0.8"/>
+<line x1="270" y1="131" x2="270" y2="210" stroke="#1D4ED8" stroke-width="1"/><g transform="translate(270,131) rotate(270) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(270,210) rotate(90) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><text x="276" y="160" font-size="11" text-anchor="start" fill="#1D4ED8">3150</text>
+<line x1="180" y1="190" x2="135" y2="190" stroke="#1F2933" stroke-width="1.6"/><g transform="translate(135,190) rotate(180) scale(1.12) translate(-9,-5)"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></g><text x="140" y="185" font-size="12" font-weight="bold" fill="#1F2933">Y</text>
+<line x1="60" y1="210" x2="60" y2="150" stroke="#1F2933" stroke-width="1.6"/><g transform="translate(60,150) rotate(-90) scale(1.12) translate(-9,-5)"><path d="M0,0 L10,5 L0,10 z" fill="#1F2933"/></g><text x="66" y="160" font-size="12" font-weight="bold" fill="#1F2933">Z</text>
+</svg>

@@ -1,0 +1,598 @@
+{
+ "id": "calc-02",
+ "title": {
+  "uk": "Довжина відрізка труби",
+  "pl": "Długość cięcia rury",
+  "en": "Pipe cut length"
+ },
+ "summary": {
+  "uk": "Як із розміру по осях отримати довжину відрізка: take-out відводів, фланці, зазори і припуск на монтаж.",
+  "pl": "Jak z wymiaru po osiach otrzymać długość cięcia: take-out kolan, kołnierze, szczeliny i naddatek montażowy.",
+  "en": "How to turn a centreline dimension into a cut length: elbow take-outs, flanges, gaps and field-fit allowance."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "На кресленні (ізометрії) розміри проставлені по осях: від центру відводу до центру наступного відводу або до торця фланця. Але різати треба трубу, а не вісь. Цей урок показує, як із розміру по осях отримати точну довжину відрізка.",
+    "pl": "Na rysunku (izometrii) wymiary podane są po osiach: od środka kolana do środka następnego kolana albo do czoła kołnierza. Ale ciąć trzeba rurę, a nie oś. Ta lekcja pokazuje, jak z wymiaru po osiach otrzymać dokładną długość cięcia.",
+    "en": "On the drawing (isometric) dimensions are given centre to centre: from the centre of one elbow to the centre of the next, or to a flange face. But you cut pipe, not centrelines. This lesson shows how to turn a centreline dimension into an exact cut length."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що таке take-out відводу",
+    "pl": "Czym jest wymiar take-out kolana",
+    "en": "What an elbow take-out is"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Центр відводу — це точка, де перетинаються осі двох труб, які він з'єднує. Take-out (розмір «центр–торець») — відстань від цієї точки до торця відводу під зварювання. Саме цю частину розміру «з'їдає» відвід.",
+    "pl": "Środek kolana to punkt, w którym przecinają się osie dwóch łączonych rur. Take-out (wymiar „środek–czoło”) to odległość od tego punktu do czoła kolana pod spoinę. Właśnie tę część wymiaru „zjada” kolano.",
+    "en": "The centre of an elbow is the point where the centrelines of the two pipes it joins intersect. The take-out (centre-to-end dimension) is the distance from that point to the weld end of the elbow. That is the part of the dimension the elbow 'uses up'."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-02-takeout.svg",
+   "caption": {
+    "uk": "Відвід 90° з довгим радіусом (LR): R — радіус по осі, A — take-out від точки перетину осей (помаранчева) до кожного торця. Червоні лінії — торці під зварювання.",
+    "pl": "Kolano 90° o długim promieniu (LR): R — promień po osi, A — take-out od punktu przecięcia osi (pomarańczowy) do każdego czoła. Czerwone linie — czoła pod spoinę.",
+    "en": "A long-radius (LR) 90° elbow: R — centreline radius, A — take-out from the centreline intersection (orange) to each weld end. Red lines are the weld ends."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Для відводу 90° take-out дорівнює радіусу. У відводів LR (long radius) за ASME B16.9 радіус становить 1,5 номінального діаметра в дюймах (NPS), у відводів SR (short radius) — 1,0 NPS.",
+    "pl": "Dla kolana 90° take-out równa się promieniowi. W kolanach LR (long radius) wg ASME B16.9 promień wynosi 1,5 średnicy nominalnej w calach (NPS), w kolanach SR (short radius) — 1,0 NPS.",
+    "en": "For a 90° elbow the take-out equals the radius. For LR (long radius) elbows to ASME B16.9 the radius is 1.5 × the nominal pipe size in inches (NPS); for SR (short radius) elbows it is 1.0 × NPS."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "DN",
+    "NPS",
+    {
+     "uk": "LR 90°, A мм",
+     "pl": "LR 90°, A mm",
+     "en": "LR 90°, A mm"
+    },
+    {
+     "uk": "LR 45°, B мм",
+     "pl": "LR 45°, B mm",
+     "en": "LR 45°, B mm"
+    }
+   ],
+   "rows": [
+    [
+     "25",
+     "1",
+     "38",
+     "22"
+    ],
+    [
+     "50",
+     "2",
+     "76",
+     "35"
+    ],
+    [
+     "80",
+     "3",
+     "114",
+     "51"
+    ],
+    [
+     "100",
+     "4",
+     "152",
+     "64"
+    ],
+    [
+     "150",
+     "6",
+     "229",
+     "95"
+    ],
+    [
+     "200",
+     "8",
+     "305",
+     "127"
+    ],
+    [
+     "250",
+     "10",
+     "381",
+     "159"
+    ],
+    [
+     "300",
+     "12",
+     "457",
+     "190"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Таблиця — типові значення ASME B16.9 для зварних відводів, округлені до міліметра. Калькулятор IZO рахує take-out за формулою R·tan(θ/2): для 90° це точно R (DN100: 152,4 мм), а для 45° — трохи менше за таблицю (DN100: 63,1 мм проти 64 мм), бо стандарт задає ці розміри округленими (2,5″ = 63,5 мм). Різниця менше 1 мм, але для різання беріть табличне або поміряне значення. Відводи за EN 10253 та інших виробників можуть мати інші розміри: перед різанням завжди виміряйте фактичний відвід, який будете ставити.",
+    "pl": "Tabela zawiera typowe wartości ASME B16.9 dla kolan spawanych, zaokrąglone do milimetra. Kalkulator IZO liczy take-out ze wzoru R·tan(θ/2): dla 90° daje dokładnie R (DN100: 152,4 mm), a dla 45° nieco mniej niż tabela (DN100: 63,1 mm zamiast 64 mm), bo norma podaje te wymiary zaokrąglone (2,5″ = 63,5 mm). Różnica jest mniejsza niż 1 mm, ale do cięcia bierz wartość z tabeli lub zmierzoną. Kolana wg EN 10253 i innych producentów mogą mieć inne wymiary: przed cięciem zawsze zmierz rzeczywiste kolano, które będziesz montować.",
+    "en": "The table gives typical ASME B16.9 values for butt-weld elbows, rounded to the millimetre. The IZO calculator works out the take-out as R·tan(θ/2): for 90° that is exactly R (DN100: 152.4 mm), but for 45° it is slightly below the table (DN100: 63.1 mm vs 64 mm), because the standard gives these sizes rounded (2.5 in = 63.5 mm). The difference is under 1 mm, but for cutting use the table value or a measured one. Elbows to EN 10253 or from other makers may differ: before cutting, always measure the actual elbow you are going to fit."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.elbow",
+   "text": {
+    "uk": "Знайти take-out відводу для свого діаметра і кута",
+    "pl": "Znajdź take-out kolana dla swojej średnicy i kąta",
+    "en": "Look up the elbow take-out for your size and angle"
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Формула довжини відрізка",
+    "pl": "Wzór na długość cięcia",
+    "en": "The cut-length formula"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Від розміру по осях віднімаємо take-out кожної деталі на обох кінцях і зазор під зварювання (root gap) на кожен шов. Зазор задає технологія зварювання (WPS), типово 2–3 мм.",
+    "pl": "Od wymiaru po osiach odejmujemy take-out każdej kształtki na obu końcach oraz szczelinę pod spoinę (odstęp w grani) dla każdej spoiny. Szczelinę określa instrukcja technologiczna spawania (WPS), typowo 2–3 mm.",
+    "en": "From the centreline dimension, subtract the take-out of the fitting at each end and the root gap for each weld. The gap is set by the welding procedure (WPS), typically 2–3 mm."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = C − A₁ − A₂ − n·g",
+   "where": [
+    {
+     "uk": "L — довжина відрізка труби, мм",
+     "pl": "L — długość cięcia rury, mm",
+     "en": "L — pipe cut length, mm"
+    },
+    {
+     "uk": "C — розмір по осях з креслення, мм",
+     "pl": "C — wymiar po osiach z rysunku, mm",
+     "en": "C — centreline dimension from the drawing, mm"
+    },
+    {
+     "uk": "A₁, A₂ — take-out деталей на кінцях, мм",
+     "pl": "A₁, A₂ — take-out kształtek na końcach, mm",
+     "en": "A₁, A₂ — take-outs of the end fittings, mm"
+    },
+    {
+     "uk": "n — кількість швів на цьому відрізку, g — зазор, мм",
+     "pl": "n — liczba spoin na tym odcinku, g — szczelina, mm",
+     "en": "n — number of welds on this piece, g — root gap, mm"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-02-cutlength.svg",
+   "caption": {
+    "uk": "Труба між двома відводами 90°: розмір C по осях складається з A + g + L + g + A.",
+    "pl": "Rura między dwoma kolanami 90°: wymiar C po osiach składa się z A + g + L + g + A.",
+    "en": "Pipe between two 90° elbows: the centreline dimension C is made up of A + g + L + g + A."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "DN50 між двома відводами LR 90°",
+    "pl": "DN50 między dwoma kolanami LR 90°",
+    "en": "DN50 between two LR 90° elbows"
+   },
+   "given": [
+    {
+     "uk": "C = 1000 мм (центр–центр)",
+     "pl": "C = 1000 mm (środek–środek)",
+     "en": "C = 1000 mm (centre to centre)"
+    },
+    {
+     "uk": "A = 76 мм для кожного відводу DN50 LR",
+     "pl": "A = 76 mm dla każdego kolana DN50 LR",
+     "en": "A = 76 mm for each DN50 LR elbow"
+    },
+    {
+     "uk": "g = 3 мм, швів n = 2",
+     "pl": "g = 3 mm, spoin n = 2",
+     "en": "g = 3 mm, welds n = 2"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Take-out: 76 + 76 = 152 мм",
+     "pl": "Take-out: 76 + 76 = 152 mm",
+     "en": "Take-outs: 76 + 76 = 152 mm"
+    },
+    {
+     "uk": "Зазори: 2 × 3 = 6 мм",
+     "pl": "Szczeliny: 2 × 3 = 6 mm",
+     "en": "Gaps: 2 × 3 = 6 mm"
+    },
+    {
+     "uk": "L = 1000 − 152 − 6 = 842 мм",
+     "pl": "L = 1000 − 152 − 6 = 842 mm",
+     "en": "L = 1000 − 152 − 6 = 842 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Різати трубу 842 мм.",
+    "pl": "Ciąć rurę na 842 mm.",
+    "en": "Cut the pipe to 842 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "DN100 між двома відводами LR 90°",
+    "pl": "DN100 między dwoma kolanami LR 90°",
+    "en": "DN100 between two LR 90° elbows"
+   },
+   "given": [
+    {
+     "uk": "C = 1500 мм, A = 152,4 мм (точно 1,5 × 4″; у таблиці округлено до 152), g = 3 мм",
+     "pl": "C = 1500 mm, A = 152,4 mm (dokładnie 1,5 × 4″; w tabeli zaokrąglone do 152), g = 3 mm",
+     "en": "C = 1500 mm, A = 152.4 mm (exactly 1.5 × 4 in; rounded to 152 in the table), g = 3 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "L = 1500 − 152,4 − 152,4 − 2 × 3",
+     "pl": "L = 1500 − 152,4 − 152,4 − 2 × 3",
+     "en": "L = 1500 − 152.4 − 152.4 − 2 × 3"
+    },
+    {
+     "uk": "L = 1500 − 304,8 − 6 = 1189,2 мм",
+     "pl": "L = 1500 − 304,8 − 6 = 1189,2 mm",
+     "en": "L = 1500 − 304.8 − 6 = 1189.2 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Різати трубу 1189 мм. (З округленим A = 152 вийшло б 1190 мм — різниця 1 мм. В одному проєкті тримайтеся одних і тих самих значень.)",
+    "pl": "Ciąć rurę na 1189 mm. (Z zaokrąglonym A = 152 wyszłoby 1190 mm — różnica 1 mm. W jednym projekcie trzymaj się tych samych wartości.)",
+    "en": "Cut the pipe to 1189 mm. (With the rounded A = 152 you would get 1190 mm — a 1 mm difference. Stick to one set of values within a project.)"
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Із фланцем: розмір до торця фланця",
+    "pl": "Z kołnierzem: wymiar do czoła kołnierza",
+    "en": "With a flange: dimension to the flange face"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Біля фланця розмір на кресленні зазвичай іде від центру відводу до ущільнювальної поверхні (дзеркала) фланця. Тоді замість take-out другої деталі віднімаємо будівельну довжину фланця — від дзеркала до торця під зварювання.",
+    "pl": "Przy kołnierzu wymiar na rysunku zwykle biegnie od środka kolana do powierzchni uszczelniającej (przylgi) kołnierza. Wtedy zamiast take-out drugiej kształtki odejmujemy długość kołnierza — od przylgi do końca pod spoinę.",
+    "en": "Next to a flange, the drawing dimension usually runs from the elbow centre to the flange face (the gasket surface). Then instead of a second take-out you subtract the flange length — from the face to the weld end."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-02-flange.svg",
+   "caption": {
+    "uk": "Відвід — труба — фланець з шийкою (WN): C від центру відводу до дзеркала фланця, Y — довжина фланця від дзеркала до торця під зварювання.",
+    "pl": "Kolano — rura — kołnierz szyjkowy (WN): C od środka kolana do przylgi kołnierza, Y — długość kołnierza od przylgi do końca pod spoinę.",
+    "en": "Elbow — pipe — weld neck (WN) flange: C from the elbow centre to the flange face, Y — flange length from the face to the weld end."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "DN100: відвід LR 90° — фланець WN Class 150",
+    "pl": "DN100: kolano LR 90° — kołnierz WN Class 150",
+    "en": "DN100: LR 90° elbow to a Class 150 WN flange"
+   },
+   "given": [
+    {
+     "uk": "C = 600 мм (центр відводу — дзеркало фланця)",
+     "pl": "C = 600 mm (środek kolana — przylga kołnierza)",
+     "en": "C = 600 mm (elbow centre to flange face)"
+    },
+    {
+     "uk": "A = 152 мм; Y = 76 мм (довжина фланця WN DN100 Class 150 за ASME B16.5)",
+     "pl": "A = 152 mm; Y = 76 mm (długość kołnierza WN DN100 Class 150 wg ASME B16.5)",
+     "en": "A = 152 mm; Y = 76 mm (length through hub, DN100 Class 150 WN to ASME B16.5)"
+    },
+    {
+     "uk": "g = 3 мм, швів 2",
+     "pl": "g = 3 mm, spoiny 2",
+     "en": "g = 3 mm, 2 welds"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "L = 600 − 152 − 76 − 2 × 3",
+     "pl": "L = 600 − 152 − 76 − 2 × 3",
+     "en": "L = 600 − 152 − 76 − 2 × 3"
+    },
+    {
+     "uk": "L = 600 − 228 − 6 = 366 мм",
+     "pl": "L = 600 − 228 − 6 = 366 mm",
+     "en": "L = 600 − 228 − 6 = 366 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Різати трубу 366 мм.",
+    "pl": "Ciąć rurę na 366 mm.",
+    "en": "Cut the pipe to 366 mm."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Якщо розмір на кресленні йде до дзеркала відповідного фланця (арматури, патрубка насоса), між фланцями ще стоїть прокладка. Її товщину (часто близько 3 мм, точно — за специфікацією) теж треба відняти. Довжину фланця беріть з каталогу або вимірюйте фактичну деталь: вона залежить від класу тиску і стандарту.",
+    "pl": "Jeśli wymiar na rysunku biegnie do przylgi współpracującego kołnierza (armatury, króćca pompy), między kołnierzami jest jeszcze uszczelka. Jej grubość (często ok. 3 mm, dokładnie — wg specyfikacji) też trzeba odjąć. Długość kołnierza bierz z katalogu lub mierz rzeczywistą kształtkę: zależy od klasy ciśnienia i normy.",
+    "en": "If the drawing dimension runs to the face of the mating flange (a valve or pump nozzle), there is also a gasket between the flanges. Subtract its thickness too (often about 3 mm; the exact value is in the specification). Take the flange length from the catalogue or measure the actual flange: it depends on pressure class and standard."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Припуск на монтажний шов (FFW)",
+    "pl": "Naddatek na spoinę montażową (FFW)",
+    "en": "Field-fit allowance (FFW)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Позначка FFW (field fit weld) на ізометрії означає монтажний шов з підгонкою на місці. Трубу на такому кінці ріжуть довшою на припуск, щоб на монтажі підрізати її точно по факту.",
+    "pl": "Oznaczenie FFW (field fit weld) na izometrii oznacza spoinę montażową z dopasowaniem na miejscu. Rurę na takim końcu tnie się dłuższą o naddatek, aby na montażu dociąć ją dokładnie wg rzeczywistości.",
+    "en": "An FFW (field fit weld) mark on the isometric means a site weld that is fitted on site. The pipe at that end is cut longer by an allowance so it can be trimmed exactly to the as-built position during installation."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-02-ffw.svg",
+   "caption": {
+    "uk": "Кінець із припуском: до теоретичної довжини додано 100 мм (помаранчевим). Пунктир — місце, де трубу підріжуть на монтажі.",
+    "pl": "Koniec z naddatkiem: do długości teoretycznej dodano 100 mm (na pomarańczowo). Linia przerywana — miejsce docięcia na montażu.",
+    "en": "End with an allowance: 100 mm (orange) added to the theoretical length. The dashed line is where the pipe will be trimmed on site."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Той самий відрізок DN50 з FFW на одному кінці",
+    "pl": "Ten sam odcinek DN50 z FFW na jednym końcu",
+    "en": "The same DN50 piece with an FFW at one end"
+   },
+   "given": [
+    {
+     "uk": "Теоретична довжина 842 мм (приклад вище)",
+     "pl": "Długość teoretyczna 842 mm (przykład wyżej)",
+     "en": "Theoretical length 842 mm (example above)"
+    },
+    {
+     "uk": "Припуск за практикою верфі: 100 мм",
+     "pl": "Naddatek wg praktyki stoczni: 100 mm",
+     "en": "Allowance per yard practice: 100 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "842 + 100 = 942 мм",
+     "pl": "842 + 100 = 942 mm",
+     "en": "842 + 100 = 942 mm"
+    },
+    {
+     "uk": "На кінці з припуском фаску не знімають: її роблять після підрізки на місці.",
+     "pl": "Na końcu z naddatkiem nie robi się ukosowania: wykonuje się je po docięciu na miejscu.",
+     "en": "Do not bevel the allowance end: it is bevelled after trimming on site."
+    }
+   ],
+   "answer": {
+    "uk": "Різати 942 мм, кінець FFW залишити без фаски і позначити.",
+    "pl": "Ciąć 942 mm, koniec FFW zostawić bez ukosowania i oznaczyć.",
+    "en": "Cut 942 mm, leave the FFW end unbevelled and mark it."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Величина припуску (50, 100, 150 мм) — це правило конкретної верфі або проєкту. Якщо на ізометрії її не вказано, запитайте майстра, а не вгадуйте.",
+    "pl": "Wielkość naddatku (50, 100, 150 mm) to zasada konkretnej stoczni lub projektu. Jeśli nie ma jej na izometrii, zapytaj mistrza, a nie zgaduj.",
+    "en": "The allowance (50, 100, 150 mm) is a rule of the particular yard or project. If the isometric does not state it, ask the foreman rather than guess."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перевіряйте, до чого прив'язаний розмір: центр, торець, дзеркало фланця.",
+     "pl": "Sprawdzaj, do czego odnosi się wymiar: środek, czoło, przylga kołnierza.",
+     "en": "Check what the dimension refers to: centre, weld end or flange face."
+    },
+    {
+     "uk": "Рахуйте шви: кожен шов — це ще один зазор.",
+     "pl": "Licz spoiny: każda spoina to kolejna szczelina.",
+     "en": "Count the welds: every weld means another gap."
+    },
+    {
+     "uk": "Розмічайте рез за кутником або обгортковою стрічкою (wrap-around), щоб торець був перпендикулярним.",
+     "pl": "Trasuj cięcie kątownikiem lub opaską, aby czoło było prostopadłe.",
+     "en": "Mark the cut with a square or a wrap-around so the end is square."
+    },
+    {
+     "uk": "Перед зварюванням зберіть вузол на прихватках і перевірте розмір C рулеткою.",
+     "pl": "Przed spawaniem złóż węzeł na sczepach i sprawdź wymiar C miarką.",
+     "en": "Before welding, tack the assembly and check dimension C with a tape."
+    }
+   ]
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "take-out (центр–торець)",
+     "pl": "take-out (środek–czoło)",
+     "en": "take-out (centre-to-end)"
+    },
+    {
+     "uk": "відвід з довгим радіусом",
+     "pl": "kolano o długim promieniu",
+     "en": "long-radius elbow (LR)"
+    },
+    {
+     "uk": "зазор під зварювання",
+     "pl": "szczelina pod spoinę",
+     "en": "root gap"
+    },
+    {
+     "uk": "фланець з шийкою",
+     "pl": "kołnierz szyjkowy",
+     "en": "weld neck flange"
+    },
+    {
+     "uk": "дзеркало фланця",
+     "pl": "przylga kołnierza",
+     "en": "flange face"
+    },
+    {
+     "uk": "монтажний шов з припуском",
+     "pl": "spoina montażowa z naddatkiem",
+     "en": "field fit weld (FFW)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Чому дорівнює take-out відводу LR 90° DN100 за ASME B16.9?",
+    "pl": "Ile wynosi take-out kolana LR 90° DN100 wg ASME B16.9?",
+    "en": "What is the take-out of a DN100 LR 90° elbow to ASME B16.9?"
+   },
+   "options": [
+    {
+     "uk": "102 мм",
+     "pl": "102 mm",
+     "en": "102 mm"
+    },
+    {
+     "uk": "64 мм",
+     "pl": "64 mm",
+     "en": "64 mm"
+    },
+    {
+     "uk": "152 мм",
+     "pl": "152 mm",
+     "en": "152 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "1,5 × 4 дюйми × 25,4 = 152,4, у таблиці 152 мм. 102 мм — це відвід SR, 64 мм — відвід 45°.",
+    "pl": "1,5 × 4 cale × 25,4 = 152,4, w tabeli 152 mm. 102 mm to kolano SR, 64 mm — kolano 45°.",
+    "en": "1.5 × 4 in × 25.4 = 152.4, tabulated as 152 mm. 102 mm is an SR elbow, 64 mm is a 45° elbow."
+   }
+  },
+  {
+   "q": {
+    "uk": "DN50, C = 800 мм між двома відводами LR 90°, зазор 3 мм. Яка довжина відрізка?",
+    "pl": "DN50, C = 800 mm między dwoma kolanami LR 90°, szczelina 3 mm. Jaka jest długość cięcia?",
+    "en": "DN50, C = 800 mm between two LR 90° elbows, 3 mm gap. What is the cut length?"
+   },
+   "options": [
+    {
+     "uk": "642 мм",
+     "pl": "642 mm",
+     "en": "642 mm"
+    },
+    {
+     "uk": "648 мм",
+     "pl": "648 mm",
+     "en": "648 mm"
+    },
+    {
+     "uk": "724 мм",
+     "pl": "724 mm",
+     "en": "724 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "800 − 76 − 76 − 2 × 3 = 642 мм. 648 мм — якщо забути про зазори.",
+    "pl": "800 − 76 − 76 − 2 × 3 = 642 mm. 648 mm wychodzi, gdy zapomni się o szczelinach.",
+    "en": "800 − 76 − 76 − 2 × 3 = 642 mm. 648 mm is what you get if you forget the gaps."
+   }
+  },
+  {
+   "q": {
+    "uk": "Розмір на кресленні — до дзеркала фланця WN. Що віднімаємо на цьому кінці?",
+    "pl": "Wymiar na rysunku jest do przylgi kołnierza WN. Co odejmujemy na tym końcu?",
+    "en": "The drawing dimension runs to the face of a WN flange. What do you subtract at that end?"
+   },
+   "options": [
+    {
+     "uk": "Take-out відводу",
+     "pl": "Take-out kolana",
+     "en": "An elbow take-out"
+    },
+    {
+     "uk": "Довжину фланця від дзеркала до торця під зварювання і зазор",
+     "pl": "Długość kołnierza od przylgi do końca pod spoinę i szczelinę",
+     "en": "The flange length from face to weld end, and the gap"
+    },
+    {
+     "uk": "Нічого",
+     "pl": "Nic",
+     "en": "Nothing"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Фланець займає частину розміру від дзеркала до свого торця під зварювання (Y), плюс зазор шва між фланцем і трубою.",
+    "pl": "Kołnierz zajmuje część wymiaru od przylgi do końca pod spoinę (Y), plus szczelina spoiny między kołnierzem a rurą.",
+    "en": "The flange takes up the part of the dimension from its face to its weld end (Y), plus the weld gap between flange and pipe."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що робити з кінцем труби, позначеним FFW?",
+    "pl": "Co zrobić z końcem rury oznaczonym FFW?",
+    "en": "What do you do with a pipe end marked FFW?"
+   },
+   "options": [
+    {
+     "uk": "Різати точно в розмір і зняти фаску",
+     "pl": "Ciąć dokładnie na wymiar i ukosować",
+     "en": "Cut exactly to size and bevel it"
+    },
+    {
+     "uk": "Залишити припуск, без фаски, підрізати на місці",
+     "pl": "Zostawić naddatek, bez ukosowania, dociąć na miejscu",
+     "en": "Leave an allowance, no bevel, trim on site"
+    },
+    {
+     "uk": "Залишити припуск і одразу зняти фаску",
+     "pl": "Zostawić naddatek i od razu ukosować",
+     "en": "Leave an allowance and bevel it straight away"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Кінець FFW підганяють на монтажі, тому фаску роблять лише після остаточної підрізки.",
+    "pl": "Koniec FFW dopasowuje się na montażu, dlatego ukosowanie robi się dopiero po ostatecznym docięciu.",
+    "en": "An FFW end is fitted on site, so it is bevelled only after the final trim."
+   }
+  }
+ ]
+}

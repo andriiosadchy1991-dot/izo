@@ -1,0 +1,557 @@
+{
+ "id": "iso-07",
+ "title": {
+  "uk": "Специфікація і відомість різання",
+  "pl": "Zestawienie materiałów i lista cięcia",
+  "en": "Bill of materials and cut list"
+ },
+ "summary": {
+  "uk": "Що є на аркуші, як читати позиції специфікації і як з розмірів отримати довжини труб для різання.",
+  "pl": "Co jest na arkuszu, jak czytać pozycje zestawienia i jak z wymiarów otrzymać długości rur do cięcia.",
+  "en": "What is on the sheet, how to read BOM items and how to get pipe cut lengths from the dimensions."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Креслення показує, як іде лінія. Специфікація (BOM — bill of materials) каже, з чого вона складається. Відомість різання (cut list) каже, які шматки труби відрізати. Монтажник працює з усіма трьома одночасно.",
+    "pl": "Rysunek pokazuje, jak biegnie linia. Zestawienie materiałów (BOM — bill of materials) mówi, z czego się składa. Lista cięcia (cut list) mówi, jakie odcinki rury uciąć. Monter pracuje ze wszystkimi trzema jednocześnie.",
+    "en": "The drawing shows how the line runs. The bill of materials (BOM) says what it is made of. The cut list says which pieces of pipe to cut. A fitter works with all three at once."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що є на аркуші ізометрії",
+    "pl": "Co jest na arkuszu izometrii",
+    "en": "What is on an isometric sheet"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-07-sheet.svg",
+   "caption": {
+    "uk": "Типовий аркуш: A — поле креслення з лінією і стрілкою N; B — специфікація (BOM); C — відомість різання; D — примітки (тиск, випробування, ізоляція, фарбування); E — штамп: номер лінії, номер аркуша, ревізія (REV).",
+    "pl": "Typowy arkusz: A — pole rysunku z linią i strzałką N; B — zestawienie materiałów (BOM); C — lista cięcia; D — uwagi (ciśnienie, próba, izolacja, malowanie); E — tabliczka: numer linii, numer arkusza, rewizja (REV).",
+    "en": "A typical sheet: A — drawing area with the line and the N arrow; B — bill of materials (BOM); C — cut list; D — notes (pressure, testing, insulation, painting); E — title block: line number, sheet number, revision (REV)."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Працюйте тільки за останньою ревізією креслення. Перед початком перевірте номер ревізії в штампі і порівняйте з реєстром креслень або запитайте майстра. Стара ревізія — найчастіша причина переробок.",
+    "pl": "Pracuj tylko według ostatniej rewizji rysunku. Przed rozpoczęciem sprawdź numer rewizji w tabliczce i porównaj z rejestrem rysunków albo zapytaj mistrza. Stara rewizja to najczęstsza przyczyna przeróbek.",
+    "en": "Work only to the latest revision of the drawing. Before starting, check the revision number in the title block against the drawing register or ask your foreman. An old revision is the most common cause of rework."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Номери позицій на кресленні",
+    "pl": "Numery pozycji na rysunku",
+    "en": "Item numbers on the drawing"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Кожна деталь на ізометрії має номер позиції (item) — зазвичай у кружку з виносною лінією. Той самий номер стоїть у рядку специфікації. Однакові деталі мають однаковий номер позиції.",
+    "pl": "Każdy element na izometrii ma numer pozycji (item) — zwykle w kółku z linią odniesienia. Ten sam numer stoi w wierszu zestawienia materiałów. Jednakowe elementy mają ten sam numer pozycji.",
+    "en": "Each component on the iso has an item number — usually in a circle with a leader line. The same number appears on a line of the BOM. Identical components share the same item number."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-07-callouts.svg",
+   "caption": {
+    "uk": "Кружки — номери позицій специфікації: 1 — труба, 2 — відвід, 3 — фланець. Крапки біля фланців — стикові шви фланців WN. Помаранчеві прямокутники — номери шматків труби з відомості різання (1, 2, 3).",
+    "pl": "Kółka — numery pozycji zestawienia: 1 — rura, 2 — kolano, 3 — kołnierz. Kropki przy kołnierzach to spoiny doczołowe kołnierzy WN. Pomarańczowe prostokąty — numery odcinków rury z listy cięcia (1, 2, 3).",
+    "en": "Circles are BOM item numbers: 1 — pipe, 2 — elbow, 3 — flange. The dots next to the flanges are the WN flange butt welds. Orange boxes are the pipe piece numbers from the cut list (1, 2, 3)."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як читати специфікацію",
+    "pl": "Jak czytać zestawienie materiałów",
+    "en": "How to read the BOM"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Рядок специфікації містить номер позиції, опис деталі, розмір, товщину стінки (серія Schedule, SCH, або мм), матеріал і кількість. Труба йде в метрах, решта — в штуках.",
+    "pl": "Wiersz zestawienia zawiera numer pozycji, opis elementu, średnicę, grubość ścianki (szereg Schedule, SCH, lub mm), materiał i ilość. Rura jest podana w metrach, reszta — w sztukach.",
+    "en": "A BOM line holds the item number, description, size, wall thickness (schedule), material and quantity. Pipe is given in metres, everything else in pieces."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "№",
+    {
+     "uk": "Опис",
+     "pl": "Opis",
+     "en": "Description"
+    },
+    "DN",
+    {
+     "uk": "Стінка",
+     "pl": "Ścianka",
+     "en": "Wall"
+    },
+    {
+     "uk": "Матеріал / стандарт",
+     "pl": "Materiał / norma",
+     "en": "Material / standard"
+    },
+    {
+     "uk": "К-сть",
+     "pl": "Ilość",
+     "en": "Qty"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "uk": "Труба безшовна, кінці з фаскою",
+      "pl": "Rura bez szwu, końce ukosowane",
+      "en": "Pipe, seamless, bevelled ends"
+     },
+     "100",
+     "SCH 40",
+     "ASTM A106 Gr.B",
+     {
+      "uk": "5,5 м",
+      "pl": "5,5 m",
+      "en": "5.5 m"
+     }
+    ],
+    [
+     "2",
+     {
+      "uk": "Відвід 90° LR",
+      "pl": "Kolano 90° LR",
+      "en": "Elbow 90° LR"
+     },
+     "100",
+     "SCH 40",
+     "ASTM A234 WPB / ASME B16.9",
+     {
+      "uk": "2 шт.",
+      "pl": "2 szt.",
+      "en": "2 pcs"
+     }
+    ],
+    [
+     "3",
+     {
+      "uk": "Фланець WN, RF, Class 150",
+      "pl": "Kołnierz WN, RF, Class 150",
+      "en": "Flange WN, RF, Class 150"
+     },
+     "100",
+     "SCH 40",
+     "ASTM A105 / ASME B16.5",
+     {
+      "uk": "2 шт.",
+      "pl": "2 szt.",
+      "en": "2 pcs"
+     }
+    ],
+    [
+     "4",
+     {
+      "uk": "Прокладка спірально-навита",
+      "pl": "Uszczelka spiralna",
+      "en": "Gasket, spiral wound"
+     },
+     "100",
+     "—",
+     "ASME B16.20",
+     {
+      "uk": "2 шт.",
+      "pl": "2 szt.",
+      "en": "2 pcs"
+     }
+    ],
+    [
+     "5",
+     {
+      "uk": "Шпилька з 2 гайками",
+      "pl": "Szpilka z 2 nakrętkami",
+      "en": "Stud bolt with 2 nuts"
+     },
+     "—",
+     "5/8\" × 90 mm",
+     "ASTM A193 B7 / A194 2H",
+     {
+      "uk": "16 шт.",
+      "pl": "16 szt.",
+      "en": "16 pcs"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Розмір (DN або NPS) і стінка (наприклад SCH 40 або 6,02 мм) мають збігатися для труби і всіх деталей, які до неї приварюються.",
+     "pl": "Średnica (DN lub NPS) i ścianka (np. SCH 40 lub 6,02 mm) muszą się zgadzać dla rury i wszystkich elementów do niej spawanych.",
+     "en": "Size (DN or NPS) and wall (e.g. SCH 40 or 6.02 mm) must match for the pipe and every fitting welded to it."
+    },
+    {
+     "uk": "Матеріал перевіряйте за маркуванням на деталі: марка сталі, стандарт, номер плавки.",
+     "pl": "Materiał sprawdzaj po oznaczeniu na elemencie: gatunek stali, norma, numer wytopu.",
+     "en": "Check the material against the marking on the item: grade, standard, heat number."
+    },
+    {
+     "uk": "Деталі для монтажу на місці (прокладки, шпильки) часто винесені в окрему частину специфікації (erection materials).",
+     "pl": "Elementy do montażu na miejscu (uszczelki, szpilki) są często w osobnej części zestawienia (materiały montażowe).",
+     "en": "Items for site installation (gaskets, bolts) are often listed in a separate part of the BOM (erection materials)."
+    },
+    {
+     "uk": "Багато проєктів дають ще код матеріалу або код класу трубопроводу (piping class). За ним склад видає деталі.",
+     "pl": "Wiele projektów podaje też kod materiału lub kod klasy rurociągu (piping class). Według niego magazyn wydaje elementy.",
+     "en": "Many projects also give a material code or piping class code. The store issues materials by that code."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Порівняйте кількість у специфікації з кількістю знаків на кресленні. Два відводи в BOM — значить на кресленні має бути рівно два кути з крапками. Не збігається — запитайте до того, як різати.",
+    "pl": "Porównaj ilość w zestawieniu z liczbą symboli na rysunku. Dwa kolana w BOM — znaczy, że na rysunku muszą być dokładnie dwa narożniki z kropkami. Nie zgadza się — zapytaj, zanim zaczniesz ciąć.",
+    "en": "Compare the BOM quantity with the number of symbols on the drawing. Two elbows in the BOM means exactly two dotted corners on the drawing. If they do not match, ask before you cut."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Звідки береться відомість різання",
+    "pl": "Skąd się bierze lista cięcia",
+    "en": "Where the cut list comes from"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Відомість різання — це таблиця шматків труби: номер шматка, діаметр, довжина і підготовка кінців. Кожну довжину отримують з розміру на кресленні: від нього віднімають вильоти деталей на кінцях і зазори під зварювання.",
+    "pl": "Lista cięcia to tabela odcinków rury: numer odcinka, średnica, długość i przygotowanie końców. Każdą długość otrzymuje się z wymiaru na rysunku: odejmuje się od niego wymiary zabudowy elementów na końcach i odstępy grani.",
+    "en": "The cut list is a table of pipe pieces: piece number, size, length and end preparation. Each length comes from a drawing dimension minus the take-outs of the fittings at the ends and the weld gaps."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-07-cutlength.svg",
+   "caption": {
+    "uk": "Шматок труби між двома відводами DN100 LR. C = 1500 — розмір з креслення між робочими точками. Від нього віднімаємо два вильоти T = 152,4 і два зазори по 3 мм: L = 1189 мм.",
+    "pl": "Odcinek rury między dwoma kolanami DN100 LR. C = 1500 — wymiar z rysunku między punktami roboczymi. Odejmujemy od niego dwa wymiary zabudowy T = 152,4 i dwa odstępy po 3 mm: L = 1189 mm.",
+    "en": "A pipe piece between two DN100 LR elbows. C = 1500 is the drawing dimension between work points. Subtract two take-outs T = 152.4 and two 3 mm gaps: L = 1189 mm."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = C − ΣT − n·g",
+   "where": [
+    {
+     "uk": "C — розмір з креслення для цієї ділянки, мм",
+     "pl": "C — wymiar z rysunku dla tego odcinka, mm",
+     "en": "C — drawing dimension for this run, mm"
+    },
+    {
+     "uk": "ΣT — сума вильотів усіх деталей у межах розміру (відводи, трійники, переходи, фланці), мм",
+     "pl": "ΣT — suma wymiarów zabudowy wszystkich elementów w obrębie wymiaru (kolana, trójniki, zwężki, kołnierze), mm",
+     "en": "ΣT — sum of take-outs of all fittings within the dimension (elbows, tees, reducers, flanges), mm"
+    },
+    {
+     "uk": "n — кількість швів у межах розміру; g — зазор під зварювання, мм",
+     "pl": "n — liczba spoin w obrębie wymiaru; g — odstęp grani, mm",
+     "en": "n — number of welds within the dimension; g — root gap, mm"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: відомість різання для лінії вище",
+    "pl": "Przykład: lista cięcia dla linii powyżej",
+    "en": "Example: cut list for the line above"
+   },
+   "given": [
+    {
+     "uk": "DN100, SCH 40. Розміри: фланець — відвід 2000; відвід — відвід 3000; відвід — фланець 1200 (до торців фланців).",
+     "pl": "DN100, SCH 40. Wymiary: kołnierz — kolano 2000; kolano — kolano 3000; kolano — kołnierz 1200 (do lic kołnierzy).",
+     "en": "DN100, SCH 40. Dimensions: flange to elbow 2000; elbow to elbow 3000; elbow to flange 1200 (to flange faces)."
+    },
+    {
+     "uk": "Вильоти: відвід 90° LR — 152,4; фланець WN Class 150 — 76,2. Зазор g = 3 мм.",
+     "pl": "Wymiary zabudowy: kolano 90° LR — 152,4; kołnierz WN Class 150 — 76,2. Odstęp g = 3 mm.",
+     "en": "Take-outs: 90° LR elbow 152.4; WN flange Class 150 76.2. Gap g = 3 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Шматок 1: 2000 − 76,2 − 152,4 − 2 × 3 = 1765,4 → 1765 мм.",
+     "pl": "Odcinek 1: 2000 − 76,2 − 152,4 − 2 × 3 = 1765,4 → 1765 mm.",
+     "en": "Piece 1: 2000 − 76.2 − 152.4 − 2 × 3 = 1765.4 → 1765 mm."
+    },
+    {
+     "uk": "Шматок 2: 3000 − 2 × 152,4 − 2 × 3 = 2689,2 → 2689 мм.",
+     "pl": "Odcinek 2: 3000 − 2 × 152,4 − 2 × 3 = 2689,2 → 2689 mm.",
+     "en": "Piece 2: 3000 − 2 × 152.4 − 2 × 3 = 2689.2 → 2689 mm."
+    },
+    {
+     "uk": "Шматок 3: 1200 − 152,4 − 76,2 − 2 × 3 = 965,4 → 965 мм.",
+     "pl": "Odcinek 3: 1200 − 152,4 − 76,2 − 2 × 3 = 965,4 → 965 mm.",
+     "en": "Piece 3: 1200 − 152.4 − 76.2 − 2 × 3 = 965.4 → 965 mm."
+    },
+    {
+     "uk": "Разом: 1765 + 2689 + 965 = 5419 мм. У специфікації 5,5 м — сходиться (з невеликим запасом).",
+     "pl": "Razem: 1765 + 2689 + 965 = 5419 mm. W zestawieniu 5,5 m — zgadza się (z małym zapasem).",
+     "en": "Total: 1765 + 2689 + 965 = 5419 mm. The BOM says 5.5 m — it agrees (with a small margin)."
+    }
+   ],
+   "answer": {
+    "uk": "Відомість різання: 1 — 1765 мм, 2 — 2689 мм, 3 — 965 мм; усі DN100 SCH 40, обидва кінці з фаскою (BE).",
+    "pl": "Lista cięcia: 1 — 1765 mm, 2 — 2689 mm, 3 — 965 mm; wszystkie DN100 SCH 40, oba końce ukosowane (BE).",
+    "en": "Cut list: 1 — 1765 mm, 2 — 2689 mm, 3 — 965 mm; all DN100 SCH 40, both ends bevelled (BE)."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Шматок",
+     "pl": "Odcinek",
+     "en": "Piece"
+    },
+    "DN",
+    {
+     "uk": "Довжина, мм",
+     "pl": "Długość, mm",
+     "en": "Length, mm"
+    },
+    {
+     "uk": "Кінці",
+     "pl": "Końce",
+     "en": "Ends"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     "100",
+     "1765",
+     "BE / BE"
+    ],
+    [
+     "2",
+     "100",
+     "2689",
+     "BE / BE"
+    ],
+    [
+     "3",
+     "100",
+     "965",
+     "BE / BE"
+    ]
+   ]
+  },
+  {
+   "type": "tool",
+   "tool": "calc.elbow",
+   "text": {
+    "uk": "Вильоти відводів для інших діаметрів і кутів — у калькуляторі IZO.",
+    "pl": "Wymiary zabudowy kolan dla innych średnic i kątów — w kalkulatorze IZO.",
+    "en": "Take-outs for other sizes and angles are in the IZO calculator."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.pipes",
+   "text": {
+    "uk": "Зовнішній діаметр для кожного DN і радіуси відводів дивіться в таблиці труб IZO. Товщину стінки беріть зі специфікації (SCH або мм).",
+    "pl": "Średnicę zewnętrzną dla każdego DN i promienie kolan sprawdzisz w tabeli rur IZO. Grubość ścianki bierz z zestawienia materiałów (SCH lub mm).",
+    "en": "Look up the outside diameter for each DN and the elbow radii in the IZO pipe table. Take the wall thickness from the BOM (SCH or mm)."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо відомість різання вже є на кресленні, все одно перерахуйте один-два шматки самі. Так ви перевірите, які вильоти й зазори взяв проєктант, і помітите розбіжність з вашими деталями.",
+    "pl": "Jeśli lista cięcia jest już na rysunku, i tak przelicz sam jeden lub dwa odcinki. W ten sposób sprawdzisz, jakie wymiary zabudowy i odstępy przyjął projektant, i zauważysz rozbieżność z twoimi elementami.",
+    "en": "Even when the cut list is printed on the drawing, recalculate one or two pieces yourself. That shows which take-outs and gaps the designer used and reveals any mismatch with your actual fittings."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Після різання перенесіть маркування з труби (марка, розмір, номер плавки) на кожен відрізок і напишіть номер шматка і спулу. Без цього матеріал втрачає простежуваність і контроль якості може його забракувати.",
+    "pl": "Po cięciu przenieś oznaczenie z rury (gatunek, wymiar, numer wytopu) na każdy odcinek i napisz numer odcinka i spoolu. Bez tego materiał traci identyfikowalność i kontrola jakości może go odrzucić.",
+    "en": "After cutting, transfer the pipe marking (grade, size, heat number) to every piece and write the piece and spool number on it. Without this the material loses traceability and QC may reject it."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "специфікація",
+     "pl": "zestawienie materiałów",
+     "en": "bill of materials (BOM)"
+    },
+    {
+     "uk": "відомість різання",
+     "pl": "lista cięcia",
+     "en": "cut list"
+    },
+    {
+     "uk": "номер позиції",
+     "pl": "numer pozycji",
+     "en": "item number"
+    },
+    {
+     "uk": "товщина стінки (Schedule)",
+     "pl": "grubość ścianki (Schedule)",
+     "en": "schedule (SCH)"
+    },
+    {
+     "uk": "номер плавки",
+     "pl": "numer wytopu",
+     "en": "heat number"
+    },
+    {
+     "uk": "ревізія",
+     "pl": "rewizja",
+     "en": "revision (REV)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Де на аркуші ізометрії шукати номер ревізії?",
+    "pl": "Gdzie na arkuszu izometrii szukać numeru rewizji?",
+    "en": "Where on the iso sheet do you find the revision number?"
+   },
+   "options": [
+    {
+     "uk": "У специфікації",
+     "pl": "W zestawieniu materiałów",
+     "en": "In the BOM"
+    },
+    {
+     "uk": "У штампі",
+     "pl": "W tabliczce rysunkowej",
+     "en": "In the title block"
+    },
+    {
+     "uk": "Біля стрілки N",
+     "pl": "Przy strzałce N",
+     "en": "Next to the N arrow"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Номер лінії, аркуша і ревізія стоять у штампі.",
+    "pl": "Numer linii, arkusza i rewizja są w tabliczce rysunkowej.",
+    "en": "Line number, sheet number and revision are in the title block."
+   }
+  },
+  {
+   "q": {
+    "uk": "Між відводом DN100 LR і трійником DN100 (виліт 104,8 мм) розмір 1200, зазор 3 мм. Довжина труби?",
+    "pl": "Między kolanem DN100 LR a trójnikiem DN100 (wymiar zabudowy 104,8 mm) wymiar 1200, odstęp 3 mm. Długość rury?",
+    "en": "Between a DN100 LR elbow and a DN100 tee (take-out 104.8 mm) the dimension is 1200, gap 3 mm. Pipe length?"
+   },
+   "options": [
+    {
+     "uk": "937 мм",
+     "pl": "937 mm",
+     "en": "937 mm"
+    },
+    {
+     "uk": "943 мм",
+     "pl": "943 mm",
+     "en": "943 mm"
+    },
+    {
+     "uk": "1092 мм",
+     "pl": "1092 mm",
+     "en": "1092 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "1200 − 152,4 − 104,8 − 2 × 3 = 936,8 ≈ 937 мм.",
+    "pl": "1200 − 152,4 − 104,8 − 2 × 3 = 936,8 ≈ 937 mm.",
+    "en": "1200 − 152.4 − 104.8 − 2 × 3 = 936.8 ≈ 937 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "У BOM три відводи, а на кресленні ви бачите чотири кути з крапками. Що робите?",
+    "pl": "W BOM są trzy kolana, a na rysunku widzisz cztery narożniki z kropkami. Co robisz?",
+    "en": "The BOM lists three elbows, but you see four dotted corners on the drawing. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Беру чотири відводи",
+     "pl": "Biorę cztery kolana",
+     "en": "Take four elbows"
+    },
+    {
+     "uk": "Беру три, четвертий зварю з труби",
+     "pl": "Biorę trzy, czwarte zrobię z rury",
+     "en": "Take three and make the fourth from pipe"
+    },
+    {
+     "uk": "Зупиняюсь і з'ясовую з майстром",
+     "pl": "Zatrzymuję się i wyjaśniam z mistrzem",
+     "en": "Stop and clarify with the foreman"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Розбіжність між кресленням і BOM — помилка в документації. Її треба з'ясувати до різання.",
+    "pl": "Rozbieżność między rysunkiem a BOM to błąd w dokumentacji. Trzeba ją wyjaśnić przed cięciem.",
+    "en": "A mismatch between drawing and BOM is a documentation error. Clarify it before cutting."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що треба зробити з кожним відрізаним шматком труби?",
+    "pl": "Co trzeba zrobić z każdym uciętym odcinkiem rury?",
+    "en": "What must you do with every piece of pipe you cut?"
+   },
+   "options": [
+    {
+     "uk": "Нічого, маркування є на основній трубі",
+     "pl": "Nic, oznaczenie jest na rurze głównej",
+     "en": "Nothing, the marking is on the parent pipe"
+    },
+    {
+     "uk": "Перенести маркування (марка, розмір, плавка) і написати номер шматка",
+     "pl": "Przenieść oznaczenie (gatunek, wymiar, wytop) i napisać numer odcinka",
+     "en": "Transfer the marking (grade, size, heat) and write the piece number"
+    },
+    {
+     "uk": "Пофарбувати торці",
+     "pl": "Pomalować końce",
+     "en": "Paint the ends"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Перенесення маркування зберігає простежуваність матеріалу — цього вимагає контроль якості.",
+    "pl": "Przeniesienie oznaczenia zachowuje identyfikowalność materiału — wymaga tego kontrola jakości.",
+    "en": "Transferring the marking keeps material traceability — QC requires it."
+   }
+  }
+ ]
+}

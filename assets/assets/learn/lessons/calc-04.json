@@ -1,0 +1,434 @@
+{
+ "id": "calc-04",
+ "title": {
+  "uk": "Просторове зміщення",
+  "pl": "Odsadzenie przestrzenne",
+  "en": "Rolling offset"
+ },
+ "summary": {
+  "uk": "Зміщення у двох площинах: справжнє зміщення, коса ділянка, відступ, кут повороту відводів і повний приклад із коробкою.",
+  "pl": "Odsadzenie w dwóch płaszczyznach: rzeczywiste odsadzenie, odcinek skośny, długość wzdłuż osi, kąt obrotu kolan i pełny przykład z pudełkiem.",
+  "en": "An offset in two planes: true offset, travel, set-back, elbow roll angle and a full worked example with the box."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Просторове зміщення — rolling offset — це зміщення одночасно у двох площинах: труба має піднятися і водночас зсунутися вбік. Новачків воно лякає, але насправді зводиться до двох трикутників, розв'язаних один за одним.",
+    "pl": "Odsadzenie przestrzenne — rolling offset — to odsadzenie jednocześnie w dwóch płaszczyznach: rura musi się podnieść i jednocześnie przesunąć w bok. Początkujących ono przeraża, ale w rzeczywistości sprowadza się do dwóch trójkątów rozwiązanych jeden po drugim.",
+    "en": "A rolling offset is an offset in two planes at once: the pipe has to rise and move sideways at the same time. It scares newcomers, but it really comes down to two triangles solved one after the other."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Коробка просторового зміщення",
+    "pl": "Pudełko odsadzenia przestrzennego",
+    "en": "The rolling offset box"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-04-box.svg",
+   "caption": {
+    "uk": "Ізометрична «коробка»: труба входить в один кут і виходить із протилежного. V — підйом, H — бічне зміщення (roll), S — відступ уздовж осі, O — справжнє зміщення (діагональ торця), T — коса ділянка.",
+    "pl": "Izometryczne „pudełko”: rura wchodzi w jeden narożnik i wychodzi z przeciwległego. V — wzniesienie, H — przesunięcie boczne (roll), S — długość wzdłuż osi, O — rzeczywiste odsadzenie (przekątna czoła), T — odcinek skośny.",
+    "en": "The isometric 'box': the pipe enters at one corner and leaves at the opposite one. V — rise, H — roll (sideways shift), S — set-back along the run, O — true offset (diagonal of the end face), T — travel."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Підйом V (rise)** — на скільки вісь піднімається або опускається.",
+     "pl": "**Wzniesienie V (rise)** — o ile oś podnosi się lub opuszcza.",
+     "en": "**Rise V** — how far the centreline goes up or down."
+    },
+    {
+     "uk": "**Бічне зміщення H (roll)** — на скільки вісь зсувається вбік у горизонтальній площині.",
+     "pl": "**Przesunięcie boczne H (roll)** — o ile oś przesuwa się w bok w płaszczyźnie poziomej.",
+     "en": "**Roll H** — how far the centreline moves sideways in the horizontal plane."
+    },
+    {
+     "uk": "**Справжнє зміщення O (true offset)** — діагональ торця коробки. Саме воно працює як O у простому зміщенні.",
+     "pl": "**Rzeczywiste odsadzenie O (true offset)** — przekątna czoła pudełka. To ono działa jak O w prostym odsadzeniu.",
+     "en": "**True offset O** — the diagonal of the end of the box. This is what acts as O in a simple offset."
+    },
+    {
+     "uk": "**Відступ S і коса ділянка T** — як у простому зміщенні, але в похилій площині.",
+     "pl": "**Długość wzdłuż osi S i odcinek skośny T** — jak w prostym odsadzeniu, ale w płaszczyźnie pochyłej.",
+     "en": "**Set-back S and travel T** — as in a simple offset, but in a tilted plane."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 1: справжнє зміщення",
+    "pl": "Krok 1: rzeczywiste odsadzenie",
+    "en": "Step 1: the true offset"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Подивіться на коробку вздовж труби. Підйом і бічне зміщення утворюють прямокутник, а справжнє зміщення — його діагональ. Її знаходимо теоремою Піфагора.",
+    "pl": "Spójrz na pudełko wzdłuż rury. Wzniesienie i przesunięcie boczne tworzą prostokąt, a rzeczywiste odsadzenie jest jego przekątną. Znajdujemy ją twierdzeniem Pitagorasa.",
+    "en": "Look at the box along the pipe. The rise and the roll form a rectangle, and the true offset is its diagonal. Find it with Pythagoras."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "O = √(V² + H²)",
+   "where": [
+    {
+     "uk": "V — підйом, H — бічне зміщення, обидва по осях, мм",
+     "pl": "V — wzniesienie, H — przesunięcie boczne, oba po osiach, mm",
+     "en": "V — rise, H — roll, both on centrelines, mm"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-04-end.svg",
+   "caption": {
+    "uk": "Вид уздовж труби: підйом 300, бічне зміщення 400, справжнє зміщення 500. Кут 53,13° від вертикалі — на стільки повертають площину відводів.",
+    "pl": "Widok wzdłuż rury: wzniesienie 300, przesunięcie boczne 400, rzeczywiste odsadzenie 500. Kąt 53,13° od pionu — o tyle obraca się płaszczyznę kolan.",
+    "en": "View along the pipe: rise 300, roll 400, true offset 500. The angle of 53.13° from vertical is how far the plane of the elbows is rolled."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 2: коса ділянка і відступ",
+    "pl": "Krok 2: odcinek skośny i długość wzdłuż osi",
+    "en": "Step 2: travel and set-back"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Далі все як у простому зміщенні, тільки замість O беремо справжнє зміщення. Обираємо кут відводів і рахуємо T та S тими самими множниками.",
+    "pl": "Dalej wszystko jak w prostym odsadzeniu, tylko zamiast O bierzemy rzeczywiste odsadzenie. Wybieramy kąt kolan i liczymy T oraz S tymi samymi mnożnikami.",
+    "en": "From here it is a simple offset, only using the true offset as O. Choose the fitting angle and work out T and S with the same multipliers."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T = O / sin θ      S = O / tan θ      L = T − 2·E − 2·g",
+   "where": [
+    {
+     "uk": "O — справжнє зміщення з кроку 1",
+     "pl": "O — rzeczywiste odsadzenie z kroku 1",
+     "en": "O — true offset from step 1"
+    },
+    {
+     "uk": "E = R · tan(θ/2) — take-out відводу",
+     "pl": "E = R · tan(θ/2) — take-out kolana",
+     "en": "E = R · tan(θ/2) — elbow take-out"
+    },
+    {
+     "uk": "g — зазор під зварювання",
+     "pl": "g — szczelina pod spoinę",
+     "en": "g — root gap"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-04-plane.svg",
+   "caption": {
+    "uk": "Похила площина зміщення: справжнє зміщення 500 і відступ 500 при відводах 45° дають косу ділянку 707,1.",
+    "pl": "Pochyła płaszczyzna odsadzenia: rzeczywiste odsadzenie 500 i długość wzdłuż osi 500 przy kolanach 45° dają odcinek skośny 707,1.",
+    "en": "The tilted plane of the offset: a true offset of 500 and a set-back of 500 with 45° elbows give a travel of 707.1."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Повний приклад",
+    "pl": "Pełny przykład",
+    "en": "Full worked example"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-04-box-num.svg",
+   "caption": {
+    "uk": "Коробка з розмірами прикладу: підйом 300, бічне зміщення 400, відступ 500, справжнє зміщення 500, коса ділянка 707,1 (усе в мм, по осях).",
+    "pl": "Pudełko z wymiarami przykładu: wzniesienie 300, przesunięcie boczne 400, długość wzdłuż osi 500, rzeczywiste odsadzenie 500, odcinek skośny 707,1 (wszystko w mm, po osiach).",
+    "en": "The box with the example dimensions: rise 300, roll 400, set-back 500, true offset 500, travel 707.1 (all mm, on centrelines)."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Просторове зміщення DN80, відводи LR 45°",
+    "pl": "Odsadzenie przestrzenne DN80, kolana LR 45°",
+    "en": "Rolling offset, DN80, LR 45° elbows"
+   },
+   "given": [
+    {
+     "uk": "Підйом V = 300 мм, бічне зміщення H = 400 мм",
+     "pl": "Wzniesienie V = 300 mm, przesunięcie boczne H = 400 mm",
+     "en": "Rise V = 300 mm, roll H = 400 mm"
+    },
+    {
+     "uk": "Відводи 45°, DN80 (NPS 3): R = 1,5 × 3 × 25,4 = 114,3 мм",
+     "pl": "Kolana 45°, DN80 (NPS 3): R = 1,5 × 3 × 25,4 = 114,3 mm",
+     "en": "45° elbows, DN80 (NPS 3): R = 1.5 × 3 × 25.4 = 114.3 mm"
+    },
+    {
+     "uk": "Зазор g = 3 мм",
+     "pl": "Szczelina g = 3 mm",
+     "en": "Root gap g = 3 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Справжнє зміщення: O = √(300² + 400²) = √250000 = 500 мм",
+     "pl": "Rzeczywiste odsadzenie: O = √(300² + 400²) = √250000 = 500 mm",
+     "en": "True offset: O = √(300² + 400²) = √250000 = 500 mm"
+    },
+    {
+     "uk": "Коса ділянка: T = 500 × 1,4142 = 707,1 мм",
+     "pl": "Odcinek skośny: T = 500 × 1,4142 = 707,1 mm",
+     "en": "Travel: T = 500 × 1.4142 = 707.1 mm"
+    },
+    {
+     "uk": "Відступ: S = 500 × 1,000 = 500 мм",
+     "pl": "Długość wzdłuż osi: S = 500 × 1,000 = 500 mm",
+     "en": "Set-back: S = 500 × 1.000 = 500 mm"
+    },
+    {
+     "uk": "Take-out: E = 114,3 × tan 22,5° = 47,3 мм (у таблиці ASME B16.9 — 51 мм, перевірте свій відвід)",
+     "pl": "Take-out: E = 114,3 × tan 22,5° = 47,3 mm (w tabeli ASME B16.9 — 51 mm, sprawdź swoje kolano)",
+     "en": "Take-out: E = 114.3 × tan 22.5° = 47.3 mm (the ASME B16.9 table gives 51 mm — measure your elbow)"
+    },
+    {
+     "uk": "Відрізок: L = 707,1 − 2 × 47,3 − 2 × 3 = 606,4 мм",
+     "pl": "Cięcie: L = 707,1 − 2 × 47,3 − 2 × 3 = 606,4 mm",
+     "en": "Cut: L = 707.1 − 2 × 47.3 − 2 × 3 = 606.4 mm"
+    },
+    {
+     "uk": "Перевірка: √(300² + 400² + 500²) = √500000 = 707,1 мм — діагональ коробки збігається з T.",
+     "pl": "Sprawdzenie: √(300² + 400² + 500²) = √500000 = 707,1 mm — przekątna pudełka zgadza się z T.",
+     "en": "Check: √(300² + 400² + 500²) = √500000 = 707.1 mm — the box diagonal matches T."
+    },
+    {
+     "uk": "Кут повороту площини відводів: arctan(400 / 300) = 53,13° від вертикалі (або 36,87° від горизонталі).",
+     "pl": "Kąt obrotu płaszczyzny kolan: arctan(400 / 300) = 53,13° od pionu (lub 36,87° od poziomu).",
+     "en": "Roll angle of the elbow plane: arctan(400 / 300) = 53.13° from vertical (or 36.87° from horizontal)."
+    }
+   ],
+   "answer": {
+    "uk": "Різати 606 мм; робочі точки рознести на 500 мм уздовж осі; обидва відводи повернути на 53,1° від вертикалі в бік зміщення.",
+    "pl": "Ciąć 606 mm; punkty robocze rozstawić co 500 mm wzdłuż osi; oba kolana obrócić o 53,1° od pionu w stronę przesunięcia.",
+    "en": "Cut 606 mm; set the work points 500 mm apart along the run; roll both elbows 53.1° from vertical towards the roll."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Діагональ коробки — найкраща перевірка: √(V² + H² + S²) має дорівнювати T. Якщо не збігається, помилка в одному з кроків.",
+    "pl": "Przekątna pudełka to najlepsza kontrola: √(V² + H² + S²) musi równać się T. Jeśli się nie zgadza, błąd jest w jednym z kroków.",
+    "en": "The box diagonal is the best check: √(V² + H² + S²) must equal T. If it does not, one of the steps is wrong."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як виставити відводи",
+    "pl": "Jak ustawić kolana",
+    "en": "How to set the elbows"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Обидва відводи лежать в одній похилій площині. Перший відвід приварюють до прямої ділянки, повернувши його площину на кут повороту від вертикалі. Другий відвід повертають на той самий кут, щоб вихідна ділянка знову стала паралельною до вхідної.",
+    "pl": "Oba kolana leżą w jednej pochyłej płaszczyźnie. Pierwsze kolano przyspawa się do prostego odcinka, obracając jego płaszczyznę o kąt obrotu od pionu. Drugie kolano obraca się o ten sam kąt, aby odcinek wyjściowy znów był równoległy do wejściowego.",
+    "en": "Both elbows lie in one tilted plane. The first elbow is tacked to the straight run with its plane rolled by the roll angle from vertical. The second elbow is rolled by the same angle so that the outgoing run is again parallel to the incoming one."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Виставити кут повороту відводу інклінометром на торці",
+    "pl": "Ustaw kąt obrotu kolana inklinometrem na czole",
+    "en": "Set the elbow roll angle with the inclinometer on the elbow end"
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.rolling",
+   "text": {
+    "uk": "Порахувати просторове зміщення (у калькуляторі — «Роллінг-зміщення»): справжнє зміщення O, діагональ T, довжину зміщення L (= S), поворот відводів і довжину різу. Увага: калькулятор показує поворот відводів від горизонталі — для цього прикладу 36,87°, тобто 90° − 36,87° = 53,13° від вертикалі.",
+    "pl": "Oblicz odsadzenie przestrzenne (w kalkulatorze — „Odsadzka przestrzenna”): rzeczywiste odsadzenie O, przekątną T, długość odsadzki L (= S), obrót kolan i długość cięcia. Uwaga: kalkulator podaje obrót kolan od poziomu — w tym przykładzie 36,87°, czyli 90° − 36,87° = 53,13° od pionu.",
+    "en": "Calculate a rolling offset: true offset O, travel T, run L (= S), elbow roll and cut length. Note: the calculator gives the elbow roll from horizontal — 36.87° in this example, i.e. 90° − 36.87° = 53.13° from vertical."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Найчастіша помилка — рахувати T окремо від підйому і від бічного зміщення. Спочатку завжди знаходять справжнє зміщення, і лише його множать на множник кута.",
+    "pl": "Najczęstszy błąd to liczenie T osobno od wzniesienia i od przesunięcia bocznego. Najpierw zawsze wyznacza się rzeczywiste odsadzenie i dopiero je mnoży przez mnożnik kąta.",
+    "en": "The most common mistake is working out T separately from the rise and from the roll. Always find the true offset first, and only then multiply it by the angle multiplier."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "просторове зміщення",
+     "pl": "odsadzenie przestrzenne",
+     "en": "rolling offset"
+    },
+    {
+     "uk": "підйом",
+     "pl": "wzniesienie",
+     "en": "rise"
+    },
+    {
+     "uk": "бічне зміщення",
+     "pl": "przesunięcie boczne",
+     "en": "roll"
+    },
+    {
+     "uk": "справжнє зміщення",
+     "pl": "rzeczywiste odsadzenie",
+     "en": "true offset"
+    },
+    {
+     "uk": "кут повороту відводу",
+     "pl": "kąt obrotu kolana",
+     "en": "roll angle"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Підйом 600 мм, бічне зміщення 800 мм. Яке справжнє зміщення?",
+    "pl": "Wzniesienie 600 mm, przesunięcie boczne 800 mm. Ile wynosi rzeczywiste odsadzenie?",
+    "en": "Rise 600 mm, roll 800 mm. What is the true offset?"
+   },
+   "options": [
+    {
+     "uk": "1400 мм",
+     "pl": "1400 mm",
+     "en": "1400 mm"
+    },
+    {
+     "uk": "1000 мм",
+     "pl": "1000 mm",
+     "en": "1000 mm"
+    },
+    {
+     "uk": "700 мм",
+     "pl": "700 mm",
+     "en": "700 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "√(600² + 800²) = √1 000 000 = 1000 мм. Просто додавати підйом і бічне зміщення не можна.",
+    "pl": "√(600² + 800²) = √1 000 000 = 1000 mm. Nie wolno po prostu dodawać wzniesienia i przesunięcia bocznego.",
+    "en": "√(600² + 800²) = √1,000,000 = 1000 mm. You cannot simply add the rise and the roll."
+   }
+  },
+  {
+   "q": {
+    "uk": "Справжнє зміщення 500 мм, відводи 30°. Яка коса ділянка?",
+    "pl": "Rzeczywiste odsadzenie 500 mm, kolana 30°. Jaki jest odcinek skośny?",
+    "en": "True offset 500 mm, 30° elbows. What is the travel?"
+   },
+   "options": [
+    {
+     "uk": "707,1 мм",
+     "pl": "707,1 mm",
+     "en": "707.1 mm"
+    },
+    {
+     "uk": "866,0 мм",
+     "pl": "866,0 mm",
+     "en": "866.0 mm"
+    },
+    {
+     "uk": "1000 мм",
+     "pl": "1000 mm",
+     "en": "1000 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "T = 500 × 2,000 = 1000 мм. 866,0 мм — це відступ S = 500 × 1,732.",
+    "pl": "T = 500 × 2,000 = 1000 mm. 866,0 mm to długość wzdłuż osi S = 500 × 1,732.",
+    "en": "T = 500 × 2.000 = 1000 mm. 866.0 mm is the set-back S = 500 × 1.732."
+   }
+  },
+  {
+   "q": {
+    "uk": "Як перевірити розрахунок просторового зміщення?",
+    "pl": "Jak sprawdzić obliczenie odsadzenia przestrzennego?",
+    "en": "How do you check a rolling offset calculation?"
+   },
+   "options": [
+    {
+     "uk": "√(V² + H² + S²) має дорівнювати T",
+     "pl": "√(V² + H² + S²) musi równać się T",
+     "en": "√(V² + H² + S²) must equal T"
+    },
+    {
+     "uk": "V + H має дорівнювати T",
+     "pl": "V + H musi równać się T",
+     "en": "V + H must equal T"
+    },
+    {
+     "uk": "S має дорівнювати H",
+     "pl": "S musi równać się H",
+     "en": "S must equal H"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Коса ділянка — просторова діагональ коробки, тому її квадрат дорівнює сумі квадратів трьох ребер.",
+    "pl": "Odcinek skośny to przestrzenna przekątna pudełka, więc jego kwadrat równa się sumie kwadratów trzech krawędzi.",
+    "en": "The travel is the space diagonal of the box, so its square equals the sum of the squares of the three edges."
+   }
+  },
+  {
+   "q": {
+    "uk": "Підйом 300 мм, бічне зміщення 400 мм. На який кут від вертикалі повертають площину відводів?",
+    "pl": "Wzniesienie 300 mm, przesunięcie boczne 400 mm. O jaki kąt od pionu obraca się płaszczyznę kolan?",
+    "en": "Rise 300 mm, roll 400 mm. By what angle from vertical is the elbow plane rolled?"
+   },
+   "options": [
+    {
+     "uk": "36,87°",
+     "pl": "36,87°",
+     "en": "36.87°"
+    },
+    {
+     "uk": "45°",
+     "pl": "45°",
+     "en": "45°"
+    },
+    {
+     "uk": "53,13°",
+     "pl": "53,13°",
+     "en": "53.13°"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "arctan(H / V) = arctan(400 / 300) = 53,13° від вертикалі; від горизонталі це 36,87°.",
+    "pl": "arctan(H / V) = arctan(400 / 300) = 53,13° od pionu; od poziomu to 36,87°.",
+    "en": "arctan(H / V) = arctan(400 / 300) = 53.13° from vertical; from horizontal it is 36.87°."
+   }
+  }
+ ]
+}

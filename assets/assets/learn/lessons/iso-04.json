@@ -1,0 +1,572 @@
+{
+ "id": "iso-04",
+ "title": {
+  "uk": "Розміри на ізометрії",
+  "pl": "Wymiary na izometrii",
+  "en": "Dimensions on the isometric"
+ },
+ "summary": {
+  "uk": "Робоча точка, виліт відводу, розміри до фланця і до кінця труби, ланцюгові й накопичувальні розміри, перевірка суми.",
+  "pl": "Punkt roboczy, wymiar zabudowy kolana, wymiary do kołnierza i do końca rury, wymiary łańcuchowe i od bazy, kontrola sumy.",
+  "en": "Work point, elbow take-out, dimensions to flange face and pipe end, individual and cumulative dimensions, checking the sum."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Розміри на ізометрії — це те, з чого ви рахуєте довжину кожної труби. Всі розміри подаються в міліметрах (якщо на кресленні не сказано інше) і без позначки «мм». Розмір ставлять уздовж тієї осі, вздовж якої йде труба.",
+    "pl": "Wymiary na izometrii to podstawa do obliczenia długości każdej rury. Wszystkie wymiary podaje się w milimetrach (jeśli rysunek nie mówi inaczej) i bez dopisku „mm”. Wymiar umieszcza się wzdłuż tej osi, wzdłuż której biegnie rura.",
+    "en": "The dimensions on an iso are what you calculate every pipe length from. All dimensions are in millimetres (unless the drawing says otherwise) and are written without 'mm'. A dimension is drawn along the axis the pipe runs on."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Робоча точка відводу",
+    "pl": "Punkt roboczy kolana",
+    "en": "The elbow work point"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Розмір до відводу йде не до шва, а до робочої точки (WP — work point). Це точка, де перетинаються осі двох труб, що сходяться у відвід. Сама робоча точка лежить у повітрі, поза металом.",
+    "pl": "Wymiar do kolana nie idzie do spoiny, lecz do punktu roboczego (WP — work point). To punkt, w którym przecinają się osie dwóch rur schodzących się w kolanie. Sam punkt roboczy leży w powietrzu, poza metalem.",
+    "en": "A dimension to an elbow does not go to the weld but to the work point (WP). That is where the centrelines of the two pipes meeting at the elbow cross. The work point itself lies in the air, outside the metal."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-04-workpoint.svg",
+   "caption": {
+    "uk": "Відвід 90° DN100 з довгим радіусом (LR) у реальних обрисах. Осі труб перетинаються в робочій точці WP. Від WP до торця відводу (червоні лінії — шви) — 152,4 мм у кожен бік. Цю відстань називають вильотом відводу (take-out).",
+    "pl": "Kolano 90° DN100 o długim promieniu (LR) w rzeczywistym kształcie. Osie rur przecinają się w punkcie roboczym WP. Od WP do końca kolana (czerwone linie — spoiny) jest 152,4 mm w każdą stronę. Tę odległość nazywa się wymiarem zabudowy kolana (take-out).",
+    "en": "A DN100 long-radius (LR) 90° elbow in true shape. The pipe centrelines cross at the work point WP. From WP to the end of the elbow (red lines are the welds) it is 152.4 mm each way. This distance is called the elbow take-out."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T(90° LR) = 1,5 × D(NPS) × 25,4",
+   "where": [
+    {
+     "uk": "T — виліт відводу 90° LR від робочої точки до торця, мм",
+     "pl": "T — wymiar zabudowy kolana 90° LR od punktu roboczego do końca, mm",
+     "en": "T — take-out of a 90° LR elbow from work point to end, mm"
+    },
+    {
+     "uk": "D(NPS) — номінальний розмір у дюймах (DN100 = 4\")",
+     "pl": "D(NPS) — średnica nominalna w calach (DN100 = 4\")",
+     "en": "D(NPS) — nominal pipe size in inches (DN100 = 4\")"
+    },
+    {
+     "uk": "Для DN100: 1,5 × 4 × 25,4 = 152,4 мм. Правило діє для відводів LR від DN25 (1\") і більше.",
+     "pl": "Dla DN100: 1,5 × 4 × 25,4 = 152,4 mm. Reguła działa dla kolan LR od DN25 (1\") wzwyż.",
+     "en": "For DN100: 1.5 × 4 × 25.4 = 152.4 mm. The rule holds for LR elbows from DN25 (1\") upwards."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "DN",
+     "pl": "DN",
+     "en": "DN"
+    },
+    {
+     "uk": "NPS",
+     "pl": "NPS",
+     "en": "NPS"
+    },
+    {
+     "uk": "90° LR, мм",
+     "pl": "90° LR, mm",
+     "en": "90° LR, mm"
+    },
+    {
+     "uk": "45° LR, мм",
+     "pl": "45° LR, mm",
+     "en": "45° LR, mm"
+    }
+   ],
+   "rows": [
+    [
+     "50",
+     "2\"",
+     "76.2",
+     "34.9"
+    ],
+    [
+     "80",
+     "3\"",
+     "114.3",
+     "50.8"
+    ],
+    [
+     "100",
+     "4\"",
+     "152.4",
+     "63.5"
+    ],
+    [
+     "150",
+     "6\"",
+     "228.6",
+     "95.3"
+    ],
+    [
+     "200",
+     "8\"",
+     "304.8",
+     "127.0"
+    ],
+    [
+     "250",
+     "10\"",
+     "381.0",
+     "158.8"
+    ],
+    [
+     "300",
+     "12\"",
+     "457.2",
+     "190.5"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Таблиця — для стикових відводів за ASME B16.9. Відводи за EN 10253 і відводи інших виробників можуть мати інші розміри. Перед різанням поміряйте один відвід з партії рулеткою або подивіться каталог. Калькулятор IZO рахує виліт за формулою R·tan(θ/2): для 90° це точно 1,5·D, а для 45° виходить трохи менше за таблицю (DN100: 63,1 мм проти 63,5 мм), бо стандарт округлює ці розміри. Для різання беріть значення з таблиці виробника або поміряне.",
+    "pl": "Tabela dotyczy kolan doczołowych wg ASME B16.9. Kolana wg EN 10253 i kolana innych producentów mogą mieć inne wymiary. Przed cięciem zmierz jedno kolano z partii albo sprawdź katalog. Kalkulator IZO liczy wymiar zabudowy ze wzoru R·tan(θ/2): dla 90° daje dokładnie 1,5·D, a dla 45° wychodzi nieco mniej niż w tabeli (DN100: 63,1 mm zamiast 63,5 mm), bo norma zaokrągla te wymiary. Do cięcia bierz wartość z tabeli producenta albo zmierzoną.",
+    "en": "The table is for butt-weld elbows to ASME B16.9. Elbows to EN 10253 or from other makers may differ. Before cutting, measure one elbow from the batch or check the catalogue. The IZO calculator uses take-out = R·tan(θ/2): for 90° that is exactly 1.5·D, but for 45° it comes out slightly below the table (DN100: 63.1 mm vs 63.5 mm) because the standard rounds these sizes. For cutting, use the maker's table value or a measured one."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.elbow",
+   "text": {
+    "uk": "Виліт відводу для будь-якого діаметра і кута порахує калькулятор IZO.",
+    "pl": "Wymiar zabudowy kolana dla dowolnej średnicy i kąta obliczy kalkulator IZO.",
+    "en": "The IZO calculator gives the elbow take-out for any size and angle."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Розмір від центру до центру",
+    "pl": "Wymiar od osi do osi",
+    "en": "Centre-to-centre dimensions"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Між двома відводами розмір ставлять від робочої точки до робочої точки. Це відстань між осями, а не довжина труби. Щоб отримати довжину труби, від розміру віднімають вильоти обох відводів і зазори під зварювання.",
+    "pl": "Między dwoma kolanami wymiar podaje się od punktu roboczego do punktu roboczego. To odległość między osiami, a nie długość rury. Żeby otrzymać długość rury, od wymiaru odejmuje się wymiary zabudowy obu kolan i odstępy grani.",
+    "en": "Between two elbows the dimension runs from work point to work point. It is the distance between centrelines, not the pipe length. To get the pipe length, subtract both elbow take-outs and the weld gaps from the dimension."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-04-c2c.svg",
+   "caption": {
+    "uk": "Розміри 2000, 3000 і 1200 ідуть до робочих точок відводів (помаранчеві кружки), а не до швів (чорні крапки). Виносні лінії паралельні іншій осі, розмірна лінія — паралельна трубі.",
+    "pl": "Wymiary 2000, 3000 i 1200 idą do punktów roboczych kolan (pomarańczowe kółka), a nie do spoin (czarne kropki). Linie pomocnicze są równoległe do innej osi, linia wymiarowa — równoległa do rury.",
+    "en": "Dimensions 2000, 3000 and 1200 run to the elbow work points (orange circles), not to the welds (black dots). Extension lines are parallel to another axis; the dimension line is parallel to the pipe."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = C − T1 − T2 − 2·g",
+   "where": [
+    {
+     "uk": "L — довжина труби для різання, мм",
+     "pl": "L — długość rury do cięcia, mm",
+     "en": "L — pipe cut length, mm"
+    },
+    {
+     "uk": "C — розмір з креслення між робочими точками, мм",
+     "pl": "C — wymiar z rysunku między punktami roboczymi, mm",
+     "en": "C — drawing dimension between work points, mm"
+    },
+    {
+     "uk": "T1, T2 — вильоти деталей на кінцях труби, мм",
+     "pl": "T1, T2 — wymiary zabudowy elementów na końcach rury, mm",
+     "en": "T1, T2 — take-outs of the fittings at each end, mm"
+    },
+    {
+     "uk": "g — зазор під зварювання на кожному шві (зазвичай 2–3 мм за WPS)",
+     "pl": "g — odstęp grani na każdej spoinie (zwykle 2–3 mm wg WPS)",
+     "en": "g — root gap at each weld (typically 2–3 mm per the WPS)"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "До торця фланця і до кінця труби",
+    "pl": "Do lica kołnierza i do końca rury",
+    "en": "To face of flange and to end of pipe"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо лінія закінчується фланцем, розмір ставлять до торця фланця (FOF — face of flange), тобто до ущільнювальної поверхні. Якщо лінія закінчується відкритим кінцем, розмір ставлять до кінця труби (наприклад кінець з фаскою, BE).",
+    "pl": "Jeśli linia kończy się kołnierzem, wymiar podaje się do lica kołnierza (FOF — face of flange), czyli do powierzchni uszczelniającej. Jeśli linia kończy się otwartym końcem, wymiar podaje się do końca rury (np. koniec ukosowany, BE).",
+    "en": "If the line ends at a flange, the dimension runs to the face of flange (FOF), i.e. the sealing face. If the line ends open, the dimension runs to the end of the pipe (for example a bevelled end, BE)."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-04-ends.svg",
+   "caption": {
+    "uk": "1850 — від торця фланця (FOF) до робочої точки відводу. 1100 — від робочої точки до кінця труби з фаскою (BE).",
+    "pl": "1850 — od lica kołnierza (FOF) do punktu roboczego kolana. 1100 — od punktu roboczego do końca rury z ukosem (BE).",
+    "en": "1850 — from the face of flange (FOF) to the elbow work point. 1100 — from the work point to the bevelled pipe end (BE)."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: труба від фланця до відводу",
+    "pl": "Przykład: rura od kołnierza do kolana",
+    "en": "Example: pipe from flange to elbow"
+   },
+   "given": [
+    {
+     "uk": "Розмір FOF — WP: 1850 мм, DN100.",
+     "pl": "Wymiar FOF — WP: 1850 mm, DN100.",
+     "en": "Dimension FOF to WP: 1850 mm, DN100."
+    },
+    {
+     "uk": "Фланець WN DN100 Class 150: довжина від торця до кінця шийки 76,2 мм (ASME B16.5).",
+     "pl": "Kołnierz WN DN100 Class 150: długość od lica do końca szyjki 76,2 mm (ASME B16.5).",
+     "en": "WN flange DN100 Class 150: length from face to end of hub 76.2 mm (ASME B16.5)."
+    },
+    {
+     "uk": "Відвід 90° LR: 152,4 мм. Зазор: 3 мм на кожному шві.",
+     "pl": "Kolano 90° LR: 152,4 mm. Odstęp grani: 3 mm na każdej spoinie.",
+     "en": "90° LR elbow: 152.4 mm. Root gap: 3 mm at each weld."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "L = 1850 − 76,2 − 152,4 − 2 × 3",
+     "pl": "L = 1850 − 76,2 − 152,4 − 2 × 3",
+     "en": "L = 1850 − 76.2 − 152.4 − 2 × 3"
+    },
+    {
+     "uk": "L = 1850 − 228,6 − 6 = 1615,4 мм",
+     "pl": "L = 1850 − 228,6 − 6 = 1615,4 mm",
+     "en": "L = 1850 − 228.6 − 6 = 1615.4 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Відрізати 1615 мм.",
+    "pl": "Uciąć 1615 mm.",
+    "en": "Cut 1615 mm."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Довжину фланця з шийкою беріть з каталогу на ваш тип, тиск і стандарт. Для Class 150 довжина за ASME B16.5 вже включає виступ ущільнювальної поверхні (raised face), для вищих класів — ні. Сумніваєтесь — поміряйте фланець.",
+    "pl": "Długość kołnierza szyjkowego bierz z katalogu dla twojego typu, ciśnienia i normy. Dla Class 150 długość wg ASME B16.5 obejmuje już występ przylgi (raised face), dla wyższych klas — nie. W razie wątpliwości zmierz kołnierz.",
+    "en": "Take the weld-neck flange length from the catalogue for your type, rating and standard. For Class 150, the ASME B16.5 length already includes the raised face; for higher classes it does not. If in doubt, measure the flange."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ланцюгові і накопичувальні розміри",
+    "pl": "Wymiary łańcuchowe i od bazy",
+    "en": "Individual and cumulative dimensions"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ланцюгові (окремі) розміри йдуть один за одним: від точки до точки. Накопичувальні (кумулятивні) розміри відкладають від однієї бази (0), і кожен наступний розмір більший за попередній. Щоб отримати окремий відрізок, від більшого розміру віднімають менший.",
+    "pl": "Wymiary łańcuchowe (pojedyncze) idą jeden za drugim: od punktu do punktu. Wymiary od bazy (narastające) odmierza się od jednej bazy (0) i każdy kolejny jest większy od poprzedniego. Żeby otrzymać pojedynczy odcinek, od większego wymiaru odejmuje się mniejszy.",
+    "en": "Individual (chain) dimensions follow each other from point to point. Cumulative dimensions are all measured from one datum (0), so each is larger than the one before. To get a single run, subtract the smaller cumulative figure from the larger."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-04-chain.svg",
+   "caption": {
+    "uk": "Та сама труба з двома відгалуженнями. Зверху — ланцюгові розміри 600, 900, 1500. Знизу — накопичувальні від бази 0: 600, 1500, 3000.",
+    "pl": "Ta sama rura z dwoma odgałęzieniami. U góry — wymiary łańcuchowe 600, 900, 1500. U dołu — narastające od bazy 0: 600, 1500, 3000.",
+    "en": "The same pipe with two branches. Top: individual dimensions 600, 900, 1500. Bottom: cumulative from datum 0: 600, 1500, 3000."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Під час розмітки великої труби міряйте накопичувальні розміри від однієї бази, не переставляючи рулетку. Так похибки не накопичуються.",
+    "pl": "Przy trasowaniu długiej rury mierz wymiary narastające od jednej bazy, bez przekładania taśmy. Wtedy błędy się nie sumują.",
+    "en": "When marking out a long pipe, measure cumulative dimensions from one datum without moving the tape. That way errors do not add up."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перевірка: розміри мають сходитися",
+    "pl": "Kontrola: wymiary muszą się zgadzać",
+    "en": "Check: the dimensions must add up"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перед різанням перевірте, що частини дорівнюють цілому. Якщо є загальний розмір, сума окремих розмірів уздовж тієї ж осі має з ним збігатися. Неузгодженість означає помилку в кресленні або в читанні.",
+    "pl": "Przed cięciem sprawdź, czy części dają całość. Jeśli jest wymiar całkowity, suma wymiarów pojedynczych wzdłuż tej samej osi musi się z nim zgadzać. Niezgodność oznacza błąd na rysunku albo w odczycie.",
+    "en": "Before cutting, check that the parts equal the whole. If there is an overall dimension, the individual dimensions along the same axis must add up to it. A mismatch means an error in the drawing or in your reading."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-04-sum.svg",
+   "caption": {
+    "uk": "Два відрізки на схід (800 і 1400) розділені відрізком на північ (1000). Загальний розмір на схід 2200 (помаранчевий) має дорівнювати 800 + 1400.",
+    "pl": "Dwa odcinki na wschód (800 i 1400) rozdzielone odcinkiem na północ (1000). Całkowity wymiar na wschód 2200 (pomarańczowy) musi być równy 800 + 1400.",
+    "en": "Two east runs (800 and 1400) separated by a north run (1000). The overall east dimension of 2200 (orange) must equal 800 + 1400."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: перевірка розмірів",
+    "pl": "Przykład: kontrola wymiarów",
+    "en": "Example: checking dimensions"
+   },
+   "given": [
+    {
+     "uk": "Ізометрія вище: E 800, N 1000, E 1400; загальний розмір на схід 2200.",
+     "pl": "Izometria powyżej: E 800, N 1000, E 1400; wymiar całkowity na wschód 2200.",
+     "en": "The iso above: E 800, N 1000, E 1400; overall east dimension 2200."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Складаємо розміри по осі E–W: 800 + 1400 = 2200 мм.",
+     "pl": "Sumujemy wymiary wzdłuż osi E–W: 800 + 1400 = 2200 mm.",
+     "en": "Add the dimensions along the E–W axis: 800 + 1400 = 2200 mm."
+    },
+    {
+     "uk": "Порівнюємо із загальним розміром: 2200 = 2200 — сходиться.",
+     "pl": "Porównujemy z wymiarem całkowitym: 2200 = 2200 — zgadza się.",
+     "en": "Compare with the overall dimension: 2200 = 2200 — it adds up."
+    },
+    {
+     "uk": "По осі N–S окремий розмір лише один (1000), тому B на 1000 мм північніше за A.",
+     "pl": "Wzdłuż osi N–S jest tylko jeden wymiar (1000), więc B leży 1000 mm dalej na północ niż A.",
+     "en": "On the N–S axis there is only one dimension (1000), so B is 1000 mm north of A."
+    }
+   ],
+   "answer": {
+    "uk": "Розміри сходяться: точка B на 2200 мм східніше і на 1000 мм північніше за A.",
+    "pl": "Wymiary się zgadzają: punkt B leży 2200 mm dalej na wschód i 1000 mm dalej na północ niż A.",
+    "en": "The dimensions add up: B is 2200 mm east and 1000 mm north of A."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Якщо сума не збігається з загальним розміром навіть на кілька міліметрів — не ріжте. Повідомте майстра: помилку в кресленні дешевше виправити до різання, ніж після зварювання.",
+    "pl": "Jeśli suma nie zgadza się z wymiarem całkowitym nawet o kilka milimetrów — nie tnij. Zgłoś mistrzowi: błąd na rysunku taniej poprawić przed cięciem niż po spawaniu.",
+    "en": "If the sum does not match the overall dimension, even by a few millimetres, do not cut. Tell your foreman: a drawing error is cheaper to fix before cutting than after welding."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "робоча точка",
+     "pl": "punkt roboczy",
+     "en": "work point (WP)"
+    },
+    {
+     "uk": "виліт відводу",
+     "pl": "wymiar zabudowy kolana",
+     "en": "elbow take-out"
+    },
+    {
+     "uk": "від центру до центру",
+     "pl": "od osi do osi",
+     "en": "centre to centre"
+    },
+    {
+     "uk": "торець фланця",
+     "pl": "lico kołnierza",
+     "en": "face of flange (FOF)"
+    },
+    {
+     "uk": "зазор під зварювання",
+     "pl": "odstęp grani",
+     "en": "root gap"
+    },
+    {
+     "uk": "накопичувальний розмір",
+     "pl": "wymiar od bazy",
+     "en": "cumulative dimension"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "До якої точки відводу ставлять розмір на ізометрії?",
+    "pl": "Do którego punktu kolana podaje się wymiar na izometrii?",
+    "en": "To which point of an elbow is the dimension given on an iso?"
+   },
+   "options": [
+    {
+     "uk": "До робочої точки — перетину осей",
+     "pl": "Do punktu roboczego — przecięcia osi",
+     "en": "To the work point — where the centrelines cross"
+    },
+    {
+     "uk": "До шва на кінці відводу",
+     "pl": "Do spoiny na końcu kolana",
+     "en": "To the weld at the elbow end"
+    },
+    {
+     "uk": "До зовнішньої поверхні відводу",
+     "pl": "Do zewnętrznej powierzchni kolana",
+     "en": "To the outside of the elbow"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Розміри ведуть до робочої точки (WP). Від неї до торця — виліт відводу.",
+    "pl": "Wymiary prowadzi się do punktu roboczego (WP). Od niego do końca — wymiar zabudowy kolana.",
+    "en": "Dimensions go to the work point (WP). From there to the end is the take-out."
+   }
+  },
+  {
+   "q": {
+    "uk": "Виліт відводу 90° LR DN150 за ASME B16.9:",
+    "pl": "Wymiar zabudowy kolana 90° LR DN150 wg ASME B16.9:",
+    "en": "Take-out of a DN150 90° LR elbow to ASME B16.9:"
+   },
+   "options": [
+    {
+     "uk": "152,4 мм",
+     "pl": "152,4 mm",
+     "en": "152.4 mm"
+    },
+    {
+     "uk": "150 мм",
+     "pl": "150 mm",
+     "en": "150 mm"
+    },
+    {
+     "uk": "228,6 мм",
+     "pl": "228,6 mm",
+     "en": "228.6 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "1,5 × 6\" × 25,4 = 228,6 мм.",
+    "pl": "1,5 × 6\" × 25,4 = 228,6 mm.",
+    "en": "1.5 × 6\" × 25.4 = 228.6 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Між двома відводами DN100 LR розмір 1500, зазор 3 мм. Довжина труби?",
+    "pl": "Między dwoma kolanami DN100 LR wymiar 1500, odstęp 3 mm. Długość rury?",
+    "en": "Between two DN100 LR elbows the dimension is 1500, gap 3 mm. Pipe length?"
+   },
+   "options": [
+    {
+     "uk": "1194 мм",
+     "pl": "1194 mm",
+     "en": "1194 mm"
+    },
+    {
+     "uk": "1189 мм",
+     "pl": "1189 mm",
+     "en": "1189 mm"
+    },
+    {
+     "uk": "1347 мм",
+     "pl": "1347 mm",
+     "en": "1347 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1500 − 2 × 152,4 − 2 × 3 = 1189,2 ≈ 1189 мм.",
+    "pl": "1500 − 2 × 152,4 − 2 × 3 = 1189,2 ≈ 1189 mm.",
+    "en": "1500 − 2 × 152.4 − 2 × 3 = 1189.2 ≈ 1189 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Накопичувальні розміри від бази: 600, 1500, 3000. Яка довжина останнього відрізка?",
+    "pl": "Wymiary od bazy: 600, 1500, 3000. Jaka jest długość ostatniego odcinka?",
+    "en": "Cumulative dimensions from datum: 600, 1500, 3000. How long is the last run?"
+   },
+   "options": [
+    {
+     "uk": "1500",
+     "pl": "1500",
+     "en": "1500"
+    },
+    {
+     "uk": "3000",
+     "pl": "3000",
+     "en": "3000"
+    },
+    {
+     "uk": "900",
+     "pl": "900",
+     "en": "900"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "3000 − 1500 = 1500 мм.",
+    "pl": "3000 − 1500 = 1500 mm.",
+    "en": "3000 − 1500 = 1500 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Окремі розміри 750 + 1200 + 600, а загальний — 2500. Що робити?",
+    "pl": "Wymiary pojedyncze 750 + 1200 + 600, a całkowity — 2500. Co robisz?",
+    "en": "Individual dimensions 750 + 1200 + 600, overall 2500. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Різати за окремими розмірами",
+     "pl": "Ciąć według wymiarów pojedynczych",
+     "en": "Cut to the individual dimensions"
+    },
+    {
+     "uk": "Розподілити різницю порівну",
+     "pl": "Rozłożyć różnicę po równo",
+     "en": "Split the difference evenly"
+    },
+    {
+     "uk": "Не різати і повідомити майстра",
+     "pl": "Nie ciąć i zgłosić mistrzowi",
+     "en": "Do not cut; tell the foreman"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "750 + 1200 + 600 = 2550 ≠ 2500. Розміри не сходяться — це питання до інженера, а не до рулетки.",
+    "pl": "750 + 1200 + 600 = 2550 ≠ 2500. Wymiary się nie zgadzają — to pytanie do inżyniera, a nie do taśmy.",
+    "en": "750 + 1200 + 600 = 2550 ≠ 2500. The dimensions do not add up — that is a question for the engineer, not the tape."
+   }
+  }
+ ]
+}

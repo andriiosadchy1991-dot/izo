@@ -1,0 +1,410 @@
+{
+ "id": "iso-01",
+ "title": {
+  "uk": "Що таке ізометричне креслення",
+  "pl": "Czym jest rysunek izometryczny",
+  "en": "What an isometric drawing is"
+ },
+ "summary": {
+  "uk": "Три осі, стрілка півночі і як прочитати напрямок кожної ділянки труби.",
+  "pl": "Trzy osie, strzałka północy i jak odczytać kierunek każdego odcinka rury.",
+  "en": "Three axes, the north arrow and how to read the direction of every pipe run."
+ },
+ "minutes": 8,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометричне креслення (ізометрія) — це основний документ монтажника. На одному аркуші показано одну лінію трубопроводу в об'ємі: куди вона йде, які деталі на ній стоять і які в неї розміри. З ізометрії ви ріжете трубу, збираєте спул і монтуєте лінію на місці.",
+    "pl": "Rysunek izometryczny (izometria) to podstawowy dokument montera. Na jednym arkuszu pokazana jest jedna linia rurociągu w przestrzeni: dokąd biegnie, jakie elementy są na niej zamontowane i jakie ma wymiary. Z izometrii tniesz rury, składasz spool i montujesz linię na miejscu.",
+    "en": "An isometric drawing (an 'iso') is the fitter's main document. One sheet shows one pipeline in three dimensions: where it runs, which components sit on it and what its dimensions are. From the iso you cut pipe, assemble spools and install the line on site."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Три осі: 30°, 30° і 90°",
+    "pl": "Trzy osie: 30°, 30° i 90°",
+    "en": "Three axes: 30°, 30° and 90°"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометрія показує простір за допомогою трьох осей. Дві горизонтальні осі нахилені на 30° до горизонталі аркуша — одна вправо вгору, друга вліво вгору. Третя вісь — вертикальна, під 90° до горизонталі. Між осями на папері — по 120°.",
+    "pl": "Izometria pokazuje przestrzeń za pomocą trzech osi. Dwie osie poziome są nachylone pod kątem 30° do poziomu arkusza — jedna w prawo w górę, druga w lewo w górę. Trzecia oś jest pionowa, pod kątem 90° do poziomu. Między osiami na papierze jest po 120°.",
+    "en": "An isometric view shows space with three axes. The two horizontal axes are drawn at 30° to the horizontal edge of the sheet — one rising to the right, the other rising to the left. The third axis is vertical, at 90° to the horizontal. On paper the axes are 120° apart."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-01-axes.svg",
+   "caption": {
+    "uk": "Ящик в ізометрії. Помаранчеві лінії — три осі: дві горизонтальні під 30° до горизонталі аркуша і вертикальна (прямий кут позначено квадратиком). Між будь-якими двома осями на папері 120°. Пунктиром — невидимі ребра.",
+    "pl": "Skrzynka w izometrii. Pomarańczowe linie to trzy osie: dwie poziome pod kątem 30° do poziomu arkusza i pionowa (kąt prosty oznaczono kwadracikiem). Między dowolnymi dwiema osiami na papierze jest 120°. Linią przerywaną — niewidoczne krawędzie.",
+    "en": "A box drawn in isometric. The orange lines are the three axes: two horizontal ones at 30° to the sheet's horizontal and the vertical one (right angle marked with a small square). Any two axes are 120° apart on paper. Dashed lines are hidden edges."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Будь-яка пряма ділянка труби, що йде паралельно осі, на кресленні йде вздовж однієї з цих трьох ліній. Тому з першого погляду видно: труба йде горизонтально (по одній з двох похилих осей) або вертикально.",
+    "pl": "Każdy prosty odcinek rury równoległy do osi biegnie na rysunku wzdłuż jednej z tych trzech linii. Dlatego od razu widać, czy rura idzie poziomo (wzdłuż jednej z dwóch ukośnych osi), czy pionowo.",
+    "en": "Any straight run of pipe that is parallel to an axis is drawn along one of these three lines. So you can see at a glance whether the pipe runs horizontally (along one of the two sloping axes) or vertically."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Стрілка півночі і шість напрямків",
+    "pl": "Strzałka północy i sześć kierunków",
+    "en": "The north arrow and the six directions"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На кожній ізометрії є стрілка півночі (N). Вона завжди лежить вздовж однієї з горизонтальних осей — найчастіше напрямлена вправо вгору, іноді вліво вгору. Від неї визначаються всі інші напрямки.",
+    "pl": "Na każdej izometrii jest strzałka północy (N). Leży ona zawsze wzdłuż jednej z osi poziomych — najczęściej w prawo w górę, czasem w lewo w górę. Od niej wyznacza się wszystkie pozostałe kierunki.",
+    "en": "Every isometric has a north arrow (N). It always lies along one of the horizontal axes — most often pointing up and to the right, sometimes up and to the left. All other directions are taken from it."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-01-directions.svg",
+   "caption": {
+    "uk": "Ліворуч — сторони світу на плані (вигляд зверху). Праворуч — ті самі напрямки в ізометрії, коли стрілка N дивиться вправо вгору: E — вправо вниз, S — вліво вниз, W — вліво вгору, UP — вгору, DN — вниз.",
+    "pl": "Po lewej — strony świata na rzucie z góry. Po prawej — te same kierunki w izometrii, gdy strzałka N wskazuje w prawo w górę: E — w prawo w dół, S — w lewo w dół, W — w lewo w górę, UP — w górę, DN — w dół.",
+    "en": "Left: compass directions on a plan (top view). Right: the same directions in isometric when the N arrow points up-right: E is down-right, S is down-left, W is up-left, UP is up and DN is down."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Лінія паралельна стрілці N — труба йде на північ (N) або на південь (S).",
+     "pl": "Linia równoległa do strzałki N — rura biegnie na północ (N) albo na południe (S).",
+     "en": "A line parallel to the N arrow runs north (N) or south (S)."
+    },
+    {
+     "uk": "Лінія вздовж другої похилої осі — на схід (E) або на захід (W).",
+     "pl": "Linia wzdłuż drugiej ukośnej osi — na wschód (E) albo na zachód (W).",
+     "en": "A line along the other sloping axis runs east (E) or west (W)."
+    },
+    {
+     "uk": "Вертикальна лінія — вгору (UP) або вниз (DN).",
+     "pl": "Linia pionowa — w górę (UP) albo w dół (DN).",
+     "en": "A vertical line runs up (UP) or down (DN)."
+    },
+    {
+     "uk": "Чи це N чи S, E чи W, UP чи DN — залежить від того, в який бік ви рухаєтесь по лінії.",
+     "pl": "Czy to N czy S, E czy W, UP czy DN — zależy od tego, w którą stronę poruszasz się po linii.",
+     "en": "Whether it is N or S, E or W, UP or DN depends on which way you travel along the line."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо стрілка N на вашому аркуші дивиться вліво вгору, то вся схема напрямків повертається разом з нею. Перед читанням завжди спочатку знайдіть стрілку N.",
+    "pl": "Jeśli strzałka N na twoim arkuszu wskazuje w lewo w górę, cały układ kierunków obraca się razem z nią. Przed czytaniem zawsze najpierw znajdź strzałkę N.",
+    "en": "If the N arrow on your sheet points up-left, the whole set of directions turns with it. Before reading anything, always find the N arrow first."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як просторова траса лягає на папір",
+    "pl": "Jak trasa przestrzenna trafia na papier",
+    "en": "How a 3D route goes onto paper"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На плані (вигляд зверху) вертикальний стояк перетворюється на точку, і його висоту не видно. В ізометрії той самий стояк показано вертикальною лінією з власним розміром. Тому ізометрія дає всю трасу одним малюнком.",
+    "pl": "Na rzucie z góry pion zamienia się w punkt i jego wysokości nie widać. W izometrii ten sam pion jest pokazany pionową linią z własnym wymiarem. Dlatego izometria pokazuje całą trasę jednym rysunkiem.",
+    "en": "On a plan (top view) a vertical riser becomes a point and its height cannot be seen. In isometric the same riser is a vertical line with its own dimension. That is why an iso shows the whole route in one picture."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-01-route.svg",
+   "caption": {
+    "uk": "Одна і та сама траса. Ліворуч — план: від A на схід 2000 мм, стояк (кружок), далі на північ 3000 мм до B. Праворуч — ізометрія: видно і стояк 1500 мм, і обидва горизонтальні відрізки. Крапки — зварні шви на відводах.",
+    "pl": "Ta sama trasa. Po lewej — rzut z góry: od A na wschód 2000 mm, pion (kółko), dalej na północ 3000 mm do B. Po prawej — izometria: widać zarówno pion 1500 mm, jak i oba odcinki poziome. Kropki to spoiny na kolanach.",
+    "en": "The same route twice. Left: plan — from A east 2000 mm, a riser (circle), then north 3000 mm to B. Right: isometric — the 1500 mm riser and both horizontal runs are visible. Dots are the welds at the elbows."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ізометрія не в масштабі",
+    "pl": "Izometria nie jest rysowana w skali",
+    "en": "An isometric is not to scale"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометрію креслять без масштабу (NTS — not to scale). Довжина лінії на папері нічого не означає: коротка труба може бути намальована довшою за довгу. Справжню довжину дає тільки число розміру.",
+    "pl": "Izometrię rysuje się bez skali (NTS — not to scale). Długość linii na papierze nic nie znaczy: krótka rura może być narysowana dłużej niż długa. Prawdziwą długość podaje tylko liczba wymiaru.",
+    "en": "Isometrics are drawn not to scale (NTS). The length of a line on paper means nothing: a short pipe may be drawn longer than a long one. Only the dimension figure gives the real length."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-01-nts.svg",
+   "caption": {
+    "uk": "Обидві труби на папері майже однакові, але одна має 6000 мм, а друга — 450 мм. Ніколи не міряйте ізометрію лінійкою.",
+    "pl": "Obie rury na papierze są prawie jednakowe, ale jedna ma 6000 mm, a druga 450 mm. Nigdy nie mierz izometrii linijką.",
+    "en": "Both pipes look almost the same on paper, yet one is 6000 mm and the other 450 mm. Never measure an isometric with a ruler."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Не знімайте розміри з креслення лінійкою і не «добудовуйте» відсутній розмір на око. Якщо розміру немає або він не сходиться — зупиніться і запитайте майстра чи інженера.",
+    "pl": "Nie odmierzaj wymiarów z rysunku linijką i nie „dorabiaj” brakującego wymiaru na oko. Jeśli wymiaru brakuje albo się nie zgadza — zatrzymaj się i zapytaj mistrza lub inżyniera.",
+    "en": "Never take dimensions off the drawing with a ruler and never guess a missing dimension by eye. If a dimension is missing or does not add up, stop and ask your foreman or the engineer."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Читаємо напрямки по порядку",
+    "pl": "Czytamy kierunki po kolei",
+    "en": "Reading directions step by step"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Читайте лінію від початку до кінця, як дорогу. На кожному відрізку назвіть його напрямок. Після кожного відводу напрямок змінюється.",
+    "pl": "Czytaj linię od początku do końca, jak drogę. Na każdym odcinku nazwij jego kierunek. Po każdym kolanie kierunek się zmienia.",
+    "en": "Read the line from start to end, like a road. Name the direction of every run. The direction changes after every elbow."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-01-read.svg",
+   "caption": {
+    "uk": "Траса від A до B: 1 — на схід, 2 — вгору, 3 — на північ, 4 — на схід, 5 — вниз. Напрямок кожного відрізка визначено за стрілкою N у правому нижньому куті.",
+    "pl": "Trasa od A do B: 1 — na wschód, 2 — w górę, 3 — na północ, 4 — na wschód, 5 — w dół. Kierunek każdego odcinka określono według strzałki N w prawym dolnym rogu.",
+    "en": "Route from A to B: 1 — east, 2 — up, 3 — north, 4 — east, 5 — down. Each direction is read from the N arrow in the bottom-right corner."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: опишіть трасу словами",
+    "pl": "Przykład: opisz trasę słowami",
+    "en": "Example: describe the route in words"
+   },
+   "given": [
+    {
+     "uk": "Ізометрія вище: від фланця A до фланця B, стрілка N вправо вгору.",
+     "pl": "Izometria powyżej: od kołnierza A do kołnierza B, strzałka N w prawo w górę.",
+     "en": "The iso above: from flange A to flange B, N arrow pointing up-right."
+    },
+    {
+     "uk": "Розміри (для вправи): 1 — 1500 мм, 2 — 1200 мм, 3 — 2500 мм, 4 — 800 мм, 5 — 900 мм.",
+     "pl": "Wymiary (do ćwiczenia): 1 — 1500 mm, 2 — 1200 mm, 3 — 2500 mm, 4 — 800 mm, 5 — 900 mm.",
+     "en": "Dimensions (for the exercise): 1 — 1500 mm, 2 — 1200 mm, 3 — 2500 mm, 4 — 800 mm, 5 — 900 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Відрізок 1 йде вправо вниз, тобто вздовж осі E–W у бік E: 1500 мм на схід.",
+     "pl": "Odcinek 1 biegnie w prawo w dół, czyli wzdłuż osi E–W w stronę E: 1500 mm na wschód.",
+     "en": "Run 1 goes down-right, i.e. along the E–W axis towards E: 1500 mm east."
+    },
+    {
+     "uk": "Відрізок 2 вертикальний, ми рухаємось вгору: 1200 мм UP.",
+     "pl": "Odcinek 2 jest pionowy, poruszamy się w górę: 1200 mm UP.",
+     "en": "Run 2 is vertical and we travel upwards: 1200 mm UP."
+    },
+    {
+     "uk": "Відрізок 3 паралельний стрілці N і йде в її бік: 2500 мм на північ.",
+     "pl": "Odcinek 3 jest równoległy do strzałki N i biegnie w jej stronę: 2500 mm na północ.",
+     "en": "Run 3 is parallel to the N arrow and goes the same way: 2500 mm north."
+    },
+    {
+     "uk": "Відрізок 4 знову вправо вниз: 800 мм на схід. Відрізок 5 вертикальний вниз: 900 мм DN до фланця B.",
+     "pl": "Odcinek 4 znowu w prawo w dół: 800 mm na wschód. Odcinek 5 pionowo w dół: 900 mm DN do kołnierza B.",
+     "en": "Run 4 is down-right again: 800 mm east. Run 5 is vertical, downwards: 900 mm DN to flange B."
+    },
+    {
+     "uk": "Перевірка: зміщення на схід 1500 + 800 = 2300 мм; висота B відносно A: +1200 − 900 = +300 мм.",
+     "pl": "Kontrola: przesunięcie na wschód 1500 + 800 = 2300 mm; wysokość B względem A: +1200 − 900 = +300 mm.",
+     "en": "Check: total east offset 1500 + 800 = 2300 mm; height of B relative to A: +1200 − 900 = +300 mm."
+    }
+   ],
+   "answer": {
+    "uk": "E 1500 → UP 1200 → N 2500 → E 800 → DN 900. Точка B лежить на 2300 мм східніше, на 2500 мм північніше і на 300 мм вище за A.",
+    "pl": "E 1500 → UP 1200 → N 2500 → E 800 → DN 900. Punkt B leży 2300 mm dalej na wschód, 2500 mm dalej na północ i 300 mm wyżej niż A.",
+    "en": "E 1500 → UP 1200 → N 2500 → E 800 → DN 900. Point B is 2300 mm further east, 2500 mm further north and 300 mm higher than A."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "На місці орієнтуйтеся не за сонцем, а за кресленнями установки або судна: північ проєкту (plant north) часто не збігається зі справжньою північчю. На суднах замість сторін світу використовують ніс/корму, лівий/правий борт (див. урок про координати).",
+    "pl": "Na miejscu orientuj się nie według słońca, lecz według rysunków instalacji lub statku: północ projektu (plant north) często nie pokrywa się z prawdziwą północą. Na statkach zamiast stron świata używa się dziobu/rufy, lewej/prawej burty (zob. lekcję o współrzędnych).",
+    "en": "On site, orient yourself by the plant or ship drawings, not by the sun: plant north often differs from true north. On ships, bow/stern and port/starboard are used instead of compass points (see the lesson on coordinates)."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "ізометрія",
+     "pl": "izometria",
+     "en": "isometric (iso)"
+    },
+    {
+     "uk": "стрілка півночі",
+     "pl": "strzałka północy",
+     "en": "north arrow"
+    },
+    {
+     "uk": "стояк",
+     "pl": "pion",
+     "en": "riser"
+    },
+    {
+     "uk": "не в масштабі",
+     "pl": "bez skali",
+     "en": "not to scale (NTS)"
+    },
+    {
+     "uk": "вгору / вниз",
+     "pl": "w górę / w dół",
+     "en": "up / down (UP / DN)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Під яким кутом до горизонталі аркуша креслять горизонтальні осі ізометрії?",
+    "pl": "Pod jakim kątem do poziomu arkusza rysuje się osie poziome izometrii?",
+    "en": "At what angle to the sheet's horizontal are the horizontal isometric axes drawn?"
+   },
+   "options": [
+    {
+     "uk": "45°",
+     "pl": "45°",
+     "en": "45°"
+    },
+    {
+     "uk": "30°",
+     "pl": "30°",
+     "en": "30°"
+    },
+    {
+     "uk": "60°",
+     "pl": "60°",
+     "en": "60°"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Обидві горизонтальні осі нахилені на 30°, вертикальна — 90°. Між осями на папері по 120°.",
+    "pl": "Obie osie poziome są nachylone pod kątem 30°, pionowa — 90°. Między osiami na papierze jest po 120°.",
+    "en": "Both horizontal axes are at 30°, the vertical one at 90°. The axes are 120° apart on paper."
+   }
+  },
+  {
+   "q": {
+    "uk": "Стрілка N дивиться вправо вгору. Лінія йде вліво вниз, паралельно стрілці. Куди йде труба?",
+    "pl": "Strzałka N wskazuje w prawo w górę. Linia biegnie w lewo w dół, równolegle do strzałki. Dokąd biegnie rura?",
+    "en": "The N arrow points up-right. A line runs down-left, parallel to the arrow. Which way does the pipe run?"
+   },
+   "options": [
+    {
+     "uk": "На південь",
+     "pl": "Na południe",
+     "en": "South"
+    },
+    {
+     "uk": "На схід",
+     "pl": "Na wschód",
+     "en": "East"
+    },
+    {
+     "uk": "На захід",
+     "pl": "Na zachód",
+     "en": "West"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Паралельно стрілці N — це вісь N–S. Рух проти стрілки — на південь.",
+    "pl": "Równolegle do strzałki N to oś N–S. Ruch przeciwnie do strzałki — na południe.",
+    "en": "Parallel to the N arrow means the N–S axis. Travelling against the arrow means south."
+   }
+  },
+  {
+   "q": {
+    "uk": "На ізометрії труба 300 мм намальована довшою за трубу 3000 мм. Що це означає?",
+    "pl": "Na izometrii rura 300 mm jest narysowana dłużej niż rura 3000 mm. Co to oznacza?",
+    "en": "On an iso a 300 mm pipe is drawn longer than a 3000 mm pipe. What does that mean?"
+   },
+   "options": [
+    {
+     "uk": "Помилка на кресленні — треба переміряти лінійкою",
+     "pl": "Błąd na rysunku — trzeba zmierzyć linijką",
+     "en": "The drawing is wrong — measure it with a ruler"
+    },
+    {
+     "uk": "Треба взяти середнє значення",
+     "pl": "Trzeba wziąć wartość średnią",
+     "en": "Take the average of the two"
+    },
+    {
+     "uk": "Нічого: ізометрія не в масштабі, діє число розміру",
+     "pl": "Nic: izometria nie jest w skali, obowiązuje liczba wymiaru",
+     "en": "Nothing: isos are not to scale, the dimension figure governs"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Ізометрію креслять без масштабу (NTS). Довжину дає тільки розмір.",
+    "pl": "Izometrię rysuje się bez skali (NTS). Długość podaje tylko wymiar.",
+    "en": "Isometrics are not to scale (NTS). Only the dimension gives the length."
+   }
+  },
+  {
+   "q": {
+    "uk": "Як на ізометрії показано вертикальний стояк?",
+    "pl": "Jak na izometrii pokazany jest pion?",
+    "en": "How is a vertical riser shown on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "Точкою або кружком",
+     "pl": "Punktem lub kółkiem",
+     "en": "As a dot or circle"
+    },
+    {
+     "uk": "Вертикальною лінією з розміром",
+     "pl": "Pionową linią z wymiarem",
+     "en": "As a vertical line with a dimension"
+    },
+    {
+     "uk": "Пунктиром",
+     "pl": "Linią przerywaną",
+     "en": "As a dashed line"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Точкою стояк виглядає на плані. В ізометрії це вертикальна лінія з власним розміром.",
+    "pl": "Punktem pion wygląda na rzucie z góry. W izometrii jest to pionowa linia z własnym wymiarem.",
+    "en": "A riser looks like a dot on a plan. In isometric it is a vertical line with its own dimension."
+   }
+  }
+ ]
+}

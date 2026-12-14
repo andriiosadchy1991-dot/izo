@@ -1,0 +1,489 @@
+{
+ "id": "weld-01",
+ "title": {
+  "uk": "Фаска і збирання стику",
+  "pl": "Ukosowanie i składanie złącza",
+  "en": "Bevel and fit-up"
+ },
+ "summary": {
+  "uk": "Розміри фаски, зазор, зміщення кромок, очищення, прихватки, містки і продування для нержавійки та CuNi.",
+  "pl": "Wymiary ukosowania, odstęp, przesunięcie krawędzi, czyszczenie, sczepy, mostki i formowanie dla stali nierdzewnej i CuNi.",
+  "en": "Bevel dimensions, root gap, hi-lo, cleaning, tack welds, bridge tacks and purging for stainless and CuNi."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якість зварного шва закладається ще до зварювання — на етапі підготовки і збирання стику. Зварник не виправить неправильну фаску, зміщення кромок чи брудний метал. Монтажник відповідає за те, щоб стик був зібраний за вимогами.",
+    "pl": "Jakość spoiny powstaje jeszcze przed spawaniem — na etapie przygotowania i składania złącza. Spawacz nie naprawi złego ukosowania, przesunięcia krawędzi ani brudnego materiału. Monter odpowiada za to, aby złącze było złożone zgodnie z wymaganiami.",
+    "en": "Weld quality is decided before welding starts — when the joint is prepared and fitted up. A welder cannot fix a wrong bevel, misaligned edges or dirty metal. The fitter is responsible for a joint fitted up to the requirements."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Фаска під стикове зварювання",
+    "pl": "Ukosowanie pod spawanie doczołowe",
+    "en": "Weld bevel"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Фаска** — скошена кромка труби або деталі. Стандартну V-подібну фаску для стикового зварювання описує **ASME B16.25**. Її розміри показані нижче.",
+    "pl": "**Ukosowanie** to sfazowana krawędź rury lub kształtki. Standardowe ukosowanie na V do spawania doczołowego opisuje **ASME B16.25**. Jego wymiary pokazano niżej.",
+    "en": "A **bevel** is the chamfered edge of a pipe or fitting. The standard V-bevel for butt welding is described in **ASME B16.25**. Its dimensions are shown below."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-01-bevel.svg",
+   "caption": {
+    "uk": "Розріз V-подібного стику. Кут фаски 37.5° ± 2.5° від вертикалі (разом кут розкриття 75°), притуплення (плоска ділянка біля кореня) 1.6 ± 0.8 мм, зазор у корені 1.6–3 мм. t — товщина стінки. Внутрішня поверхня труби знизу.",
+    "pl": "Przekrój złącza na V. Kąt ukosowania 37,5° ± 2,5° od pionu (łącznie kąt rowka 75°), próg (płaska część przy grani) 1,6 ± 0,8 mm, odstęp w grani 1,6–3 mm. t — grubość ścianki. Wnętrze rury u dołu.",
+    "en": "Section through a V-joint. Bevel angle 37.5° ± 2.5° from the vertical (75° included angle), root face (land) 1.6 ± 0.8 mm, root gap 1.6–3 mm. t is the wall thickness. The pipe bore is at the bottom."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Кут фаски** 37.5° ± 2.5°. Для товстих стінок (за B16.25 — понад 22 мм) роблять складну фаску з двома кутами.",
+     "pl": "**Kąt ukosowania** 37,5° ± 2,5°. Dla grubych ścianek (wg B16.25 — powyżej 22 mm) wykonuje się ukosowanie złożone o dwóch kątach.",
+     "en": "**Bevel angle** 37.5° ± 2.5°. For thick walls (over 22 mm per B16.25) a compound bevel with two angles is used."
+    },
+    {
+     "uk": "**Притуплення** (root face, land) 1.6 ± 0.8 мм — не дає пропалити корінь.",
+     "pl": "**Próg** (root face, land) 1,6 ± 0,8 mm — zapobiega przepaleniu grani.",
+     "en": "**Root face** (land) 1.6 ± 0.8 mm — stops the root burning through."
+    },
+    {
+     "uk": "**Зазор у корені** зазвичай 1.6–3 мм; точне значення — у технології зварювання (WPS).",
+     "pl": "**Odstęp w grani** zwykle 1,6–3 mm; dokładna wartość — w instrukcji technologicznej spawania (WPS).",
+     "en": "**Root gap** usually 1.6–3 mm; the exact value is in the welding procedure (WPS)."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: ширина розкриття стику",
+    "pl": "Przykład: szerokość rowka spawalniczego",
+    "en": "Example: width of the weld groove"
+   },
+   "given": [
+    {
+     "uk": "Труба 6\" Sch 40, стінка t = 7.1 мм",
+     "pl": "Rura 6\" Sch 40, ścianka t = 7,1 mm",
+     "en": "6\" Sch 40 pipe, wall t = 7.1 mm"
+    },
+    {
+     "uk": "Притуплення 1.6 мм, кут 37.5°, зазор 2.5 мм",
+     "pl": "Próg 1,6 mm, kąt 37,5°, odstęp 2,5 mm",
+     "en": "Root face 1.6 mm, angle 37.5°, gap 2.5 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Висота скосу: 7.1 − 1.6 = 5.5 мм",
+     "pl": "Wysokość skosu: 7,1 − 1,6 = 5,5 mm",
+     "en": "Bevel height: 7.1 − 1.6 = 5.5 mm"
+    },
+    {
+     "uk": "Ширина скосу однієї кромки: 5.5 × tan 37.5° = 5.5 × 0.767 = 4.2 мм",
+     "pl": "Szerokość skosu jednej krawędzi: 5,5 × tan 37,5° = 5,5 × 0,767 = 4,2 mm",
+     "en": "Bevel width on one side: 5.5 × tan 37.5° = 5.5 × 0.767 = 4.2 mm"
+    },
+    {
+     "uk": "Розкриття зверху: 4.2 + 2.5 + 4.2 = 10.9 мм",
+     "pl": "Szerokość rowka u góry: 4,2 + 2,5 + 4,2 = 10,9 mm",
+     "en": "Groove width at the top: 4.2 + 2.5 + 4.2 = 10.9 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Розкриття близько **11 мм**. Якщо вимірюєте помітно більше або менше — перевірте кут фаски і зазор.",
+    "pl": "Szerokość ok. **11 mm**. Jeżeli mierzysz wyraźnie więcej lub mniej — sprawdź kąt ukosowania i odstęp.",
+    "en": "The groove is about **11 mm** wide. If you measure much more or less, check the bevel angle and the gap."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Зміщення кромок (hi-lo)",
+    "pl": "Przesunięcie krawędzi (hi-lo)",
+    "en": "Internal misalignment (hi-lo)"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-01-hilo.svg",
+   "caption": {
+    "uk": "Зміщення внутрішніх поверхонь труб у стику e (hi-lo). Типове допустиме значення — до 1.6 мм, якщо специфікація або WPS не вимагають іншого.",
+    "pl": "Przesunięcie wewnętrznych powierzchni rur w złączu e (hi-lo). Typowa wartość dopuszczalna — do 1,6 mm, jeśli specyfikacja lub WPS nie wymagają innej.",
+    "en": "Offset e between the inside surfaces of the pipes at the joint (hi-lo). The typical limit is 1.6 mm unless the specification or WPS requires otherwise."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Hi-lo виникає через овальність труб, різну товщину стінки або неточне центрування. Його вимірюють спеціальним шаблоном (hi-lo gauge) в кількох точках по колу. Велике зміщення дає непровар кореня з одного боку.",
+    "pl": "Hi-lo powstaje przez owalizację rur, różną grubość ścianki lub niedokładne osiowanie. Mierzy się je specjalnym szablonem (hi-lo gauge) w kilku punktach na obwodzie. Duże przesunięcie daje brak przetopu grani z jednej strony.",
+    "en": "Hi-lo comes from pipe ovality, different wall thicknesses or poor centring. It is measured with a hi-lo gauge at several points round the joint. Large misalignment gives lack of root penetration on one side."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо стінки різної товщини, товщу стінку стоншують з внутрішнього боку (розточують) з плавним скосом. ASME B31.3 допускає скос до 30°; багато специфікацій вимагають положистіший перехід, часто 1:4 (≈ 14°). Значення беріть з WPS або специфікації проєкту.",
+    "pl": "Jeżeli ścianki mają różną grubość, grubszą ściankę roztacza się od wewnątrz z łagodnym skosem. ASME B31.3 dopuszcza skos do 30°; wiele specyfikacji wymaga łagodniejszego przejścia, często 1:4 (ok. 14°). Wartość bierz z WPS lub specyfikacji projektu.",
+    "en": "If the walls differ in thickness, the thicker one is counterbored on the inside with a smooth taper. ASME B31.3 allows a taper of up to 30°; many specifications require a gentler one, often 1:4 (≈ 14°). Take the value from the WPS or the project specification."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Очищення",
+    "pl": "Czyszczenie",
+    "en": "Cleaning"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Фаску і поверхню з обох боків — зовні і зсередини, зазвичай не менше 25 мм від кромки — очищають до чистого металу: фарба, олія, іржа, окалина, волога. Для нержавіючої сталі і мідно-нікелевих сплавів використовують окремі щітки і круги, які ніколи не торкалися вуглецевої сталі.",
+    "pl": "Ukosowanie i powierzchnię po obu stronach — z zewnątrz i od wewnątrz, zwykle co najmniej 25 mm od krawędzi — czyści się do czystego metalu: farba, olej, rdza, zgorzelina, wilgoć. Do stali nierdzewnej i stopów miedzionikiel używa się osobnych szczotek i tarcz, które nigdy nie dotykały stali węglowej.",
+    "en": "The bevel and the surfaces on both sides — outside and inside, usually at least 25 mm from the edge — are cleaned to bright metal: no paint, oil, rust, mill scale or moisture. For stainless steel and copper-nickel, use separate brushes and discs that have never touched carbon steel."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Прихватки",
+    "pl": "Sczepy",
+    "en": "Tack welds"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Прихватка** — короткий шов, що фіксує деталі до основного зварювання. Прихватки стають частиною кореня, тому їх робить кваліфікований зварник за тією ж технологією (WPS), включно з підігрівом, якщо він потрібен.",
+    "pl": "**Sczep** to krótka spoina, która ustala elementy przed spawaniem właściwym. Sczepy stają się częścią grani, dlatego wykonuje je wykwalifikowany spawacz według tej samej technologii (WPS), łącznie z podgrzewaniem, jeśli jest wymagane.",
+    "en": "A **tack weld** is a short weld that holds the parts before the main welding. Tacks become part of the root, so they are made by a qualified welder to the same procedure (WPS), including preheat if required."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-01-tacks.svg",
+   "caption": {
+    "uk": "Типова кількість прихваток (червоним), рівномірно по колу: до 2\" — 3, 3–6\" — 4, 8–12\" — 4–6. Для більших діаметрів прихватки ставлять приблизно через кожні 150–200 мм кола. Це практика цеху; правила проєкту мають перевагу.",
+    "pl": "Typowa liczba sczepów (na czerwono), równomiernie na obwodzie: do 2\" — 3, 3–6\" — 4, 8–12\" — 4–6. Dla większych średnic sczepy daje się mniej więcej co 150–200 mm obwodu. To praktyka warsztatowa; zasady projektu mają pierwszeństwo.",
+    "en": "Typical number of tacks (red), evenly spaced: up to 2\" — 3, 3–6\" — 4, 8–12\" — 4–6. On larger sizes, tacks go roughly every 150–200 mm of circumference. This is shop practice; project rules take precedence."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Ставте першу прихватку, потім другу — навпроти, далі між ними. Так стик не «потягне» на один бік.",
+     "pl": "Pierwszy sczep, potem drugi — naprzeciwko, dalej pomiędzy nimi. Dzięki temu złącze nie „pociągnie” w jedną stronę.",
+     "en": "Make the first tack, then the second opposite it, then the ones between. This way the joint does not pull to one side."
+    },
+    {
+     "uk": "Після кожної прихватки перевіряйте зазор і співвісність.",
+     "pl": "Po każdym sczepie sprawdzaj odstęp i współosiowość.",
+     "en": "Check the gap and alignment after every tack."
+    },
+    {
+     "uk": "Кінці прихваток зашліфовують «на нуль», щоб корінь проплавився через них. Тріснуту прихватку повністю вишліфовують.",
+     "pl": "Końce sczepów szlifuje się „na zero”, aby grań przetopiła się przez nie. Pęknięty sczep usuwa się całkowicie szlifowaniem.",
+     "en": "Grind the ends of the tacks to a feather edge so the root fuses through them. Grind out a cracked tack completely."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: відстань між прихватками",
+    "pl": "Przykład: odstęp między sczepami",
+    "en": "Example: spacing of tacks"
+   },
+   "given": [
+    {
+     "uk": "Труба 6\", OD = 168.3 мм, 4 прихватки",
+     "pl": "Rura 6\", OD = 168,3 mm, 4 sczepy",
+     "en": "6\" pipe, OD = 168.3 mm, 4 tacks"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Довжина кола: π × 168.3 = 529 мм",
+     "pl": "Obwód: π × 168,3 = 529 mm",
+     "en": "Circumference: π × 168.3 = 529 mm"
+    },
+    {
+     "uk": "Крок: 529 / 4 = 132 мм",
+     "pl": "Podziałka: 529 / 4 = 132 mm",
+     "en": "Spacing: 529 / 4 = 132 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Прихватки через **132 мм** по колу, тобто через кожні 90°.",
+    "pl": "Sczepy co **132 mm** na obwodzie, czyli co 90°.",
+    "en": "Tacks every **132 mm** round the pipe, i.e. every 90°."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Містки (bridge tacks)",
+    "pl": "Mostki (bridge tacks)",
+    "en": "Bridge tacks"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-01-bridge.svg",
+   "caption": {
+    "uk": "Містки (оранжеві) — невеликі пластини, приварені зовні до обох труб через стик. Корінь залишається вільним, і зварник проходить його повністю без прихваток у розділці.",
+    "pl": "Mostki (pomarańczowe) to małe płytki przyspawane z zewnątrz do obu rur ponad złączem. Grań pozostaje wolna, a spawacz wykonuje ją w całości bez sczepów w rowku.",
+    "en": "Bridge tacks (orange) are small pieces welded on the outside to both pipes across the joint. The root stays free, so the welder runs it in full with no tacks in the groove."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Матеріал містків — сумісний з матеріалом труби (для нержавійки — нержавійка).",
+     "pl": "Materiał mostków — zgodny z materiałem rury (dla stali nierdzewnej — nierdzewny).",
+     "en": "Bridge material must be compatible with the pipe (stainless on stainless)."
+    },
+    {
+     "uk": "Містки зрізають і зашліфовують, а не відбивають молотком. Місце після них перевіряють так, як вимагає специфікація (огляд, іноді PT/MT).",
+     "pl": "Mostki odcina się i szlifuje, a nie odbija młotkiem. Miejsce po nich sprawdza się zgodnie ze specyfikacją (oględziny, czasem PT/MT).",
+     "en": "Cut and grind bridges off; never knock them off with a hammer. Check the area afterwards as the specification requires (visual, sometimes PT/MT)."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Нержавіюча сталь і CuNi: продування",
+    "pl": "Stal nierdzewna i CuNi: formowanie gazem",
+    "en": "Stainless steel and CuNi: purging"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "При зварюванні нержавіючої сталі і мідно-нікелевих сплавів зворотний бік кореня треба захистити від повітря. Інакше внутрішня поверхня шва сильно окиснюється — утворюється чорна пориста кірка, і шов бракують. Для цього трубу всередині заповнюють аргоном — це **продування** (purging).",
+    "pl": "Przy spawaniu stali nierdzewnej i stopów miedzionikiel stronę grani trzeba chronić przed powietrzem. Inaczej wewnętrzna powierzchnia spoiny silnie się utlenia — powstaje czarna porowata skorupa i spoina jest odrzucana. W tym celu rurę wypełnia się od wewnątrz argonem — to **formowanie** (purging).",
+    "en": "When welding stainless steel and copper-nickel, the back of the root must be shielded from air. Otherwise the inside of the weld oxidises heavily — a black, porous crust forms and the weld is rejected. To prevent it, the pipe is filled with argon inside — this is **purging**."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-01-purge.svg",
+   "caption": {
+    "uk": "Схема продування: дві заглушки (дамби) по обидва боки стику, аргон (Ar) подається з одного боку, повітря виходить через вентиляційний отвір з другого. Зазор стику зовні заклеюють стрічкою (оранжевим) і відкривають по ходу зварювання. Вміст кисню (O2) контролюють аналізатором на виході.",
+    "pl": "Schemat formowania: dwie przegrody (tamy) po obu stronach złącza, argon (Ar) podawany z jednej strony, powietrze wychodzi otworem odpowietrzającym z drugiej. Szczelinę złącza z zewnątrz okleja się taśmą (na pomarańczowo) i odsłania w trakcie spawania. Zawartość tlenu (O2) kontroluje się analizatorem na wylocie.",
+    "en": "Purge set-up: two dams on either side of the joint, argon (Ar) fed in on one side and air vented out on the other. The joint gap is taped on the outside (orange) and uncovered as welding progresses. Oxygen (O2) is checked with an analyser at the vent."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перед зварюванням продувайте, доки аналізатор не покаже допустимий вміст кисню. Граничне значення задає WPS.",
+     "pl": "Przed spawaniem formuj, dopóki analizator nie pokaże dopuszczalnej zawartości tlenu. Wartość graniczną podaje WPS.",
+     "en": "Purge before welding until the analyser shows an acceptable oxygen level. The limit is set by the WPS."
+    },
+    {
+     "uk": "Продування зазвичай тримають щонайменше до завершення кореня і другого проходу.",
+     "pl": "Formowanie zwykle utrzymuje się co najmniej do zakończenia grani i drugiego ściegu.",
+     "en": "Purging is normally kept on at least until the root and second pass are complete."
+    },
+    {
+     "uk": "Заглушки ставлять так, щоб їх можна було витягти після зварювання (або розчинні).",
+     "pl": "Przegrody montuje się tak, aby dało się je wyjąć po spawaniu (albo stosuje się rozpuszczalne).",
+     "en": "Place the dams so they can be pulled out after welding (or use soluble dams)."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Не використовуйте для нержавійки інструмент, яким обробляли вуглецеву сталь. Частинки заліза втираються в поверхню і згодом дають іржаві плями і корозію.",
+    "pl": "Nie używaj do stali nierdzewnej narzędzi, którymi obrabiano stal węglową. Cząstki żelaza wcierają się w powierzchnię i później powodują rdzawe plamy i korozję.",
+    "en": "Never use tools on stainless steel that have been used on carbon steel. Iron particles get rubbed into the surface and later cause rust spots and corrosion."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "фаска",
+     "pl": "ukosowanie",
+     "en": "bevel"
+    },
+    {
+     "uk": "притуплення",
+     "pl": "próg (ukosowania)",
+     "en": "root face (land)"
+    },
+    {
+     "uk": "зазор у корені",
+     "pl": "odstęp w grani",
+     "en": "root gap"
+    },
+    {
+     "uk": "зміщення кромок",
+     "pl": "przesunięcie krawędzi",
+     "en": "hi-lo (misalignment)"
+    },
+    {
+     "uk": "прихватка",
+     "pl": "sczep",
+     "en": "tack weld"
+    },
+    {
+     "uk": "місток",
+     "pl": "mostek",
+     "en": "bridge tack"
+    },
+    {
+     "uk": "продування аргоном",
+     "pl": "formowanie argonem",
+     "en": "argon purge"
+    },
+    {
+     "uk": "технологія зварювання (WPS)",
+     "pl": "instrukcja technologiczna spawania (WPS)",
+     "en": "welding procedure specification (WPS)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який стандартний кут фаски під стикове зварювання за ASME B16.25?",
+    "pl": "Jaki jest standardowy kąt ukosowania pod spawanie doczołowe wg ASME B16.25?",
+    "en": "What is the standard bevel angle for butt welding to ASME B16.25?"
+   },
+   "options": [
+    {
+     "uk": "30° ± 5°",
+     "pl": "30° ± 5°",
+     "en": "30° ± 5°"
+    },
+    {
+     "uk": "37.5° ± 2.5°",
+     "pl": "37,5° ± 2,5°",
+     "en": "37.5° ± 2.5°"
+    },
+    {
+     "uk": "45° ± 2.5°",
+     "pl": "45° ± 2,5°",
+     "en": "45° ± 2.5°"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "37.5° ± 2.5° від вертикалі, тобто 75° кут розкриття для двох кромок.",
+    "pl": "37,5° ± 2,5° od pionu, czyli 75° kąta rowka dla dwóch krawędzi.",
+    "en": "37.5° ± 2.5° from the vertical, i.e. a 75° included angle for the two edges."
+   }
+  },
+  {
+   "q": {
+    "uk": "Для чого потрібне притуплення 1.6 мм?",
+    "pl": "Do czego służy próg 1,6 mm?",
+    "en": "What is the 1.6 mm root face for?"
+   },
+   "options": [
+    {
+     "uk": "Щоб корінь не пропалювався",
+     "pl": "Aby grań się nie przepalała",
+     "en": "So the root does not burn through"
+    },
+    {
+     "uk": "Щоб зекономити електроди",
+     "pl": "Aby zaoszczędzić elektrody",
+     "en": "To save electrodes"
+    },
+    {
+     "uk": "Щоб легше було різати трубу",
+     "pl": "Aby łatwiej było ciąć rurę",
+     "en": "To make the pipe easier to cut"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Гостра кромка без притуплення швидко проплавляється наскрізь, і корінь виходить з прожогами.",
+    "pl": "Ostra krawędź bez progu szybko przetapia się na wylot i w grani powstają przepalenia.",
+    "en": "A sharp edge with no land melts through quickly and the root ends up with burn-through."
+   }
+  },
+  {
+   "q": {
+    "uk": "Скільки прихваток типово ставлять на трубу 4\"?",
+    "pl": "Ile sczepów typowo daje się na rurze 4\"?",
+    "en": "How many tacks are typical on a 4\" pipe?"
+   },
+   "options": [
+    {
+     "uk": "1",
+     "pl": "1",
+     "en": "1"
+    },
+    {
+     "uk": "4",
+     "pl": "4",
+     "en": "4"
+    },
+    {
+     "uk": "12",
+     "pl": "12",
+     "en": "12"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Для 3–6\" типово 4 прихватки, рівномірно по колу. Одна прихватка не утримає співвісність.",
+    "pl": "Dla 3–6\" typowo 4 sczepy, równomiernie na obwodzie. Jeden sczep nie utrzyma współosiowości.",
+    "en": "For 3–6\" the typical number is 4, evenly spaced. A single tack cannot hold alignment."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо продувати трубу аргоном при зварюванні нержавійки?",
+    "pl": "Po co formować rurę argonem przy spawaniu stali nierdzewnej?",
+    "en": "Why is the pipe purged with argon when welding stainless steel?"
+   },
+   "options": [
+    {
+     "uk": "Щоб охолодити шов",
+     "pl": "Aby schłodzić spoinę",
+     "en": "To cool the weld"
+    },
+    {
+     "uk": "Щоб захистити корінь шва зсередини від окиснення",
+     "pl": "Aby chronić grań od wewnątrz przed utlenieniem",
+     "en": "To protect the inside of the root from oxidation"
+    },
+    {
+     "uk": "Щоб видалити воду після випробування",
+     "pl": "Aby usunąć wodę po próbie",
+     "en": "To remove water after testing"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Без захисту зворотний бік кореня окиснюється, утворюється пориста кірка, і такий шов бракують.",
+    "pl": "Bez osłony strona grani się utlenia, powstaje porowata skorupa i taka spoina jest odrzucana.",
+    "en": "Without shielding the back of the root oxidises into a porous crust and the weld is rejected."
+   }
+  }
+ ]
+}

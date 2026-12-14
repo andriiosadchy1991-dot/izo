@@ -1,0 +1,534 @@
+{
+ "id": "weld-03",
+ "title": {
+  "uk": "Допуски і контроль спулу",
+  "pl": "Tolerancje i kontrola spoola",
+  "en": "Tolerances and spool inspection"
+ },
+ "summary": {
+  "uk": "Типові допуски виготовлення спулів, вимірювання до робочих точок, діагоналі і що записати в контрольний лист.",
+  "pl": "Typowe tolerancje prefabrykacji spooli, pomiar do punktów roboczych, przekątne i co zapisać w protokole kontroli.",
+  "en": "Typical spool fabrication tolerances, measuring to working points, diagonals and what to record on the QC sheet."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Допуск** — це дозволене відхилення від розміру на кресленні. Готовий спул (spool — збірна секція трубопроводу) перевіряють перед відправкою на монтаж або на фарбування. Якщо спул поза допуском, на місці він не стане.",
+    "pl": "**Tolerancja** to dopuszczalne odchylenie od wymiaru na rysunku. Gotowy spool (segment rurociągu prefabrykowany w warsztacie) sprawdza się przed wysłaniem na montaż lub do malowania. Jeżeli spool jest poza tolerancją, na miejscu nie da się go zamontować.",
+    "en": "A **tolerance** is the allowed deviation from a drawing dimension. A finished spool (a prefabricated section of pipework) is checked before it goes to site or to painting. A spool outside tolerance will not fit on site."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Значення нижче — **типові** для виготовлення спулів. Діють допуски зі специфікації проєкту, креслення або стандарту верфі/замовника. Завжди перевіряйте їх перед роботою.",
+    "pl": "Poniższe wartości są **typowe** dla prefabrykacji spooli. Obowiązują tolerancje ze specyfikacji projektu, rysunku lub normy stoczni/klienta. Zawsze sprawdzaj je przed pracą.",
+    "en": "The values below are **typical** for spool fabrication. The tolerances in the project specification, drawing or the yard’s/client’s standard govern. Always check them before you start."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що вимірюють на спулі",
+    "pl": "Co mierzy się na spoolu",
+    "en": "What is measured on a spool"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-03-spool.svg",
+   "caption": {
+    "uk": "Типовий спул: A — від дзеркала фланця до робочої точки відводу (оранжева), B — від робочої точки до дзеркала верхнього фланця, C — положення врізки від дзеркала фланця, D — висота врізки від осі труби до дзеркала її фланця.",
+    "pl": "Typowy spool: A — od lica kołnierza do punktu roboczego kolana (pomarańczowy), B — od punktu roboczego do lica górnego kołnierza, C — położenie odgałęzienia od lica kołnierza, D — wysokość odgałęzienia od osi rury do lica jego kołnierza.",
+    "en": "A typical spool: A — flange face to the elbow working point (orange), B — working point to the face of the top flange, C — branch position from the flange face, D — branch height from the run centreline to its flange face."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Що перевіряємо",
+     "pl": "Co sprawdzamy",
+     "en": "What is checked"
+    },
+    {
+     "uk": "Типовий допуск",
+     "pl": "Typowa tolerancja",
+     "en": "Typical tolerance"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "uk": "Габарити: від дзеркала до дзеркала, від центру до дзеркала, від центру до центру (A, B)",
+      "pl": "Wymiary: lico–lico, oś–lico, oś–oś (A, B)",
+      "en": "Face-to-face, centre-to-face, centre-to-centre (A, B)"
+     },
+     "± 3 mm"
+    ],
+    [
+     {
+      "uk": "Положення врізки вздовж труби (C) і її висота (D)",
+      "pl": "Położenie odgałęzienia wzdłuż rury (C) i jego wysokość (D)",
+      "en": "Branch position along the run (C) and its height (D)"
+     },
+     "± 3 mm"
+    ],
+    [
+     {
+      "uk": "Бічне зміщення врізки від її осі",
+      "pl": "Boczne przesunięcie odgałęzienia od jego osi",
+      "en": "Sideways offset of a branch from its centreline"
+     },
+     "± 1.5 mm"
+    ],
+    [
+     {
+      "uk": "Поворот отворів фланця (по колу болтів)",
+      "pl": "Obrót otworów kołnierza (na średnicy podziałowej)",
+      "en": "Flange bolt hole rotation (on the bolt circle)"
+     },
+     "± 1.5 mm"
+    ],
+    [
+     {
+      "uk": "Перекіс дзеркала фланця (по діаметру дзеркала)",
+      "pl": "Przekoszenie lica kołnierza (na średnicy lica)",
+      "en": "Flange face tilt (across the face)"
+     },
+     {
+      "uk": "≈ 0.8 мм (1/32\") по будь-якому діаметру; дивіться специфікацію",
+      "pl": "≈ 0,8 mm (1/32\") na dowolnej średnicy; patrz specyfikacja",
+      "en": "≈ 0.8 mm (1/32\") across any diameter; see specification"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Допуски не додаються «на кожну деталь»: ± 3 мм — це відхилення готового розміру спулу, а не кожного шматка труби. Тому ріжте точно і вимірюйте від робочих точок, а не від сусідніх швів.",
+    "pl": "Tolerancje nie sumują się „na każdy element”: ± 3 mm to odchyłka gotowego wymiaru spoola, a nie każdego kawałka rury. Dlatego tnij dokładnie i mierz od punktów roboczych, a nie od sąsiednich spoin.",
+    "en": "Tolerances do not add up “per piece”: ± 3 mm is the deviation of the finished spool dimension, not of each pipe piece. So cut accurately and measure from working points, not from the neighbouring welds."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як виміряти розмір до робочої точки",
+    "pl": "Jak zmierzyć wymiar do punktu roboczego",
+    "en": "Measuring to a working point"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Робоча точка лежить на осі труби, «у повітрі», і рулетку до неї не приставиш. Тому вимірюють до зовнішньої поверхні труби і додають або віднімають половину зовнішнього діаметра.",
+    "pl": "Punkt roboczy leży na osi rury, „w powietrzu”, i nie da się do niego przyłożyć taśmy. Dlatego mierzy się do zewnętrznej powierzchni rury i dodaje lub odejmuje połowę średnicy zewnętrznej.",
+    "en": "The working point lies on the pipe centreline, “in the air”, so you cannot hook a tape on it. Measure to the outside of the pipe instead and add or subtract half the outside diameter."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: перевірка розміру A",
+    "pl": "Przykład: sprawdzenie wymiaru A",
+    "en": "Example: checking dimension A"
+   },
+   "given": [
+    {
+     "uk": "На кресленні A = 1000 мм, вертикальна труба 6\" (OD = 168.3 мм)",
+     "pl": "Na rysunku A = 1000 mm, rura pionowa 6\" (OD = 168,3 mm)",
+     "en": "Drawing A = 1000 mm, vertical pipe 6\" (OD = 168.3 mm)"
+    },
+    {
+     "uk": "Від дзеркала фланця до дальньої стінки вертикальної труби виміряно 1086 мм",
+     "pl": "Od lica kołnierza do dalszej ścianki rury pionowej zmierzono 1086 mm",
+     "en": "Measured from the flange face to the far side of the vertical pipe: 1086 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Половина OD: 168.3 / 2 = 84.2 мм",
+     "pl": "Połowa OD: 168,3 / 2 = 84,2 mm",
+     "en": "Half the OD: 168.3 / 2 = 84.2 mm"
+    },
+    {
+     "uk": "A = 1086 − 84.2 = 1001.8 мм",
+     "pl": "A = 1086 − 84,2 = 1001,8 mm",
+     "en": "A = 1086 − 84.2 = 1001.8 mm"
+    },
+    {
+     "uk": "Відхилення: +1.8 мм, допуск ± 3 мм",
+     "pl": "Odchyłka: +1,8 mm, tolerancja ± 3 mm",
+     "en": "Deviation: +1.8 mm, tolerance ± 3 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Розмір **у допуску**. Записуємо фактичне значення 1002 мм.",
+    "pl": "Wymiar **w tolerancji**. Zapisujemy wartość rzeczywistą 1002 mm.",
+    "en": "The dimension is **within tolerance**. Record the actual value, 1002 mm."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Щоб рулетка йшла паралельно осі, прикладайте косинець до труби і міряйте до його ребра. Для довгих розмірів працюйте вдвох.",
+    "pl": "Aby taśma biegła równolegle do osi, przyłóż kątownik do rury i mierz do jego krawędzi. Długie wymiary mierz we dwóch.",
+    "en": "To keep the tape parallel to the axis, set a square against the pipe and measure to its edge. Measure long dimensions with two people."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "distance",
+   "text": {
+    "uk": "Далекомір IZO допоможе оцінити великі розміри; для контролю допусків ± 3 мм користуйтеся рулеткою.",
+    "pl": "Dalmierz IZO pomoże oszacować duże wymiary; do kontroli tolerancji ± 3 mm używaj taśmy.",
+    "en": "The IZO distance meter helps estimate long distances; for checking ± 3 mm tolerances use a tape."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Поворот отворів фланця",
+    "pl": "Obrót otworów kołnierza",
+    "en": "Bolt hole rotation"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-03-bolt-rotation.svg",
+   "caption": {
+    "uk": "Пунктиром — правильне положення отворів, суцільною лінією — фактичне. Поворот вимірюють по колу болтів між центром отвору і його правильним положенням; типовий допуск ± 1.5 мм.",
+    "pl": "Linią przerywaną — prawidłowe położenie otworów, ciągłą — rzeczywiste. Obrót mierzy się na średnicy podziałowej między środkiem otworu a jego prawidłowym położeniem; typowa tolerancja ± 1,5 mm.",
+    "en": "Dashed: correct hole positions; solid: actual. Rotation is measured on the bolt circle between a hole centre and its correct position; the typical tolerance is ± 1.5 mm."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Для фланця 6\" клас 150 (BC = 241.3 мм) 1.5 мм по колу болтів — це лише 0.7°. Тому отвори виставляють рівнем на штифтах, а не «на око».",
+    "pl": "Dla kołnierza 6\" klasy 150 (BC = 241,3 mm) 1,5 mm na średnicy podziałowej to tylko 0,7°. Dlatego otwory ustawia się poziomicą na trzpieniach, a nie „na oko”.",
+    "en": "For a 6\" Class 150 flange (BC = 241.3 mm), 1.5 mm on the bolt circle is only 0.7°. That is why holes are set with a level on pins, not by eye."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перекіс дзеркала фланця",
+    "pl": "Przekoszenie lica kołnierza",
+    "en": "Flange face tilt"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-03-face-tilt.svg",
+   "caption": {
+    "uk": "Перекіс дзеркала: від лінії, перпендикулярної до осі труби (синій пунктир), вимірюють відстані a і b на протилежних краях дзеркала. Перекіс дорівнює різниці |a − b|.",
+    "pl": "Przekoszenie lica: od linii prostopadłej do osi rury (niebieska przerywana) mierzy się odległości a i b na przeciwnych krawędziach lica. Przekoszenie równa się różnicy |a − b|.",
+    "en": "Face tilt: from a line square to the pipe axis (blue dashed), measure distances a and b at opposite edges of the face. The tilt is the difference |a − b|."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Виміряйте у двох напрямках під 90° (верх–низ і ліво–право). Перекіс понад допуск означає, що фланець треба зрізати і приварити заново — болтами його не виправляють.",
+    "pl": "Zmierz w dwóch kierunkach pod 90° (góra–dół i lewo–prawo). Przekoszenie ponad tolerancję oznacza, że kołnierz trzeba odciąć i przyspawać ponownie — śrubami się tego nie poprawia.",
+    "en": "Measure in two directions 90° apart (top–bottom and left–right). Tilt beyond tolerance means the flange must be cut off and re-welded — it is not corrected by pulling bolts."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перевірка діагоналей",
+    "pl": "Sprawdzanie przekątnych",
+    "en": "Checking diagonals"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо спул лежить в одній площині і має прямі кути (наприклад, П-подібний), прямокутність перевіряють **діагоналями**. У прямокутнику обидві діагоналі однакові. Якщо одна довша — кути не прямі.",
+    "pl": "Jeżeli spool leży w jednej płaszczyźnie i ma kąty proste (np. w kształcie litery U), prostokątność sprawdza się **przekątnymi**. W prostokącie obie przekątne są równe. Jeżeli jedna jest dłuższa — kąty nie są proste.",
+    "en": "If a spool lies in one plane and has right angles (for example a U-shape), squareness is checked with **diagonals**. In a rectangle both diagonals are equal. If one is longer, the corners are not square."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-03-diagonals.svg",
+   "caption": {
+    "uk": "Прямокутник 1200 × 900 мм між робочими точками A, B, C, D. Обидві діагоналі d1 і d2 мають дорівнювати 1500 мм (√(1200² + 900²)).",
+    "pl": "Prostokąt 1200 × 900 mm między punktami roboczymi A, B, C, D. Obie przekątne d1 i d2 muszą wynosić 1500 mm (√(1200² + 900²)).",
+    "en": "A 1200 × 900 mm rectangle between working points A, B, C, D. Both diagonals d1 and d2 must equal 1500 mm (√(1200² + 900²))."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "d = √(a² + b²)",
+   "where": [
+    {
+     "uk": "d — діагональ, мм",
+     "pl": "d — przekątna, mm",
+     "en": "d — diagonal, mm"
+    },
+    {
+     "uk": "a, b — сторони прямокутника між робочими точками, мм",
+     "pl": "a, b — boki prostokąta między punktami roboczymi, mm",
+     "en": "a, b — sides of the rectangle between working points, mm"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: спул не прямокутний",
+    "pl": "Przykład: spool nie jest prostokątny",
+    "en": "Example: a spool out of square"
+   },
+   "given": [
+    {
+     "uk": "Сторони 1200 × 900 мм, розрахункова діагональ 1500 мм",
+     "pl": "Boki 1200 × 900 mm, przekątna obliczeniowa 1500 mm",
+     "en": "Sides 1200 × 900 mm, calculated diagonal 1500 mm"
+    },
+    {
+     "uk": "Виміряно d1 = 1504 мм, d2 = 1496 мм",
+     "pl": "Zmierzono d1 = 1504 mm, d2 = 1496 mm",
+     "en": "Measured d1 = 1504 mm, d2 = 1496 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Різниця діагоналей: 1504 − 1496 = 8 мм",
+     "pl": "Różnica przekątnych: 1504 − 1496 = 8 mm",
+     "en": "Difference of diagonals: 1504 − 1496 = 8 mm"
+    },
+    {
+     "uk": "Довша діагональ d1 (A–C): кути в точках B і D більші за 90°, а в A і C — менші",
+     "pl": "Dłuższa przekątna d1 (A–C): kąty w punktach B i D są większe od 90°, a w A i C mniejsze",
+     "en": "The longer diagonal d1 (A–C): the angles at B and D are more than 90°, at A and C less"
+    }
+   ],
+   "answer": {
+    "uk": "Спул перекошений; знайдіть, який відвід або фланець стоїть не під 90°, і виправте **до** зварювання.",
+    "pl": "Spool jest przekoszony; znajdź, które kolano lub kołnierz nie stoi pod 90°, i popraw **przed** spawaniem.",
+    "en": "The spool is out of square; find which elbow or flange is not at 90° and correct it **before** welding."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Прямий кут на великому спулі можна перевірити правилом 3–4–5: відміряйте 300 мм по одній стороні, 400 мм по другій — відстань між мітками має бути рівно 500 мм.",
+    "pl": "Kąt prosty na dużym spoolu można sprawdzić zasadą 3–4–5: odmierz 300 mm na jednym boku, 400 mm na drugim — odległość między znacznikami musi wynosić dokładnie 500 mm.",
+    "en": "A right angle on a large spool can be checked with the 3–4–5 rule: mark 300 mm on one side and 400 mm on the other — the distance between the marks must be exactly 500 mm."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що записати в контрольний лист",
+    "pl": "Co zapisać w protokole kontroli",
+    "en": "What to record on the QC check sheet"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Номер креслення (ізометрії), ревізія, номер лінії і номер спулу.",
+     "pl": "Numer rysunku (izometrii), rewizja, numer linii i numer spoola.",
+     "en": "Drawing (isometric) number, revision, line number and spool number."
+    },
+    {
+     "uk": "Фактичні розміри A, B, C… поруч із проєктними і відхилення зі знаком (+/−).",
+     "pl": "Rzeczywiste wymiary A, B, C… obok projektowych i odchyłki ze znakiem (+/−).",
+     "en": "Actual dimensions A, B, C… next to the design values, with signed deviations (+/−)."
+    },
+    {
+     "uk": "Орієнтацію фланців (два отвори), перекіс дзеркал, положення врізок.",
+     "pl": "Orientację kołnierzy (dwa otwory), przekoszenie lic, położenie odgałęzień.",
+     "en": "Flange orientation (two-holing), face tilt, branch positions."
+    },
+    {
+     "uk": "Номери швів, клеймо зварника, WPS; номери плавок матеріалу, якщо вимагає простежуваність.",
+     "pl": "Numery spoin, stempel spawacza, WPS; numery wytopów materiału, jeżeli wymaga tego identyfikowalność.",
+     "en": "Weld numbers, welder stamp, WPS; material heat numbers where traceability is required."
+    },
+    {
+     "uk": "Дату, підпис контролера, фото спулу з номером. Номер спулу також пишуть на самому спулі маркером.",
+     "pl": "Datę, podpis kontrolera, zdjęcie spoola z numerem. Numer spoola pisze się też markerem na samym spoolu.",
+     "en": "Date, inspector’s signature and a photo of the spool with its number. The spool number is also written on the spool with a paint marker."
+    }
+   ]
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "допуск",
+     "pl": "tolerancja",
+     "en": "tolerance"
+    },
+    {
+     "uk": "спул (збірна секція)",
+     "pl": "spool (segment prefabrykowany)",
+     "en": "spool"
+    },
+    {
+     "uk": "від дзеркала до дзеркала",
+     "pl": "lico–lico",
+     "en": "face-to-face"
+    },
+    {
+     "uk": "від центру до дзеркала",
+     "pl": "oś–lico",
+     "en": "centre-to-face"
+    },
+    {
+     "uk": "поворот отворів",
+     "pl": "obrót otworów",
+     "en": "bolt hole rotation"
+    },
+    {
+     "uk": "перекіс дзеркала",
+     "pl": "przekoszenie lica",
+     "en": "face tilt"
+    },
+    {
+     "uk": "діагональ",
+     "pl": "przekątna",
+     "en": "diagonal"
+    },
+    {
+     "uk": "контрольний лист",
+     "pl": "protokół kontroli",
+     "en": "QC check sheet"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який типовий допуск на габаритний розмір спулу (від центру до дзеркала)?",
+    "pl": "Jaka jest typowa tolerancja wymiaru gabarytowego spoola (oś–lico)?",
+    "en": "What is the typical tolerance on a spool centre-to-face dimension?"
+   },
+   "options": [
+    {
+     "uk": "± 0.5 мм",
+     "pl": "± 0,5 mm",
+     "en": "± 0.5 mm"
+    },
+    {
+     "uk": "± 3 мм",
+     "pl": "± 3 mm",
+     "en": "± 3 mm"
+    },
+    {
+     "uk": "± 10 мм",
+     "pl": "± 10 mm",
+     "en": "± 10 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Типово ± 3 мм, але діє значення зі специфікації проєкту.",
+    "pl": "Typowo ± 3 mm, ale obowiązuje wartość ze specyfikacji projektu.",
+    "en": "Typically ± 3 mm, but the project specification value governs."
+   }
+  },
+  {
+   "q": {
+    "uk": "Виміряно від дзеркала фланця до ближньої стінки труби 8\" (OD 219.1 мм) 890 мм. Який розмір до осі?",
+    "pl": "Zmierzono od lica kołnierza do bliższej ścianki rury 8\" (OD 219,1 mm) 890 mm. Jaki jest wymiar do osi?",
+    "en": "Measured from the flange face to the near side of an 8\" pipe (OD 219.1 mm): 890 mm. What is the dimension to the centreline?"
+   },
+   "options": [
+    {
+     "uk": "780 мм",
+     "pl": "780 mm",
+     "en": "780 mm"
+    },
+    {
+     "uk": "1000 мм",
+     "pl": "1000 mm",
+     "en": "1000 mm"
+    },
+    {
+     "uk": "1109 мм",
+     "pl": "1109 mm",
+     "en": "1109 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "До ближньої стінки — додаємо половину OD: 890 + 109.6 ≈ 1000 мм.",
+    "pl": "Do bliższej ścianki — dodajemy połowę OD: 890 + 109,6 ≈ 1000 mm.",
+    "en": "To the near side, add half the OD: 890 + 109.6 ≈ 1000 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Діагоналі прямокутного спулу 1212 і 1203 мм. Що це означає?",
+    "pl": "Przekątne prostokątnego spoola to 1212 i 1203 mm. Co to oznacza?",
+    "en": "The diagonals of a rectangular spool are 1212 and 1203 mm. What does this mean?"
+   },
+   "options": [
+    {
+     "uk": "Спул прямокутний",
+     "pl": "Spool jest prostokątny",
+     "en": "The spool is square"
+    },
+    {
+     "uk": "Кути не прямі, спул перекошений",
+     "pl": "Kąty nie są proste, spool jest przekoszony",
+     "en": "The corners are not square; the spool is skewed"
+    },
+    {
+     "uk": "Труба занадто довга",
+     "pl": "Rura jest za długa",
+     "en": "The pipe is too long"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "У прямокутнику діагоналі однакові. Різниця 9 мм показує перекіс.",
+    "pl": "W prostokącie przekątne są równe. Różnica 9 mm wskazuje przekoszenie.",
+    "en": "In a rectangle the diagonals are equal. A 9 mm difference shows the spool is out of square."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що робити, якщо перекіс дзеркала фланця більший за допуск?",
+    "pl": "Co zrobić, jeżeli przekoszenie lica kołnierza przekracza tolerancję?",
+    "en": "What do you do if flange face tilt is beyond tolerance?"
+   },
+   "options": [
+    {
+     "uk": "Стягнути болтами при монтажі",
+     "pl": "Ściągnąć śrubami przy montażu",
+     "en": "Pull it in with the bolts on site"
+    },
+    {
+     "uk": "Поставити товщу прокладку",
+     "pl": "Dać grubszą uszczelkę",
+     "en": "Fit a thicker gasket"
+    },
+    {
+     "uk": "Зрізати фланець і приварити заново",
+     "pl": "Odciąć kołnierz i przyspawać ponownie",
+     "en": "Cut the flange off and re-weld it"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Стягування болтами створює напруження в трубопроводі і обладнанні, а товста прокладка не вирішує перекосу.",
+    "pl": "Ściąganie śrubami wprowadza naprężenia w rurociąg i urządzenia, a grubsza uszczelka nie usuwa przekoszenia.",
+    "en": "Pulling with bolts stresses the piping and equipment, and a thicker gasket does not remove the tilt."
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+
+<polygon points="48,170 151.9,230 151.9,140 48,80" fill="#EEF2F7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="48" y1="170" x2="48" y2="80" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="170" x2="151.9" y2="230" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="170" x2="177.9" y2="95" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="48" y1="80" x2="151.9" y2="140" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="48" y1="80" x2="177.9" y2="5" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="151.9" y1="230" x2="151.9" y2="140" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="151.9" y1="230" x2="281.8" y2="155" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="151.9" y1="140" x2="281.8" y2="65" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="177.9" y1="95" x2="177.9" y2="5" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="177.9" y1="95" x2="281.8" y2="155" stroke="#6B7280" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="177.9" y1="5" x2="281.8" y2="65" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="281.8" y1="155" x2="281.8" y2="65" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="9" y1="192.5" x2="48" y2="170" stroke="#1F2933" stroke-width="4" stroke-linecap="round"/>
+<line x1="281.8" y1="65" x2="316.5" y2="45" stroke="#1F2933" stroke-width="4" stroke-linecap="round"/>
+<line x1="48" y1="170" x2="151.9" y2="140" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="48" y1="170" x2="281.8" y2="65" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+<circle cx="48" cy="170" r="3.5" fill="#1F2933"/>
+<circle cx="281.8" cy="65" r="3.5" fill="#1F2933"/>
+<text x="40" y="129" font-family="sans-serif" font-size="12" fill="#1D4ED8" text-anchor="end">V</text>
+<text x="94" y="216" font-family="sans-serif" font-size="12" fill="#1D4ED8" text-anchor="end">H</text>
+<text x="224.9" y="208.5" font-family="sans-serif" font-size="12" fill="#1D4ED8" text-anchor="start">S</text>
+<text x="112" y="178" font-family="sans-serif" font-size="12" fill="#D97706" text-anchor="middle">O</text>
+<text x="140" y="96" font-family="sans-serif" font-size="13" fill="#D97706" text-anchor="middle" font-weight="bold">T</text>
+</svg>

@@ -1,0 +1,462 @@
+{
+ "id": "calc-03",
+ "title": {
+  "uk": "Просте зміщення двома відводами",
+  "pl": "Proste odsadzenie dwoma kolanami",
+  "en": "Simple offset with two elbows"
+ },
+ "summary": {
+  "uk": "Зміщення, коса ділянка і відступ, take-out відводу будь-якого кута та довжина відрізка косої ділянки.",
+  "pl": "Odsadzenie, odcinek skośny i długość wzdłuż osi, take-out kolana o dowolnym kącie i długość cięcia odcinka skośnego.",
+  "en": "Offset, travel and set-back, the take-out of an elbow of any angle, and the cut length of the travel piece."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Просте зміщення (offset) — найчастіший обхід на трасі: труба зсувається вбік або вгору двома однаковими відводами і далі йде паралельно до свого початкового напрямку. Нижче — повний розрахунок від виміру на місці до довжини відрізка.",
+    "pl": "Proste odsadzenie (offset) to najczęstsze obejście na trasie: rura przesuwa się w bok lub w górę dwoma jednakowymi kolanami i dalej biegnie równolegle do pierwotnego kierunku. Poniżej pełne obliczenie od pomiaru na miejscu do długości cięcia.",
+    "en": "A simple offset is the most common detour in a pipe run: the pipe moves sideways or up with two identical elbows and then continues parallel to its original direction. Below is the full calculation, from the site measurement to the cut length."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Елементи зміщення",
+    "pl": "Elementy odsadzenia",
+    "en": "Parts of an offset"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-03-offset.svg",
+   "caption": {
+    "uk": "Зміщення двома відводами 45°: O — зміщення між осями, S — відступ уздовж осі, T — коса ділянка між точками перетину осей (помаранчеві точки).",
+    "pl": "Odsadzenie dwoma kolanami 45°: O — odsadzenie między osiami, S — długość wzdłuż osi, T — odcinek skośny między punktami przecięcia osi (pomarańczowe punkty).",
+    "en": "Offset with two 45° elbows: O — offset between centrelines, S — set-back along the run, T — travel between the centreline intersection points (orange dots)."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Обидва відводи мають однаковий кут θ, тому дві паралельні ділянки залишаються паралельними. Точки перетину осей (робочі точки) — це вершини трикутника з уроку про тригонометрію.",
+    "pl": "Oba kolana mają ten sam kąt θ, dzięki czemu dwa równoległe odcinki pozostają równoległe. Punkty przecięcia osi (punkty robocze) to wierzchołki trójkąta z lekcji o trygonometrii.",
+    "en": "Both elbows have the same angle θ, so the two parallel runs stay parallel. The centreline intersection points (work points) are the corners of the triangle from the trigonometry lesson."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T = O / sin θ      S = O / tan θ",
+   "where": [
+    {
+     "uk": "Для 45°: T = O × 1,414, S = O × 1,000",
+     "pl": "Dla 45°: T = O × 1,414, S = O × 1,000",
+     "en": "For 45°: T = O × 1.414, S = O × 1.000"
+    },
+    {
+     "uk": "Для 30°: T = O × 2,000, S = O × 1,732",
+     "pl": "Dla 30°: T = O × 2,000, S = O × 1,732",
+     "en": "For 30°: T = O × 2.000, S = O × 1.732"
+    },
+    {
+     "uk": "Для 60°: T = O × 1,155, S = O × 0,577",
+     "pl": "Dla 60°: T = O × 1,155, S = O × 0,577",
+     "en": "For 60°: T = O × 1.155, S = O × 0.577"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як виміряти зміщення на місці",
+    "pl": "Jak zmierzyć odsadzenie na miejscu",
+    "en": "How to measure the offset on site"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-03-measure.svg",
+   "caption": {
+    "uk": "Зміщення між осями двох труб однакового діаметра дорівнює відстані «верх — верх». Рівень, покладений на верхню трубу, дає базу для виміру до верху нижньої.",
+    "pl": "Odsadzenie między osiami dwóch rur tej samej średnicy równa się odległości „góra — góra”. Poziomica położona na górnej rurze daje bazę do pomiaru do góry dolnej.",
+    "en": "For two pipes of the same size, the centreline offset equals the top-to-top distance. A level laid on the upper pipe gives the reference to measure down to the top of the lower pipe."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо діаметри різні, виміряйте «верх — верх» і виправте на різницю радіусів: O = виміряне − (R₁ − R₂), де R₁ — зовнішній радіус верхньої труби. Простіше — міряти від осі до осі, позначивши центри на торцях.",
+    "pl": "Jeśli średnice są różne, zmierz „góra — góra” i popraw o różnicę promieni: O = zmierzone − (R₁ − R₂), gdzie R₁ to promień zewnętrzny górnej rury. Prościej — mierzyć od osi do osi, zaznaczywszy środki na czołach.",
+    "en": "If the sizes differ, measure top to top and correct by the difference in radii: O = measured − (R₁ − R₂), where R₁ is the outside radius of the upper pipe. Simpler still — measure centre to centre after marking the centres on the pipe ends."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "distance",
+   "text": {
+    "uk": "Орієнтовно оцінити відстань телефоном (інструмент «Відстань»). Для розрахунку зміщення міряйте рулеткою.",
+    "pl": "Orientacyjnie oszacuj odległość telefonem (narzędzie „Odległość”). Do obliczenia odsadzenia mierz taśmą.",
+    "en": "Get a rough distance with the phone (the Distance tool). For the offset calculation, measure with a tape."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Take-out відводу будь-якого кута",
+    "pl": "Take-out kolana o dowolnym kącie",
+    "en": "Take-out of an elbow of any angle"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Для відводу 90° take-out дорівнює радіусу. Для інших кутів він менший і обчислюється через половину кута. Щоб не плутати з косою ділянкою T, позначимо take-out літерою E.",
+    "pl": "Dla kolana 90° take-out równa się promieniowi. Dla innych kątów jest mniejszy i oblicza się go przez połowę kąta. Aby nie mylić go z odcinkiem skośnym T, oznaczmy take-out literą E.",
+    "en": "For a 90° elbow the take-out equals the radius. For other angles it is smaller and is found from half the angle. To avoid confusing it with the travel T, we call the take-out E."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-03-takeout.svg",
+   "caption": {
+    "uk": "Відвід на кут θ: дотичні від торців перетинаються в робочій точці (помаранчева). Відрізок E від торця до робочої точки — take-out. Кут при центрі між радіусом і лінією на робочу точку дорівнює θ/2.",
+    "pl": "Kolano o kącie θ: styczne od czół przecinają się w punkcie roboczym (pomarańczowy). Odcinek E od czoła do punktu roboczego to take-out. Kąt przy środku między promieniem a linią do punktu roboczego wynosi θ/2.",
+    "en": "An elbow of angle θ: the tangents from the ends meet at the work point (orange). The length E from an end to the work point is the take-out. The angle at the centre between the radius and the line to the work point is θ/2."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "E = R · tan(θ/2)      R(LR) = 1.5 · NPS · 25.4",
+   "where": [
+    {
+     "uk": "E — take-out відводу, мм",
+     "pl": "E — take-out kolana, mm",
+     "en": "E — elbow take-out, mm"
+    },
+    {
+     "uk": "R — радіус відводу по осі, мм",
+     "pl": "R — promień kolana po osi, mm",
+     "en": "R — elbow centreline radius, mm"
+    },
+    {
+     "uk": "NPS — номінальний розмір у дюймах (DN100 = 4)",
+     "pl": "NPS — rozmiar nominalny w calach (DN100 = 4)",
+     "en": "NPS — nominal pipe size in inches (DN100 = 4)"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перевірка формули: для 90° tan 45° = 1, тобто E = R — збігається з таблицею. Для DN100 LR, 45°: E = 152,4 × tan 22,5° = 152,4 × 0,4142 = 63,1 мм. У таблиці ASME B16.9 для цього відводу — 64 мм (2,5 дюйма), бо табличні значення округлені.",
+    "pl": "Sprawdzenie wzoru: dla 90° tan 45° = 1, czyli E = R — zgadza się z tabelą. Dla DN100 LR, 45°: E = 152,4 × tan 22,5° = 152,4 × 0,4142 = 63,1 mm. W tabeli ASME B16.9 dla tego kolana jest 64 mm (2,5 cala), bo wartości tabelaryczne są zaokrąglone.",
+    "en": "Checking the formula: for 90°, tan 45° = 1, so E = R — the same as the table. For a DN100 LR 45° elbow: E = 152.4 × tan 22.5° = 152.4 × 0.4142 = 63.1 mm. The ASME B16.9 table gives 64 mm (2.5 in) for this elbow, because table values are rounded."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Заводські відводи бувають на 90° і 45° (а також 180°). Відвід на 30° чи 60° зазвичай вирізають із відводу 90°: розмітку кута роблять по осі, а take-out рахують за формулою E = R · tan(θ/2).",
+    "pl": "Fabryczne kolana są na 90° i 45° (oraz 180°). Kolano 30° lub 60° zwykle wycina się z kolana 90°: kąt trasuje się po osi, a take-out liczy wzorem E = R · tan(θ/2).",
+    "en": "Factory elbows come as 90° and 45° (and 180° returns). A 30° or 60° elbow is usually cut from a 90° elbow: the angle is marked out on the centreline and the take-out is found with E = R · tan(θ/2)."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Довжина відрізка косої ділянки",
+    "pl": "Długość cięcia odcinka skośnego",
+    "en": "Cut length of the travel piece"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-03-cut.svg",
+   "caption": {
+    "uk": "Коса ділянка, розвернута горизонтально: розмір T між робочими точками = E + g + L + g + E.",
+    "pl": "Odcinek skośny obrócony poziomo: wymiar T między punktami roboczymi = E + g + L + g + E.",
+    "en": "The travel piece turned horizontal: the dimension T between work points = E + g + L + g + E."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = T − 2·E − 2·g",
+   "where": [
+    {
+     "uk": "g — зазор під зварювання за WPS, мм",
+     "pl": "g — szczelina pod spoinę wg WPS, mm",
+     "en": "g — root gap per WPS, mm"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Зміщення 400 мм, DN100, відводи LR 45°",
+    "pl": "Odsadzenie 400 mm, DN100, kolana LR 45°",
+    "en": "400 mm offset, DN100, LR 45° elbows"
+   },
+   "given": [
+    {
+     "uk": "O = 400 мм, θ = 45°",
+     "pl": "O = 400 mm, θ = 45°",
+     "en": "O = 400 mm, θ = 45°"
+    },
+    {
+     "uk": "DN100 (NPS 4), R = 1,5 × 4 × 25,4 = 152,4 мм",
+     "pl": "DN100 (NPS 4), R = 1,5 × 4 × 25,4 = 152,4 mm",
+     "en": "DN100 (NPS 4), R = 1.5 × 4 × 25.4 = 152.4 mm"
+    },
+    {
+     "uk": "g = 3 мм",
+     "pl": "g = 3 mm",
+     "en": "g = 3 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Коса ділянка: T = 400 × 1,4142 = 565,7 мм",
+     "pl": "Odcinek skośny: T = 400 × 1,4142 = 565,7 mm",
+     "en": "Travel: T = 400 × 1.4142 = 565.7 mm"
+    },
+    {
+     "uk": "Відступ: S = 400 × 1,000 = 400 мм",
+     "pl": "Długość wzdłuż osi: S = 400 × 1,000 = 400 mm",
+     "en": "Set-back: S = 400 × 1.000 = 400 mm"
+    },
+    {
+     "uk": "Take-out: E = 152,4 × tan 22,5° = 63,1 мм",
+     "pl": "Take-out: E = 152,4 × tan 22,5° = 63,1 mm",
+     "en": "Take-out: E = 152.4 × tan 22.5° = 63.1 mm"
+    },
+    {
+     "uk": "L = 565,7 − 2 × 63,1 − 2 × 3 = 433,4 мм (точно 433,43)",
+     "pl": "L = 565,7 − 2 × 63,1 − 2 × 3 = 433,4 mm (dokładnie 433,43)",
+     "en": "L = 565.7 − 2 × 63.1 − 2 × 3 = 433.4 mm (exactly 433.43)"
+    },
+    {
+     "uk": "З табличним E = 64 мм: L = 565,7 − 128 − 6 = 431,7 мм",
+     "pl": "Z tabelarycznym E = 64 mm: L = 565,7 − 128 − 6 = 431,7 mm",
+     "en": "With the table value E = 64 mm: L = 565.7 − 128 − 6 = 431.7 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Різати ≈ 433 мм; якщо фактичний відвід має take-out 64 мм — 432 мм. Робочі точки розставити на 400 мм уздовж осі.",
+    "pl": "Ciąć ≈ 433 mm; jeśli rzeczywiste kolano ma take-out 64 mm — 432 mm. Punkty robocze rozstawić co 400 mm wzdłuż osi.",
+    "en": "Cut ≈ 433 mm; if the actual elbow measures 64 mm take-out, cut 432 mm. Set the work points 400 mm apart along the run."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Зміщення 250 мм, DN50, відводи 30° (вирізані з 90°)",
+    "pl": "Odsadzenie 250 mm, DN50, kolana 30° (wycięte z 90°)",
+    "en": "250 mm offset, DN50, 30° elbows (cut from 90°)"
+   },
+   "given": [
+    {
+     "uk": "O = 250 мм, θ = 30°, R = 1,5 × 2 × 25,4 = 76,2 мм, g = 3 мм",
+     "pl": "O = 250 mm, θ = 30°, R = 1,5 × 2 × 25,4 = 76,2 mm, g = 3 mm",
+     "en": "O = 250 mm, θ = 30°, R = 1.5 × 2 × 25.4 = 76.2 mm, g = 3 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "T = 250 × 2,000 = 500 мм",
+     "pl": "T = 250 × 2,000 = 500 mm",
+     "en": "T = 250 × 2.000 = 500 mm"
+    },
+    {
+     "uk": "S = 250 × 1,732 = 433,0 мм",
+     "pl": "S = 250 × 1,732 = 433,0 mm",
+     "en": "S = 250 × 1.732 = 433.0 mm"
+    },
+    {
+     "uk": "E = 76,2 × tan 15° = 76,2 × 0,2679 = 20,4 мм",
+     "pl": "E = 76,2 × tan 15° = 76,2 × 0,2679 = 20,4 mm",
+     "en": "E = 76.2 × tan 15° = 76.2 × 0.2679 = 20.4 mm"
+    },
+    {
+     "uk": "L = 500 − 2 × 20,4 − 2 × 3 = 453,2 мм",
+     "pl": "L = 500 − 2 × 20,4 − 2 × 3 = 453,2 mm",
+     "en": "L = 500 − 2 × 20.4 − 2 × 3 = 453.2 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Різати 453 мм, відступ між робочими точками 433 мм.",
+    "pl": "Ciąć 453 mm, długość wzdłuż osi między punktami roboczymi 433 mm.",
+    "en": "Cut 453 mm; set-back between work points 433 mm."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.offset",
+   "text": {
+    "uk": "Порахувати зміщення: діагональ T, довжину зміщення L (відступ S), виліт відводу і довжину різу",
+    "pl": "Oblicz odsadzkę: przekątną T, długość odsadzki L (S), wysięg kolana i długość cięcia",
+    "en": "Calculate an offset: travel T, run L (set-back S), elbow take-out and cut length"
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Обидва відводи мають бути повернуті точно в одній площині. Навіть кілька градусів повороту одного відводу перетворюють просте зміщення на просторове (rolling offset) і зсувають кінець труби вбік. Перевіряйте площину рівнем на торцях відводів.",
+    "pl": "Oba kolana muszą leżeć dokładnie w jednej płaszczyźnie. Nawet kilka stopni obrotu jednego kolana zmienia proste odsadzenie w przestrzenne (rolling offset) i przesuwa koniec rury w bok. Sprawdzaj płaszczyznę poziomicą na czołach kolan.",
+    "en": "Both elbows must lie exactly in one plane. Even a few degrees of twist on one elbow turns a simple offset into a rolling one and moves the pipe end sideways. Check the plane with a level on the elbow ends."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "просте зміщення",
+     "pl": "proste odsadzenie",
+     "en": "simple offset"
+    },
+    {
+     "uk": "робоча точка",
+     "pl": "punkt roboczy",
+     "en": "work point"
+    },
+    {
+     "uk": "take-out відводу",
+     "pl": "take-out kolana",
+     "en": "elbow take-out"
+    },
+    {
+     "uk": "коса ділянка",
+     "pl": "odcinek skośny",
+     "en": "travel"
+    },
+    {
+     "uk": "відступ",
+     "pl": "długość wzdłuż osi",
+     "en": "set-back"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Зміщення 300 мм відводами 45°. Який відступ S?",
+    "pl": "Odsadzenie 300 mm kolanami 45°. Ile wynosi długość wzdłuż osi S?",
+    "en": "A 300 mm offset with 45° elbows. What is the set-back S?"
+   },
+   "options": [
+    {
+     "uk": "300 мм",
+     "pl": "300 mm",
+     "en": "300 mm"
+    },
+    {
+     "uk": "424,3 мм",
+     "pl": "424,3 mm",
+     "en": "424.3 mm"
+    },
+    {
+     "uk": "212,1 мм",
+     "pl": "212,1 mm",
+     "en": "212.1 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Для 45° tan θ = 1, тому відступ дорівнює зміщенню. 424,3 мм — це коса ділянка.",
+    "pl": "Dla 45° tan θ = 1, więc długość wzdłuż osi równa się odsadzeniu. 424,3 mm to odcinek skośny.",
+    "en": "At 45° tan θ = 1, so the set-back equals the offset. 424.3 mm is the travel."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому дорівнює take-out відводу LR 90°?",
+    "pl": "Ile wynosi take-out kolana LR 90°?",
+    "en": "What is the take-out of an LR 90° elbow?"
+   },
+   "options": [
+    {
+     "uk": "Половині радіуса",
+     "pl": "Połowie promienia",
+     "en": "Half the radius"
+    },
+    {
+     "uk": "Радіусу",
+     "pl": "Promieniowi",
+     "en": "The radius"
+    },
+    {
+     "uk": "Діаметру труби",
+     "pl": "Średnicy rury",
+     "en": "The pipe diameter"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "E = R · tan(90°/2) = R · tan 45° = R · 1 = R.",
+    "pl": "E = R · tan(90°/2) = R · tan 45° = R · 1 = R.",
+    "en": "E = R · tan(90°/2) = R · tan 45° = R · 1 = R."
+   }
+  },
+  {
+   "q": {
+    "uk": "T = 565,7 мм, E = 63,1 мм, g = 3 мм. Яка довжина відрізка?",
+    "pl": "T = 565,7 mm, E = 63,1 mm, g = 3 mm. Jaka jest długość cięcia?",
+    "en": "T = 565.7 mm, E = 63.1 mm, g = 3 mm. What is the cut length?"
+   },
+   "options": [
+    {
+     "uk": "502,6 мм",
+     "pl": "502,6 mm",
+     "en": "502.6 mm"
+    },
+    {
+     "uk": "439,5 мм",
+     "pl": "439,5 mm",
+     "en": "439.5 mm"
+    },
+    {
+     "uk": "433,5 мм",
+     "pl": "433,5 mm",
+     "en": "433.5 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "L = 565,7 − 2 × 63,1 − 2 × 3 = 433,5 мм. Віднімаються обидва take-out і обидва зазори.",
+    "pl": "L = 565,7 − 2 × 63,1 − 2 × 3 = 433,5 mm. Odejmuje się oba take-out i obie szczeliny.",
+    "en": "L = 565.7 − 2 × 63.1 − 2 × 3 = 433.5 mm. Both take-outs and both gaps are subtracted."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що станеться, якщо один із відводів зміщення повернути на кілька градусів?",
+    "pl": "Co się stanie, jeśli jedno z kolan odsadzenia obróci się o kilka stopni?",
+    "en": "What happens if one elbow of the offset is twisted by a few degrees?"
+   },
+   "options": [
+    {
+     "uk": "Нічого, довжина та сама",
+     "pl": "Nic, długość ta sama",
+     "en": "Nothing, the length is the same"
+    },
+    {
+     "uk": "Кінець труби зсунеться вбік із площини",
+     "pl": "Koniec rury przesunie się w bok poza płaszczyznę",
+     "en": "The pipe end moves sideways out of the plane"
+    },
+    {
+     "uk": "Зміщення збільшиться вдвічі",
+     "pl": "Odsadzenie wzrośnie dwukrotnie",
+     "en": "The offset doubles"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Відводи виходять з однієї площини, і зміщення стає просторовим. Кінець труби не потрапить у задану точку.",
+    "pl": "Kolana wychodzą z jednej płaszczyzny i odsadzenie staje się przestrzenne. Koniec rury nie trafi w zadany punkt.",
+    "en": "The elbows leave the common plane and the offset becomes a rolling one. The pipe end will miss its target point."
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+<text x="36" y="26" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">CS</text>
+<text x="108" y="26" font-size="13" fill="#D97706" text-anchor="middle" font-weight="bold">SS</text>
+<text x="180" y="26" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">CuNi</text>
+<text x="252" y="26" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">GALV</text>
+<text x="324" y="26" font-size="13" fill="#1F2933" text-anchor="middle" font-weight="bold">PE</text>
+<rect x="24" y="44" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="24" y="110" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="22" y="102" width="28" height="10" fill="#DC2626" rx="2"/>
+<rect x="96" y="44" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="96" y="110" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="94" y="102" width="28" height="10" fill="#DC2626" rx="2"/>
+<rect x="168" y="44" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="168" y="110" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="166" y="102" width="28" height="10" fill="#DC2626" rx="2"/>
+<rect x="240" y="44" width="24" height="62" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="240" y="110" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="235" y="90" width="34" height="36" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5" rx="2"/>
+<line x1="235" y1="93" x2="240" y2="95" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="93" x2="269" y2="95" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="97" x2="240" y2="99" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="97" x2="269" y2="99" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="101" x2="240" y2="103" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="101" x2="269" y2="103" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="105" x2="240" y2="107" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="105" x2="269" y2="107" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="109" x2="240" y2="111" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="109" x2="269" y2="111" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="113" x2="240" y2="115" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="113" x2="269" y2="115" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="117" x2="240" y2="119" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="117" x2="269" y2="119" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="235" y1="121" x2="240" y2="123" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="264" y1="121" x2="269" y2="123" stroke="#1F2933" stroke-width="0.8" stroke-linecap="round"/>
+<rect x="312" y="44" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="312" y="110" width="24" height="60" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<ellipse cx="311" cy="107" rx="4" ry="5" fill="#1F2933"/>
+<ellipse cx="337" cy="107" rx="4" ry="5" fill="#1F2933"/>
+<circle cx="36" cy="200" r="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="36" y="204" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="108" cy="200" r="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="108" y="204" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="180" cy="200" r="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="180" y="204" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="252" cy="200" r="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="252" y="204" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="324" cy="200" r="9" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="324" y="204" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">3</text>
+</svg>

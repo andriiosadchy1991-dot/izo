@@ -1,0 +1,469 @@
+{
+ "id": "bas-03",
+ "title": {
+  "uk": "Матеріали труб і маркування",
+  "pl": "Materiały rur i oznakowanie",
+  "en": "Pipe materials and marking"
+ },
+ "summary": {
+  "uk": "Вуглецева і нержавіюча сталь, CuNi, оцинковка, пластики; номер плавки, сертифікат і чому інструмент не змішують.",
+  "pl": "Stal węglowa i nierdzewna, CuNi, ocynk, tworzywa; numer wytopu, świadectwo i dlaczego nie miesza się narzędzi.",
+  "en": "Carbon and stainless steel, CuNi, galvanized, plastics; heat numbers, certificates and why tools are kept apart."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Матеріал труби вибирає проєктувальник залежно від середовища, тиску і температури. Монтажник має впізнати матеріал, не переплутати його і не зіпсувати під час роботи. Помилка в матеріалі виявляється пізно — коли лінія вже тече або тріснула.",
+    "pl": "Materiał rury wybiera projektant w zależności od medium, ciśnienia i temperatury. Monter musi go rozpoznać, nie pomylić i nie zepsuć podczas pracy. Błąd materiałowy wychodzi późno — gdy linia już cieknie albo pęka.",
+    "en": "The pipe material is chosen by the designer for the fluid, pressure and temperature. The fitter has to recognise it, not mix it up and not damage it while working. A material mistake shows up late — when the line is already leaking or cracked."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Основні матеріали",
+    "pl": "Podstawowe materiały",
+    "en": "The main materials"
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Матеріал",
+     "pl": "Materiał",
+     "en": "Material"
+    },
+    {
+     "uk": "Приклади марок",
+     "pl": "Przykładowe gatunki",
+     "en": "Typical grades"
+    },
+    {
+     "uk": "Де застосовують",
+     "pl": "Gdzie się stosuje",
+     "en": "Where used"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "uk": "Вуглецева сталь (CS)",
+      "pl": "Stal węglowa (CS)",
+      "en": "Carbon steel (CS)"
+     },
+     "ASTM A106 Gr.B, A53, P235GH, P265GH",
+     {
+      "uk": "Пара, вода, нафтопродукти, паливо, баласт",
+      "pl": "Para, woda, produkty naftowe, paliwo, balast",
+      "en": "Steam, water, hydrocarbons, fuel, ballast"
+     }
+    ],
+    [
+     {
+      "uk": "Нержавіюча сталь (SS)",
+      "pl": "Stal nierdzewna (SS)",
+      "en": "Stainless steel (SS)"
+     },
+     "304 / 304L (1.4301 / 1.4307), 316L (1.4404)",
+     {
+      "uk": "Хімія, харчова промисловість, прісна вода, гідравліка",
+      "pl": "Chemia, przemysł spożywczy, woda słodka, hydraulika",
+      "en": "Chemicals, food industry, fresh water, hydraulics"
+     }
+    ],
+    [
+     {
+      "uk": "Мідно-нікелевий сплав",
+      "pl": "Miedzionikiel",
+      "en": "Copper-nickel"
+     },
+     "CuNi 90/10 (CW352H, C70600)",
+     {
+      "uk": "Забортна вода на суднах: охолодження, пожежна магістраль",
+      "pl": "Woda zaburtowa na statkach: chłodzenie, magistrala ppoż.",
+      "en": "Seawater on ships: cooling, fire main"
+     }
+    ],
+    [
+     {
+      "uk": "Оцинкована сталь (GALV)",
+      "pl": "Stal ocynkowana (GALV)",
+      "en": "Galvanized steel (GALV)"
+     },
+     {
+      "uk": "Сталь із цинковим покриттям",
+      "pl": "Stal z powłoką cynkową",
+      "en": "Steel with zinc coating"
+     },
+     {
+      "uk": "Повітря, дренажі, неагресивна вода",
+      "pl": "Powietrze, odwodnienia, woda nieagresywna",
+      "en": "Air, drains, non-aggressive water"
+     }
+    ],
+    [
+     {
+      "uk": "Пластики",
+      "pl": "Tworzywa",
+      "en": "Plastics"
+     },
+     "PE, PVC, GRE",
+     {
+      "uk": "Каналізація, хімія, баласт і забортна вода на суднах (GRE)",
+      "pl": "Kanalizacja, chemia, balast i woda zaburtowa na statkach (GRE)",
+      "en": "Sewage, chemicals, ballast and seawater on ships (GRE)"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Вуглецева сталь** — найпоширеніша і найдешевша. Добре зварюється, але іржавіє, тому її фарбують або ізолюють.",
+     "pl": "**Stal węglowa** — najpopularniejsza i najtańsza. Dobrze się spawa, ale rdzewieje, dlatego się ją maluje lub izoluje.",
+     "en": "**Carbon steel** — the most common and cheapest. It welds well but rusts, so it is painted or insulated."
+    },
+    {
+     "uk": "**Нержавіюча сталь** містить хром і нікель. Її захищає тонка пасивна плівка; літера L (304L, 316L) означає низький вміст вуглецю — краще для зварювання. 316L містить молібден і краще тримає хлориди.",
+     "pl": "**Stal nierdzewna** zawiera chrom i nikiel. Chroni ją cienka warstwa pasywna; litera L (304L, 316L) oznacza niską zawartość węgla — lepiej do spawania. 316L zawiera molibden i lepiej znosi chlorki.",
+     "en": "**Stainless steel** contains chromium and nickel. A thin passive film protects it; the letter L (304L, 316L) means low carbon — better for welding. 316L contains molybdenum and resists chlorides better."
+    },
+    {
+     "uk": "**CuNi 90/10** (≈ 90 % міді, 10 % нікелю, з невеликою добавкою заліза і марганцю) стійкий до морської води і обростання. Матеріал м'який і дорогий; потребує чистоти і зварюється спеціальною технологією.",
+     "pl": "**CuNi 90/10** (ok. 90 % miedzi, 10 % niklu, z niewielkim dodatkiem żelaza i manganu) jest odporny na wodę morską i porastanie. Materiał miękki i drogi; wymaga czystości i spawa się według specjalnej technologii.",
+     "en": "**CuNi 90/10** (about 90 % copper, 10 % nickel, with a little iron and manganese) resists seawater and marine fouling. It is soft and expensive, must be kept clean, and is welded to a special procedure."
+    },
+    {
+     "uk": "**Оцинкована сталь** захищена шаром цинку. Під час зварювання цинк вигоряє, а його пари шкідливі; такі труби зазвичай з'єднують різьбою, муфтами або фланцями.",
+     "pl": "**Stal ocynkowana** jest chroniona warstwą cynku. Przy spawaniu cynk się wypala, a jego opary są szkodliwe; takie rury łączy się zwykle gwintem, złączkami lub kołnierzami.",
+     "en": "**Galvanized steel** is protected by a zinc layer. Welding burns the zinc off and the fumes are harmful, so these pipes are usually joined by threads, couplings or flanges."
+    },
+    {
+     "uk": "**Пластики**: PE з'єднують зварюванням нагрітим інструментом або електромуфтами; PVC — клеєм; GRE (склопластик на епоксидній смолі) — клеєм або муфтами. Ці роботи потребують окремого навчання.",
+     "pl": "**Tworzywa**: PE łączy się zgrzewaniem doczołowym lub elektrooporowym; PVC — klejem; GRE (laminat szklano-epoksydowy) — klejem lub złączkami. Te prace wymagają osobnego szkolenia.",
+     "en": "**Plastics**: PE is joined by butt fusion or electrofusion; PVC by solvent cement; GRE (glass-reinforced epoxy) by adhesive or couplings. This work needs separate training."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-03-joining.svg",
+   "caption": {
+    "uk": "Як зазвичай з'єднують різні матеріали: 1 — зварюванням (вуглецева сталь, нержавійка, CuNi); 2 — різьбою або муфтою (оцинкована сталь); 3 — зварюванням пластику, видно характерний валик (PE).",
+    "pl": "Jak zwykle łączy się różne materiały: 1 — spawaniem (stal węglowa, nierdzewna, CuNi); 2 — gwintem lub złączką (stal ocynkowana); 3 — zgrzewaniem tworzywa, widać charakterystyczną wypływkę (PE).",
+    "en": "How the materials are usually joined: 1 — welding (carbon steel, stainless, CuNi); 2 — threads or a coupling (galvanized steel); 3 — fusion of plastic, with its typical bead (PE)."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Маркування на трубі",
+    "pl": "Oznakowanie na rurze",
+    "en": "Marking on the pipe"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-03-marking.svg",
+   "caption": {
+    "uk": "Типове заводське маркування: 1 — стандарт і марка матеріалу; 2 — розмір і товщина стінки; 3 — SMLS: безшовна труба; 4 — номер плавки (heat number); 5 — стандарт розмірів.",
+    "pl": "Typowe oznakowanie hutnicze: 1 — norma i gatunek materiału; 2 — rozmiar i grubość ścianki; 3 — SMLS: rura bez szwu; 4 — numer wytopu (heat number); 5 — norma wymiarowa.",
+    "en": "Typical mill marking: 1 — material standard and grade; 2 — size and wall; 3 — SMLS: seamless pipe; 4 — heat number; 5 — dimensional standard."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Номер плавки** (heat number) — це номер партії металу, виплавленої разом. Той самий номер стоїть у **сертифікаті** заводу (зазвичай типу 3.1 за EN 10204), де записані хімічний склад і механічні властивості саме цієї партії.",
+    "pl": "**Numer wytopu** (heat number) to numer partii metalu wytopionej razem. Ten sam numer jest w **świadectwie** huty (zwykle typu 3.1 wg EN 10204), gdzie podano skład chemiczny i właściwości mechaniczne tej partii.",
+    "en": "The **heat number** identifies a batch of metal melted together. The same number appears on the mill **certificate** (usually type 3.1 to EN 10204), which gives the chemical composition and mechanical properties of that batch."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Простежуваність",
+    "pl": "Identyfikowalność",
+    "en": "Traceability"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-03-trace.svg",
+   "caption": {
+    "uk": "Номер плавки з сертифіката стоїть на трубі. Перед різанням його переносять на кожен відрізок, а потім записують у документи спула. Так про кожну деталь лінії відомо, з якого металу вона зроблена.",
+    "pl": "Numer wytopu ze świadectwa jest na rurze. Przed cięciem przenosi się go na każdy odcinek, a potem wpisuje do dokumentacji segmentu. Dzięki temu o każdym elemencie linii wiadomo, z jakiego metalu jest wykonany.",
+    "en": "The heat number from the certificate is on the pipe. Before cutting, it is transferred to every piece and then recorded in the spool documents. That way every part of the line can be traced to its metal."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Розкрій труби зі збереженням маркування",
+    "pl": "Rozkrój rury z zachowaniem oznakowania",
+    "en": "Cutting a pipe and keeping the marking"
+   },
+   "given": [
+    {
+     "uk": "Труба 6000 мм, HEAT 4A7731. Потрібні відрізки 2200, 2100 і 1500 мм. Ширина різу 3 мм.",
+     "pl": "Rura 6000 mm, HEAT 4A7731. Potrzebne odcinki 2200, 2100 i 1500 mm. Szerokość cięcia 3 mm.",
+     "en": "Pipe 6000 mm, HEAT 4A7731. Pieces needed: 2200, 2100 and 1500 mm. Kerf 3 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Сума: 2200 + 2100 + 1500 = 5800 мм; три різи (третій відділяє залишок): 3 × 3 = 9 мм. Разом 5809 мм.",
+     "pl": "Suma: 2200 + 2100 + 1500 = 5800 mm; trzy cięcia (trzecie oddziela resztę): 3 × 3 = 9 mm. Razem 5809 mm.",
+     "en": "Total: 2200 + 2100 + 1500 = 5800 mm; three cuts (the third separates the offcut): 3 × 3 = 9 mm. Together 5809 mm."
+    },
+    {
+     "uk": "Залишок: 6000 − 5809 = 191 мм.",
+     "pl": "Reszta: 6000 − 5809 = 191 mm.",
+     "en": "Offcut: 6000 − 5809 = 191 mm."
+    },
+    {
+     "uk": "До різання маркером або клеймом пишемо 4A7731 на кожному майбутньому відрізку, щоб номер не залишився тільки на одному шматку.",
+     "pl": "Przed cięciem markerem lub stemplem piszemy 4A7731 na każdym przyszłym odcinku, aby numer nie został tylko na jednym kawałku.",
+     "en": "Before cutting, write 4A7731 with a marker or stamp on every future piece so the number does not stay on one piece only."
+    }
+   ],
+   "answer": {
+    "uk": "Три відрізки і залишок 191 мм — кожен з номером 4A7731. Залишок теж маркуємо, якщо він піде в роботу.",
+    "pl": "Trzy odcinki i reszta 191 mm — każdy z numerem 4A7731. Resztę też oznaczamy, jeśli pójdzie do użycia.",
+    "en": "Three pieces and a 191 mm offcut, each marked 4A7731. Mark the offcut too if it will be used."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Відрізок без номера плавки на відповідальній лінії можуть заборонити використовувати. Переноси маркування до різання, а не після.",
+    "pl": "Odcinek bez numeru wytopu na odpowiedzialnej linii może zostać odrzucony. Przenoś oznakowanie przed cięciem, nie po.",
+    "en": "On a critical line a piece without a heat number may be rejected. Transfer the marking before cutting, not after."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Не змішувати вуглецеву і нержавіючу сталь",
+    "pl": "Nie mieszać stali węglowej i nierdzewnej",
+    "en": "Keep carbon steel and stainless apart"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-03-tools.svg",
+   "caption": {
+    "uk": "Окремі інструменти для вуглецевої (CS) і нержавіючої (SS) сталі: шліфувальні круги, щітки, напилки. Інструмент для нержавійки маркують (часто кольором) і не використовують на вуглецевій сталі.",
+    "pl": "Osobne narzędzia do stali węglowej (CS) i nierdzewnej (SS): tarcze, szczotki, pilniki. Narzędzia do stali nierdzewnej się oznacza (często kolorem) i nie używa ich do stali węglowej.",
+    "en": "Separate tools for carbon steel (CS) and stainless (SS): grinding discs, brushes, files. Stainless tools are marked (often by colour) and never used on carbon steel."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Частинки вуглецевої сталі, що потрапили на нержавійку з круга, щітки, стола або стропа, починають іржавіти. На поверхні з'являються руді плями, а в агресивному середовищі може початися корозія. Те саме стосується CuNi: його тримають окремо і чистим.",
+    "pl": "Cząstki stali węglowej, które trafiły na stal nierdzewną z tarczy, szczotki, stołu lub zawiesia, zaczynają rdzewieć. Na powierzchni pojawiają się rude plamy, a w agresywnym medium może zacząć się korozja. To samo dotyczy CuNi: przechowuje się go osobno i w czystości.",
+    "en": "Carbon steel particles transferred to stainless from a disc, brush, bench or sling start to rust. Brown spots appear, and in an aggressive fluid corrosion can start. The same applies to CuNi: keep it separate and clean."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Окреме зберігання: стелажі або підкладки з дерева чи пластику для нержавійки.",
+     "pl": "Osobne składowanie: regały lub podkładki z drewna albo tworzywa dla stali nierdzewnej.",
+     "en": "Separate storage: racks or wood/plastic bearers for stainless."
+    },
+    {
+     "uk": "Щітки для нержавійки — тільки з нержавіючого дроту.",
+     "pl": "Szczotki do stali nierdzewnej — tylko z drutu nierdzewnego.",
+     "en": "Brushes for stainless — stainless wire only."
+    },
+    {
+     "uk": "Текстильні стропи замість ланцюгів.",
+     "pl": "Zawiesia tekstylne zamiast łańcuchów.",
+     "en": "Textile slings instead of chains."
+    },
+    {
+     "uk": "Іскри від різання вуглецевої сталі не мають летіти на нержавійку.",
+     "pl": "Iskry z cięcia stali węglowej nie mogą lecieć na stal nierdzewną.",
+     "en": "Sparks from cutting carbon steel must not land on stainless."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо не впевнений, чи труба нержавіюча, піднеси магніт: звичайна вуглецева сталь сильно притягується, аустенітна нержавійка 304/316 — слабко або зовсім ні. Але холодна обробка може зробити нержавійку трохи магнітною, тому остаточно матеріал підтверджують маркуванням і сертифікатом.",
+    "pl": "Jeśli nie masz pewności, czy rura jest nierdzewna, przyłóż magnes: zwykła stal węglowa przyciąga mocno, austenityczna nierdzewna 304/316 — słabo lub wcale. Obróbka na zimno może jednak lekko namagnesować stal nierdzewną, więc ostatecznie materiał potwierdza oznakowanie i świadectwo.",
+    "en": "If you are not sure whether a pipe is stainless, try a magnet: ordinary carbon steel pulls strongly, austenitic stainless 304/316 weakly or not at all. Cold working can make stainless slightly magnetic, so the material is finally confirmed by the marking and certificate."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "вуглецева сталь",
+     "pl": "stal węglowa",
+     "en": "carbon steel"
+    },
+    {
+     "uk": "нержавіюча сталь",
+     "pl": "stal nierdzewna",
+     "en": "stainless steel"
+    },
+    {
+     "uk": "мідно-нікелевий сплав",
+     "pl": "miedzionikiel",
+     "en": "copper-nickel"
+    },
+    {
+     "uk": "оцинкована сталь",
+     "pl": "stal ocynkowana",
+     "en": "galvanized steel"
+    },
+    {
+     "uk": "номер плавки",
+     "pl": "numer wytopu",
+     "en": "heat number"
+    },
+    {
+     "uk": "сертифікат 3.1",
+     "pl": "świadectwo 3.1",
+     "en": "3.1 certificate"
+    },
+    {
+     "uk": "простежуваність",
+     "pl": "identyfikowalność",
+     "en": "traceability"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який матеріал типовий для суднових трубопроводів забортної води?",
+    "pl": "Jaki materiał jest typowy dla okrętowych rurociągów wody zaburtowej?",
+    "en": "Which material is typical for seawater piping on ships?"
+   },
+   "options": [
+    {
+     "uk": "Оцинкована сталь",
+     "pl": "Stal ocynkowana",
+     "en": "Galvanized steel"
+    },
+    {
+     "uk": "CuNi 90/10",
+     "pl": "CuNi 90/10",
+     "en": "CuNi 90/10"
+    },
+    {
+     "uk": "PVC",
+     "pl": "PVC",
+     "en": "PVC"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "CuNi 90/10 стійкий до морської води і обростання. Також використовують GRE, але оцинкована сталь і PVC тут не типові.",
+    "pl": "CuNi 90/10 jest odporny na wodę morską i porastanie. Stosuje się też GRE, ale stal ocynkowana i PVC nie są tu typowe.",
+    "en": "CuNi 90/10 resists seawater and fouling. GRE is also used, but galvanized steel and PVC are not typical here."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що таке номер плавки?",
+    "pl": "Co to jest numer wytopu?",
+    "en": "What is a heat number?"
+   },
+   "options": [
+    {
+     "uk": "Номер лінії на кресленні",
+     "pl": "Numer linii na rysunku",
+     "en": "The line number on the drawing"
+    },
+    {
+     "uk": "Номер партії металу, який пов'язує трубу з сертифікатом",
+     "pl": "Numer partii metalu, który łączy rurę ze świadectwem",
+     "en": "The batch number that links the pipe to its certificate"
+    },
+    {
+     "uk": "Температура зварювання",
+     "pl": "Temperatura spawania",
+     "en": "The welding temperature"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Номер плавки на трубі і в сертифікаті 3.1 дозволяє простежити матеріал кожної деталі.",
+    "pl": "Numer wytopu na rurze i w świadectwie 3.1 pozwala prześledzić materiał każdego elementu.",
+    "en": "The heat number on the pipe and on the 3.1 certificate lets the material of each part be traced."
+   }
+  },
+  {
+   "q": {
+    "uk": "Коли треба переносити маркування на відрізки?",
+    "pl": "Kiedy przenosi się oznakowanie na odcinki?",
+    "en": "When should the marking be transferred to the pieces?"
+   },
+   "options": [
+    {
+     "uk": "Перед різанням",
+     "pl": "Przed cięciem",
+     "en": "Before cutting"
+    },
+    {
+     "uk": "Після зварювання спула",
+     "pl": "Po zespawaniu segmentu",
+     "en": "After the spool is welded"
+    },
+    {
+     "uk": "Тільки на запит інспектора",
+     "pl": "Tylko na żądanie inspektora",
+     "en": "Only if the inspector asks"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Після різання маркування залишиться лише на одному відрізку. Переносять заздалегідь.",
+    "pl": "Po cięciu oznakowanie zostanie tylko na jednym odcinku. Przenosi się je wcześniej.",
+    "en": "After cutting, the marking stays on one piece only, so it is transferred beforehand."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому не можна чистити нержавійку щіткою, якою чистили вуглецеву сталь?",
+    "pl": "Dlaczego nie wolno czyścić stali nierdzewnej szczotką używaną do stali węglowej?",
+    "en": "Why must you not clean stainless with a brush used on carbon steel?"
+   },
+   "options": [
+    {
+     "uk": "Щітка швидше зноситься",
+     "pl": "Szczotka szybciej się zużyje",
+     "en": "The brush wears out faster"
+    },
+    {
+     "uk": "Частинки вуглецевої сталі залишаться на нержавійці й іржавітимуть",
+     "pl": "Cząstki stali węglowej zostaną na stali nierdzewnej i będą rdzewieć",
+     "en": "Carbon steel particles stay on the stainless and rust"
+    },
+    {
+     "uk": "Нержавійка стане магнітною",
+     "pl": "Stal nierdzewna stanie się magnetyczna",
+     "en": "The stainless becomes magnetic"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Забруднення залізом руйнує захисну плівку нержавійки і дає руді плями та корозію.",
+    "pl": "Zanieczyszczenie żelazem niszczy warstwę pasywną i daje rude plamy oraz korozję.",
+    "en": "Iron contamination breaks the passive film of stainless and causes rust spots and corrosion."
+   }
+  }
+ ]
+}

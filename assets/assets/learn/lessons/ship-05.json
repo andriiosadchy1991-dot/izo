@@ -1,0 +1,833 @@
+{
+ "id": "ship-05",
+ "title": {
+  "uk": "Суднові системи, креслення, кольори і клас",
+  "pl": "Systemy okrętowe, rysunki, kolory i klasa",
+  "en": "Ship systems, drawings, colour codes and class"
+ },
+ "summary": {
+  "uk": "Основні суднові системи, три види креслень, кольорове маркування за ISO 14726 і що означає схвалення класу для монтажника.",
+  "pl": "Główne systemy okrętowe, trzy rodzaje rysunków, oznakowanie barwne wg ISO 14726 i co oznacza zatwierdzenie klasy dla montera.",
+  "en": "Main ship systems, three kinds of drawings, ISO 14726 colour coding and what class approval means for the fitter."
+ },
+ "minutes": 11,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "На судні десятки трубопровідних систем. Монтажник має розуміти, яке середовище тече в трубі і під яким тиском: від цього залежать матеріал, тип з'єднань, контроль швів і випробування.",
+    "pl": "Na statku są dziesiątki systemów rurociągów. Monter musi rozumieć, jakie medium płynie w rurze i pod jakim ciśnieniem: od tego zależą materiał, rodzaj połączeń, kontrola spoin i próby.",
+    "en": "A ship has dozens of piping systems. A fitter must understand what flows in a pipe and at what pressure: material, joint type, weld inspection and testing all depend on it."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Основні суднові системи",
+    "pl": "Główne systemy okrętowe",
+    "en": "Main ship systems"
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Система",
+     "pl": "System",
+     "en": "System"
+    },
+    {
+     "uk": "Призначення",
+     "pl": "Przeznaczenie",
+     "en": "Purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "uk": "Забортна вода охолодження",
+      "pl": "Chłodzenie wodą zaburtową",
+      "en": "Seawater cooling"
+     },
+     {
+      "uk": "Забирає морську воду через кінгстонну скриню, охолоджує теплообмінники, скидає за борт",
+      "pl": "Pobiera wodę morską przez skrzynię kingstonową, chłodzi wymienniki ciepła, zrzuca za burtę",
+      "en": "Takes seawater through the sea chest, cools heat exchangers, discharges overboard"
+     }
+    ],
+    [
+     {
+      "uk": "Прісна вода",
+      "pl": "Woda słodka",
+      "en": "Fresh water"
+     },
+     {
+      "uk": "Замкнене охолодження двигунів (контури НТ і ВТ); питна і технічна вода",
+      "pl": "Zamknięte chłodzenie silników (obiegi LT i HT); woda pitna i techniczna",
+      "en": "Closed engine cooling (LT and HT circuits); drinking and technical water"
+     }
+    ],
+    [
+     {
+      "uk": "Паливна",
+      "pl": "Paliwowy",
+      "en": "Fuel oil"
+     },
+     {
+      "uk": "Прийом, зберігання, перекачування, сепарація і подача палива до двигунів і котлів",
+      "pl": "Przyjmowanie, magazynowanie, przetłaczanie, wirowanie i podawanie paliwa do silników i kotłów",
+      "en": "Bunkering, storage, transfer, separation and supply of fuel to engines and boilers"
+     }
+    ],
+    [
+     {
+      "uk": "Мастильна",
+      "pl": "Olej smarowy",
+      "en": "Lube oil"
+     },
+     {
+      "uk": "Подача мастила до двигунів, редукторів і механізмів",
+      "pl": "Podawanie oleju do silników, przekładni i mechanizmów",
+      "en": "Supplies lubricating oil to engines, gearboxes and machinery"
+     }
+    ],
+    [
+     {
+      "uk": "Осушувальна (трюмна)",
+      "pl": "Zęzowy",
+      "en": "Bilge"
+     },
+     {
+      "uk": "Відкачує воду, що зібралася в трюмах і колодязях",
+      "pl": "Odpompowuje wodę zebraną w zęzach i studzienkach",
+      "en": "Pumps out water that collects in bilges and wells"
+     }
+    ],
+    [
+     {
+      "uk": "Баластна",
+      "pl": "Balastowy",
+      "en": "Ballast"
+     },
+     {
+      "uk": "Приймає і відкачує забортну воду в баластні танки для осадки і стійкості",
+      "pl": "Przyjmuje i odpompowuje wodę zaburtową do zbiorników balastowych dla zanurzenia i stateczności",
+      "en": "Fills and empties ballast tanks with seawater for draught and stability"
+     }
+    ],
+    [
+     {
+      "uk": "Пожежна магістраль",
+      "pl": "Magistrala pożarowa",
+      "en": "Fire main"
+     },
+     {
+      "uk": "Забортна вода під тиском до пожежних кранів і систем гасіння",
+      "pl": "Woda zaburtowa pod ciśnieniem do hydrantów i instalacji gaśniczych",
+      "en": "Pressurised seawater to hydrants and fire-fighting systems"
+     }
+    ],
+    [
+     {
+      "uk": "Санітарна",
+      "pl": "Sanitarny",
+      "en": "Sanitary"
+     },
+     {
+      "uk": "Побутова вода, стічні («сірі» і «чорні») води до установки очищення",
+      "pl": "Woda bytowa, ścieki (szare i czarne) do oczyszczalni",
+      "en": "Domestic water, grey and black water to the sewage plant"
+     }
+    ],
+    [
+     {
+      "uk": "Стиснене повітря",
+      "pl": "Sprężone powietrze",
+      "en": "Compressed air"
+     },
+     {
+      "uk": "Пускове повітря двигунів, робоче і керувальне повітря",
+      "pl": "Powietrze rozruchowe silników, powietrze robocze i sterujące",
+      "en": "Engine starting air, working air and control air"
+     }
+    ],
+    [
+     {
+      "uk": "Пара",
+      "pl": "Para",
+      "en": "Steam"
+     },
+     {
+      "uk": "Підігрів палива і танків, побутові потреби (від котла)",
+      "pl": "Podgrzewanie paliwa i zbiorników, potrzeby bytowe (z kotła)",
+      "en": "Heating fuel and tanks, domestic use (from the boiler)"
+     }
+    ],
+    [
+     {
+      "uk": "Гідравліка",
+      "pl": "Hydraulika",
+      "en": "Hydraulics"
+     },
+     {
+      "uk": "Привід кранів, люків, лебідок, стерна; високий тиск, особливі вимоги до чистоти",
+      "pl": "Napęd dźwigów, pokryw lukowych, wind, steru; wysokie ciśnienie, szczególne wymagania czystości",
+      "en": "Drives cranes, hatch covers, winches, steering; high pressure, strict cleanliness requirements"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Три види креслень",
+    "pl": "Trzy rodzaje rysunków",
+    "en": "Three kinds of drawings"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-05-drawings.svg",
+   "caption": {
+    "uk": "1 — принципова схема (P&ID, diagram): що з чим з'єднано, арматура, діаметри; без масштабу і координат. 2 — креслення розташування (arrangement): де проходить труба відносно шпангоутів (Fr), CL і палуб, з розмірами. 3 — ізометрія спула (spool sketch): як виготовити одну деталь — розміри, матеріали, шви.",
+    "pl": "1 — schemat ideowy (P&ID, diagram): co z czym jest połączone, armatura, średnice; bez skali i współrzędnych. 2 — rysunek rozmieszczenia (arrangement): gdzie biegnie rura względem wręgów (Fr), CL i pokładów, z wymiarami. 3 — izometria spoola (spool sketch): jak wykonać jeden element — wymiary, materiały, spoiny.",
+    "en": "1 — system diagram (P&ID): what connects to what, valves and fittings, sizes; no scale, no coordinates. 2 — pipe arrangement drawing: where the pipe runs relative to frames (Fr), CL and decks, with dimensions. 3 — isometric spool sketch: how to make one piece — dimensions, materials, welds."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Схема** відповідає на питання «що?» і «куди тече?». Нею користуються, щоб зрозуміти систему, знайти потрібну арматуру і перевірити напрямок потоку.",
+     "pl": "**Schemat** odpowiada na pytania „co?” i „dokąd płynie?”. Korzysta się z niego, żeby zrozumieć system, znaleźć armaturę i sprawdzić kierunek przepływu.",
+     "en": "The **diagram** answers “what?” and “where does it flow?”. Use it to understand the system, find valves and check the flow direction."
+    },
+    {
+     "uk": "**Креслення розташування** відповідає на «де?»: на ньому координати Fr / CL / BL, опори, проходи.",
+     "pl": "**Rysunek rozmieszczenia** odpowiada na „gdzie?”: są na nim współrzędne Fr / CL / BL, podpory, przejścia.",
+     "en": "The **arrangement drawing** answers “where?”: it gives Fr / CL / BL coordinates, supports and penetrations."
+    },
+    {
+     "uk": "**Ізометрія спула** відповідає на «як зробити?»: довжини, кути, шви, специфікація матеріалів (BOM).",
+     "pl": "**Izometria spoola** odpowiada na „jak wykonać?”: długości, kąty, spoiny, zestawienie materiałów (BOM).",
+     "en": "The **spool isometric** answers “how to make it?”: lengths, angles, welds, bill of materials (BOM)."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як читати схему: охолодження забортною водою",
+    "pl": "Jak czytać schemat: chłodzenie wodą zaburtową",
+    "en": "Reading a diagram: seawater cooling"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-05-scheme.svg",
+   "caption": {
+    "uk": "Спрощена схема. SC — кінгстонна скриня; V1, V2, V3 — клапани; F — фільтр; P1 — насос (трикутник показує напрямок нагнітання); HE — теплообмінник (синій — контур прісної води FW); OB — скид за борт. Зелений колір — забортна вода, стрілки — напрямок потоку.",
+    "pl": "Uproszczony schemat. SC — skrzynia kingstonowa; V1, V2, V3 — zawory; F — filtr; P1 — pompa (trójkąt pokazuje kierunek tłoczenia); HE — wymiennik ciepła (niebieski — obieg wody słodkiej FW); OB — zrzut za burtę. Kolor zielony — woda zaburtowa, strzałki — kierunek przepływu.",
+    "en": "Simplified diagram. SC — sea chest; V1, V2, V3 — valves; F — strainer; P1 — pump (the triangle shows the discharge direction); HE — heat exchanger (blue — fresh water circuit FW); OB — overboard discharge. Green — seawater, arrows — flow direction."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Знайти, де стоїть фільтр",
+    "pl": "Znaleźć, gdzie stoi filtr",
+    "en": "Finding where the strainer is"
+   },
+   "given": [
+    {
+     "uk": "На схемі фільтр F стоїть між V1 і насосом P1.",
+     "pl": "Na schemacie filtr F stoi między V1 a pompą P1.",
+     "en": "On the diagram, strainer F is between V1 and pump P1."
+    },
+    {
+     "uk": "На кресленні розташування фільтр має позначку з тим самим номером і координати Fr 18 + 250, CL 3100 PS, BL 1900.",
+     "pl": "Na rysunku rozmieszczenia filtr ma oznaczenie z tym samym numerem i współrzędne Fr 18 + 250, CL 3100 PS, BL 1900.",
+     "en": "On the arrangement drawing the strainer has the same tag number and coordinates Fr 18 + 250, CL 3100 PS, BL 1900."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Зі схеми: потік іде від SC через V1, F, P1 — фільтр на всмоктуванні насоса.",
+     "pl": "Ze schematu: przepływ idzie od SC przez V1, F, P1 — filtr jest na ssaniu pompy.",
+     "en": "From the diagram: flow goes from SC through V1, F, P1 — the strainer is on the pump suction."
+    },
+    {
+     "uk": "З креслення розташування: знаходимо Fr 18, 250 мм у ніс, 3100 мм до лівого борту, висота 1900 мм над BL.",
+     "pl": "Z rysunku rozmieszczenia: znajdujemy Fr 18, 250 mm na dziób, 3100 mm w stronę lewej burty, wysokość 1900 mm nad BL.",
+     "en": "From the arrangement drawing: find Fr 18, 250 mm forward, 3100 mm to port, 1900 mm above BL."
+    },
+    {
+     "uk": "Перевіряємо напрямок стрілки на корпусі фільтра — вона має збігатися з потоком на схемі.",
+     "pl": "Sprawdzamy kierunek strzałki na korpusie filtra — musi zgadzać się z przepływem na schemacie.",
+     "en": "Check the arrow on the strainer body — it must match the flow on the diagram."
+    }
+   ],
+   "answer": {
+    "uk": "Схема каже, що і в якому порядку, креслення розташування — де саме. Разом вони дають правильний монтаж, включно з напрямком арматури.",
+    "pl": "Schemat mówi co i w jakiej kolejności, rysunek rozmieszczenia — gdzie dokładnie. Razem dają poprawny montaż, łącznie z kierunkiem armatury.",
+    "en": "The diagram says what and in what order, the arrangement drawing says exactly where. Together they give a correct installation, including valve direction."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Клапани, фільтри, зворотні клапани і витратоміри мають напрямок потоку (стрілка на корпусі). Встановлений навпаки зворотний клапан повністю блокує систему. Звіряйте стрілку зі схемою перед затягуванням болтів.",
+    "pl": "Zawory, filtry, zawory zwrotne i przepływomierze mają kierunek przepływu (strzałka na korpusie). Zawór zwrotny zamontowany odwrotnie całkowicie blokuje system. Porównaj strzałkę ze schematem przed dokręceniem śrub.",
+    "en": "Valves, strainers, check valves and flow meters have a flow direction (arrow on the body). A check valve installed backwards blocks the system completely. Compare the arrow with the diagram before tightening the bolts."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Кольорове маркування труб (ISO 14726)",
+    "pl": "Oznakowanie barwne rur (ISO 14726)",
+    "en": "Pipe colour coding (ISO 14726)"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-05-colours.svg",
+   "caption": {
+    "uk": "Вгорі — приклад маркування: A — смуги основного кольору (вид середовища), B — смуга додаткового кольору (конкретна система), стрілка — напрямок потоку. Кольори в прикладі умовні. Внизу — основні кольори за ISO 14726, номери відповідають таблиці нижче.",
+    "pl": "U góry — przykład oznakowania: A — pasy barwy podstawowej (rodzaj medium), B — pas barwy dodatkowej (konkretny system), strzałka — kierunek przepływu. Kolory w przykładzie są umowne. Na dole — barwy podstawowe wg ISO 14726, numery odpowiadają tabeli poniżej.",
+    "en": "Top — marking example: A — main colour bands (type of medium), B — additional colour band (specific system), arrow — flow direction. Colours in the example are illustrative. Bottom — main colours per ISO 14726; the numbers match the table below."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Стандарт **ISO 14726** задає кольори для розпізнавання вмісту труб на суднах. **Основний колір** показує вид середовища, **додаткові кольорові смуги** — конкретну систему (наприклад, яка саме вода). Стрілка показує напрямок потоку.",
+    "pl": "Norma **ISO 14726** określa barwy rozpoznawcze zawartości rurociągów na statkach. **Barwa podstawowa** wskazuje rodzaj medium, **dodatkowe pasy barwne** — konkretny system (np. jaka to woda). Strzałka pokazuje kierunek przepływu.",
+    "en": "The **ISO 14726** standard sets the identification colours for the contents of piping on ships. The **main colour** shows the type of medium, **additional colour bands** show the specific system (for example, which kind of water). An arrow shows the flow direction."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "№",
+    {
+     "uk": "Основний колір",
+     "pl": "Barwa podstawowa",
+     "en": "Main colour"
+    },
+    {
+     "uk": "Середовище",
+     "pl": "Medium",
+     "en": "Medium"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "uk": "червоний",
+      "pl": "czerwony",
+      "en": "red"
+     },
+     {
+      "uk": "пожежогасіння (пожежна магістраль)",
+      "pl": "gaszenie pożarów (magistrala pożarowa)",
+      "en": "fire fighting (fire main)"
+     }
+    ],
+    [
+     "2",
+     {
+      "uk": "синій",
+      "pl": "niebieski",
+      "en": "blue"
+     },
+     {
+      "uk": "прісна вода",
+      "pl": "woda słodka",
+      "en": "fresh water"
+     }
+    ],
+    [
+     "3",
+     {
+      "uk": "зелений",
+      "pl": "zielony",
+      "en": "green"
+     },
+     {
+      "uk": "забортна (морська) вода",
+      "pl": "woda zaburtowa (morska)",
+      "en": "seawater"
+     }
+    ],
+    [
+     "4",
+     {
+      "uk": "коричневий",
+      "pl": "brązowy",
+      "en": "brown"
+     },
+     {
+      "uk": "паливо",
+      "pl": "paliwo",
+      "en": "fuel"
+     }
+    ],
+    [
+     "5",
+     {
+      "uk": "помаранчевий",
+      "pl": "pomarańczowy",
+      "en": "orange"
+     },
+     {
+      "uk": "оливи, крім палива (мастило, гідравліка)",
+      "pl": "oleje inne niż paliwo (smarowy, hydrauliczny)",
+      "en": "oils other than fuel (lube, hydraulic)"
+     }
+    ],
+    [
+     "6",
+     {
+      "uk": "сріблястий",
+      "pl": "srebrny",
+      "en": "silver"
+     },
+     {
+      "uk": "пара",
+      "pl": "para",
+      "en": "steam"
+     }
+    ],
+    [
+     "7",
+     {
+      "uk": "чорний",
+      "pl": "czarny",
+      "en": "black"
+     },
+     {
+      "uk": "відходи (стічні води тощо)",
+      "pl": "media odpadowe (ścieki itp.)",
+      "en": "waste media (sewage etc.)"
+     }
+    ],
+    [
+     "8",
+     {
+      "uk": "сірий",
+      "pl": "szary",
+      "en": "grey"
+     },
+     {
+      "uk": "негорючі гази",
+      "pl": "gazy niepalne",
+      "en": "non-flammable gases"
+     }
+    ],
+    [
+     "9",
+     {
+      "uk": "жовтий",
+      "pl": "żółty",
+      "en": "yellow"
+     },
+     {
+      "uk": "горючі гази",
+      "pl": "gazy palne",
+      "en": "flammable gases"
+     }
+    ],
+    [
+     "10",
+     {
+      "uk": "фіолетовий",
+      "pl": "fioletowy",
+      "en": "violet"
+     },
+     {
+      "uk": "кислоти, луги",
+      "pl": "kwasy, zasady",
+      "en": "acids, alkalis"
+     }
+    ],
+    [
+     "11",
+     {
+      "uk": "білий",
+      "pl": "biały",
+      "en": "white"
+     },
+     {
+      "uk": "повітря у вентиляції",
+      "pl": "powietrze w wentylacji",
+      "en": "air in ventilation systems"
+     }
+    ],
+    [
+     "12",
+     {
+      "uk": "бордовий (maroon)",
+      "pl": "bordowy (maroon)",
+      "en": "maroon"
+     },
+     {
+      "uk": "повітряні та замірні труби",
+      "pl": "rury odpowietrzające i pomiarowe",
+      "en": "air and sounding pipes"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Таблиця показує загальну схему стандарту. Додаткові смуги для окремих систем (осушувальна, баластна, санітарна, стиснене повітря тощо) беріть із таблиць ISO 14726 і специфікації фарбування та маркування судна. Судновласник може мати власну специфікацію — вона має перевагу.",
+    "pl": "Tabela pokazuje ogólny układ normy. Dodatkowe pasy dla poszczególnych systemów (zęzowy, balastowy, sanitarny, sprężone powietrze itp.) bierz z tabel ISO 14726 i ze specyfikacji malowania i oznakowania statku. Armator może mieć własną specyfikację — ona ma pierwszeństwo.",
+    "en": "The table shows the general scheme of the standard. Take the additional bands for individual systems (bilge, ballast, sanitary, compressed air, etc.) from the ISO 14726 tables and the ship's painting and marking specification. The owner may have their own specification — it takes precedence."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Класифікаційні товариства",
+    "pl": "Towarzystwa klasyfikacyjne",
+    "en": "Classification societies"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Класифікаційне товариство** (клас) встановлює правила будови суден і наглядає за їх виконанням. Найвідоміші: **DNV**, **Lloyd's Register (LR)**, **Bureau Veritas (BV)**, **ABS**, **Polski Rejestr Statków (PRS)**, **RINA**. Інспектор класу — сюрвеєр (surveyor).",
+    "pl": "**Towarzystwo klasyfikacyjne** (klasa) ustala przepisy budowy statków i nadzoruje ich wykonanie. Najbardziej znane: **DNV**, **Lloyd's Register (LR)**, **Bureau Veritas (BV)**, **ABS**, **Polski Rejestr Statków (PRS)**, **RINA**. Inspektor klasy to surveyor (inspektor nadzoru).",
+    "en": "A **classification society** (class) sets the rules for building ships and supervises their application. The best known are **DNV**, **Lloyd's Register (LR)**, **Bureau Veritas (BV)**, **ABS**, **Polski Rejestr Statków (PRS)** and **RINA**. The class inspector is the surveyor."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Правила класу ділять трубопроводи на **класи труб** (зазвичай I, II, III) залежно від середовища, тиску і температури. Від класу труби залежить, які потрібні сертифікати матеріалів, обсяг неруйнівного контролю швів і чи присутній сюрвеєр при випробуванні.",
+    "pl": "Przepisy klasy dzielą rurociągi na **klasy rurociągów** (zwykle I, II, III) zależnie od medium, ciśnienia i temperatury. Od klasy rurociągu zależy, jakie są wymagane świadectwa materiałowe, zakres badań nieniszczących spoin i czy przy próbie jest obecny inspektor.",
+    "en": "Class rules divide piping into **pipe classes** (usually I, II, III) depending on the medium, pressure and temperature. The pipe class decides which material certificates are needed, how much non-destructive testing of welds is done and whether the surveyor attends the test."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що означає «схвалено класом» для монтажника",
+    "pl": "Co oznacza „zatwierdzone przez klasę” dla montera",
+    "en": "What “class approved” means for the fitter"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Схвалені креслення.** Працюйте тільки за кресленнями зі статусом схвалення і чинною ревізією.",
+     "pl": "**Zatwierdzone rysunki.** Pracuj tylko według rysunków ze statusem zatwierdzenia i aktualną rewizją.",
+     "en": "**Approved drawings.** Work only to drawings with approval status and the current revision."
+    },
+    {
+     "uk": "**Схвалені матеріали.** Труби, фітинги й фланці — з сертифікатами (наприклад, за EN 10204 тип 3.1 або 3.2, як вимагає клас). Номер плавки чи маркування переносять на відрізки, щоб матеріал можна було простежити.",
+     "pl": "**Zatwierdzone materiały.** Rury, kształtki i kołnierze — ze świadectwami (np. wg EN 10204 typ 3.1 lub 3.2, jak wymaga klasa). Numer wytopu lub oznakowanie przenosi się na odcinki, żeby zachować identyfikowalność materiału.",
+     "en": "**Approved materials.** Pipes, fittings and flanges with certificates (e.g. EN 10204 type 3.1 or 3.2, as class requires). The heat number or marking is transferred onto cut pieces to keep the material traceable."
+    },
+    {
+     "uk": "**Атестовані зварники і технології.** Шви класових труб виконують зварники з чинним сертифікатом за схваленою WPS.",
+     "pl": "**Kwalifikowani spawacze i technologie.** Spoiny rurociągów klasowych wykonują spawacze z ważnym świadectwem według zatwierdzonej WPS.",
+     "en": "**Qualified welders and procedures.** Welds on class piping are made by welders with a valid certificate, to an approved WPS."
+    },
+    {
+     "uk": "**Випробування під наглядом.** Гідравлічні випробування класових трубопроводів часто приймає сюрвеєр — система має бути готова, чиста і відповідати кресленню.",
+     "pl": "**Próby pod nadzorem.** Próby ciśnieniowe rurociągów klasowych często odbiera inspektor — system musi być gotowy, czysty i zgodny z rysunkiem.",
+     "en": "**Witnessed testing.** Pressure tests of class piping are often witnessed by the surveyor — the system must be complete, clean and as per drawing."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Гідравлічне випробування",
+    "pl": "Próba hydrauliczna",
+    "en": "Hydrostatic test"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-05-test.svg",
+   "caption": {
+    "uk": "Схема випробування спула: глухі фланці на кінцях, PI — манометр, V — клапан випуску повітря у найвищій точці, D — дренаж у найнижчій, P — випробувальний насос. Тиск випробування часто 1,5 × PD (розрахунковий тиск) — точне значення за правилами класу і процедурою.",
+    "pl": "Schemat próby spoola: zaślepki kołnierzowe na końcach, PI — manometr, V — zawór odpowietrzający w najwyższym punkcie, D — spust w najniższym, P — pompa probiercza. Ciśnienie próby często 1,5 × PD (ciśnienie obliczeniowe) — dokładna wartość według przepisów klasy i procedury.",
+    "en": "Spool test set-up: blind flanges at the ends, PI — pressure gauge, V — air vent at the highest point, D — drain at the lowest point, P — test pump. Test pressure is often 1.5 × PD (design pressure) — the exact value per class rules and the test procedure."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Тиск випробування",
+    "pl": "Ciśnienie próby",
+    "en": "Test pressure"
+   },
+   "given": [
+    {
+     "uk": "Розрахунковий тиск системи PD = 10 бар.",
+     "pl": "Ciśnienie obliczeniowe systemu PD = 10 bar.",
+     "en": "System design pressure PD = 10 bar."
+    },
+    {
+     "uk": "Процедура: гідравлічне випробування 1,5 × PD.",
+     "pl": "Procedura: próba hydrauliczna 1,5 × PD.",
+     "en": "Procedure: hydrostatic test at 1.5 × PD."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Тиск випробування: 1,5 × 10 = 15 бар.",
+     "pl": "Ciśnienie próby: 1,5 × 10 = 15 bar.",
+     "en": "Test pressure: 1.5 × 10 = 15 bar."
+    },
+    {
+     "uk": "Манометр з чинною повіркою; шкала приблизно вдвічі більша за тиск випробування (наприклад, 0–25 або 0–40 бар), щоб стрілка була в середині шкали.",
+     "pl": "Manometr z ważnym wzorcowaniem; zakres około dwa razy większy od ciśnienia próby (np. 0–25 lub 0–40 bar), żeby wskazówka była w środku skali.",
+     "en": "A gauge with valid calibration; range about twice the test pressure (e.g. 0–25 or 0–40 bar) so the needle sits mid-scale."
+    },
+    {
+     "uk": "Заповнити водою знизу, випустити повітря через V, підняти тиск поступово, витримати час за процедурою, оглянути всі шви.",
+     "pl": "Napełnić wodą od dołu, odpowietrzyć przez V, podnosić ciśnienie stopniowo, utrzymać czas według procedury, obejrzeć wszystkie spoiny.",
+     "en": "Fill with water from the bottom, vent the air through V, raise the pressure gradually, hold for the time in the procedure, inspect every weld."
+    }
+   ],
+   "answer": {
+    "uk": "Випробування при 15 бар. Значення, час витримки і чи потрібен сюрвеєр — тільки з процедури випробувань і правил класу.",
+    "pl": "Próba przy 15 bar. Wartość, czas utrzymania i obecność inspektora — tylko według procedury prób i przepisów klasy.",
+    "en": "Test at 15 bar. Value, hold time and whether the surveyor attends are taken only from the test procedure and class rules."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Повітря в системі під тиском накопичує енергію і при розриві діє як вибух. Завжди повністю випускайте повітря, не стійте навпроти глухих фланців і не підтягуйте болти під тиском.",
+    "pl": "Powietrze w układzie pod ciśnieniem gromadzi energię i przy rozerwaniu działa jak wybuch. Zawsze całkowicie odpowietrzaj, nie stój naprzeciw zaślepek i nie dokręcaj śrub pod ciśnieniem.",
+    "en": "Air trapped in a pressurised system stores energy and acts like an explosion if something bursts. Always vent all the air, never stand in front of blind flanges and never tighten bolts under pressure."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "принципова схема",
+     "pl": "schemat ideowy",
+     "en": "system diagram, P&ID"
+    },
+    {
+     "uk": "креслення розташування",
+     "pl": "rysunek rozmieszczenia",
+     "en": "pipe arrangement drawing"
+    },
+    {
+     "uk": "ізометрія спула",
+     "pl": "izometria spoola",
+     "en": "spool isometric"
+    },
+    {
+     "uk": "кінгстонна скриня",
+     "pl": "skrzynia kingstonowa",
+     "en": "sea chest"
+    },
+    {
+     "uk": "осушувальна система",
+     "pl": "system zęzowy",
+     "en": "bilge system"
+    },
+    {
+     "uk": "баластна система",
+     "pl": "system balastowy",
+     "en": "ballast system"
+    },
+    {
+     "uk": "пожежна магістраль",
+     "pl": "magistrala pożarowa",
+     "en": "fire main"
+    },
+    {
+     "uk": "класифікаційне товариство",
+     "pl": "towarzystwo klasyfikacyjne",
+     "en": "classification society"
+    },
+    {
+     "uk": "сюрвеєр (інспектор класу)",
+     "pl": "inspektor klasy (surveyor)",
+     "en": "surveyor"
+    },
+    {
+     "uk": "клас трубопроводу",
+     "pl": "klasa rurociągu",
+     "en": "pipe class"
+    },
+    {
+     "uk": "розрахунковий тиск",
+     "pl": "ciśnienie obliczeniowe",
+     "en": "design pressure"
+    },
+    {
+     "uk": "гідравлічне випробування",
+     "pl": "próba hydrauliczna",
+     "en": "hydrostatic test"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "На якому кресленні шукати координати Fr / CL / BL труби?",
+    "pl": "Na którym rysunku szukać współrzędnych Fr / CL / BL rury?",
+    "en": "Which drawing gives the Fr / CL / BL coordinates of a pipe?"
+   },
+   "options": [
+    {
+     "uk": "Принципова схема (P&ID)",
+     "pl": "Schemat ideowy (P&ID)",
+     "en": "The system diagram (P&ID)"
+    },
+    {
+     "uk": "Креслення розташування",
+     "pl": "Rysunek rozmieszczenia",
+     "en": "The arrangement drawing"
+    },
+    {
+     "uk": "Сертифікат матеріалу",
+     "pl": "Świadectwo materiałowe",
+     "en": "The material certificate"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Схема показує зв'язки без геометрії. Положення в судні — на кресленні розташування.",
+    "pl": "Schemat pokazuje połączenia bez geometrii. Położenie na statku — na rysunku rozmieszczenia.",
+    "en": "The diagram shows connections without geometry. Position on the ship is on the arrangement drawing."
+   }
+  },
+  {
+   "q": {
+    "uk": "Який основний колір за ISO 14726 має забортна вода?",
+    "pl": "Jaką barwę podstawową wg ISO 14726 ma woda zaburtowa?",
+    "en": "What is the ISO 14726 main colour for seawater?"
+   },
+   "options": [
+    {
+     "uk": "Синій",
+     "pl": "Niebieski",
+     "en": "Blue"
+    },
+    {
+     "uk": "Зелений",
+     "pl": "Zielony",
+     "en": "Green"
+    },
+    {
+     "uk": "Червоний",
+     "pl": "Czerwony",
+     "en": "Red"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Зелений — забортна вода, синій — прісна вода, червоний — пожежогасіння.",
+    "pl": "Zielony — woda zaburtowa, niebieski — woda słodka, czerwony — gaszenie pożarów.",
+    "en": "Green — seawater, blue — fresh water, red — fire fighting."
+   }
+  },
+  {
+   "q": {
+    "uk": "Розрахунковий тиск 16 бар, випробування 1,5 × PD. Який тиск випробування?",
+    "pl": "Ciśnienie obliczeniowe 16 bar, próba 1,5 × PD. Jakie jest ciśnienie próby?",
+    "en": "Design pressure 16 bar, test at 1.5 × PD. What is the test pressure?"
+   },
+   "options": [
+    {
+     "uk": "24 бар",
+     "pl": "24 bar",
+     "en": "24 bar"
+    },
+    {
+     "uk": "17,5 бар",
+     "pl": "17,5 bar",
+     "en": "17.5 bar"
+    },
+    {
+     "uk": "32 бар",
+     "pl": "32 bar",
+     "en": "32 bar"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "1,5 × 16 = 24 бар.",
+    "pl": "1,5 × 16 = 24 bar.",
+    "en": "1.5 × 16 = 24 bar."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає для монтажника схвалений класом матеріал?",
+    "pl": "Co oznacza dla montera materiał zatwierdzony przez klasę?",
+    "en": "What does class-approved material mean for the fitter?"
+   },
+   "options": [
+    {
+     "uk": "Будь-яка труба потрібного діаметра",
+     "pl": "Dowolna rura o właściwej średnicy",
+     "en": "Any pipe of the right size"
+    },
+    {
+     "uk": "Матеріал із сертифікатом, маркування якого переноситься на відрізки для простежуваності",
+     "pl": "Materiał ze świadectwem, którego oznakowanie przenosi się na odcinki dla identyfikowalności",
+     "en": "Certified material whose marking is transferred to cut pieces for traceability"
+    },
+    {
+     "uk": "Лише нержавіюча сталь",
+     "pl": "Tylko stal nierdzewna",
+     "en": "Stainless steel only"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Клас вимагає, щоб кожен шматок труби можна було пов'язати з сертифікатом.",
+    "pl": "Klasa wymaga, żeby każdy kawałek rury można było powiązać ze świadectwem.",
+    "en": "Class requires every piece of pipe to be traceable to its certificate."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо клапан випуску повітря в найвищій точці при випробуванні?",
+    "pl": "Po co zawór odpowietrzający w najwyższym punkcie podczas próby?",
+    "en": "Why is an air vent placed at the highest point during a test?"
+   },
+   "options": [
+    {
+     "uk": "Для швидшого зливу",
+     "pl": "Dla szybszego spustu",
+     "en": "For faster draining"
+    },
+    {
+     "uk": "Щоб видалити повітря: стиснене повітря небезпечне і спотворює результат",
+     "pl": "Żeby usunąć powietrze: sprężone powietrze jest niebezpieczne i zafałszowuje wynik",
+     "en": "To remove air: compressed air is dangerous and distorts the result"
+    },
+    {
+     "uk": "Так вимагає ISO 14726",
+     "pl": "Tak wymaga ISO 14726",
+     "en": "ISO 14726 requires it"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Повітря збирається вгорі. Його треба випустити до підняття тиску.",
+    "pl": "Powietrze zbiera się u góry. Trzeba je wypuścić przed podniesieniem ciśnienia.",
+    "en": "Air collects at the top. It must be vented before raising the pressure."
+   }
+  }
+ ]
+}

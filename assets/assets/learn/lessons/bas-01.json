@@ -1,0 +1,431 @@
+{
+ "id": "bas-01",
+ "title": {
+  "uk": "Що таке трубопровід",
+  "pl": "Czym jest rurociąg",
+  "en": "What a piping system is"
+ },
+ "summary": {
+  "uk": "Труби, фітинги, фланці, арматура й опори; лінія і спул; де працює трубник і з яких кроків складається робота.",
+  "pl": "Rury, kształtki, kołnierze, armatura i podpory; linia i segment; gdzie pracuje rurarz i z jakich kroków składa się praca.",
+  "en": "Pipe, fittings, flanges, valves and supports; line and spool; where fitters work and the steps of the job."
+ },
+ "minutes": 7,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Трубопровід — це система труб і деталей, якою рідина або газ рухається від одного обладнання до іншого: від насоса до танка, від котла до теплообмінника, від забортного отвору до охолоджувача. Монтажник трубопроводів (трубник) виготовляє і встановлює цю систему за кресленням.",
+    "pl": "Rurociąg to układ rur i elementów, którym ciecz lub gaz płynie od jednego urządzenia do drugiego: od pompy do zbiornika, od kotła do wymiennika ciepła, od wlotu wody zaburtowej do chłodnicy. Monter rurociągów (rurarz) wykonuje i montuje ten układ według rysunku.",
+    "en": "A pipeline (piping system) is a set of pipes and components that carries a liquid or gas from one piece of equipment to another: from a pump to a tank, from a boiler to a heat exchanger, from a sea inlet to a cooler. A pipe fitter fabricates and installs this system from a drawing."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "З чого складається трубопровід",
+    "pl": "Z czego składa się rurociąg",
+    "en": "What a piping system is made of"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-01-parts.svg",
+   "caption": {
+    "uk": "A — труба; B — відвід (зміна напрямку); C — трійник (відгалуження); D — фланцеве з'єднання (розбірне); E — арматура, тут засувка; F — опора на балці; G — зварний шов (червоним позначено всі шви).",
+    "pl": "A — rura; B — kolano (zmiana kierunku); C — trójnik (odgałęzienie); D — połączenie kołnierzowe (rozłączne); E — armatura, tu zasuwa; F — podpora na belce; G — spoina (na czerwono zaznaczono wszystkie spoiny).",
+    "en": "A — pipe; B — elbow (change of direction); C — tee (branch); D — flanged joint (can be taken apart); E — valve, here a gate valve; F — support on a steel beam; G — weld (all welds are marked in red)."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Труба** — прямий відрізок; основна частина будь-якої лінії.",
+     "pl": "**Rura** — odcinek prosty; podstawowa część każdej linii.",
+     "en": "**Pipe** — the straight lengths; the main part of every line."
+    },
+    {
+     "uk": "**Фітинги** (з'єднувальні деталі) — відводи, трійники, переходи, заглушки. Вони змінюють напрямок, діаметр або роблять відгалуження.",
+     "pl": "**Kształtki** — kolana, trójniki, zwężki, dennice. Zmieniają kierunek, średnicę albo tworzą odgałęzienie.",
+     "en": "**Fittings** — elbows, tees, reducers, caps. They change direction or size, or make a branch."
+    },
+    {
+     "uk": "**Фланці** — диски з отворами під болти. Дають змогу розібрати лінію і під'єднати обладнання або арматуру.",
+     "pl": "**Kołnierze** — tarcze z otworami na śruby. Pozwalają rozłączyć linię i podłączyć urządzenia lub armaturę.",
+     "en": "**Flanges** — discs with bolt holes. They let the line be taken apart and connect it to equipment or valves."
+    },
+    {
+     "uk": "**Арматура** — засувки, кульові крани, зворотні клапани, фільтри. Вони керують потоком.",
+     "pl": "**Armatura** — zasuwy, zawory kulowe, zawory zwrotne, filtry. Sterują przepływem.",
+     "en": "**Valves** — gate, ball and check valves, strainers. They control the flow."
+    },
+    {
+     "uk": "**Опори** — тримають трубу на конструкції, сприймають вагу і температурні переміщення.",
+     "pl": "**Podpory** — utrzymują rurę na konstrukcji, przejmują ciężar i ruchy cieplne.",
+     "en": "**Supports** — hold the pipe on the structure and take its weight and thermal movement."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Основні фітинги",
+    "pl": "Podstawowe kształtki",
+    "en": "The basic fittings"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-01-fittings.svg",
+   "caption": {
+    "uk": "Відвід 90° і відвід 45°; T — рівнопрохідний трійник; CON — концентричний перехід (осі збігаються); ECC — ексцентричний перехід (одна твірна пряма); WN — приварний фланець з шийкою (weld neck), червоним — місце шва до труби.",
+    "pl": "Kolano 90° i kolano 45°; T — trójnik równoprzelotowy; CON — zwężka koncentryczna (osie się pokrywają); ECC — zwężka mimośrodowa (jedna tworząca prosta); WN — kołnierz z szyjką do przyspawania (weld neck), na czerwono miejsce spoiny do rury.",
+    "en": "90° and 45° elbows; T — equal tee; CON — concentric reducer (centrelines stay in line); ECC — eccentric reducer (one side stays flat); WN — weld-neck flange, the red line is where it is welded to the pipe."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Розміри стикових фітингів (відводів, трійників, переходів) стандартизовані, наприклад в ASME B16.9 або EN 10253. Тому монтажник може заздалегідь знати, скільки місця займає деталь, і порахувати довжину труби між ними.",
+    "pl": "Wymiary kształtek doczołowych (kolan, trójników, zwężek) są znormalizowane, np. w ASME B16.9 lub EN 10253. Dzięki temu monter z góry wie, ile miejsca zajmuje kształtka, i może policzyć długość rury między nimi.",
+    "en": "Butt-weld fittings (elbows, tees, reducers) have standard dimensions, for example in ASME B16.9 or EN 10253. That is why a fitter knows in advance how much space a fitting takes and can calculate the pipe length between fittings."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Лінія і спул",
+    "pl": "Linia i segment (spool)",
+    "en": "Line and spool"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Лінія** — це один трубопровід від точки до точки, з власним номером (наприклад, 150-BW-1203). Лінія занадто довга і складна, щоб зробити її одним шматком, тому її ділять на **спули** — зварні вузли, які виготовляють у цеху, перевозять і монтують на місці.",
+    "pl": "**Linia** to jeden rurociąg od punktu do punktu, z własnym numerem (np. 150-BW-1203). Linia jest zbyt długa i skomplikowana, by wykonać ją w jednym kawałku, dlatego dzieli się ją na **segmenty (spoole)** — spawane zespoły wykonywane w warsztacie, transportowane i montowane na miejscu.",
+    "en": "A **line** is one pipe run from point to point with its own number (for example 150-BW-1203). A line is too long and complex to build in one piece, so it is split into **spools** — welded assemblies made in the workshop, transported and installed on site."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-01-spool.svg",
+   "caption": {
+    "uk": "Лінія 150-BW-1203 від насоса P-101 до танка T-201 поділена на три спули. Чорні точки — цехові шви (робляться в цеху). Червоні риски FW — монтажні шви (field weld), їх зварюють уже на місці, коли спули встановлені.",
+    "pl": "Linia 150-BW-1203 od pompy P-101 do zbiornika T-201 podzielona na trzy segmenty. Czarne kropki — spoiny warsztatowe. Czerwone kreski FW — spoiny montażowe (field weld), wykonywane na miejscu po ustawieniu segmentów.",
+    "en": "Line 150-BW-1203 from pump P-101 to tank T-201 is split into three spools. Black dots are shop welds (made in the workshop). Red marks FW are field welds, made on site after the spools are in place."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Монтажний шов часто має припуск: трубу на кінці спула залишають довшою (типово на 50–150 мм) і підрізають по місцю. Чи є припуск і який — вказано на кресленні або в правилах верфі.",
+    "pl": "Spoina montażowa często ma naddatek: rurę na końcu segmentu zostawia się dłuższą (typowo o 50–150 mm) i docina na miejscu. Czy jest naddatek i jaki — podaje rysunek albo zasady stoczni.",
+    "en": "A field weld often has extra length: the pipe at the end of the spool is left long (typically 50–150 mm) and trimmed to fit on site. Whether there is extra length, and how much, is shown on the drawing or set by the yard's rules."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Де працює трубник",
+    "pl": "Gdzie pracuje rurarz",
+    "en": "Where pipe fitters work"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Технологічні установки** — нафтопереробка, хімія, електростанції. Трубопроводи під тиском і температурою, норми ASME B31.3 або EN 13480.",
+     "pl": "**Instalacje procesowe** — rafinerie, chemia, elektrownie. Rurociągi pod ciśnieniem i w temperaturze, normy ASME B31.3 lub EN 13480.",
+     "en": "**Process plants** — refineries, chemical plants, power stations. Piping under pressure and temperature, built to ASME B31.3 or EN 13480."
+    },
+    {
+     "uk": "**Суднові системи** — баласт, забортна вода охолодження, паливо, мастило, пожежна, осушувальна. Труби проходять через перебірки і палуби, прив'язуються до шпангоутів; вимоги дає класифікаційне товариство.",
+     "pl": "**Systemy okrętowe** — balast, woda zaburtowa chłodząca, paliwo, olej smarowy, ppoż., zęzowy. Rury przechodzą przez grodzie i pokłady, wymiary odnosi się do wręgów; wymagania stawia towarzystwo klasyfikacyjne.",
+     "en": "**Ship systems** — ballast, seawater cooling, fuel, lube oil, fire main, bilge. Pipes pass through bulkheads and decks and are positioned from frames; requirements come from the classification society."
+    },
+    {
+     "uk": "**Будівлі та комунальні мережі** — опалення, водопостачання, газ, спринклери.",
+     "pl": "**Budynki i sieci** — ogrzewanie, woda, gaz, tryskacze.",
+     "en": "**Buildings and utilities** — heating, water, gas, sprinklers."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Порядок роботи",
+    "pl": "Kolejność pracy",
+    "en": "The workflow"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-01-workflow.svg",
+   "caption": {
+    "uk": "1 — прочитати креслення; 2 — підібрати матеріал за специфікацією; 3 — розмітити і відрізати; 4 — зібрати стик із зазором; 5 — прихопити; 6 — зварити; 7 — випробувати.",
+    "pl": "1 — przeczytać rysunek; 2 — pobrać materiał wg zestawienia; 3 — wytrasować i uciąć; 4 — złożyć złącze ze szczeliną; 5 — sczepić; 6 — zespawać; 7 — wykonać próbę.",
+    "en": "1 — read the drawing; 2 — collect material from the BOM; 3 — mark and cut; 4 — fit up the joint with a root gap; 5 — tack; 6 — weld; 7 — test."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Креслення.** Ізометрія показує трасу, розміри, деталі і шви. Перевір номер ревізії.",
+     "pl": "**Rysunek.** Izometria pokazuje trasę, wymiary, elementy i spoiny. Sprawdź numer rewizji.",
+     "en": "**Drawing.** The isometric shows the route, dimensions, components and welds. Check the revision."
+    },
+    {
+     "uk": "**Матеріал.** Бери тільки те, що в специфікації (BOM): діаметр, товщина стінки, марка сталі.",
+     "pl": "**Materiał.** Bierz tylko to, co jest w zestawieniu materiałów: średnica, grubość ścianki, gatunek.",
+     "en": "**Material.** Take only what is on the bill of materials (BOM): size, wall thickness, grade."
+    },
+    {
+     "uk": "**Різання і фаска.** Відріж по розмітці під прямим кутом, зніми фаску під зварювання.",
+     "pl": "**Cięcie i ukosowanie.** Utnij pod kątem prostym wg trasowania, wykonaj ukosowanie pod spawanie.",
+     "en": "**Cut and bevel.** Cut square to the mark and bevel the end for welding."
+    },
+    {
+     "uk": "**Збирання (fit-up).** Вистав деталі по осях, витримай зазор і кут.",
+     "pl": "**Składanie (fit-up).** Ustaw elementy w osiach, zachowaj szczelinę i kąt.",
+     "en": "**Fit-up.** Align the parts on their centrelines, keep the gap and the angle."
+    },
+    {
+     "uk": "**Прихватки і зварювання.** Прихватки фіксують стик; потім зварник виконує шов.",
+     "pl": "**Sczepianie i spawanie.** Sczepy ustalają złącze, potem spawacz wykonuje spoinę.",
+     "en": "**Tack and weld.** Tacks hold the joint; then the welder makes the weld."
+    },
+    {
+     "uk": "**Випробування.** Гідравлічне або пневматичне випробування тиском перевіряє, що система щільна і міцна.",
+     "pl": "**Próba.** Próba ciśnieniowa wodna lub powietrzna sprawdza szczelność i wytrzymałość.",
+     "en": "**Test.** A hydrostatic or pneumatic pressure test proves the system is tight and strong."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Скільки швів у спулі",
+    "pl": "Ile spoin ma segment",
+    "en": "How many welds in a spool"
+   },
+   "given": [
+    {
+     "uk": "Спул: фланець — труба 1200 мм — відвід 90° — труба 800 мм — кінець під монтажний шов.",
+     "pl": "Segment: kołnierz — rura 1200 mm — kolano 90° — rura 800 mm — koniec pod spoinę montażową.",
+     "en": "Spool: flange — 1200 mm pipe — 90° elbow — 800 mm pipe — open end for a field weld."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Фланець + труба: 1 шов.",
+     "pl": "Kołnierz + rura: 1 spoina.",
+     "en": "Flange to pipe: 1 weld."
+    },
+    {
+     "uk": "Труба + відвід і відвід + труба: 2 шви.",
+     "pl": "Rura + kolano i kolano + rura: 2 spoiny.",
+     "en": "Pipe to elbow and elbow to pipe: 2 welds."
+    },
+    {
+     "uk": "Вільний кінець зварюють на місці — це монтажний шов FW, у цеху його не рахують.",
+     "pl": "Wolny koniec spawa się na miejscu — to spoina montażowa FW, w warsztacie się jej nie liczy.",
+     "en": "The open end is welded on site — it is field weld FW and is not counted in the shop."
+    }
+   ],
+   "answer": {
+    "uk": "3 цехові шви і 1 монтажний. Кожен шов має свій номер на ізометрії.",
+    "pl": "3 spoiny warsztatowe i 1 montażowa. Każda spoina ma swój numer na izometrii.",
+    "en": "3 shop welds and 1 field weld. Every weld has its own number on the isometric."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Якщо креслення і матеріал не збігаються (інший діаметр, товщина, марка), не підганяй «на око». Зупинись і запитай майстра. Неправильна деталь у лінії під тиском — це небезпека для людей.",
+    "pl": "Jeśli rysunek i materiał się nie zgadzają (inna średnica, grubość, gatunek), nie dopasowuj „na oko”. Zatrzymaj się i zapytaj mistrza. Zły element w linii pod ciśnieniem to zagrożenie dla ludzi.",
+    "en": "If the drawing and the material do not match (different size, wall or grade), do not improvise. Stop and ask the foreman. A wrong component in a pressurised line is a danger to people."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "труба",
+     "pl": "rura",
+     "en": "pipe"
+    },
+    {
+     "uk": "відвід",
+     "pl": "kolano",
+     "en": "elbow"
+    },
+    {
+     "uk": "трійник",
+     "pl": "trójnik",
+     "en": "tee"
+    },
+    {
+     "uk": "перехід",
+     "pl": "zwężka",
+     "en": "reducer"
+    },
+    {
+     "uk": "фланець",
+     "pl": "kołnierz",
+     "en": "flange"
+    },
+    {
+     "uk": "арматура",
+     "pl": "armatura",
+     "en": "valve"
+    },
+    {
+     "uk": "опора",
+     "pl": "podpora",
+     "en": "support"
+    },
+    {
+     "uk": "спул",
+     "pl": "segment (spool)",
+     "en": "spool"
+    },
+    {
+     "uk": "монтажний шов",
+     "pl": "spoina montażowa",
+     "en": "field weld"
+    },
+    {
+     "uk": "специфікація матеріалів",
+     "pl": "zestawienie materiałów",
+     "en": "bill of materials (BOM)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що таке спул?",
+    "pl": "Co to jest segment (spool)?",
+    "en": "What is a spool?"
+   },
+   "options": [
+    {
+     "uk": "Окрема труба довжиною 6 м",
+     "pl": "Pojedyncza rura o długości 6 m",
+     "en": "A single 6 m pipe length"
+    },
+    {
+     "uk": "Зварний вузол лінії, виготовлений у цеху для монтажу на місці",
+     "pl": "Spawany zespół linii wykonany w warsztacie do montażu na miejscu",
+     "en": "A welded section of a line made in the shop for installation on site"
+    },
+    {
+     "uk": "Тип засувки",
+     "pl": "Rodzaj zasuwy",
+     "en": "A type of valve"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Лінію ділять на спули, щоб їх можна було виготовити в цеху, перевезти і змонтувати.",
+    "pl": "Linię dzieli się na segmenty, aby można je było wykonać w warsztacie, przewieźć i zamontować.",
+    "en": "A line is split into spools so they can be made in the shop, transported and installed."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яка деталь робить відгалуження від лінії?",
+    "pl": "Który element tworzy odgałęzienie od linii?",
+    "en": "Which component makes a branch off the line?"
+   },
+   "options": [
+    {
+     "uk": "Відвід",
+     "pl": "Kolano",
+     "en": "Elbow"
+    },
+    {
+     "uk": "Трійник",
+     "pl": "Trójnik",
+     "en": "Tee"
+    },
+    {
+     "uk": "Концентричний перехід",
+     "pl": "Zwężka koncentryczna",
+     "en": "Concentric reducer"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Трійник має третій вихід для відгалуження. Відвід змінює напрямок, перехід — діаметр.",
+    "pl": "Trójnik ma trzecie wyjście na odgałęzienie. Kolano zmienia kierunek, zwężka — średnicę.",
+    "en": "A tee has a third outlet for the branch. An elbow changes direction, a reducer changes size."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає FW на ізометрії?",
+    "pl": "Co oznacza FW na izometrii?",
+    "en": "What does FW mean on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "Фланцеве з'єднання",
+     "pl": "Połączenie kołnierzowe",
+     "en": "Flanged joint"
+    },
+    {
+     "uk": "Монтажний шов, який зварюють на місці",
+     "pl": "Spoina montażowa wykonywana na miejscu",
+     "en": "Field weld, made on site"
+    },
+    {
+     "uk": "Фільтр",
+     "pl": "Filtr",
+     "en": "Strainer"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "FW — field weld. Його не роблять у цеху; часто на ньому залишають припуск для підгонки.",
+    "pl": "FW — field weld. Nie wykonuje się jej w warsztacie; często zostawia się na niej naddatek do dopasowania.",
+    "en": "FW is a field weld. It is not made in the shop and often has extra length for fitting on site."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що робити, якщо товщина стінки труби не збігається зі специфікацією?",
+    "pl": "Co zrobić, gdy grubość ścianki rury nie zgadza się z zestawieniem?",
+    "en": "What do you do if the pipe wall thickness does not match the BOM?"
+   },
+   "options": [
+    {
+     "uk": "Використати, якщо діаметр той самий",
+     "pl": "Użyć, jeśli średnica jest ta sama",
+     "en": "Use it if the diameter is the same"
+    },
+    {
+     "uk": "Зупинитись і запитати майстра",
+     "pl": "Zatrzymać się i zapytać mistrza",
+     "en": "Stop and ask the foreman"
+    },
+    {
+     "uk": "Підточити кінці під потрібну товщину",
+     "pl": "Stoczyć końce na wymaganą grubość",
+     "en": "Grind the ends to the right thickness"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Товщина стінки визначає, який тиск витримає труба. Будь-яку невідповідність вирішує майстер або інженер, не монтажник.",
+    "pl": "Grubość ścianki decyduje o wytrzymałości na ciśnienie. Każdą niezgodność rozstrzyga mistrz lub inżynier, nie monter.",
+    "en": "Wall thickness decides what pressure the pipe can take. Any mismatch is decided by the foreman or engineer, not the fitter."
+   }
+  }
+ ]
+}

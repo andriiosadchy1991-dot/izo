@@ -1,0 +1,566 @@
+{
+ "id": "iso-06",
+ "title": {
+  "uk": "Ухили і косі ділянки",
+  "pl": "Spadki i odcinki ukośne",
+  "en": "Slopes and skewed lines"
+ },
+ "summary": {
+  "uk": "Як позначають і рахують ухил, косі ділянки з заштрихованими трикутниками і просторові зміщення.",
+  "pl": "Jak oznacza się i oblicza spadek, odcinki ukośne z zakreskowanymi trójkątami i odsadzenia przestrzenne.",
+  "en": "How slope is shown and calculated, skewed runs with hatched triangles, and rolling offsets."
+ },
+ "minutes": 11,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Не всі труби йдуть строго по осях. Дренажні, конденсатні, каналізаційні та паливні лінії часто мають ухил, а обхід обладнання дає косі ділянки під кутом. На ізометрії для цього є окремі позначення.",
+    "pl": "Nie wszystkie rury biegną dokładnie wzdłuż osi. Linie odwadniające, kondensatu, kanalizacyjne i paliwowe często mają spadek, a omijanie urządzeń daje odcinki ukośne pod kątem. Izometria ma do tego osobne oznaczenia.",
+    "en": "Not every pipe runs exactly along the axes. Drain, condensate, sewage and fuel lines often have a slope, and routing around equipment creates angled runs. The isometric has its own conventions for these."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ухил: як його позначають",
+    "pl": "Spadek: jak się go oznacza",
+    "en": "Slope: how it is shown"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Невеликий ухил не малюють нахиленою лінією: трубу креслять по осі, а поруч ставлять стрілку в бік спаду і величину ухилу (наприклад 1:100). Часто дають ще відмітки EL на обох кінцях.",
+    "pl": "Małego spadku nie rysuje się pochyloną linią: rurę rysuje się wzdłuż osi, a obok daje się strzałkę w stronę spadku i wartość spadku (np. 1:100). Często podaje się też rzędne EL na obu końcach.",
+    "en": "A small slope is not drawn as a tilted line: the pipe is drawn along the axis, with an arrow pointing downhill and the slope value (e.g. 1:100) next to it. Elevations (EL) are often given at both ends as well."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-06-slope-iso.svg",
+   "caption": {
+    "uk": "Труба 6000 мм з ухилом 1:100. Стрілка показує напрямок спаду. Початок на EL +3060, кінець на EL +3000. Трикутник — інший поширений знак ухилу: на 100 одиниць довжини 1 одиниця спаду.",
+    "pl": "Rura 6000 mm ze spadkiem 1:100. Strzałka pokazuje kierunek spadku. Początek na EL +3060, koniec na EL +3000. Trójkąt to inny popularny znak spadku: na 100 jednostek długości 1 jednostka spadku.",
+    "en": "A 6000 mm pipe with a 1:100 slope. The arrow points downhill. Start at EL +3060, end at EL +3000. The triangle is another common slope mark: 1 unit of fall per 100 units of length."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ухил у числах",
+    "pl": "Spadek w liczbach",
+    "en": "Slope in numbers"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ухил записують трьома способами, і всі вони означають одне: 1:100 = 1 % = 10 мм на метр. Спад на всій довжині дорівнює довжині, поділеній на знаменник.",
+    "pl": "Spadek zapisuje się na trzy sposoby i wszystkie znaczą to samo: 1:100 = 1 % = 10 mm na metr. Spadek na całej długości to długość podzielona przez mianownik.",
+    "en": "Slope is written in three ways that mean the same thing: 1:100 = 1 % = 10 mm per metre. The total fall equals the length divided by the ratio."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-06-slope-side.svg",
+   "caption": {
+    "uk": "Вигляд збоку (ухил перебільшено для наочності). На 6000 мм довжини при ухилі 1:100 спад становить 60 мм. Кут — лише 0,57°, тому на око його не видно.",
+    "pl": "Widok z boku (spadek przesadzony dla czytelności). Na 6000 mm długości przy spadku 1:100 różnica wysokości wynosi 60 mm. Kąt to tylko 0,57°, więc na oko go nie widać.",
+    "en": "Side view (slope exaggerated for clarity). Over 6000 mm at 1:100 the fall is 60 mm. The angle is only 0.57°, so you cannot see it by eye."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "h = L / n     i = h / L × 100 %",
+   "where": [
+    {
+     "uk": "h — спад (різниця висот кінців), мм",
+     "pl": "h — spadek (różnica wysokości końców), mm",
+     "en": "h — fall (difference in height of the ends), mm"
+    },
+    {
+     "uk": "L — горизонтальна довжина, мм",
+     "pl": "L — długość w poziomie, mm",
+     "en": "L — horizontal length, mm"
+    },
+    {
+     "uk": "n — знаменник ухилу 1:n (1:100 → n = 100)",
+     "pl": "n — mianownik spadku 1:n (1:100 → n = 100)",
+     "en": "n — the ratio in 1:n (1:100 → n = 100)"
+    },
+    {
+     "uk": "i — ухил у відсотках",
+     "pl": "i — spadek w procentach",
+     "en": "i — slope in percent"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: висоти опор на лінії з ухилом",
+    "pl": "Przykład: wysokości podpór na linii ze spadkiem",
+    "en": "Example: support heights on a sloped line"
+   },
+   "given": [
+    {
+     "uk": "Лінія 6000 мм, ухил 1:100, початок EL +3060 (по осі).",
+     "pl": "Linia 6000 mm, spadek 1:100, początek EL +3060 (w osi).",
+     "en": "Line 6000 mm long, slope 1:100, start at EL +3060 (centreline)."
+    },
+    {
+     "uk": "Опори через кожні 2000 мм.",
+     "pl": "Podpory co 2000 mm.",
+     "en": "Supports every 2000 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Спад на 1 м: 10 мм. На 2000 мм: 20 мм.",
+     "pl": "Spadek na 1 m: 10 mm. Na 2000 mm: 20 mm.",
+     "en": "Fall per metre: 10 mm. Per 2000 mm: 20 mm."
+    },
+    {
+     "uk": "Опора 1 (2000 мм): 3060 − 20 = EL +3040.",
+     "pl": "Podpora 1 (2000 mm): 3060 − 20 = EL +3040.",
+     "en": "Support 1 (2000 mm): 3060 − 20 = EL +3040."
+    },
+    {
+     "uk": "Опора 2 (4000 мм): 3060 − 40 = EL +3020.",
+     "pl": "Podpora 2 (4000 mm): 3060 − 40 = EL +3020.",
+     "en": "Support 2 (4000 mm): 3060 − 40 = EL +3020."
+    },
+    {
+     "uk": "Кінець (6000 мм): 3060 − 60 = EL +3000 — збігається з кресленням.",
+     "pl": "Koniec (6000 mm): 3060 − 60 = EL +3000 — zgadza się z rysunkiem.",
+     "en": "End (6000 mm): 3060 − 60 = EL +3000 — matches the drawing."
+    }
+   ],
+   "answer": {
+    "uk": "Відмітки по осі: +3040, +3020, +3000. Кожну опору виставляйте окремо, а не за однією висотою.",
+    "pl": "Rzędne w osi: +3040, +3020, +3000. Każdą podporę ustaw osobno, a nie na jednej wysokości.",
+    "en": "Centreline elevations: +3040, +3020, +3000. Set each support individually, not all to one height."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.slope",
+   "text": {
+    "uk": "Спад, ухил у відсотках і кут порахує калькулятор ухилу IZO.",
+    "pl": "Spadek, spadek w procentach i kąt obliczy kalkulator spadku IZO.",
+    "en": "The IZO slope calculator gives the fall, percentage and angle."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Перевірте ухил на трубі цифровим рівнем (інклінометром) IZO: 1 % відповідає 0,57°.",
+    "pl": "Sprawdź spadek na rurze cyfrową poziomicą (inklinometrem) IZO: 1 % odpowiada 0,57°.",
+    "en": "Check the slope on the pipe with the IZO digital level (inclinometer): 1 % equals 0.57°."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ухил у неправильний бік — це застій рідини, корозія і переробка. Перед монтажем знайдіть на кресленні стрілку спаду і переконайтеся, що нижня точка там, де дренаж.",
+    "pl": "Spadek w złą stronę to zastój cieczy, korozja i przeróbka. Przed montażem znajdź na rysunku strzałkę spadku i upewnij się, że najniższy punkt jest tam, gdzie spust.",
+    "en": "A slope the wrong way means trapped liquid, corrosion and rework. Before fitting, find the slope arrow on the drawing and make sure the low point is where the drain is."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Косі ділянки в горизонтальній площині",
+    "pl": "Odcinki ukośne w płaszczyźnie poziomej",
+    "en": "Skewed runs in the horizontal plane"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо труба йде під кутом між двома горизонтальними осями (наприклад між E і N), на ізометрії біля неї малюють заштрихований трикутник. Він лежить у горизонтальній площині і показує дві складові зміщення.",
+    "pl": "Jeśli rura biegnie pod kątem między dwiema osiami poziomymi (np. między E i N), na izometrii rysuje się przy niej zakreskowany trójkąt. Leży on w płaszczyźnie poziomej i pokazuje dwie składowe przesunięcia.",
+    "en": "If a pipe runs at an angle between two horizontal axes (e.g. between E and N), a hatched triangle is drawn next to it on the iso. The triangle lies in the horizontal plane and shows the two components of the offset."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-06-skew-h.svg",
+   "caption": {
+    "uk": "Коса ділянка в горизонтальній площині: зміщення 1000 мм на схід і 600 мм на північ. Штриховка йде паралельно горизонтальній осі — трикутник лежить горизонтально.",
+    "pl": "Odcinek ukośny w płaszczyźnie poziomej: przesunięcie 1000 mm na wschód i 600 mm na północ. Kreskowanie biegnie równolegle do osi poziomej — trójkąt leży poziomo.",
+    "en": "A skewed run in the horizontal plane: offset 1000 mm east and 600 mm north. The hatching is parallel to a horizontal axis — the triangle lies flat."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Косі ділянки у вертикальній площині",
+    "pl": "Odcinki ukośne w płaszczyźnie pionowej",
+    "en": "Skewed runs in the vertical plane"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо труба одночасно йде вздовж горизонтальної осі і вгору чи вниз, трикутник стоїть вертикально, а штриховку роблять вертикальними лініями. Без штриховки таку лінію легко сплутати з горизонтальною.",
+    "pl": "Jeśli rura biegnie jednocześnie wzdłuż osi poziomej i w górę lub w dół, trójkąt stoi pionowo, a kreskowanie wykonuje się liniami pionowymi. Bez kreskowania taką linię łatwo pomylić z poziomą.",
+    "en": "If a pipe runs along a horizontal axis and up or down at the same time, the triangle stands vertically and is hatched with vertical lines. Without the hatching such a line is easily mistaken for a horizontal one."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-06-skew-v.svg",
+   "caption": {
+    "uk": "Коса ділянка у вертикальній площині: 1000 мм на схід і 600 мм вгору. Вертикальна штриховка показує, що трикутник стоїть вертикально.",
+    "pl": "Odcinek ukośny w płaszczyźnie pionowej: 1000 mm na wschód i 600 mm w górę. Pionowe kreskowanie pokazuje, że trójkąt stoi pionowo.",
+    "en": "A skewed run in the vertical plane: 1000 mm east and 600 mm up. The vertical hatching shows that the triangle stands vertically."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "S = √(a² + b²)     α = arctg(b / a)",
+   "where": [
+    {
+     "uk": "S — довжина косої ділянки між робочими точками (travel), мм",
+     "pl": "S — długość odcinka ukośnego między punktami roboczymi (travel), mm",
+     "en": "S — length of the skewed run between work points (travel), mm"
+    },
+    {
+     "uk": "a, b — дві складові зміщення з трикутника, мм",
+     "pl": "a, b — dwie składowe przesunięcia z trójkąta, mm",
+     "en": "a, b — the two offset components from the triangle, mm"
+    },
+    {
+     "uk": "α — кут косої ділянки до осі зі складовою a",
+     "pl": "α — kąt odcinka ukośnego względem osi ze składową a",
+     "en": "α — angle of the skewed run to the axis of component a"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: довжина і кут косої ділянки",
+    "pl": "Przykład: długość i kąt odcinka ukośnego",
+    "en": "Example: length and angle of a skewed run"
+   },
+   "given": [
+    {
+     "uk": "Трикутник: 1000 мм на схід, 600 мм на північ.",
+     "pl": "Trójkąt: 1000 mm na wschód, 600 mm na północ.",
+     "en": "Triangle: 1000 mm east, 600 mm north."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "S = √(1000² + 600²) = √(1 000 000 + 360 000) = √1 360 000 ≈ 1166,2 мм.",
+     "pl": "S = √(1000² + 600²) = √(1 000 000 + 360 000) = √1 360 000 ≈ 1166,2 mm.",
+     "en": "S = √(1000² + 600²) = √(1,000,000 + 360,000) = √1,360,000 ≈ 1166.2 mm."
+    },
+    {
+     "uk": "α = arctg(600 / 1000) = arctg(0,6) ≈ 31,0°.",
+     "pl": "α = arctg(600 / 1000) = arctg(0,6) ≈ 31,0°.",
+     "en": "α = arctan(600 / 1000) = arctan(0.6) ≈ 31.0°."
+    },
+    {
+     "uk": "Відводи на обох кінцях — по 31°. Які саме деталі (обрізаний відвід, гнутий відвід) — дивіться у специфікації.",
+     "pl": "Kolana na obu końcach — po 31°. Jakie dokładnie elementy (kolano przycięte, łuk gięty) — sprawdź w zestawieniu materiałów.",
+     "en": "The elbows at both ends are 31°. Which fittings exactly (cut-down elbow, bend) — check the BOM."
+    },
+    {
+     "uk": "Довжина труби: 1166,2 мінус вильоти обох відводів 31° і зазори.",
+     "pl": "Długość rury: 1166,2 minus wymiary zabudowy obu kolan 31° i odstępy grani.",
+     "en": "Pipe length: 1166.2 minus the take-outs of both 31° elbows and the gaps."
+    }
+   ],
+   "answer": {
+    "uk": "Довжина між робочими точками ≈ 1166 мм, кут ≈ 31°.",
+    "pl": "Długość między punktami roboczymi ≈ 1166 mm, kąt ≈ 31°.",
+    "en": "Length between work points ≈ 1166 mm, angle ≈ 31°."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.offset",
+   "text": {
+    "uk": "Задайте зміщення і кут відводів — калькулятор зміщення IZO порахує довжину косої ділянки по осі і довжину труби між відводами.",
+    "pl": "Podaj przesunięcie i kąt kolan — kalkulator odsadzenia IZO obliczy długość odcinka ukośnego w osi i długość rury między kolanami.",
+    "en": "Enter the offset and the elbow angle — the IZO offset calculator gives the travel and the pipe cut length between the elbows."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Корисно знати: коса ділянка під 45° між E і N на ізометрії виглядає як горизонтальна лінія аркуша. Тому будь-яка лінія, що не йде вздовж трьох осей, — сигнал шукати трикутник і розміри.",
+    "pl": "Ciekawostka: odcinek ukośny pod 45° między E i N wygląda na izometrii jak pozioma linia arkusza. Dlatego każda linia, która nie biegnie wzdłuż trzech osi, to sygnał, żeby szukać trójkąta i wymiarów.",
+    "en": "Worth knowing: a 45° skew between E and N appears on the iso as a line parallel to the bottom edge of the sheet. So any line that does not follow one of the three axes is a signal to look for a triangle and dimensions."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Просторове зміщення (rolling offset)",
+    "pl": "Odsadzenie przestrzenne (rolling offset)",
+    "en": "Rolling offset"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Просторове зміщення — коли труба зміщується одразу по трьох осях: наприклад на схід, на північ і вгору. На ізометрії його показують коробкою або двома заштрихованими трикутниками: горизонтальним і вертикальним.",
+    "pl": "Odsadzenie przestrzenne to sytuacja, gdy rura przesuwa się jednocześnie wzdłuż trzech osi: np. na wschód, na północ i w górę. Na izometrii pokazuje się je prostopadłościanem albo dwoma zakreskowanymi trójkątami: poziomym i pionowym.",
+    "en": "A rolling offset is when the pipe moves along all three axes at once — for example east, north and up. On the iso it is shown with a box or with two hatched triangles: one horizontal and one vertical."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-06-rolling.svg",
+   "caption": {
+    "uk": "Просторове зміщення: 600 мм на схід, 800 мм на північ, 500 мм вгору. Горизонтальний трикутник дає зміщення в плані, вертикальний — підйом. Помаранчева лінія — реальна довжина ділянки 1118 мм.",
+    "pl": "Odsadzenie przestrzenne: 600 mm na wschód, 800 mm na północ, 500 mm w górę. Trójkąt poziomy daje przesunięcie w rzucie, pionowy — wzniesienie. Pomarańczowa linia — rzeczywista długość odcinka 1118 mm.",
+    "en": "Rolling offset: 600 mm east, 800 mm north, 500 mm up. The horizontal triangle gives the offset in plan, the vertical one the rise. The orange line is the true length of the run, 1118 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: довжина просторової ділянки",
+    "pl": "Przykład: długość odcinka przestrzennego",
+    "en": "Example: length of a rolling offset"
+   },
+   "given": [
+    {
+     "uk": "Зміщення: E 600, N 800, UP 500 (мм).",
+     "pl": "Przesunięcie: E 600, N 800, UP 500 (mm).",
+     "en": "Offset: E 600, N 800, UP 500 (mm)."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Зміщення в плані: √(600² + 800²) = √1 000 000 = 1000 мм.",
+     "pl": "Przesunięcie w rzucie: √(600² + 800²) = √1 000 000 = 1000 mm.",
+     "en": "Offset in plan: √(600² + 800²) = √1,000,000 = 1000 mm."
+    },
+    {
+     "uk": "Реальна довжина: √(1000² + 500²) = √1 250 000 ≈ 1118,0 мм.",
+     "pl": "Długość rzeczywista: √(1000² + 500²) = √1 250 000 ≈ 1118,0 mm.",
+     "en": "True length: √(1000² + 500²) = √1,250,000 ≈ 1118.0 mm."
+    },
+    {
+     "uk": "Те саме одразу: √(600² + 800² + 500²) ≈ 1118,0 мм.",
+     "pl": "To samo od razu: √(600² + 800² + 500²) ≈ 1118,0 mm.",
+     "en": "The same in one go: √(600² + 800² + 500²) ≈ 1118.0 mm."
+    },
+    {
+     "uk": "Труба до і після зміщення йде на схід, тому кут відводів: arccos(600 / 1118) ≈ 57,5°.",
+     "pl": "Rura przed i za odsadzeniem biegnie na wschód, więc kąt kolan: arccos(600 / 1118) ≈ 57,5°.",
+     "en": "The pipe runs east before and after the offset, so the elbow angle is arccos(600 / 1118) ≈ 57.5°."
+    }
+   ],
+   "answer": {
+    "uk": "Довжина між робочими точками ≈ 1118 мм, кут відводів ≈ 57,5°.",
+    "pl": "Długość między punktami roboczymi ≈ 1118 mm, kąt kolan ≈ 57,5°.",
+    "en": "Length between work points ≈ 1118 mm, elbow angle ≈ 57.5°."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.rolling",
+   "text": {
+    "uk": "Задайте зміщення по вертикалі V, по горизонталі H і кут відводів — калькулятор просторового зміщення IZO порахує справжнє зміщення, довжину по осі, довжину труби і поворот відводів (roll).",
+    "pl": "Podaj przesunięcie pionowe V, poziome H i kąt kolan — kalkulator odsadzenia przestrzennego IZO obliczy rzeczywiste przesunięcie, długość w osi, długość rury i obrót kolan (roll).",
+    "en": "Enter the vertical offset V, the horizontal offset H and the elbow angle — the IZO rolling offset calculator gives the true offset, travel, pipe cut length and the roll of the elbows."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "ухил",
+     "pl": "spadek",
+     "en": "slope"
+    },
+    {
+     "uk": "спад",
+     "pl": "różnica wysokości (spadek)",
+     "en": "fall"
+    },
+    {
+     "uk": "коса ділянка",
+     "pl": "odcinek ukośny",
+     "en": "skewed run"
+    },
+    {
+     "uk": "заштрихований трикутник",
+     "pl": "zakreskowany trójkąt",
+     "en": "hatched triangle"
+    },
+    {
+     "uk": "просторове зміщення",
+     "pl": "odsadzenie przestrzenne",
+     "en": "rolling offset"
+    },
+    {
+     "uk": "довжина косої ділянки",
+     "pl": "długość odcinka ukośnego",
+     "en": "travel"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Ухил 1:100 на довжині 4500 мм. Який спад?",
+    "pl": "Spadek 1:100 na długości 4500 mm. Jaka jest różnica wysokości?",
+    "en": "Slope 1:100 over 4500 mm. What is the fall?"
+   },
+   "options": [
+    {
+     "uk": "4,5 мм",
+     "pl": "4,5 mm",
+     "en": "4.5 mm"
+    },
+    {
+     "uk": "45 мм",
+     "pl": "45 mm",
+     "en": "45 mm"
+    },
+    {
+     "uk": "450 мм",
+     "pl": "450 mm",
+     "en": "450 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "4500 / 100 = 45 мм (10 мм на метр).",
+    "pl": "4500 / 100 = 45 mm (10 mm na metr).",
+    "en": "4500 / 100 = 45 mm (10 mm per metre)."
+   }
+  },
+  {
+   "q": {
+    "uk": "Скільки відсотків становить ухил 1:200?",
+    "pl": "Ile procent wynosi spadek 1:200?",
+    "en": "What percentage is a 1:200 slope?"
+   },
+   "options": [
+    {
+     "uk": "2 %",
+     "pl": "2 %",
+     "en": "2 %"
+    },
+    {
+     "uk": "5 %",
+     "pl": "5 %",
+     "en": "5 %"
+    },
+    {
+     "uk": "0,5 %",
+     "pl": "0,5 %",
+     "en": "0.5 %"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "1 / 200 × 100 % = 0,5 %, тобто 5 мм на метр.",
+    "pl": "1 / 200 × 100 % = 0,5 %, czyli 5 mm na metr.",
+    "en": "1 / 200 × 100 % = 0.5 %, i.e. 5 mm per metre."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що показує заштрихований трикутник із вертикальною штриховкою?",
+    "pl": "Co pokazuje zakreskowany trójkąt z pionowym kreskowaniem?",
+    "en": "What does a hatched triangle with vertical hatching show?"
+   },
+   "options": [
+    {
+     "uk": "Косу ділянку у вертикальній площині",
+     "pl": "Odcinek ukośny w płaszczyźnie pionowej",
+     "en": "A skewed run in the vertical plane"
+    },
+    {
+     "uk": "Опору",
+     "pl": "Podporę",
+     "en": "A support"
+    },
+    {
+     "uk": "Ухил 1:100",
+     "pl": "Spadek 1:100",
+     "en": "A 1:100 slope"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Вертикальна штриховка — трикутник стоїть вертикально: труба одночасно йде вздовж осі і вгору/вниз.",
+    "pl": "Pionowe kreskowanie — trójkąt stoi pionowo: rura biegnie jednocześnie wzdłuż osi i w górę/w dół.",
+    "en": "Vertical hatching means the triangle stands upright: the pipe runs along an axis and up or down at the same time."
+   }
+  },
+  {
+   "q": {
+    "uk": "Коса ділянка: 800 мм на схід і 800 мм на північ. Довжина між робочими точками?",
+    "pl": "Odcinek ukośny: 800 mm na wschód i 800 mm na północ. Długość między punktami roboczymi?",
+    "en": "Skewed run: 800 mm east and 800 mm north. Length between work points?"
+   },
+   "options": [
+    {
+     "uk": "1600 мм",
+     "pl": "1600 mm",
+     "en": "1600 mm"
+    },
+    {
+     "uk": "800 мм",
+     "pl": "800 mm",
+     "en": "800 mm"
+    },
+    {
+     "uk": "≈ 1131 мм",
+     "pl": "≈ 1131 mm",
+     "en": "≈ 1131 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "√(800² + 800²) = 800 × 1,414 ≈ 1131 мм. Кут — 45°.",
+    "pl": "√(800² + 800²) = 800 × 1,414 ≈ 1131 mm. Kąt — 45°.",
+    "en": "√(800² + 800²) = 800 × 1.414 ≈ 1131 mm. The angle is 45°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Просторове зміщення: E 300, N 400, UP 1200. Реальна довжина?",
+    "pl": "Odsadzenie przestrzenne: E 300, N 400, UP 1200. Długość rzeczywista?",
+    "en": "Rolling offset: E 300, N 400, UP 1200. True length?"
+   },
+   "options": [
+    {
+     "uk": "1300 мм",
+     "pl": "1300 mm",
+     "en": "1300 mm"
+    },
+    {
+     "uk": "1900 мм",
+     "pl": "1900 mm",
+     "en": "1900 mm"
+    },
+    {
+     "uk": "1250 мм",
+     "pl": "1250 mm",
+     "en": "1250 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "√(300² + 400²) = 500 у плані; √(500² + 1200²) = √1 690 000 = 1300 мм.",
+    "pl": "√(300² + 400²) = 500 w rzucie; √(500² + 1200²) = √1 690 000 = 1300 mm.",
+    "en": "√(300² + 400²) = 500 in plan; √(500² + 1200²) = √1,690,000 = 1300 mm."
+   }
+  }
+ ]
+}

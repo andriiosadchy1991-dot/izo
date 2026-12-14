@@ -1,0 +1,502 @@
+{
+ "id": "fit-04",
+ "title": {
+  "uk": "Інші з’єднання і арматура",
+  "pl": "Inne połączenia i armatura",
+  "en": "Other joints and valves"
+ },
+ "summary": {
+  "uk": "Різьба, зварювання в розтруб, грувові муфти, обтискні фітинги, компенсатори і правильна орієнтація арматури.",
+  "pl": "Gwinty, spawanie kielichowe, złącza rowkowe, złączki zaciskowe, kompensatory i prawidłowa orientacja armatury.",
+  "en": "Threads, socket welds, grooved couplings, compression fittings, expansion joints and correct valve orientation."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Крім стикового зварювання і фланців, на трубопроводах трапляються й інші з’єднання. Кожне має свої правила монтажу; помилка в дрібниці (зазор, кількість обертів, напрямок стрілки) — типова причина протікання.",
+    "pl": "Oprócz spawania doczołowego i kołnierzy na rurociągach spotyka się też inne połączenia. Każde ma swoje zasady montażu; błąd w drobiazgu (szczelina, liczba obrotów, kierunek strzałki) to typowa przyczyna nieszczelności.",
+    "en": "Besides butt welds and flanges, piping uses several other joints. Each has its own fitting rules; a mistake in a detail (a gap, the number of turns, the direction of an arrow) is a typical cause of leaks."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Різьбові з’єднання",
+    "pl": "Połączenia gwintowane",
+    "en": "Threaded joints"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-threaded.svg",
+   "caption": {
+    "uk": "Конічна трубна різьба: зовнішня різьба труби входить у муфту, ущільнення — на самій різьбі (оранжевим — стрічка PTFE). E — довжина згвинчування.",
+    "pl": "Gwint rurowy stożkowy: gwint zewnętrzny rury wchodzi w mufę, uszczelnienie jest na samym gwincie (na pomarańczowo — taśma PTFE). E — długość wkręcenia.",
+    "en": "Tapered pipe thread: the external thread of the pipe enters the coupling and seals on the thread itself (orange — PTFE tape). E — thread engagement."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**NPT** (ASME B1.20.1) — американська конічна різьба, кут профілю 60°.",
+     "pl": "**NPT** (ASME B1.20.1) — amerykański gwint stożkowy, kąt zarysu 60°.",
+     "en": "**NPT** (ASME B1.20.1) — American taper thread, 60° thread angle."
+    },
+    {
+     "uk": "**BSPT / R, Rc** (ISO 7-1) — британська конічна різьба, кут 55°. **BSPP / G** (ISO 228-1) — циліндрична, ущільнюється шайбою або кільцем, а не різьбою.",
+     "pl": "**BSPT / R, Rc** (ISO 7-1) — brytyjski gwint stożkowy, kąt 55°. **BSPP / G** (ISO 228-1) — walcowy, uszczelniany podkładką lub pierścieniem, a nie gwintem.",
+     "en": "**BSPT / R, Rc** (ISO 7-1) — British taper thread, 55° angle. **BSPP / G** (ISO 228-1) — parallel, sealed with a washer or O-ring, not on the thread."
+    },
+    {
+     "uk": "NPT і BSP не взаємозамінні: при схожих розмірах у них різний кут профілю і, для більшості розмірів, різний крок.",
+     "pl": "NPT i BSP nie są zamienne: przy podobnych wymiarach mają inny kąt zarysu i dla większości rozmiarów inny skok.",
+     "en": "NPT and BSP are not interchangeable: though similar in size, they have a different thread angle and, for most sizes, a different pitch."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Стрічку PTFE намотують за напрямком різьби (за годинниковою стрілкою, якщо дивитися на торець труби), 2–3 шари, перший виток різьби залишають вільним. Якщо специфікація вимагає обварювання різьби (seal weld), стрічку не використовують.",
+    "pl": "Taśmę PTFE nawija się zgodnie z kierunkiem gwintu (zgodnie z ruchem wskazówek zegara, patrząc na czoło rury), 2–3 warstwy, pierwszy zwój gwintu pozostawia się wolny. Jeżeli specyfikacja wymaga zaspawania gwintu (seal weld), taśmy się nie stosuje.",
+    "en": "Wrap PTFE tape in the direction of the thread (clockwise looking at the pipe end), 2–3 layers, leaving the first thread bare. If the specification calls for a seal weld, no tape is used."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Зварювання в розтруб (socket weld)",
+    "pl": "Spawanie kielichowe (socket weld)",
+    "en": "Socket weld joints"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Фітинги під зварювання в розтруб (ASME B16.11) застосовують на малих діаметрах, зазвичай до 2\". Труба вставляється в розтруб і приварюється кутовим швом зовні.",
+    "pl": "Kształtki do spawania kielichowego (ASME B16.11) stosuje się na małych średnicach, zwykle do 2\". Rurę wsuwa się w gniazdo i spawa spoiną pachwinową od zewnątrz.",
+    "en": "Socket weld fittings (ASME B16.11) are used on small bores, usually up to 2\". The pipe is inserted into the socket and fillet-welded on the outside."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-socket-weld.svg",
+   "caption": {
+    "uk": "Розріз з’єднання в розтруб. Між торцем труби і дном розтруба залишають зазор близько 1.5 мм (оранжевим). Червоним — кутовий шов.",
+    "pl": "Przekrój połączenia kielichowego. Między czołem rury a dnem gniazda pozostawia się szczelinę ok. 1,5 mm (na pomarańczowo). Na czerwono — spoina pachwinowa.",
+    "en": "Section through a socket weld. A gap of about 1.5 mm is left between the pipe end and the bottom of the socket (orange). Fillet weld in red."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Не впирайте трубу в дно розтруба. Під час зварювання і охолодження шов стягує деталі, а без зазору в корені шва виникають тріщини. Зазор близько 1.5 мм перед зварюванням вимагає, зокрема, ASME B31.3.",
+    "pl": "Nie dopychaj rury do dna gniazda. Podczas spawania i stygnięcia spoina ściąga elementy, a bez szczeliny w grani powstają pęknięcia. Szczelinę ok. 1,5 mm przed spawaniem wymaga m.in. ASME B31.3.",
+    "en": "Do not bottom the pipe in the socket. The weld pulls the parts together as it cools, and without a gap the root cracks. A gap of about 1.5 mm before welding is required, among others, by ASME B31.3."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Вставте трубу до упору і зробіть мітку на трубі по торцю розтруба.",
+     "pl": "Wsuń rurę do oporu i zaznacz na rurze krawędź gniazda.",
+     "en": "Push the pipe to the bottom and mark the pipe at the face of the socket."
+    },
+    {
+     "uk": "Відтягніть трубу на 1.5 мм — мітка відійде від торця на 1.5 мм.",
+     "pl": "Odsuń rurę o 1,5 mm — znacznik odsunie się od krawędzi o 1,5 mm.",
+     "en": "Pull the pipe back 1.5 mm — the mark moves 1.5 mm off the socket face."
+    },
+    {
+     "uk": "Прихопіть і перевірте мітку ще раз: інспектор може перевірити зазор по ній після зварювання.",
+     "pl": "Sczep i sprawdź znacznik jeszcze raz: inspektor może po nim sprawdzić szczelinę po spawaniu.",
+     "en": "Tack and check the mark again: the inspector can verify the gap from it after welding."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: труба між двома відводами під розтруб",
+    "pl": "Przykład: rura między dwoma kolanami kielichowymi",
+    "en": "Example: pipe between two socket weld elbows"
+   },
+   "given": [
+    {
+     "uk": "Розмір між осями C = 500 мм",
+     "pl": "Wymiar między osiami C = 500 mm",
+     "en": "Centre-to-centre C = 500 mm"
+    },
+    {
+     "uk": "Від центру відводу до дна розтруба A = 25 мм (з каталогу виробника, значення для прикладу)",
+     "pl": "Od środka kolana do dna gniazda A = 25 mm (z katalogu producenta, wartość przykładowa)",
+     "en": "Elbow centre to socket bottom A = 25 mm (from the maker’s catalogue, example value)"
+    },
+    {
+     "uk": "Зазор 1.5 мм на кожному кінці",
+     "pl": "Szczelina 1,5 mm na każdym końcu",
+     "en": "Gap 1.5 mm at each end"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Торець труби лежить на A + 1.5 = 26.5 мм від центру відводу",
+     "pl": "Czoło rury leży A + 1,5 = 26,5 mm od środka kolana",
+     "en": "The pipe end sits A + 1.5 = 26.5 mm from the elbow centre"
+    },
+    {
+     "uk": "L = C − 2 × (A + 1.5) = 500 − 53 = 447 мм",
+     "pl": "L = C − 2 × (A + 1,5) = 500 − 53 = 447 mm",
+     "en": "L = C − 2 × (A + 1.5) = 500 − 53 = 447 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Ріжемо трубу **447 мм**.",
+    "pl": "Tniemy rurę **447 mm**.",
+    "en": "Cut the pipe to **447 mm**."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Грувові (жолобкові) муфти",
+    "pl": "Złącza rowkowe",
+    "en": "Grooved couplings"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-grooved.svg",
+   "caption": {
+    "uk": "Грувове з’єднання в розрізі: на кінцях труб накатані або проточені канавки, у них заходять виступи корпусу муфти. Ущільнює гумова манжета (оранжевим), корпус стягують болтами.",
+    "pl": "Złącze rowkowe w przekroju: na końcach rur są walcowane lub toczone rowki, w które wchodzą występy obudowy złącza. Uszczelnia gumowa uszczelka (na pomarańczowo), obudowę skręca się śrubami.",
+    "en": "Grooved joint in section: the pipe ends are roll-grooved or cut-grooved, and the coupling housing keys into the grooves. A rubber gasket seals (orange), and the housing is bolted together."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Такі муфти швидко монтуються без зварювання: пожежогасіння, вода, системи охолодження, на суднах — у дозволених системах. Розміри канавки, змащення манжети і момент болтів — строго за інструкцією виробника муфти.",
+    "pl": "Takie złącza montuje się szybko i bez spawania: instalacje przeciwpożarowe, wodne, chłodzenia, na statkach — w dopuszczonych systemach. Wymiary rowka, smarowanie uszczelki i moment śrub — ściśle według instrukcji producenta złącza.",
+    "en": "These couplings install quickly with no welding: fire protection, water, cooling systems and, on ships, systems where they are approved. Groove dimensions, gasket lubrication and bolt torque strictly follow the coupling maker’s instructions."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Болти муфти затягують по черзі, рівномірно, доки половинки корпусу не зійдуться так, як вимагає інструкція (у багатьох моделей — метал до металу). Не змішуйте муфти і манжети різних виробників.",
+    "pl": "Śruby złącza dokręca się na przemian i równomiernie, aż połówki obudowy zejdą się tak, jak wymaga instrukcja (w wielu modelach — metal do metalu). Nie mieszaj złączy i uszczelek różnych producentów.",
+    "en": "Tighten the coupling bolts alternately and evenly until the housing halves meet as the instructions require (on many models, metal to metal). Do not mix couplings and gaskets from different makers."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Обтискні (компресійні) фітинги",
+    "pl": "Złączki zaciskowe",
+    "en": "Compression fittings"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-compression.svg",
+   "caption": {
+    "uk": "Обтискний фітинг для трубки: A — накидна гайка, B — обтискне кільце (оранжеве), C — корпус, D — трубка. Гайка насуває кільце на конус корпусу, і кільце врізається в трубку.",
+    "pl": "Złączka zaciskowa do rurki: A — nakrętka, B — pierścień zaciskowy (pomarańczowy), C — korpus, D — rurka. Nakrętka wpycha pierścień na stożek korpusu, a pierścień wcina się w rurkę.",
+    "en": "Compression fitting for tubing: A — nut, B — ferrule (orange), C — body, D — tube. The nut drives the ferrule onto the cone of the body and the ferrule bites into the tube."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Трубку ріжуть під прямим кутом і знімають задирки.",
+     "pl": "Rurkę tnie się pod kątem prostym i usuwa zadziory.",
+     "en": "Cut the tube square and deburr it."
+    },
+    {
+     "uk": "Трубку вставляють до упору в корпус, гайку затягують рукою, потім ключем на кількість обертів за інструкцією (для багатьох двокільцевих фітингів від 1/4\" — 1¼ оберту).",
+     "pl": "Rurkę wsuwa się do oporu w korpus, nakrętkę dokręca ręcznie, potem kluczem o liczbę obrotów według instrukcji (dla wielu złączek dwupierścieniowych od 1/4\" — 1¼ obrotu).",
+     "en": "Push the tube fully into the body, run the nut up finger-tight, then turn it with a spanner by the number of turns in the instructions (for many double-ferrule fittings from 1/4\": 1¼ turns)."
+    },
+    {
+     "uk": "Не змішуйте кільця і гайки різних виробників.",
+     "pl": "Nie mieszaj pierścieni i nakrętek różnych producentów.",
+     "en": "Do not mix ferrules and nuts from different makers."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Компенсатори і гнучкі шланги",
+    "pl": "Kompensatory i węże elastyczne",
+    "en": "Expansion joints and flexible hoses"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-bellows.svg",
+   "caption": {
+    "uk": "Сильфонний компенсатор між фланцями. Оранжевим — транспортні фіксатори (shipping bars), які тримають компенсатор у монтажній довжині.",
+    "pl": "Kompensator mieszkowy między kołnierzami. Na pomarańczowo — blokady transportowe (shipping bars), które utrzymują kompensator w długości montażowej.",
+    "en": "Bellows expansion joint between flanges. Orange: shipping bars that hold the joint at its installed length."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Компенсатор ставлять на монтажну довжину з креслення. Ним не можна «виправляти» неспіввісність або недостатню довжину труби.",
+     "pl": "Kompensator montuje się na długość montażową z rysunku. Nie wolno nim „poprawiać” niewspółosiowości ani za krótkiej rury.",
+     "en": "Install the joint at the length shown on the drawing. Never use it to take up misalignment or a short pipe."
+    },
+    {
+     "uk": "Транспортні фіксатори знімають після того, як лінію повністю змонтовано і закріплено на опорах, — у момент, визначений інструкцією виробника (як правило, до випробування тиском і пуску).",
+     "pl": "Blokady transportowe zdejmuje się po pełnym zmontowaniu linii i zamocowaniu jej na podporach — w chwili określonej w instrukcji producenta (zwykle przed próbą ciśnieniową i rozruchem).",
+     "en": "Shipping bars are removed after the line is fully installed and anchored — at the point stated by the maker (usually before pressure testing and start-up)."
+    },
+    {
+     "uk": "Якщо на компенсаторі є стрілка потоку (є внутрішня гільза), вона має збігатися з напрямком потоку.",
+     "pl": "Jeżeli na kompensatorze jest strzałka przepływu (ma tuleję wewnętrzną), musi być zgodna z kierunkiem przepływu.",
+     "en": "If the joint has a flow arrow (it has an internal liner), it must match the flow direction."
+    },
+    {
+     "uk": "Гнучкий шланг не можна скручувати і згинати менше за мінімальний радіус; біля кінцевих фітингів має бути пряма ділянка.",
+     "pl": "Węża elastycznego nie wolno skręcać ani giąć poniżej minimalnego promienia; przy końcówkach musi być odcinek prosty.",
+     "en": "Never twist a flexible hose or bend it tighter than its minimum radius; keep it straight next to the end fittings."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Захищайте сильфон від бризок зварювання і не пропускайте через нього зварювальний струм (масу кріпіть з того ж боку, де варите). Пропалений сильфон доведеться замінити.",
+    "pl": "Chroń mieszek przed odpryskami spawalniczymi i nie przepuszczaj przez niego prądu spawania (masę mocuj po tej samej stronie, po której spawasz). Przepalony mieszek trzeba wymienić.",
+    "en": "Protect the bellows from weld spatter and never let welding current pass through it (clamp the earth on the same side you are welding). A burnt bellows has to be replaced."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Орієнтація арматури",
+    "pl": "Orientacja armatury",
+    "en": "Valve orientation"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-04-valve.svg",
+   "caption": {
+    "uk": "Ліворуч — стрілка потоку на корпусі клапана (оранжева) має збігатися з напрямком потоку на кресленні. Праворуч — положення шпинделя: вгору і під кутом угору — добре (зелене), горизонтально — лише якщо дозволено (оранжеве), нижче горизонталі — ні (червоне).",
+    "pl": "Po lewej — strzałka przepływu na korpusie zaworu (pomarańczowa) musi być zgodna z kierunkiem przepływu na rysunku. Po prawej — położenie wrzeciona: w górę i skośnie w górę — dobrze (zielone), poziomo — tylko jeśli dopuszczono (pomarańczowe), poniżej poziomu — nie (czerwone).",
+    "en": "Left: the flow arrow on the valve body (orange) must match the flow direction on the drawing. Right: stem position: up and inclined up — good (green), horizontal — only if allowed (orange), below horizontal — no (red)."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Стрілку на корпусі обов’язково мають запірні клапани (globe), зворотні клапани і регулюючі клапани. Засувки і більшість кульових кранів двонаправлені, але не всі — перевіряйте маркування.",
+     "pl": "Strzałkę na korpusie muszą mieć zawory grzybkowe (globe), zwrotne i regulacyjne. Zasuwy i większość zaworów kulowych są dwukierunkowe, ale nie wszystkie — sprawdzaj cechowanie.",
+     "en": "Globe valves, check valves and control valves always carry a flow arrow. Gate valves and most ball valves are bidirectional, but not all — check the marking."
+    },
+    {
+     "uk": "Шпиндель нижче горизонталі — погано: у кришці збирається бруд, сальник протікає на людей і обладнання.",
+     "pl": "Wrzeciono poniżej poziomu — źle: w pokrywie gromadzą się zanieczyszczenia, a dławnica przecieka na ludzi i urządzenia.",
+     "en": "A stem below horizontal is bad: dirt collects in the bonnet and the packing leaks onto people and equipment."
+    },
+    {
+     "uk": "Положення штурвала показане на ізометрії. Якщо його не видно — запитайте майстра до монтажу, а не після.",
+     "pl": "Położenie pokrętła jest pokazane na izometrii. Jeżeli go nie widać — zapytaj mistrza przed montażem, a nie po.",
+     "en": "The handwheel position is shown on the isometric. If it is not clear, ask the supervisor before fitting, not after."
+    },
+    {
+     "uk": "Зворотний клапан з поворотною заслінкою (swing check) ставлять на горизонтальній ділянці або на вертикальній з потоком угору.",
+     "pl": "Zawór zwrotny klapowy (swing check) montuje się na odcinku poziomym lub pionowym z przepływem w górę.",
+     "en": "A swing check valve goes in a horizontal line or a vertical line with upward flow."
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "tool": "protractor",
+   "text": {
+    "uk": "Транспортир IZO допоможе перевірити кут положення шпинделя або штурвала.",
+    "pl": "Kątomierz IZO pomoże sprawdzić kąt położenia wrzeciona lub pokrętła.",
+    "en": "The IZO protractor helps you check the angle of a stem or handwheel."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "різьбове з’єднання",
+     "pl": "połączenie gwintowane",
+     "en": "threaded joint"
+    },
+    {
+     "uk": "зварювання в розтруб",
+     "pl": "spawanie kielichowe",
+     "en": "socket weld"
+    },
+    {
+     "uk": "грувова муфта",
+     "pl": "złącze rowkowe",
+     "en": "grooved coupling"
+    },
+    {
+     "uk": "обтискне кільце",
+     "pl": "pierścień zaciskowy",
+     "en": "ferrule"
+    },
+    {
+     "uk": "сильфонний компенсатор",
+     "pl": "kompensator mieszkowy",
+     "en": "bellows expansion joint"
+    },
+    {
+     "uk": "транспортний фіксатор",
+     "pl": "blokada transportowa",
+     "en": "shipping bar"
+    },
+    {
+     "uk": "шпиндель",
+     "pl": "wrzeciono",
+     "en": "stem"
+    },
+    {
+     "uk": "зворотний клапан",
+     "pl": "zawór zwrotny",
+     "en": "check valve"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який зазор залишають між торцем труби і дном розтруба перед зварюванням?",
+    "pl": "Jaką szczelinę pozostawia się między czołem rury a dnem gniazda przed spawaniem?",
+    "en": "What gap is left between the pipe end and the bottom of the socket before welding?"
+   },
+   "options": [
+    {
+     "uk": "Без зазору, труба до упору",
+     "pl": "Bez szczeliny, rura do oporu",
+     "en": "No gap, pipe bottomed"
+    },
+    {
+     "uk": "Близько 1.5 мм",
+     "pl": "Ok. 1,5 mm",
+     "en": "About 1.5 mm"
+    },
+    {
+     "uk": "5–6 мм",
+     "pl": "5–6 mm",
+     "en": "5–6 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Близько 1.5 мм — щоб при усадці шва в корені не виникли тріщини.",
+    "pl": "Ok. 1,5 mm — aby przy skurczu spoiny w grani nie powstały pęknięcia.",
+    "en": "About 1.5 mm — so the root does not crack as the weld shrinks."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чи можна вкрутити різьбу NPT у муфту BSPT?",
+    "pl": "Czy można wkręcić gwint NPT w mufę BSPT?",
+    "en": "Can an NPT thread be screwed into a BSPT coupling?"
+   },
+   "options": [
+    {
+     "uk": "Так, розміри однакові",
+     "pl": "Tak, wymiary są takie same",
+     "en": "Yes, the sizes are the same"
+    },
+    {
+     "uk": "Ні, різні кут профілю і, як правило, крок",
+     "pl": "Nie, inny kąt zarysu i z reguły skok",
+     "en": "No, different thread angle and, as a rule, pitch"
+    },
+    {
+     "uk": "Так, якщо намотати більше стрічки",
+     "pl": "Tak, jeśli nawinąć więcej taśmy",
+     "en": "Yes, with more tape"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "NPT має кут 60°, BSPT — 55°, і для більшості розмірів кроки різні. Таке з’єднання не буде герметичним.",
+    "pl": "NPT ma kąt 60°, BSPT — 55°, a dla większości rozmiarów skoki są różne. Takie połączenie nie będzie szczelne.",
+    "en": "NPT has a 60° angle, BSPT 55°, and most sizes have a different pitch. Such a joint will not seal."
+   }
+  },
+  {
+   "q": {
+    "uk": "Коли знімають транспортні фіксатори компенсатора?",
+    "pl": "Kiedy zdejmuje się blokady transportowe kompensatora?",
+    "en": "When are the shipping bars of an expansion joint removed?"
+   },
+   "options": [
+    {
+     "uk": "Перед монтажем",
+     "pl": "Przed montażem",
+     "en": "Before installation"
+    },
+    {
+     "uk": "Після повного монтажу і закріплення лінії, у момент за інструкцією виробника",
+     "pl": "Po pełnym zmontowaniu i zamocowaniu linii, w chwili określonej w instrukcji producenta",
+     "en": "After the line is fully installed and anchored, at the point given by the maker"
+    },
+    {
+     "uk": "Ніколи",
+     "pl": "Nigdy",
+     "en": "Never"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "До монтажу вони тримають монтажну довжину; не зняті вчасно — компенсатор не працюватиме. Момент визначає інструкція виробника.",
+    "pl": "Przed montażem utrzymują długość montażową; niezdjęte na czas — kompensator nie będzie pracował. Moment określa instrukcja producenta.",
+    "en": "Until installed they hold the set length; if left on, the joint cannot work. The maker’s instructions define when."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яке положення шпинделя клапана неприпустиме без особливого дозволу?",
+    "pl": "Które położenie wrzeciona zaworu jest niedopuszczalne bez szczególnej zgody?",
+    "en": "Which valve stem position is not acceptable without special approval?"
+   },
+   "options": [
+    {
+     "uk": "Вертикально вгору",
+     "pl": "Pionowo w górę",
+     "en": "Vertically up"
+    },
+    {
+     "uk": "Під 45° угору",
+     "pl": "Pod kątem 45° w górę",
+     "en": "45° upwards"
+    },
+    {
+     "uk": "Вниз, нижче горизонталі",
+     "pl": "W dół, poniżej poziomu",
+     "en": "Downwards, below horizontal"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Шпиндель униз — бруд у кришці і протікання сальника на людей.",
+    "pl": "Wrzeciono w dół — zanieczyszczenia w pokrywie i przecieki dławnicy na ludzi.",
+    "en": "Stem down — dirt in the bonnet and packing leaks onto people."
+   }
+  }
+ ]
+}

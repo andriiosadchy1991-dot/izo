@@ -1,0 +1,654 @@
+{
+ "id": "fit-01",
+ "title": {
+  "uk": "Відводи: типи, виліт, обрізання",
+  "pl": "Kolana: rodzaje, wymiar, przycinanie",
+  "en": "Elbows: types, take-out and cutting"
+ },
+ "summary": {
+  "uk": "Відводи 90° і 45°, LR і SR, таблиця вилотів за ASME B16.9 і як обрізати відвід на потрібний кут.",
+  "pl": "Kolana 90° i 45°, LR i SR, tabela wymiarów wg ASME B16.9 i jak przyciąć kolano na wymagany kąt.",
+  "en": "90° and 45° elbows, LR and SR, take-out table to ASME B16.9 and how to cut an elbow to any angle."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що таке відвід",
+    "pl": "Czym jest kolano",
+    "en": "What an elbow is"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Відвід** — це фасонна деталь, яка змінює напрямок трубопроводу. Найчастіше трапляються відводи на 90° і на 45°. Приварні відводи для стикового зварювання виготовляють за стандартом **ASME B16.9** (у Європі також EN 10253).",
+    "pl": "**Kolano** to kształtka, która zmienia kierunek rurociągu. Najczęściej spotyka się kolana 90° i 45°. Kolana do spawania doczołowego produkuje się według normy **ASME B16.9** (w Europie także EN 10253).",
+    "en": "An **elbow** is a fitting that changes the direction of a pipeline. The most common elbows are 90° and 45°. Butt-weld elbows are made to **ASME B16.9** (in Europe also EN 10253)."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Відводи відрізняються **радіусом гину R** — відстанню від центру гину до осі труби. Радіус задають у частках номінального діаметра D.",
+    "pl": "Kolana różnią się **promieniem gięcia R** — odległością od środka łuku do osi rury. Promień podaje się jako krotność średnicy nominalnej D.",
+    "en": "Elbows differ by their **bend radius R** — the distance from the centre of the bend to the pipe centreline. The radius is given as a multiple of the nominal diameter D."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-lr-sr.svg",
+   "caption": {
+    "uk": "Ліворуч — відвід з довгим радіусом (LR, R = 1.5D), праворуч — з коротким радіусом (SR, R = 1D). Діаметр D однаковий, але SR значно компактніший.",
+    "pl": "Po lewej kolano o długim promieniu (LR, R = 1.5D), po prawej o krótkim promieniu (SR, R = 1D). Średnica D jest taka sama, ale SR jest znacznie bardziej zwarte.",
+    "en": "Left: long radius elbow (LR, R = 1.5D). Right: short radius elbow (SR, R = 1D). The diameter D is the same, but the SR elbow is much more compact."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**LR (long radius), R = 1.5D** — стандартний відвід. Якщо на кресленні не вказано інше, мається на увазі саме LR.",
+     "pl": "**LR (long radius), R = 1.5D** — kolano standardowe. Jeżeli rysunek nie mówi inaczej, chodzi właśnie o LR.",
+     "en": "**LR (long radius), R = 1.5D** — the standard elbow. Unless the drawing says otherwise, an elbow means LR."
+    },
+    {
+     "uk": "**SR (short radius), R = 1D** — ставлять там, де мало місця. Має більший опір потоку; ставити його замість LR можна лише якщо так написано у специфікації.",
+     "pl": "**SR (short radius), R = 1D** — stosuje się tam, gdzie brakuje miejsca. Ma większy opór przepływu; montować go zamiast LR wolno tylko wtedy, gdy przewiduje to specyfikacja.",
+     "en": "**SR (short radius), R = 1D** — used where space is tight. It has higher flow resistance; fit it instead of an LR only when the specification allows it."
+    },
+    {
+     "uk": "**Гнуті коліна (bends) 3D, 5D** — труба, зігнута з радіусом 3D або 5D, зазвичай із прямими ділянками на кінцях. Застосовують на магістралях і там, де проходить скребок (pig).",
+     "pl": "**Łuki gięte (bends) 3D, 5D** — rura gięta z promieniem 3D lub 5D, zwykle z prostymi odcinkami na końcach. Stosuje się je na rurociągach przesyłowych i tam, gdzie przechodzi tłok czyszczący (pig).",
+     "en": "**Bends 3D, 5D** — pipe bent to a radius of 3D or 5D, usually with straight tangent ends. Used on transmission lines and wherever a pig has to pass."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-radii.svg",
+   "caption": {
+    "uk": "Порівняння радіусів гину для однієї труби: 1D (SR), 1.5D (LR, найпоширеніший), 3D і 5D (гнуті коліна). Чим більший радіус, тим плавніший поворот і тим більше місця він займає.",
+    "pl": "Porównanie promieni gięcia dla tej samej rury: 1D (SR), 1.5D (LR, najczęstszy), 3D i 5D (łuki gięte). Im większy promień, tym łagodniejszy zakręt i tym więcej miejsca zajmuje.",
+    "en": "Bend radii compared for one pipe: 1D (SR), 1.5D (LR, the most common), 3D and 5D (bends). The larger the radius, the smoother the turn and the more space it takes."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Виліт відводу (take-out)",
+    "pl": "Wymiar kolana od osi do czoła (take-out)",
+    "en": "Elbow take-out (centre-to-end)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Найважливіший розмір відводу для монтажника — **виліт** (англ. take-out, centre-to-end). Це відстань від **робочої точки W** (точки перетину осей труб) до торця відводу. Саме його віднімають від розмірів з креслення, щоб отримати довжину прямої труби.",
+    "pl": "Najważniejszy wymiar kolana dla montera to **wymiar od osi do czoła** (ang. take-out, centre-to-end). To odległość od **punktu roboczego W** (punktu przecięcia osi rur) do czoła kolana. Właśnie ten wymiar odejmuje się od wymiarów z rysunku, aby otrzymać długość prostej rury.",
+    "en": "The most important elbow dimension for a fitter is the **take-out** (centre-to-end). It is the distance from the **working point W** (where the pipe centrelines intersect) to the end face of the elbow. This is what you subtract from drawing dimensions to get the straight pipe length."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-takeout-90.svg",
+   "caption": {
+    "uk": "Відвід 90°: виліт A однаковий в обох напрямках і дорівнює радіусу R. Для LR A = 1.5D, наприклад для 6\" A = 229 мм.",
+    "pl": "Kolano 90°: wymiar A jest taki sam w obu kierunkach i równy promieniowi R. Dla LR A = 1.5D, np. dla 6\" A = 229 mm.",
+    "en": "90° elbow: the take-out A is the same in both directions and equals the radius R. For LR, A = 1.5D, e.g. A = 229 mm for 6\"."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометричне креслення дає розміри **між осями**, тобто між робочими точками. Труба ж ріжеться від торця до торця. Тому з кожного розміру віднімають вилоти відводів на обох кінцях і зазори під зварювання.",
+    "pl": "Rysunek izometryczny podaje wymiary **między osiami**, czyli między punktami roboczymi. Rurę tnie się natomiast od czoła do czoła. Dlatego od każdego wymiaru odejmuje się wymiary kolan na obu końcach oraz szczeliny spawalnicze.",
+    "en": "An isometric drawing gives dimensions **between centrelines**, i.e. between working points. Pipe, however, is cut face to face. So from every dimension you subtract the elbow take-outs at both ends and the weld gaps."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-pipe-length.svg",
+   "caption": {
+    "uk": "Довжина прямої труби між двома відводами: від розміру C між осями віднімають два вилоти T і два зазори g під кореневий шов.",
+    "pl": "Długość prostej rury między dwoma kolanami: od wymiaru C między osiami odejmuje się dwa wymiary T i dwie szczeliny g pod przetop.",
+    "en": "Straight pipe length between two elbows: from the centre-to-centre dimension C subtract two take-outs T and two root gaps g."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = C − T1 − T2 − n·g",
+   "where": [
+    {
+     "uk": "L — довжина труби для різання, мм",
+     "pl": "L — długość rury do cięcia, mm",
+     "en": "L — cut length of the pipe, mm"
+    },
+    {
+     "uk": "C — розмір з креслення між робочими точками, мм",
+     "pl": "C — wymiar z rysunku między punktami roboczymi, mm",
+     "en": "C — drawing dimension between working points, mm"
+    },
+    {
+     "uk": "T1, T2 — вилоти деталей на кінцях, мм",
+     "pl": "T1, T2 — wymiary kształtek na końcach, mm",
+     "en": "T1, T2 — take-outs of the fittings at each end, mm"
+    },
+    {
+     "uk": "n·g — кількість швів × зазор (зазвичай 2 × 1.6…3 мм)",
+     "pl": "n·g — liczba spoin × szczelina (zwykle 2 × 1,6…3 mm)",
+     "en": "n·g — number of welds × root gap (usually 2 × 1.6–3 mm)"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: труба між двома відводами 6\" LR 90°",
+    "pl": "Przykład: rura między dwoma kolanami 6\" LR 90°",
+    "en": "Example: pipe between two 6\" LR 90° elbows"
+   },
+   "given": [
+    {
+     "uk": "Розмір між осями на кресленні C = 1000 мм",
+     "pl": "Wymiar między osiami na rysunku C = 1000 mm",
+     "en": "Centre-to-centre on the drawing C = 1000 mm"
+    },
+    {
+     "uk": "Відвід 6\" LR 90°: виліт T = 229 мм (ASME B16.9)",
+     "pl": "Kolano 6\" LR 90°: wymiar T = 229 mm (ASME B16.9)",
+     "en": "6\" LR 90° elbow: take-out T = 229 mm (ASME B16.9)"
+    },
+    {
+     "uk": "Зазор під зварювання g = 3 мм, швів 2",
+     "pl": "Szczelina spawalnicza g = 3 mm, 2 spoiny",
+     "en": "Root gap g = 3 mm, 2 welds"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Вилоти: 2 × 229 = 458 мм",
+     "pl": "Wymiary kolan: 2 × 229 = 458 mm",
+     "en": "Take-outs: 2 × 229 = 458 mm"
+    },
+    {
+     "uk": "Зазори: 2 × 3 = 6 мм",
+     "pl": "Szczeliny: 2 × 3 = 6 mm",
+     "en": "Gaps: 2 × 3 = 6 mm"
+    },
+    {
+     "uk": "L = 1000 − 458 − 6 = 536 мм",
+     "pl": "L = 1000 − 458 − 6 = 536 mm",
+     "en": "L = 1000 − 458 − 6 = 536 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Ріжемо трубу довжиною **536 мм**.",
+    "pl": "Tniemy rurę o długości **536 mm**.",
+    "en": "Cut the pipe to **536 mm**."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Таблиця вилотів (ASME B16.9)",
+    "pl": "Tabela wymiarów kolan (ASME B16.9)",
+    "en": "Take-out table (ASME B16.9)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Значення в міліметрах, округлені; OD — за ASME B36.10M. A — виліт відводу 90°, B — виліт відводу 45°. Для 1/2\" виліт LR 90° становить 38 мм (як для 1\"), а не 1.5D, тому для малих діаметрів беріть розміри з таблиці, а не рахуйте.",
+    "pl": "Wartości w milimetrach, zaokrąglone; OD wg ASME B36.10M. A — wymiar kolana 90°, B — wymiar kolana 45°. Dla 1/2\" wymiar LR 90° wynosi 38 mm (tak jak dla 1\"), a nie 1,5D, dlatego dla małych średnic wymiary trzeba brać z tabeli, a nie liczyć.",
+    "en": "Values in millimetres, rounded; OD to ASME B36.10M. A — take-out of a 90° elbow, B — take-out of a 45° elbow. For 1/2\" the LR 90° take-out is 38 mm (the same as 1\"), not 1.5D, so for small sizes take the values from the table, do not calculate them."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "NPS",
+    "DN",
+    "OD",
+    {
+     "uk": "LR 90° A",
+     "pl": "LR 90° A",
+     "en": "LR 90° A"
+    },
+    {
+     "uk": "LR 45° B",
+     "pl": "LR 45° B",
+     "en": "LR 45° B"
+    },
+    {
+     "uk": "SR 90° A",
+     "pl": "SR 90° A",
+     "en": "SR 90° A"
+    }
+   ],
+   "rows": [
+    [
+     "1/2",
+     "15",
+     "21.3",
+     "38",
+     "16",
+     "—"
+    ],
+    [
+     "3/4",
+     "20",
+     "26.7",
+     "29",
+     "11",
+     "—"
+    ],
+    [
+     "1",
+     "25",
+     "33.4",
+     "38",
+     "22",
+     "25"
+    ],
+    [
+     "1 1/4",
+     "32",
+     "42.2",
+     "48",
+     "25",
+     "32"
+    ],
+    [
+     "1 1/2",
+     "40",
+     "48.3",
+     "57",
+     "29",
+     "38"
+    ],
+    [
+     "2",
+     "50",
+     "60.3",
+     "76",
+     "35",
+     "51"
+    ],
+    [
+     "2 1/2",
+     "65",
+     "73.0",
+     "95",
+     "44",
+     "64"
+    ],
+    [
+     "3",
+     "80",
+     "88.9",
+     "114",
+     "51",
+     "76"
+    ],
+    [
+     "4",
+     "100",
+     "114.3",
+     "152",
+     "64",
+     "102"
+    ],
+    [
+     "5",
+     "125",
+     "141.3",
+     "190",
+     "79",
+     "127"
+    ],
+    [
+     "6",
+     "150",
+     "168.3",
+     "229",
+     "95",
+     "152"
+    ],
+    [
+     "8",
+     "200",
+     "219.1",
+     "305",
+     "127",
+     "203"
+    ],
+    [
+     "10",
+     "250",
+     "273.0",
+     "381",
+     "159",
+     "254"
+    ],
+    [
+     "12",
+     "300",
+     "323.8",
+     "457",
+     "190",
+     "305"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Перед різанням завжди перевірте виліт рулеткою на реальній деталі: від торця до осі іншого кінця. Деталі різних виробників і за різними стандартами (наприклад, EN 10253 або DIN) можуть мати інші розміри.",
+    "pl": "Przed cięciem zawsze sprawdź wymiar taśmą na rzeczywistej kształtce: od czoła do osi drugiego końca. Kształtki różnych producentów i według różnych norm (np. EN 10253 lub DIN) mogą mieć inne wymiary.",
+    "en": "Before cutting, always check the take-out on the actual fitting with a tape: from one end face to the centreline of the other end. Fittings from other makers or to other standards (e.g. EN 10253 or DIN) may differ."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Виліт для будь-якого кута",
+    "pl": "Wymiar dla dowolnego kąta",
+    "en": "Take-out for any angle"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо відвід не 90°, виліт рахують через радіус і кут повороту θ. Робоча точка P лежить на перетині дотичних до осі відводу.",
+    "pl": "Jeżeli kolano nie ma 90°, wymiar liczy się z promienia i kąta zmiany kierunku θ. Punkt roboczy P leży na przecięciu stycznych do osi kolana.",
+    "en": "If the elbow is not 90°, the take-out is calculated from the radius and the turning angle θ. The working point P is where the tangents to the elbow centreline intersect."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-takeout-angle.svg",
+   "caption": {
+    "uk": "Відвід на кут θ: виліт T однаковий на обох кінцях і дорівнює R·tan(θ/2). Для θ = 90° tan 45° = 1, тому T = R.",
+    "pl": "Kolano o kącie θ: wymiar T jest taki sam na obu końcach i równy R·tan(θ/2). Dla θ = 90° tan 45° = 1, więc T = R.",
+    "en": "Elbow of angle θ: the take-out T is the same at both ends and equals R·tan(θ/2). For θ = 90°, tan 45° = 1, so T = R."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T = R · tan(θ/2)",
+   "where": [
+    {
+     "uk": "T — виліт від робочої точки до торця, мм",
+     "pl": "T — wymiar od punktu roboczego do czoła, mm",
+     "en": "T — take-out from working point to end face, mm"
+    },
+    {
+     "uk": "R — радіус гину по осі, мм (для LR 6\" R = 229)",
+     "pl": "R — promień gięcia w osi, mm (dla LR 6\" R = 229)",
+     "en": "R — centreline bend radius, mm (for 6\" LR, R = 229)"
+    },
+    {
+     "uk": "θ — кут повороту трубопроводу, °",
+     "pl": "θ — kąt zmiany kierunku rurociągu, °",
+     "en": "θ — change of direction of the line, °"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перевірка: для 6\" LR 45° T = 229 · tan 22.5° = 95 мм — так само, як у таблиці.",
+    "pl": "Sprawdzenie: dla 6\" LR 45° T = 229 · tan 22,5° = 95 mm — tak samo jak w tabeli.",
+    "en": "Check: for a 6\" LR 45°, T = 229 · tan 22.5° = 95 mm — exactly as in the table."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як обрізати відвід 90° на інший кут",
+    "pl": "Jak przyciąć kolano 90° na inny kąt",
+    "en": "Cutting a 90° elbow to another angle"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Відводи на нестандартний кут (наприклад, 60° або 30°) зазвичай вирізають з відводу 90°. Розмітку роблять по дугах: окремо по зовнішній (Lo) і по внутрішній (Li) стороні відводу.",
+    "pl": "Kolana o niestandardowym kącie (np. 60° lub 30°) zwykle wycina się z kolana 90°. Trasowanie wykonuje się po łukach: osobno po stronie zewnętrznej (Lo) i wewnętrznej (Li) kolana.",
+    "en": "Elbows of non-standard angles (e.g. 60° or 30°) are usually cut from a 90° elbow. Marking is done along the arcs: separately on the outer side (Lo) and the inner side (Li) of the elbow."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-01-cut-elbow.svg",
+   "caption": {
+    "uk": "Розмітка відводу 90° для отримання 60°: від торця відміряють по зовнішній дузі Lo і по внутрішній Li, з’єднують точки лінією різу (червона). Решта 30° йде у відхід.",
+    "pl": "Trasowanie kolana 90° na 60°: od czoła odmierza się po łuku zewnętrznym Lo i wewnętrznym Li, a punkty łączy się linią cięcia (czerwona). Pozostałe 30° to odpad.",
+    "en": "Marking a 90° elbow to make 60°: from the end face measure Lo along the outer arc and Li along the inner arc, then join the points with the cut line (red). The remaining 30° is scrap."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: відвід 60° з відводу 6\" LR 90°",
+    "pl": "Przykład: kolano 60° z kolana 6\" LR 90°",
+    "en": "Example: a 60° elbow from a 6\" LR 90° elbow"
+   },
+   "given": [
+    {
+     "uk": "R = 229 мм, OD = 168.3 мм, потрібний кут θ = 60°",
+     "pl": "R = 229 mm, OD = 168,3 mm, wymagany kąt θ = 60°",
+     "en": "R = 229 mm, OD = 168.3 mm, required angle θ = 60°"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "θ у радіанах: 60 × π/180 = 1.047",
+     "pl": "θ w radianach: 60 × π/180 = 1,047",
+     "en": "θ in radians: 60 × π/180 = 1.047"
+    },
+    {
+     "uk": "Lo = (229 + 84.2) × 1.047 = 328 мм по зовнішній дузі",
+     "pl": "Lo = (229 + 84,2) × 1,047 = 328 mm po łuku zewnętrznym",
+     "en": "Lo = (229 + 84.2) × 1.047 = 328 mm along the outer arc"
+    },
+    {
+     "uk": "Li = (229 − 84.2) × 1.047 = 152 мм по внутрішній дузі",
+     "pl": "Li = (229 − 84,2) × 1,047 = 152 mm po łuku wewnętrznym",
+     "en": "Li = (229 − 84.2) × 1.047 = 152 mm along the inner arc"
+    },
+    {
+     "uk": "Виліт нового відводу: T = 229 × tan 30° = 132 мм",
+     "pl": "Wymiar nowego kolana: T = 229 × tan 30° = 132 mm",
+     "en": "Take-out of the new elbow: T = 229 × tan 30° = 132 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Відміряти 328 мм по зовнішній і 152 мм по внутрішній дузі, обвести лінію різу навколо відводу; виліт готової деталі **132 мм**.",
+    "pl": "Odmierzyć 328 mm po łuku zewnętrznym i 152 mm po wewnętrznym, obrysować linię cięcia wokół kolana; wymiar gotowej kształtki **132 mm**.",
+    "en": "Measure 328 mm on the outer arc and 152 mm on the inner arc, wrap the cut line around the elbow; the take-out of the finished piece is **132 mm**."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Після різання торець відводу треба знову зняти фаску під зварювання і перевірити кут транспортиром або кутоміром. Різ має бути перпендикулярним до осі відводу в точці різу (радіальним), інакше кут буде неправильним.",
+    "pl": "Po cięciu trzeba ponownie wykonać ukosowanie czoła kolana pod spawanie i sprawdzić kąt kątomierzem. Cięcie musi być prostopadłe do osi kolana w miejscu cięcia (promieniowe), inaczej kąt będzie błędny.",
+    "en": "After cutting, the elbow end must be bevelled again for welding and the angle checked with a protractor. The cut must be square to the elbow centreline at that point (radial), otherwise the angle will be wrong."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.elbow",
+   "text": {
+    "uk": "Калькулятор відводу: виліт для будь-якого кута і розмітка Lo/Li для обрізання.",
+    "pl": "Kalkulator kolana: wymiar dla dowolnego kąta i trasowanie Lo/Li do przycinania.",
+    "en": "Elbow calculator: take-out for any angle and Lo/Li marking for cutting."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "відвід",
+     "pl": "kolano",
+     "en": "elbow"
+    },
+    {
+     "uk": "відвід з довгим радіусом (LR)",
+     "pl": "kolano o długim promieniu (LR)",
+     "en": "long radius elbow (LR)"
+    },
+    {
+     "uk": "відвід з коротким радіусом (SR)",
+     "pl": "kolano o krótkim promieniu (SR)",
+     "en": "short radius elbow (SR)"
+    },
+    {
+     "uk": "гнуте коліно",
+     "pl": "łuk gięty",
+     "en": "bend"
+    },
+    {
+     "uk": "виліт (від центру до торця)",
+     "pl": "wymiar od osi do czoła",
+     "en": "take-out (centre-to-end)"
+    },
+    {
+     "uk": "робоча точка",
+     "pl": "punkt roboczy",
+     "en": "working point"
+    },
+    {
+     "uk": "зазор під корінь шва",
+     "pl": "szczelina pod przetop",
+     "en": "root gap"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який виліт має відвід 4\" LR 90° за ASME B16.9?",
+    "pl": "Jaki wymiar ma kolano 4\" LR 90° wg ASME B16.9?",
+    "en": "What is the take-out of a 4\" LR 90° elbow to ASME B16.9?"
+   },
+   "options": [
+    {
+     "uk": "102 мм",
+     "pl": "102 mm",
+     "en": "102 mm"
+    },
+    {
+     "uk": "152 мм",
+     "pl": "152 mm",
+     "en": "152 mm"
+    },
+    {
+     "uk": "64 мм",
+     "pl": "64 mm",
+     "en": "64 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Для LR A = 1.5 × 4\" = 6\" = 152 мм. 102 мм — це SR 90°, 64 мм — LR 45°.",
+    "pl": "Dla LR A = 1,5 × 4\" = 6\" = 152 mm. 102 mm to SR 90°, 64 mm to LR 45°.",
+    "en": "For LR, A = 1.5 × 4\" = 6\" = 152 mm. 102 mm is the SR 90°, 64 mm is the LR 45°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Розмір між осями 800 мм, по кінцях два відводи 4\" LR 90°, зазор 2 мм на шов. Яка довжина труби?",
+    "pl": "Wymiar między osiami 800 mm, na końcach dwa kolana 4\" LR 90°, szczelina 2 mm na spoinę. Jaka jest długość rury?",
+    "en": "Centre-to-centre is 800 mm with a 4\" LR 90° elbow at each end and a 2 mm gap per weld. What is the pipe length?"
+   },
+   "options": [
+    {
+     "uk": "492 мм",
+     "pl": "492 mm",
+     "en": "492 mm"
+    },
+    {
+     "uk": "496 мм",
+     "pl": "496 mm",
+     "en": "496 mm"
+    },
+    {
+     "uk": "648 мм",
+     "pl": "648 mm",
+     "en": "648 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "L = 800 − 2 × 152 − 2 × 2 = 800 − 304 − 4 = 492 мм. 496 мм — якщо забути про зазори.",
+    "pl": "L = 800 − 2 × 152 − 2 × 2 = 800 − 304 − 4 = 492 mm. 496 mm wychodzi, gdy zapomni się o szczelinach.",
+    "en": "L = 800 − 2 × 152 − 2 × 2 = 800 − 304 − 4 = 492 mm. 496 mm is what you get if you forget the gaps."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому дорівнює виліт відводу на 90° з радіусом R?",
+    "pl": "Ile wynosi wymiar kolana 90° o promieniu R?",
+    "en": "What is the take-out of a 90° elbow with radius R?"
+   },
+   "options": [
+    {
+     "uk": "R/2",
+     "pl": "R/2",
+     "en": "R/2"
+    },
+    {
+     "uk": "R",
+     "pl": "R",
+     "en": "R"
+    },
+    {
+     "uk": "1.5R",
+     "pl": "1,5R",
+     "en": "1.5R"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "T = R·tan(90°/2) = R·tan 45° = R·1 = R.",
+    "pl": "T = R·tan(90°/2) = R·tan 45° = R.",
+    "en": "T = R·tan(90°/2) = R·tan 45° = R."
+   }
+  },
+  {
+   "q": {
+    "uk": "Для чого розмічають окремо зовнішню (Lo) і внутрішню (Li) дугу при обрізанні відводу?",
+    "pl": "Po co przy przycinaniu kolana trasuje się osobno łuk zewnętrzny (Lo) i wewnętrzny (Li)?",
+    "en": "Why are the outer (Lo) and inner (Li) arcs marked separately when cutting an elbow?"
+   },
+   "options": [
+    {
+     "uk": "Щоб різ був радіальним і кут вийшов точним",
+     "pl": "Aby cięcie było promieniowe, a kąt dokładny",
+     "en": "So that the cut is radial and the angle comes out accurate"
+    },
+    {
+     "uk": "Щоб врахувати товщину стінки",
+     "pl": "Aby uwzględnić grubość ścianki",
+     "en": "To allow for wall thickness"
+    },
+    {
+     "uk": "Так зручніше різати болгаркою",
+     "pl": "Tak wygodniej ciąć szlifierką",
+     "en": "It is easier to cut with a grinder"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Дуги різної довжини для одного кута. Лінія, що з’єднує точки Lo і Li, проходить через центр гину — це і є радіальний різ.",
+    "pl": "Łuki mają różną długość dla tego samego kąta. Linia łącząca punkty Lo i Li przechodzi przez środek gięcia — to jest cięcie promieniowe.",
+    "en": "The arcs have different lengths for the same angle. The line joining the Lo and Li points passes through the bend centre — that is a radial cut."
+   }
+  }
+ ]
+}

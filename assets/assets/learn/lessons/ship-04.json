@@ -1,0 +1,499 @@
+{
+ "id": "ship-04",
+ "title": {
+  "uk": "Проходи труб крізь перебірки і палуби",
+  "pl": "Przejścia rur przez grodzie i pokłady",
+  "en": "Pipe penetrations through bulkheads and decks"
+ },
+ "summary": {
+  "uk": "Прохідники, комірці, підкріплювальні листи, протипожежні проходи A-60 і перевірка положення отвору перед різанням.",
+  "pl": "Przejścia, kołnierze uszczelniające, nakładki wzmacniające, przejścia ogniochronne A-60 i sprawdzenie położenia otworu przed cięciem.",
+  "en": "Penetration pieces, collars, doubler plates, A-60 fire-rated penetrations and checking the hole position before cutting."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Коли труба проходить крізь перебірку, палубу чи стінку танка, у конструкції з'являється отвір. Прохід (penetration) має повернути конструкції все, що вона мала: міцність, водонепроникність, газонепроникність і вогнестійкість.",
+    "pl": "Gdy rura przechodzi przez gródź, pokład lub ścianę zbiornika, w konstrukcji powstaje otwór. Przejście (penetration) musi przywrócić konstrukcji wszystko, co miała: wytrzymałość, wodoszczelność, gazoszczelność i odporność ogniową.",
+    "en": "When a pipe passes through a bulkhead, deck or tank boundary, it makes a hole in the structure. The penetration must give back everything the structure had: strength, watertightness, gas-tightness and fire integrity."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Типи проходів і їхні деталі схвалює класифікаційне товариство. Верф має стандарт проходів (penetration standard) — монтажник виконує прохід точно за ним, без власних змін.",
+    "pl": "Typy przejść i ich detale zatwierdza towarzystwo klasyfikacyjne. Stocznia ma standard przejść (penetration standard) — monter wykonuje przejście dokładnie według niego, bez własnych zmian.",
+    "en": "Penetration types and details are approved by the classification society. The yard has a penetration standard — the fitter makes the penetration exactly to it, with no improvisation."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Прохідник (вварна гільза)",
+    "pl": "Przejście spawane (tuleja)",
+    "en": "Penetration piece (welded sleeve)"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-piece.svg",
+   "caption": {
+    "uk": "Розріз. 1 — прохідник: коротка товстостінна труба (тут 200 мм), вварена в отвір перебірки; 2 — кутові шви прохідника з перебіркою з обох боків; 3 — стикові шви з лінійною трубою. Прохідник стає частиною трубопроводу.",
+    "pl": "Przekrój. 1 — przejście: krótka grubościenna rura (tu 200 mm) wspawana w otwór grodzi; 2 — spoiny pachwinowe przejścia z grodzią z obu stron; 3 — spoiny doczołowe z rurą liniową. Przejście staje się częścią rurociągu.",
+    "en": "Section. 1 — penetration piece: a short heavy-wall pipe (here 200 mm) welded into the bulkhead hole; 2 — fillet welds between the piece and the bulkhead on both sides; 3 — butt welds to the line pipe. The penetration piece becomes part of the pipeline."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Прохідник** (penetration piece) найчастіше вварюють у перебірку ще в блоці, до монтажу труби. Потім до нього приварюють або прифланцьовують трубу з обох боків. Стінка прохідника зазвичай товща за стінку труби — це компенсує ослаблення перебірки.",
+    "pl": "**Przejście** (penetration piece) najczęściej wspawa się w gródź jeszcze w bloku, przed montażem rury. Potem z obu stron przyspawa się lub przykręca kołnierzami rurę. Ścianka przejścia jest zwykle grubsza od ścianki rury — to kompensuje osłabienie grodzi.",
+    "en": "The **penetration piece** is usually welded into the bulkhead in the block, before the pipe is installed. The pipe is then welded or flanged to it on both sides. Its wall is usually thicker than the pipe wall — this compensates for the weakened bulkhead."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Комірець",
+    "pl": "Kołnierz uszczelniający",
+    "en": "Collar"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-collar.svg",
+   "caption": {
+    "uk": "Розріз. Отвір більший за трубу на зазор g. 1 — комірець (кільце з листа), надітий на трубу; 2 — кутовий шов комірця з перебіркою; 3 — кутовий шов комірця з трубою. Комірець закриває зазор і робить прохід непроникним.",
+    "pl": "Przekrój. Otwór jest większy od rury o luz g. 1 — kołnierz uszczelniający (pierścień z blachy) nałożony na rurę; 2 — spoina pachwinowa kołnierza z grodzią; 3 — spoina pachwinowa kołnierza z rurą. Kołnierz zamyka luz i czyni przejście szczelnym.",
+    "en": "Section. The hole is larger than the pipe by a clearance g. 1 — collar (a ring cut from plate) slipped over the pipe; 2 — fillet weld collar to bulkhead; 3 — fillet weld collar to pipe. The collar closes the gap and makes the penetration tight."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Комірець** (collar) дає змогу трохи підігнати трубу в отворі: його приварюють уже після того, як трубу виставили. Матеріал і товщина комірця — за стандартом проходів; для нержавіючої чи мідно-нікелевої труби потрібні сумісні матеріали або спеціальний прохідник.",
+    "pl": "**Kołnierz uszczelniający** (collar) pozwala lekko dopasować rurę w otworze: spawa się go dopiero po ustawieniu rury. Materiał i grubość kołnierza — według standardu przejść; dla rury nierdzewnej lub miedzionikolowej potrzebne są zgodne materiały albo specjalne przejście.",
+    "en": "A **collar** allows some adjustment of the pipe in the hole: it is welded only after the pipe is set. Collar material and thickness follow the penetration standard; stainless or copper-nickel pipes need compatible materials or a special penetration piece."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Підкріплювальний лист навколо отвору",
+    "pl": "Nakładka wzmacniająca wokół otworu",
+    "en": "Doubler plate around the hole"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-doubler.svg",
+   "caption": {
+    "uk": "Ліворуч — вид на перебірку: отвір діаметром D і кільцевий підкріплювальний лист діаметром D2 (червоне коло — шов по контуру). Праворуч — розріз A-A: 1 — підкріплювальний лист; 2 — лист перебірки; 3 — кутовий шов.",
+    "pl": "Z lewej — widok grodzi: otwór o średnicy D i pierścieniowa nakładka o średnicy D2 (czerwony okrąg — spoina obwodowa). Z prawej — przekrój A-A: 1 — nakładka; 2 — blacha grodzi; 3 — spoina pachwinowa.",
+    "en": "Left — view of the bulkhead: hole of diameter D and a ring-shaped doubler of diameter D2 (red circle — weld all round). Right — section A-A: 1 — doubler plate; 2 — bulkhead plate; 3 — fillet weld."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Великий отвір послаблює лист. Тоді креслення вимагає **підкріплювального листа** (doubler) навколо отвору або вставки з товщого листа (insert plate). Коли він потрібен, визначає конструктор — монтажник лише перевіряє, чи є він на кресленні, і не пропускає його.",
+    "pl": "Duży otwór osłabia blachę. Wtedy rysunek wymaga **nakładki wzmacniającej** (doubler) wokół otworu albo wstawki z grubszej blachy (insert plate). Kiedy jest potrzebna, decyduje konstruktor — monter tylko sprawdza, czy jest na rysunku, i jej nie pomija.",
+    "en": "A large hole weakens the plate. In that case the drawing calls for a **doubler plate** around the hole or an insert of thicker plate. The designer decides when it is needed — the fitter checks whether it is on the drawing and never leaves it out."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Прохід крізь палубу",
+    "pl": "Przejście przez pokład",
+    "en": "Deck penetration"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-deck.svg",
+   "caption": {
+    "uk": "Розріз палуби. 1 — гільза-прохідник, що виступає над палубою на висоту h; 2 — кутові шви гільзи з палубою зверху і знизу; 3 — палуба. Висота h — за кресленням або стандартом проходів.",
+    "pl": "Przekrój pokładu. 1 — tuleja przejścia wystająca ponad pokład na wysokość h; 2 — spoiny pachwinowe tulei z pokładem od góry i od dołu; 3 — pokład. Wysokość h — według rysunku lub standardu przejść.",
+    "en": "Section through a deck. 1 — penetration sleeve standing up above the deck by height h; 2 — fillet welds between sleeve and deck, top and bottom; 3 — deck. Height h per the drawing or penetration standard."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Гільза над палубою (комінгс) не дає воді чи бруду з палуби стікати вздовж труби і полегшує фарбування й прибирання навколо неї. Шви гільзи з палубою мають бути суцільними: прохід випробовують на непроникність разом із палубою.",
+    "pl": "Tuleja nad pokładem (zrębnica) nie pozwala wodzie ani brudowi z pokładu spływać wzdłuż rury i ułatwia malowanie oraz sprzątanie wokół niej. Spoiny tulei z pokładem muszą być ciągłe: przejście sprawdza się na szczelność razem z pokładem.",
+    "en": "The sleeve standing above the deck (coaming) stops water and dirt on the deck from running along the pipe and makes painting and cleaning around it easier. The sleeve-to-deck welds must be continuous: the penetration is tightness-tested with the deck."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Протипожежні проходи A-60",
+    "pl": "Przejścia ogniochronne A-60",
+    "en": "Fire-rated A-60 penetrations"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-a60.svg",
+   "caption": {
+    "uk": "Перебірка класу A-60. 1 — ізоляція перебірки (з боку, вказаного на кресленні); 2 — вварена сталева гільза з кутовими швами; 3 — ізоляція труби, продовжена на довжину L від перебірки. Довжина L і матеріали — тільки за схваленим типом проходу.",
+    "pl": "Gródź klasy A-60. 1 — izolacja grodzi (od strony podanej na rysunku); 2 — wspawana stalowa tuleja ze spoinami pachwinowymi; 3 — izolacja rury przedłużona na długość L od grodzi. Długość L i materiały — tylko według zatwierdzonego typu przejścia.",
+    "en": "A-60 class bulkhead. 1 — bulkhead insulation (on the side shown on the drawing); 2 — welded steel sleeve with fillet welds; 3 — pipe insulation extended for length L from the bulkhead. Length L and the materials strictly per the approved penetration type."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перебірки і палуби **класу A** — сталеві протипожежні конструкції за SOLAS. Цифра після літери — час у хвилинах, протягом якого конструкція під час стандартного вогневого випробування має обмежувати нагрів неопромінюваного боку: **A-60** — 60 хвилин, A-0 — без вимоги до ізоляції.",
+    "pl": "Grodzie i pokłady **klasy A** to stalowe konstrukcje przeciwpożarowe według SOLAS. Liczba po literze to czas w minutach, przez który konstrukcja w standardowej próbie ogniowej ma ograniczać nagrzewanie strony nienagrzewanej: **A-60** — 60 minut, A-0 — bez wymogu izolacji.",
+    "en": "**A-class** bulkheads and decks are steel fire divisions under SOLAS. The number after the letter is the time in minutes that, in the standard fire test, the division must limit the temperature rise on the unexposed side: **A-60** — 60 minutes, A-0 — no insulation requirement."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Прохід крізь таку перебірку має бути **схваленого типу** (type approved) і виконаний точно за інструкцією: правильна гільза, ізоляція потрібної довжини, правильні матеріали. Пластикові труби проходять лише через спеціальні сертифіковані протипожежні системи.",
+    "pl": "Przejście przez taką gródź musi być **typu zatwierdzonego** (type approved) i wykonane dokładnie według instrukcji: właściwa tuleja, izolacja wymaganej długości, właściwe materiały. Rury z tworzyw sztucznych przechodzą tylko przez specjalne certyfikowane systemy ogniochronne.",
+    "en": "A penetration through such a bulkhead must be of an **approved type** and made exactly to its instructions: the right sleeve, insulation of the required length, the right materials. Plastic pipes pass only through special certified fire-stop systems."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Не робіть отворів у перебірках A-класу, водонепроникних перебірках і стінках танків без схваленого креслення. Не знімайте і не вкорочуйте ізоляцію на проході. Самовільний отвір — це порушення вимог класу, яке доведеться виправляти.",
+    "pl": "Nie rób otworów w grodziach klasy A, grodziach wodoszczelnych i ścianach zbiorników bez zatwierdzonego rysunku. Nie zdejmuj ani nie skracaj izolacji na przejściu. Samowolny otwór to naruszenie wymagań klasy, które trzeba będzie naprawić.",
+    "en": "Do not make holes in A-class bulkheads, watertight bulkheads or tank boundaries without an approved drawing. Do not remove or shorten the insulation at a penetration. An unauthorised hole breaks class requirements and will have to be repaired."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Хто ріже отвір і що перевірити",
+    "pl": "Kto wycina otwór i co sprawdzić",
+    "en": "Who cuts the hole and what to check"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-04-check.svg",
+   "caption": {
+    "uk": "Вид на перебірку з ребрами жорсткості (крок 600 мм) і горизонтальним стиковим швом листів (пунктир). Правильний отвір: 2400 мм від CL, 1650 мм над настилом TT, відстань a до ребра достатня. Червоний хрест — неправильне місце: отвір зачіпає ребро і шов.",
+    "pl": "Widok grodzi z usztywnieniami (co 600 mm) i poziomą spoiną doczołową blach (linia kropkowana). Prawidłowy otwór: 2400 mm od CL, 1650 mm nad dnem wewnętrznym TT, odstęp a do usztywnienia wystarczający. Czerwony krzyż — złe miejsce: otwór narusza usztywnienie i spoinę.",
+    "en": "View of a bulkhead with stiffeners (600 mm spacing) and a horizontal plate butt weld (dotted). Correct hole: 2400 mm from CL, 1650 mm above the tank top TT, clearance a to the stiffener is sufficient. Red cross — wrong position: the hole cuts into a stiffener and the weld seam."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Хто ріже отвір, залежить від верфі: корпусна дільниця або монтажник за дозволом. У будь-якому разі **позицію перевіряє монтажник труб**, бо саме його труба має туди пройти.",
+    "pl": "Kto wycina otwór, zależy od stoczni: wydział kadłubowy albo monter za zgodą. W każdym przypadku **położenie sprawdza monter rurociągów**, bo to jego rura ma tam przejść.",
+    "en": "Who cuts the hole depends on the yard: the hull department or the fitter with permission. Either way, **the pipe fitter checks the position**, because it is their pipe that has to go through."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "координати центру за кресленням (Fr / CL / BL) — виміряні від конструкції, а не «від сусідньої труби»;",
+     "pl": "współrzędne środka według rysunku (Fr / CL / BL) — mierzone od konstrukcji, a nie „od sąsiedniej rury”;",
+     "en": "the centre coordinates from the drawing (Fr / CL / BL) — measured from the structure, not “from the next pipe”;"
+    },
+    {
+     "uk": "діаметр отвору за стандартом проходів;",
+     "pl": "średnicę otworu według standardu przejść;",
+     "en": "the hole diameter per the penetration standard;"
+    },
+    {
+     "uk": "відстань до ребер, рамних балок, швів і вирізів — не менше, ніж вимагає стандарт верфі;",
+     "pl": "odległość od usztywnień, wiązań ramowych, spoin i wycięć — nie mniejszą niż wymaga standard stoczni;",
+     "en": "the distance to stiffeners, web frames, welds and cut-outs — no less than the yard standard requires;"
+    },
+    {
+     "uk": "що за перебіркою: кабелі, інші труби, ізоляція, паливо в танку;",
+     "pl": "co jest za grodzią: kable, inne rury, izolacja, paliwo w zbiorniku;",
+     "en": "what is behind the bulkhead: cables, other pipes, insulation, fuel in a tank;"
+    },
+    {
+     "uk": "дозвіл на вогневі роботи і пожежний спостерігач з іншого боку.",
+     "pl": "pozwolenie na prace pożarowo niebezpieczne i obserwatora pożarowego po drugiej stronie.",
+     "en": "a hot work permit and a fire watch on the other side."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Перевірка отвору перед різанням",
+    "pl": "Sprawdzenie otworu przed cięciem",
+    "en": "Checking a hole before cutting"
+   },
+   "given": [
+    {
+     "uk": "Труба DN 150 (зовн. діаметр 168,3 мм): CL 2400 SB, BL 3150. Настил другого дна — BL 1500.",
+     "pl": "Rura DN 150 (śr. zewn. 168,3 mm): CL 2400 SB, BL 3150. Dno wewnętrzne — BL 1500.",
+     "en": "Pipe DN 150 (OD 168.3 mm): CL 2400 SB, BL 3150. Tank top at BL 1500."
+    },
+    {
+     "uk": "Отвір за стандартом проходів (приклад): Ø 175 мм.",
+     "pl": "Otwór według standardu przejść (przykład): Ø 175 mm.",
+     "en": "Hole per the penetration standard (example): Ø 175 mm."
+    },
+    {
+     "uk": "Ребра перебірки на CL 2100 SB і CL 2700 SB.",
+     "pl": "Usztywnienia grodzi na CL 2100 SB i CL 2700 SB.",
+     "en": "Bulkhead stiffeners at CL 2100 SB and CL 2700 SB."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Висота центру над настилом: 3150 − 1500 = 1650 мм.",
+     "pl": "Wysokość środka nad dnem wewnętrznym: 3150 − 1500 = 1650 mm.",
+     "en": "Centre height above the tank top: 3150 − 1500 = 1650 mm."
+    },
+    {
+     "uk": "Радіус отвору: 175 / 2 = 87,5 мм.",
+     "pl": "Promień otworu: 175 / 2 = 87,5 mm.",
+     "en": "Hole radius: 175 / 2 = 87.5 mm."
+    },
+    {
+     "uk": "Від краю отвору до ребра на 2700: 2700 − 2400 − 87,5 = 212,5 мм; до ребра на 2100: 2400 − 2100 − 87,5 = 212,5 мм.",
+     "pl": "Od krawędzi otworu do usztywnienia na 2700: 2700 − 2400 − 87,5 = 212,5 mm; do usztywnienia na 2100: 2400 − 2100 − 87,5 = 212,5 mm.",
+     "en": "Hole edge to the stiffener at 2700: 2700 − 2400 − 87.5 = 212.5 mm; to the stiffener at 2100: 2400 − 2100 − 87.5 = 212.5 mm."
+    },
+    {
+     "uk": "Порівняти 212,5 мм з мінімумом за стандартом верфі; оглянути інший бік перебірки.",
+     "pl": "Porównać 212,5 mm z minimum ze standardu stoczni; obejrzeć drugą stronę grodzi.",
+     "en": "Compare 212.5 mm with the minimum in the yard standard; inspect the other side of the bulkhead."
+    }
+   ],
+   "answer": {
+    "uk": "Розмітити центр 2400 мм від CL до SB і 1650 мм над настилом, отвір Ø 175 мм. Вільний простір до ребер — 212,5 мм з кожного боку.",
+    "pl": "Wytrasować środek 2400 mm od CL w stronę SB i 1650 mm nad dnem wewnętrznym, otwór Ø 175 mm. Wolna przestrzeń do usztywnień — 212,5 mm z każdej strony.",
+    "en": "Mark the centre 2400 mm from CL to SB and 1650 mm above the tank top, hole Ø 175 mm. Clear space to the stiffeners: 212.5 mm on each side."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.pipes",
+   "text": {
+    "uk": "Зовнішній діаметр і товщину стінки труби для розрахунку отвору дивіться в таблицях труб IZO.",
+    "pl": "Średnicę zewnętrzną i grubość ścianki rury do obliczenia otworu sprawdzisz w tabelach rur IZO.",
+    "en": "Look up the pipe outside diameter and wall thickness for the hole calculation in the IZO pipe tables."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Розмітивши отвір, покажіть розмітку майстру або корпусникові до різання. Зварити заглушку на хибному отворі в WT-перебірці значно дорожче, ніж витратити дві хвилини на перевірку.",
+    "pl": "Po wytrasowaniu otworu pokaż trasowanie mistrzowi albo kadłubowcowi przed cięciem. Zaspawanie łaty na błędnym otworze w grodzi WT kosztuje dużo więcej niż dwie minuty na sprawdzenie.",
+    "en": "Once the hole is marked, show it to the foreman or the hull worker before cutting. Welding an insert into a wrong hole in a WT bulkhead costs far more than two minutes of checking."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "прохідник",
+     "pl": "przejście (tuleja przejściowa)",
+     "en": "penetration piece"
+    },
+    {
+     "uk": "комірець",
+     "pl": "kołnierz uszczelniający",
+     "en": "collar"
+    },
+    {
+     "uk": "підкріплювальний лист",
+     "pl": "nakładka wzmacniająca",
+     "en": "doubler plate"
+    },
+    {
+     "uk": "вставний лист",
+     "pl": "wstawka z grubszej blachy",
+     "en": "insert plate"
+    },
+    {
+     "uk": "гільза / комінгс",
+     "pl": "tuleja / zrębnica",
+     "en": "sleeve / coaming"
+    },
+    {
+     "uk": "перебірка класу A-60",
+     "pl": "gródź klasy A-60",
+     "en": "A-60 bulkhead"
+    },
+    {
+     "uk": "схвалений тип",
+     "pl": "typ zatwierdzony",
+     "en": "type approved"
+    },
+    {
+     "uk": "вогневі роботи",
+     "pl": "prace pożarowo niebezpieczne",
+     "en": "hot work"
+    },
+    {
+     "uk": "стандарт проходів",
+     "pl": "standard przejść",
+     "en": "penetration standard"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що має повернути конструкції правильно виконаний прохід?",
+    "pl": "Co musi przywrócić konstrukcji prawidłowo wykonane przejście?",
+    "en": "What must a correct penetration restore to the structure?"
+   },
+   "options": [
+    {
+     "uk": "Лише зовнішній вигляд",
+     "pl": "Tylko wygląd",
+     "en": "Only its appearance"
+    },
+    {
+     "uk": "Міцність, непроникність і вогнестійкість, які були до отвору",
+     "pl": "Wytrzymałość, szczelność i odporność ogniową sprzed wycięcia otworu",
+     "en": "The strength, tightness and fire integrity it had before the hole"
+    },
+    {
+     "uk": "Нічого, якщо перебірка проникна",
+     "pl": "Nic, jeśli gródź jest niewodoszczelna",
+     "en": "Nothing if the bulkhead is non-watertight"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Прохід компенсує отвір: конструкція має працювати так само, як без нього.",
+    "pl": "Przejście kompensuje otwór: konstrukcja ma działać tak samo jak bez niego.",
+    "en": "The penetration compensates for the hole: the structure must perform as it did without it."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає A-60?",
+    "pl": "Co oznacza A-60?",
+    "en": "What does A-60 mean?"
+   },
+   "options": [
+    {
+     "uk": "Сталева перебірка, що 60 хвилин обмежує нагрів іншого боку у вогневому випробуванні",
+     "pl": "Stalowa gródź, która przez 60 minut ogranicza nagrzewanie drugiej strony w próbie ogniowej",
+     "en": "A steel division that limits the temperature rise on the other side for 60 minutes in the fire test"
+    },
+    {
+     "uk": "Перебірка товщиною 60 мм",
+     "pl": "Gródź o grubości 60 mm",
+     "en": "A 60 mm thick bulkhead"
+    },
+    {
+     "uk": "Ізоляція товщиною 60 мм",
+     "pl": "Izolacja o grubości 60 mm",
+     "en": "60 mm thick insulation"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Цифра — час у хвилинах, а не товщина. Товщина ізоляції залежить від схваленої системи.",
+    "pl": "Liczba to czas w minutach, a nie grubość. Grubość izolacji zależy od zatwierdzonego systemu.",
+    "en": "The number is time in minutes, not thickness. Insulation thickness depends on the approved system."
+   }
+  },
+  {
+   "q": {
+    "uk": "Отвір Ø 120 мм, центр на CL 1500. Найближче ребро на CL 1650. Яка відстань від краю отвору до ребра?",
+    "pl": "Otwór Ø 120 mm, środek na CL 1500. Najbliższe usztywnienie na CL 1650. Jaka jest odległość od krawędzi otworu do usztywnienia?",
+    "en": "Hole Ø 120 mm, centre at CL 1500. Nearest stiffener at CL 1650. What is the distance from the hole edge to the stiffener?"
+   },
+   "options": [
+    {
+     "uk": "150 мм",
+     "pl": "150 mm",
+     "en": "150 mm"
+    },
+    {
+     "uk": "90 мм",
+     "pl": "90 mm",
+     "en": "90 mm"
+    },
+    {
+     "uk": "30 мм",
+     "pl": "30 mm",
+     "en": "30 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1650 − 1500 = 150 мм до центру; мінус радіус 60 мм = 90 мм. Далі порівняйте зі стандартом верфі.",
+    "pl": "1650 − 1500 = 150 mm do środka; minus promień 60 mm = 90 mm. Następnie porównaj ze standardem stoczni.",
+    "en": "1650 − 1500 = 150 mm to the centre; minus the 60 mm radius = 90 mm. Then compare with the yard standard."
+   }
+  },
+  {
+   "q": {
+    "uk": "Коли можна різати отвір у водонепроникній перебірці?",
+    "pl": "Kiedy można wyciąć otwór w grodzi wodoszczelnej?",
+    "en": "When may you cut a hole in a watertight bulkhead?"
+   },
+   "options": [
+    {
+     "uk": "Коли труба не проходить",
+     "pl": "Gdy rura nie przechodzi",
+     "en": "When the pipe won't fit otherwise"
+    },
+    {
+     "uk": "Тільки за схваленим кресленням, після перевірки позиції і з дозволом на вогневі роботи",
+     "pl": "Tylko według zatwierdzonego rysunku, po sprawdzeniu położenia i z pozwoleniem na prace pożarowo niebezpieczne",
+     "en": "Only per an approved drawing, after checking the position and with a hot work permit"
+    },
+    {
+     "uk": "Будь-коли, якщо потім заварити комірцем",
+     "pl": "Zawsze, jeśli potem zaspawa się kołnierzem",
+     "en": "Any time, if you weld a collar afterwards"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Отвір у WT-перебірці змінює схвалену конструкцію. Лише за кресленням і з дозволами.",
+    "pl": "Otwór w grodzi WT zmienia zatwierdzoną konstrukcję. Tylko według rysunku i z pozwoleniami.",
+    "en": "A hole in a WT bulkhead changes the approved structure. Only per drawing and with permits."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо пожежний спостерігач з іншого боку перебірки під час різання?",
+    "pl": "Po co obserwator pożarowy po drugiej stronie grodzi podczas cięcia?",
+    "en": "Why is a fire watch needed on the other side of the bulkhead during cutting?"
+   },
+   "options": [
+    {
+     "uk": "Щоб тримати трубу",
+     "pl": "Żeby trzymać rurę",
+     "en": "To hold the pipe"
+    },
+    {
+     "uk": "Іскри і нагрів можуть запалити ізоляцію, кабелі чи залишки палива за перебіркою",
+     "pl": "Iskry i nagrzanie mogą zapalić izolację, kable lub resztki paliwa za grodzią",
+     "en": "Sparks and heat can ignite insulation, cables or fuel residue behind the bulkhead"
+    },
+    {
+     "uk": "Цього вимагає лише клас",
+     "pl": "Wymaga tego tylko towarzystwo klasyfikacyjne",
+     "en": "Only class requires it"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Ви не бачите, що за перебіркою. Пожежа часто починається саме там.",
+    "pl": "Nie widzisz, co jest za grodzią. Pożar często zaczyna się właśnie tam.",
+    "en": "You cannot see what is behind the bulkhead. Fires often start right there."
+   }
+  }
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "id": "iso-02",
+ "title": {
+  "uk": "Умовні позначення на ізометрії",
+  "pl": "Symbole na izometrii",
+  "en": "Isometric symbols"
+ },
+ "summary": {
+  "uk": "Як виглядають на кресленні шви, відводи, трійники, переходи, фланці, арматура й опори.",
+  "pl": "Jak wyglądają na rysunku spoiny, kolana, trójniki, zwężki, kołnierze, armatura i podpory.",
+  "en": "How welds, elbows, tees, reducers, flanges, valves and supports are drawn."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "На ізометрії кожна деталь має свій умовний знак. Труба — товста лінія по осі, а відводи, трійники, фланці й арматура — прості знаки на цій лінії. Основні правила дає стандарт ISO 6412 (частина 2 — ізометрична проєкція), але кожна САПР і кожен замовник трохи змінюють знаки.",
+    "pl": "Na izometrii każdy element ma swój symbol. Rura to gruba linia w osi, a kolana, trójniki, kołnierze i armatura to proste znaki na tej linii. Podstawowe zasady podaje norma ISO 6412 (część 2 — rzut izometryczny), ale każdy program CAD i każdy klient trochę zmienia symbole.",
+    "en": "On an isometric every component has its own symbol. The pipe is a thick centreline, and elbows, tees, flanges and valves are simple marks on that line. The basic rules come from ISO 6412 (Part 2 covers isometric projection), but every CAD system and every client varies the symbols a little."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Знаки в цьому уроці — поширена практика. Остаточно діє легенда (умовні позначення) на вашому кресленні або в стандарті проєкту. Якщо знак незнайомий — шукайте його в легенді і в специфікації (BOM), а не вгадуйте.",
+    "pl": "Symbole w tej lekcji to powszechna praktyka. Ostatecznie obowiązuje legenda na twoim rysunku lub w standardzie projektu. Jeśli symbol jest nieznany — szukaj go w legendzie i w zestawieniu materiałów (BOM), a nie zgaduj.",
+    "en": "The symbols in this lesson are common practice. The legend on your drawing or the project standard always governs. If a symbol is unfamiliar, look it up in the legend and the bill of materials (BOM) — do not guess."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Труба, зварні шви і відводи",
+    "pl": "Rura, spoiny i kolana",
+    "en": "Pipe, welds and elbows"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Стикове з'єднання (BW, butt weld) показують жирною крапкою на лінії. На відводі крапки стоять з обох кінців — там, де відвід приварюється до труби. Відвід під муфтове зварювання (SW, socket weld) і різьбовий (THD) мають інші знаки на кінцях.",
+    "pl": "Połączenie doczołowe (BW, butt weld) pokazuje się grubą kropką na linii. Na kolanie kropki są na obu końcach — tam, gdzie kolano jest przyspawane do rury. Kolano kielichowe do spawania (SW, socket weld) i gwintowane (THD) mają na końcach inne znaki.",
+    "en": "A butt weld (BW) is shown as a heavy dot on the line. An elbow has a dot at each end, where it is welded to the pipe. Socket-weld (SW) and threaded (THD) elbows have different end marks."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-elbows.svg",
+   "caption": {
+    "uk": "1 — стиковий шов на трубі; 2 — відвід 90° під стикове зварювання; 3 — відвід 45°; 4 — відвід 90° під муфтове зварювання (SW); 5 — різьбовий відвід 90° (THD); 6 — гнутий відвід (гнуття труби) без швів.",
+    "pl": "1 — spoina doczołowa na rurze; 2 — kolano 90° do spawania doczołowego; 3 — kolano 45°; 4 — kolano 90° kielichowe (SW); 5 — kolano gwintowane 90° (THD); 6 — łuk gięty z rury, bez spoin.",
+    "en": "1 — butt weld on a pipe; 2 — 90° butt-weld elbow; 3 — 45° elbow; 4 — 90° socket-weld elbow (SW); 5 — 90° threaded elbow (THD); 6 — pipe bend, no welds."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "№",
+    {
+     "uk": "Деталь",
+     "pl": "Element",
+     "en": "Component"
+    },
+    {
+     "uk": "Код",
+     "pl": "Kod",
+     "en": "Code"
+    },
+    {
+     "uk": "Як впізнати",
+     "pl": "Jak rozpoznać",
+     "en": "How to recognise"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "uk": "Стиковий шов",
+      "pl": "Spoina doczołowa",
+      "en": "Butt weld"
+     },
+     "BW",
+     {
+      "uk": "Крапка на лінії",
+      "pl": "Kropka na linii",
+      "en": "Dot on the line"
+     }
+    ],
+    [
+     "2",
+     {
+      "uk": "Відвід 90°",
+      "pl": "Kolano 90°",
+      "en": "90° elbow"
+     },
+     "BW",
+     {
+      "uk": "Кут лінії, дві крапки",
+      "pl": "Narożnik linii, dwie kropki",
+      "en": "Corner with two dots"
+     }
+    ],
+    [
+     "3",
+     {
+      "uk": "Відвід 45°",
+      "pl": "Kolano 45°",
+      "en": "45° elbow"
+     },
+     "BW",
+     {
+      "uk": "Кут 45°, дві крапки",
+      "pl": "Narożnik 45°, dwie kropki",
+      "en": "45° corner, two dots"
+     }
+    ],
+    [
+     "4",
+     {
+      "uk": "Відвід під муфтове зварювання",
+      "pl": "Kolano kielichowe",
+      "en": "Socket-weld elbow"
+     },
+     "SW",
+     {
+      "uk": "Знак муфти на кінцях",
+      "pl": "Znak kielicha na końcach",
+      "en": "Socket mark at the ends"
+     }
+    ],
+    [
+     "5",
+     {
+      "uk": "Різьбовий відвід",
+      "pl": "Kolano gwintowane",
+      "en": "Threaded elbow"
+     },
+     "THD",
+     {
+      "uk": "Дві короткі риски на кожному кінці",
+      "pl": "Dwie krótkie kreski na każdym końcu",
+      "en": "Two short ticks at each end"
+     }
+    ],
+    [
+     "6",
+     {
+      "uk": "Гнутий відвід",
+      "pl": "Łuk gięty",
+      "en": "Pipe bend"
+     },
+     "R",
+     {
+      "uk": "Плавна дуга без крапок, R у кресленні",
+      "pl": "Płynny łuk bez kropek, R na rysunku",
+      "en": "Smooth arc without dots, R on the drawing"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Біля відводу часто пишуть тип: LR (long radius — довгий радіус, R = 1,5·D) або SR (short radius — короткий радіус, R = 1·D). Від цього залежить виліт відводу, тобто довжина труби, яку треба відрізати.",
+    "pl": "Przy kolanie często podaje się typ: LR (long radius — długi promień, R = 1,5·D) albo SR (short radius — krótki promień, R = 1·D). Od tego zależy wymiar zabudowy kolana, a więc długość rury do ucięcia.",
+    "en": "The elbow type is often written next to it: LR (long radius, R = 1.5·D) or SR (short radius, R = 1·D). It sets the elbow take-out and therefore the pipe length you cut."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Трійники і переходи",
+    "pl": "Trójniki i zwężki",
+    "en": "Tees and reducers"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Трійник — це місце, де від лінії відходить відгалуження. Рівнопрохідний трійник має три крапки (три шви). Ексцентричний перехід (ECC) має одну пряму сторону; на кресленні пишуть, де вона: FOT (flat on top — рівний верх) або FOB (flat on bottom — рівний низ).",
+    "pl": "Trójnik to miejsce, gdzie od linii odchodzi odgałęzienie. Trójnik równoprzelotowy ma trzy kropki (trzy spoiny). Zwężka mimośrodowa (ECC) ma jedną prostą stronę; na rysunku pisze się, gdzie ona jest: FOT (flat on top — płasko u góry) albo FOB (flat on bottom — płasko u dołu).",
+    "en": "A tee is where a branch leaves the line. An equal tee shows three dots (three welds). An eccentric reducer (ECC) has one straight side, and the drawing says where it is: FOT (flat on top) or FOB (flat on bottom)."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-tees-reducers.svg",
+   "caption": {
+    "uk": "1 — рівнопрохідний трійник; 2 — перехідний трійник (наприклад 100×50); 3 — врізний штуцер (типу olet) на трубі; 4 — концентричний перехід; 5 — ексцентричний перехід FOT; 6 — ексцентричний перехід FOB. Помаранчевий пунктир — рівна сторона.",
+    "pl": "1 — trójnik równoprzelotowy; 2 — trójnik redukcyjny (np. 100×50); 3 — króciec wspawany (typu olet) na rurze; 4 — zwężka koncentryczna; 5 — zwężka mimośrodowa FOT; 6 — zwężka mimośrodowa FOB. Pomarańczowa linia przerywana — płaska strona.",
+    "en": "1 — equal tee; 2 — reducing tee (e.g. 100×50); 3 — branch outlet fitting (olet type) on the pipe; 4 — concentric reducer; 5 — eccentric reducer FOT; 6 — eccentric reducer FOB. Orange dashed line — the flat side."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "№",
+    {
+     "uk": "Деталь",
+     "pl": "Element",
+     "en": "Component"
+    },
+    {
+     "uk": "Код",
+     "pl": "Kod",
+     "en": "Code"
+    },
+    {
+     "uk": "Як впізнати",
+     "pl": "Jak rozpoznać",
+     "en": "How to recognise"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "uk": "Трійник рівнопрохідний",
+      "pl": "Trójnik równoprzelotowy",
+      "en": "Equal tee"
+     },
+     "TEE",
+     {
+      "uk": "Т-подібне з'єднання, три шви",
+      "pl": "Połączenie w kształcie T, trzy spoiny",
+      "en": "T-junction, three welds"
+     }
+    ],
+    [
+     "2",
+     {
+      "uk": "Трійник перехідний",
+      "pl": "Trójnik redukcyjny",
+      "en": "Reducing tee"
+     },
+     "100×50",
+     {
+      "uk": "Відгалуження меншого діаметра, розмір у BOM",
+      "pl": "Odgałęzienie mniejszej średnicy, wymiar w BOM",
+      "en": "Smaller branch, size in the BOM"
+     }
+    ],
+    [
+     "3",
+     {
+      "uk": "Врізний штуцер",
+      "pl": "Króciec wspawany",
+      "en": "Branch outlet (olet)"
+     },
+     "OLET",
+     {
+      "uk": "Відгалуження приварене прямо до труби",
+      "pl": "Odgałęzienie przyspawane wprost do rury",
+      "en": "Branch welded straight onto the pipe"
+     }
+    ],
+    [
+     "4",
+     {
+      "uk": "Концентричний перехід",
+      "pl": "Zwężka koncentryczna",
+      "en": "Concentric reducer"
+     },
+     "CONC",
+     {
+      "uk": "Симетрична трапеція",
+      "pl": "Symetryczny trapez",
+      "en": "Symmetrical trapezium"
+     }
+    ],
+    [
+     "5",
+     {
+      "uk": "Ексцентричний перехід",
+      "pl": "Zwężka mimośrodowa",
+      "en": "Eccentric reducer"
+     },
+     "ECC FOT",
+     {
+      "uk": "Рівний верх",
+      "pl": "Płasko u góry",
+      "en": "Flat on top"
+     }
+    ],
+    [
+     "6",
+     {
+      "uk": "Ексцентричний перехід",
+      "pl": "Zwężka mimośrodowa",
+      "en": "Eccentric reducer"
+     },
+     "ECC FOB",
+     {
+      "uk": "Рівний низ",
+      "pl": "Płasko u dołu",
+      "en": "Flat on bottom"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ексцентричний перехід, поставлений «догори ногами», — типова і дорога помилка. FOT зазвичай ставлять на всмоктуванні насосів (щоб не збирався газ), FOB — на естакадах (щоб низ труби лежав на опорах на одній висоті) і там, де потрібен стік або спорожнення. Завжди перевіряйте позначку FOT/FOB перед прихваткою.",
+    "pl": "Zwężka mimośrodowa zamontowana „do góry nogami” to typowy i kosztowny błąd. FOT stosuje się zwykle na ssaniu pomp (żeby nie zbierał się gaz), FOB — na estakadach (żeby spód rury leżał na podporach na jednej wysokości) oraz tam, gdzie potrzebny jest spływ lub opróżnianie. Zawsze sprawdź oznaczenie FOT/FOB przed sczepieniem.",
+    "en": "An eccentric reducer fitted upside down is a common and expensive mistake. FOT is typical on pump suction lines (so gas does not collect), FOB on pipe racks (so the bottom of pipe stays at one level on the supports) and where the line must drain. Always check the FOT/FOB mark before tack welding."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Фланці",
+    "pl": "Kołnierze",
+    "en": "Flanges"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Фланець на ізометрії — коротка товста риска поперек труби. Тип фланця вказують кодом поруч і в специфікації: WN (приварний встик з шийкою), SO (плоский, насувний), SW (під муфтове зварювання), BL (глухий фланець, заглушка), LJ (вільний фланець на відбортовці).",
+    "pl": "Kołnierz na izometrii to krótka gruba kreska w poprzek rury. Typ kołnierza podaje się kodem obok i w zestawieniu materiałów: WN (szyjkowy do spawania doczołowego), SO (płaski nasuwany), SW (kielichowy), BL (kołnierz zaślepiający), LJ (luźny na wywiniętej tulei).",
+    "en": "On an iso a flange is a short heavy bar across the pipe. Its type is given by a code next to it and in the BOM: WN (weld neck), SO (slip-on), SW (socket weld), BL (blind), LJ (lap joint on a stub end)."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-flanges.svg",
+   "caption": {
+    "uk": "1 — фланець з шийкою WN: один стиковий шов на кінці шийки; 2 — плоский фланець SO: два кутові шви (зовні і всередині); 3 — фланець SW; 4 — глухий фланець BL (заглушка) на парному фланці; 5 — фланцеве з'єднання з прокладкою (червона лінія); 6 — вільний фланець LJ на відбортовці (stub end).",
+    "pl": "1 — kołnierz szyjkowy WN: jedna spoina doczołowa na końcu szyjki; 2 — kołnierz płaski SO: dwie spoiny pachwinowe (zewnętrzna i wewnętrzna); 3 — kołnierz SW; 4 — kołnierz zaślepiający BL na kołnierzu współpracującym; 5 — połączenie kołnierzowe z uszczelką (czerwona linia); 6 — kołnierz luźny LJ na tulei (stub end).",
+    "en": "1 — weld-neck flange WN: one butt weld at the end of the neck; 2 — slip-on flange SO: two fillet welds (outside and inside); 3 — socket-weld flange SW; 4 — blind flange BL on its mating flange; 5 — flanged joint with gasket (red line); 6 — lap-joint flange LJ on a stub end."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо розмір іде «до торця фланця», мається на увазі ущільнювальна поверхня фланця (face). Про це — в уроці про розміри.",
+    "pl": "Jeśli wymiar idzie „do lica kołnierza”, chodzi o powierzchnię uszczelniającą kołnierza (lico). Więcej w lekcji o wymiarach.",
+    "en": "When a dimension goes 'to face of flange', it means the sealing face of the flange. More on this in the dimensions lesson."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Арматура",
+    "pl": "Armatura",
+    "en": "Valves"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Більшість засувок і клапанів знаком схожі на «метелик» — два трикутники, з'єднані вершинами. Різницю показує середина знака. На ізометрії обов'язково показують і положення штока з маховиком: від нього залежить, куди повернути арматуру при монтажі.",
+    "pl": "Większość zasuw i zaworów ma symbol podobny do „motylka” — dwa trójkąty złączone wierzchołkami. Różnicę pokazuje środek symbolu. Na izometrii zawsze pokazuje się też położenie trzpienia z kółkiem: od niego zależy, jak obrócić armaturę przy montażu.",
+    "en": "Most valves are drawn as a 'bow tie' — two triangles meeting at their tips. The centre of the symbol shows the type. The iso also shows the position of the stem and handwheel, which tells you how to orient the valve when you fit it."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-valves.svg",
+   "caption": {
+    "uk": "1 — засувка; 2 — запірний вентиль (зафарбований кружок); 3 — кульовий кран (порожній кружок); 4 — зворотний клапан (один трикутник зафарбований, стрілка — напрямок потоку); 5 — поворотний затвор (диск між двома фланцями); 6 — засувка з маховиком (HW): шток показано в тому напрямку, в якому він стоятиме в натурі.",
+    "pl": "1 — zasuwa; 2 — zawór grzybowy (zamalowane kółko); 3 — zawór kulowy (puste kółko); 4 — zawór zwrotny (jeden trójkąt zamalowany, strzałka — kierunek przepływu); 5 — przepustnica (dysk między dwoma kołnierzami); 6 — zasuwa z kółkiem ręcznym (HW): trzpień narysowany w tym kierunku, w którym będzie stał w rzeczywistości.",
+    "en": "1 — gate valve; 2 — globe valve (filled circle); 3 — ball valve (open circle); 4 — check valve (one triangle filled, arrow shows flow direction); 5 — butterfly valve (disc between two flanges); 6 — gate valve with handwheel (HW): the stem is drawn in the direction it will point in reality."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Зворотний клапан працює тільки в одному напрямку. Перед монтажем знайдіть стрілку на корпусі клапана і порівняйте з напрямком потоку на кресленні. Перевернутий клапан перекриє лінію.",
+    "pl": "Zawór zwrotny działa tylko w jednym kierunku. Przed montażem znajdź strzałkę na korpusie zaworu i porównaj ją z kierunkiem przepływu na rysunku. Odwrócony zawór zablokuje linię.",
+    "en": "A check valve works in one direction only. Before fitting, find the arrow cast on the valve body and compare it with the flow direction on the drawing. A reversed check valve will block the line."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Опори, КВП і кінці ліній",
+    "pl": "Podpory, AKPiA i końce linii",
+    "en": "Supports, instruments and line ends"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-other.svg",
+   "caption": {
+    "uk": "1 — опора з номером (S-12), тип опори — у переліку опор; 2 — підключення контрольно-вимірювального приладу (PI — манометр, TI — термометр); 3 — повітряник (V, вгору) і дренаж (D, вниз) з арматурою; 4 — кінці труби: BE — з фаскою під зварювання, PE — рівний торець; 5 — межа креслення: лінія продовжується на іншому аркуші (номер вказано); 6 — штуцер обладнання (N1) з фланцевим з'єднанням.",
+    "pl": "1 — podpora z numerem (S-12), typ podpory — w wykazie podpór; 2 — przyłącze przyrządu pomiarowego (PI — manometr, TI — termometr); 3 — odpowietrzenie (V, w górę) i spust (D, w dół) z armaturą; 4 — końce rury: BE — ukosowany do spawania, PE — prosto ucięty; 5 — granica rysunku: linia biegnie dalej na innym arkuszu (podany numer); 6 — króciec urządzenia (N1) z połączeniem kołnierzowym.",
+    "en": "1 — support with its number (S-12); the support type is in the support list; 2 — instrument connection (PI — pressure gauge, TI — thermometer); 3 — vent (V, up) and drain (D, down) with valves; 4 — pipe ends: BE — bevelled for welding, PE — plain square cut; 5 — drawing limit: the line continues on another sheet (number given); 6 — equipment nozzle (N1) with a flanged joint."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Опора (support): позначка з номером. Вид опори (ковзна, напрямна, нерухома) дивіться в переліку опор або на окремому кресленні.",
+     "pl": "Podpora (support): znak z numerem. Rodzaj podpory (przesuwna, prowadząca, stała) sprawdź w wykazie podpór lub na osobnym rysunku.",
+     "en": "Support: a mark with a number. Check the support type (sliding, guide, anchor) in the support list or on a separate drawing."
+    },
+    {
+     "uk": "КВП (instruments): кружок з кодом. Перша літера — величина (P — тиск, T — температура, F — витрата, L — рівень).",
+     "pl": "AKPiA (instruments): kółko z kodem. Pierwsza litera — wielkość (P — ciśnienie, T — temperatura, F — przepływ, L — poziom).",
+     "en": "Instruments: a circle with a code. The first letter is the variable (P — pressure, T — temperature, F — flow, L — level)."
+    },
+    {
+     "uk": "Кінець лінії (CONT.): номер сусіднього креслення. З цього місця лінію читають далі на іншому аркуші.",
+     "pl": "Koniec linii (CONT.): numer sąsiedniego rysunku. Od tego miejsca linię czyta się dalej na innym arkuszu.",
+     "en": "Line end (CONT.): the number of the next drawing. The line continues on that sheet."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Знаки на справжній ізометрії",
+    "pl": "Symbole na prawdziwej izometrii",
+    "en": "Symbols on a real isometric"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На ізометрії знаки нахилені разом з трубою: вони лежать в одній площині з лінією. Риска фланця на горизонтальній трубі зазвичай вертикальна, а маховик показує реальний напрямок штока.",
+    "pl": "Na izometrii symbole są pochylone razem z rurą: leżą w jednej płaszczyźnie z linią. Kreska kołnierza na rurze poziomej jest zwykle pionowa, a kółko pokazuje rzeczywisty kierunek trzpienia.",
+    "en": "On an isometric the symbols tilt with the pipe: they lie in the same plane as the line. A flange bar on a horizontal pipe is usually vertical, and the handwheel shows the real stem direction."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-02-oniso.svg",
+   "caption": {
+    "uk": "Від штуцера N1 на схід: фланцева пара, засувка зі штоком вгору, відвід на північ, трійник з відгалуженням вгору до манометра PI, опора S-12, концентричний перехід, фланець і продовження на кресленні 1234-02.",
+    "pl": "Od króćca N1 na wschód: para kołnierzy, zasuwa z trzpieniem do góry, kolano na północ, trójnik z odgałęzieniem do góry do manometru PI, podpora S-12, zwężka koncentryczna, kołnierz i kontynuacja na rysunku 1234-02.",
+    "en": "From nozzle N1 eastwards: a flange pair, a gate valve with its stem up, an elbow turning north, a tee with a branch up to pressure gauge PI, support S-12, a concentric reducer, a flange and the continuation on drawing 1234-02."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: перелічіть деталі за знаками",
+    "pl": "Przykład: wypisz elementy z symboli",
+    "en": "Example: list the components from the symbols"
+   },
+   "given": [
+    {
+     "uk": "Ізометрія вище, читаємо від N1 до межі креслення.",
+     "pl": "Izometria powyżej, czytamy od N1 do granicy rysunku.",
+     "en": "The iso above, read from N1 to the drawing limit."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Біля N1: дві риски — фланець штуцера і фланець труби (фланцеве з'єднання, 1 прокладка).",
+     "pl": "Przy N1: dwie kreski — kołnierz króćca i kołnierz rury (połączenie kołnierzowe, 1 uszczelka).",
+     "en": "At N1: two bars — the nozzle flange and the pipe flange (one flanged joint, one gasket)."
+    },
+    {
+     "uk": "Далі: «метелик» між двома парами рисок — фланцева засувка, 2 фланцеві з'єднання. Шток вгору.",
+     "pl": "Dalej: „motylek” między dwiema parami kresek — zasuwa kołnierzowa, 2 połączenia kołnierzowe. Trzpień do góry.",
+     "en": "Next: a bow tie between two pairs of bars — a flanged gate valve, two flanged joints. Stem up."
+    },
+    {
+     "uk": "Кут з двома крапками — відвід 90°. Т-подібне з'єднання з трьома крапками — трійник, відгалуження вгору до PI.",
+     "pl": "Narożnik z dwiema kropkami — kolano 90°. Połączenie T z trzema kropkami — trójnik, odgałęzienie do góry do PI.",
+     "en": "Corner with two dots — a 90° elbow. A T-junction with three dots — a tee, branch up to PI."
+    },
+    {
+     "uk": "Трикутник під трубою — опора S-12. Трапеція — концентричний перехід. Риска — фланець на кінці, далі лінія на кресленні 1234-02.",
+     "pl": "Trójkąt pod rurą — podpora S-12. Trapez — zwężka koncentryczna. Kreska — kołnierz na końcu, dalej linia na rysunku 1234-02.",
+     "en": "Triangle under the pipe — support S-12. Trapezium — concentric reducer. Bar — flange at the end, the line continues on drawing 1234-02."
+    }
+   ],
+   "answer": {
+    "uk": "Фланцеве з'єднання на N1, засувка (2 фланцеві з'єднання), відвід 90°, трійник, опора, концентричний перехід, кінцевий фланець. Розміри і матеріали кожної деталі — у специфікації.",
+    "pl": "Połączenie kołnierzowe na N1, zasuwa (2 połączenia kołnierzowe), kolano 90°, trójnik, podpora, zwężka koncentryczna, kołnierz końcowy. Wymiary i materiały każdego elementu — w zestawieniu materiałów.",
+    "en": "Flanged joint at N1, gate valve (2 flanged joints), 90° elbow, tee, support, concentric reducer, end flange. Size and material of each item are in the BOM."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "відвід",
+     "pl": "kolano",
+     "en": "elbow"
+    },
+    {
+     "uk": "трійник",
+     "pl": "trójnik",
+     "en": "tee"
+    },
+    {
+     "uk": "перехід",
+     "pl": "zwężka",
+     "en": "reducer"
+    },
+    {
+     "uk": "фланець з шийкою",
+     "pl": "kołnierz szyjkowy",
+     "en": "weld-neck flange"
+    },
+    {
+     "uk": "глухий фланець",
+     "pl": "kołnierz zaślepiający",
+     "en": "blind flange"
+    },
+    {
+     "uk": "засувка",
+     "pl": "zasuwa",
+     "en": "gate valve"
+    },
+    {
+     "uk": "зворотний клапан",
+     "pl": "zawór zwrotny",
+     "en": "check valve"
+    },
+    {
+     "uk": "опора",
+     "pl": "podpora",
+     "en": "support"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що означає жирна крапка на лінії труби?",
+    "pl": "Co oznacza gruba kropka na linii rury?",
+    "en": "What does a heavy dot on the pipe line mean?"
+   },
+   "options": [
+    {
+     "uk": "Опору",
+     "pl": "Podporę",
+     "en": "A support"
+    },
+    {
+     "uk": "Стиковий зварний шов",
+     "pl": "Spoinę doczołową",
+     "en": "A butt weld"
+    },
+    {
+     "uk": "Дренаж",
+     "pl": "Spust",
+     "en": "A drain"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Крапка — стиковий шов (BW). На відводі їх дві — по одній на кожному кінці.",
+    "pl": "Kropka to spoina doczołowa (BW). Na kolanie są dwie — po jednej na każdym końcu.",
+    "en": "A dot is a butt weld (BW). An elbow has two, one at each end."
+   }
+  },
+  {
+   "q": {
+    "uk": "Біля переходу написано ECC FOT. Як його поставити?",
+    "pl": "Przy zwężce napisano ECC FOT. Jak ją zamontować?",
+    "en": "A reducer is marked ECC FOT. How is it fitted?"
+   },
+   "options": [
+    {
+     "uk": "Рівною стороною вгору",
+     "pl": "Prostą stroną do góry",
+     "en": "Flat side up"
+    },
+    {
+     "uk": "Рівною стороною вниз",
+     "pl": "Prostą stroną w dół",
+     "en": "Flat side down"
+    },
+    {
+     "uk": "Як завгодно — він концентричний",
+     "pl": "Dowolnie — jest koncentryczna",
+     "en": "Any way — it is concentric"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "FOT — flat on top: рівна сторона ексцентричного переходу зверху.",
+    "pl": "FOT — flat on top: prosta strona zwężki mimośrodowej u góry.",
+    "en": "FOT means flat on top: the straight side of the eccentric reducer is at the top."
+   }
+  },
+  {
+   "q": {
+    "uk": "Знак «метелик» з зафарбованим кружком посередині — це зазвичай…",
+    "pl": "Symbol „motylek” z zamalowanym kółkiem w środku to zwykle…",
+    "en": "A bow-tie symbol with a filled circle in the middle is usually a…"
+   },
+   "options": [
+    {
+     "uk": "засувка",
+     "pl": "zasuwa",
+     "en": "gate valve"
+    },
+    {
+     "uk": "кульовий кран",
+     "pl": "zawór kulowy",
+     "en": "ball valve"
+    },
+    {
+     "uk": "запірний вентиль",
+     "pl": "zawór grzybowy",
+     "en": "globe valve"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Зафарбований кружок — вентиль (globe), порожній — кульовий кран, без кружка — засувка. Перевіряйте легенду креслення.",
+    "pl": "Zamalowane kółko — zawór grzybowy, puste — zawór kulowy, bez kółka — zasuwa. Sprawdzaj legendę rysunku.",
+    "en": "Filled circle — globe valve, open circle — ball valve, no circle — gate valve. Always check the drawing legend."
+   }
+  },
+  {
+   "q": {
+    "uk": "Який фланець має два кутові шви — зовні і всередині?",
+    "pl": "Który kołnierz ma dwie spoiny pachwinowe — zewnętrzną i wewnętrzną?",
+    "en": "Which flange has two fillet welds — outside and inside?"
+   },
+   "options": [
+    {
+     "uk": "SO",
+     "pl": "SO",
+     "en": "SO"
+    },
+    {
+     "uk": "WN",
+     "pl": "WN",
+     "en": "WN"
+    },
+    {
+     "uk": "BL",
+     "pl": "BL",
+     "en": "BL"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Плоский насувний фланець SO насувають на трубу і обварюють зовні та всередині. WN приварюють одним стиковим швом.",
+    "pl": "Kołnierz płaski nasuwany SO nasuwa się na rurę i spawa z zewnątrz i od wewnątrz. WN spawa się jedną spoiną doczołową.",
+    "en": "A slip-on flange SO slides over the pipe and is welded outside and inside. A WN flange has one butt weld."
+   }
+  },
+  {
+   "q": {
+    "uk": "Знак на кресленні вам незнайомий. Що робити?",
+    "pl": "Symbol na rysunku jest ci nieznany. Co robisz?",
+    "en": "A symbol on the drawing is unfamiliar. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Вибрати найбільш схожий знак",
+     "pl": "Wybieram najbardziej podobny symbol",
+     "en": "Pick the most similar symbol"
+    },
+    {
+     "uk": "Шукати в легенді креслення і в BOM, за потреби запитати",
+     "pl": "Szukam w legendzie rysunku i w BOM, w razie potrzeby pytam",
+     "en": "Check the drawing legend and BOM, ask if needed"
+    },
+    {
+     "uk": "Пропустити цю деталь",
+     "pl": "Pomijam ten element",
+     "en": "Skip that component"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Знаки відрізняються в різних САПР і в різних замовників. Діє легенда креслення і специфікація.",
+    "pl": "Symbole różnią się w różnych programach CAD i u różnych klientów. Obowiązuje legenda rysunku i zestawienie materiałów.",
+    "en": "Symbols vary between CAD systems and clients. The drawing legend and BOM govern."
+   }
+  }
+ ]
+}

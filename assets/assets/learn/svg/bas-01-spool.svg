@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+<rect x="14" y="150" width="46" height="56" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<text x="37" y="182" font-size="11" fill="#1F2933" text-anchor="middle">P-101</text>
+<rect x="300" y="40" width="46" height="80" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5" rx="6"/>
+<text x="323" y="84" font-size="11" fill="#1F2933" text-anchor="middle">T-201</text>
+<polyline points="60,170 110,170 110,70 250,70 250,100 300,100" fill="none" stroke="#1F2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="110" cy="170" r="3.2" fill="#1F2933"/>
+<circle cx="110" cy="70" r="3.2" fill="#1F2933"/>
+<circle cx="250" cy="70" r="3.2" fill="#1F2933"/>
+<circle cx="250" cy="100" r="3.2" fill="#1F2933"/>
+<line x1="101" y1="120" x2="119" y2="120" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="190" y1="61" x2="190" y2="79" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<text x="128" y="124" font-size="11" fill="#DC2626" text-anchor="start" font-weight="bold">FW</text>
+<text x="190" y="56" font-size="11" fill="#DC2626" text-anchor="middle" font-weight="bold">FW</text>
+<line x1="60" y1="161" x2="60" y2="179" stroke="#1F2933" stroke-width="3" stroke-linecap="round"/>
+<line x1="300" y1="91" x2="300" y2="109" stroke="#1F2933" stroke-width="3" stroke-linecap="round"/>
+<rect x="64" y="135" width="44" height="20" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="4"/>
+<text x="86" y="149" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">SP-01</text>
+<rect x="128" y="85" width="44" height="20" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="4"/>
+<text x="150" y="99" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">SP-02</text>
+<rect x="253" y="72" width="44" height="20" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="4"/>
+<text x="275" y="86" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">SP-03</text>
+<text x="180" y="228" font-size="11" fill="#1F2933" text-anchor="middle">LINE 150-BW-1203</text>
+</svg>

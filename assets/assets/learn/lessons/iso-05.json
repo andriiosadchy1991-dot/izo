@@ -1,0 +1,478 @@
+{
+ "id": "iso-05",
+ "title": {
+  "uk": "Координати і відмітки висоти",
+  "pl": "Współrzędne i rzędne",
+  "en": "Coordinates and elevations"
+ },
+ "summary": {
+  "uk": "EL по осі, по низу і по верху труби, координати E/N, сітка осей установки і координати на судні.",
+  "pl": "EL w osi, pod spodem i na wierzchu rury, współrzędne E/N, siatka osi instalacji i współrzędne na statku.",
+  "en": "EL at centreline, bottom and top of pipe, E/N coordinates, plant grids and ship coordinates."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Розміри на ізометрії кажуть, як деталі розташовані одна відносно одної. А координати і відмітки висоти кажуть, де вся лінія стоїть в установці чи на судні. Саме за ними ви знаходите на місці точку, з якої починається монтаж.",
+    "pl": "Wymiary na izometrii mówią, jak elementy leżą względem siebie. A współrzędne i rzędne mówią, gdzie cała linia stoi w instalacji lub na statku. Właśnie według nich znajdujesz na miejscu punkt, od którego zaczyna się montaż.",
+    "en": "Dimensions on an iso tell you how components sit relative to each other. Coordinates and elevations tell you where the whole line sits in the plant or ship. They are how you find the starting point for installation on site."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Відмітка висоти EL",
+    "pl": "Rzędna EL",
+    "en": "Elevation (EL)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "EL (elevation) — це висота точки над базовим рівнем проєкту. Базовий рівень позначають ±0 (на деяких установках беруть +100,000 м, щоб не було від'ємних відміток). Якщо не сказано інше, EL на ізометрії зазвичай стосується осі труби (CL).",
+    "pl": "EL (elevation, rzędna) to wysokość punktu nad poziomem odniesienia projektu. Poziom odniesienia oznacza się ±0 (w niektórych instalacjach przyjmuje się +100.000 m, żeby nie było rzędnych ujemnych). Jeśli nie podano inaczej, EL na izometrii zwykle dotyczy osi rury (CL).",
+    "en": "EL (elevation) is the height of a point above the project datum. The datum is marked ±0 (some plants use +100.000 m so that there are no negative elevations). Unless stated otherwise, EL on an iso usually refers to the pipe centreline (CL)."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-05-el.svg",
+   "caption": {
+    "uk": "Труба DN150 (зовнішній діаметр 168,3 мм). Вісь (CL) на відмітці +5000. Низ труби (BOP — bottom of pipe) на +4916, верх (TOP — top of pipe) на +5084. Різниця між ними — половина зовнішнього діаметра.",
+    "pl": "Rura DN150 (średnica zewnętrzna 168,3 mm). Oś (CL) na rzędnej +5000. Spód rury (BOP — bottom of pipe) na +4916, wierzch (TOP — top of pipe) na +5084. Różnica to połowa średnicy zewnętrznej.",
+    "en": "A DN150 pipe (outside diameter 168.3 mm). Centreline (CL) at +5000. Bottom of pipe (BOP) at +4916, top of pipe (TOP) at +5084. The difference is half the outside diameter."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "BOP = EL(CL) − OD / 2     TOP = EL(CL) + OD / 2",
+   "where": [
+    {
+     "uk": "EL(CL) — відмітка осі труби, мм",
+     "pl": "EL(CL) — rzędna osi rury, mm",
+     "en": "EL(CL) — elevation of the centreline, mm"
+    },
+    {
+     "uk": "OD — зовнішній діаметр труби, мм (не DN!)",
+     "pl": "OD — średnica zewnętrzna rury, mm (nie DN!)",
+     "en": "OD — pipe outside diameter, mm (not DN!)"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Чому це важливо: опору виставляють по низу труби. Якщо на кресленні EL +5000 по осі, а опору зробити на +5000, труба підніметься на 84 мм.",
+    "pl": "Dlaczego to ważne: podporę ustawia się pod spodem rury. Jeśli na rysunku jest EL +5000 w osi, a podporę zrobisz na +5000, rura podniesie się o 84 mm.",
+    "en": "Why it matters: supports are set to the bottom of the pipe. If the drawing gives EL +5000 at the centreline and you build the support to +5000, the pipe will sit 84 mm too high."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: висота опори",
+    "pl": "Przykład: wysokość podpory",
+    "en": "Example: support height"
+   },
+   "given": [
+    {
+     "uk": "Труба DN150, OD 168,3 мм. На кресленні: EL +5000 (по осі).",
+     "pl": "Rura DN150, OD 168,3 mm. Na rysunku: EL +5000 (w osi).",
+     "en": "Pipe DN150, OD 168.3 mm. Drawing: EL +5000 (centreline)."
+    },
+    {
+     "uk": "Верх балки естакади: EL +4850.",
+     "pl": "Górna półka belki estakady: EL +4850.",
+     "en": "Top of rack steel: EL +4850."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Низ труби: 5000 − 168,3 / 2 = 5000 − 84,15 = 4915,85 ≈ 4916 мм.",
+     "pl": "Spód rury: 5000 − 168,3 / 2 = 5000 − 84,15 = 4915,85 ≈ 4916 mm.",
+     "en": "Bottom of pipe: 5000 − 168.3 / 2 = 5000 − 84.15 = 4915.85 ≈ 4916 mm."
+    },
+    {
+     "uk": "Висота опори від балки до низу труби: 4916 − 4850 = 66 мм.",
+     "pl": "Wysokość podpory od belki do spodu rury: 4916 − 4850 = 66 mm.",
+     "en": "Support height from steel to bottom of pipe: 4916 − 4850 = 66 mm."
+    }
+   ],
+   "answer": {
+    "uk": "Опора (башмак) має висоту 66 мм від верху балки до низу труби.",
+    "pl": "Podpora (płoza) ma wysokość 66 mm od górnej półki belki do spodu rury.",
+    "en": "The support (shoe) is 66 mm high from top of steel to bottom of pipe."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Завжди перевіряйте, до чого прив'язана відмітка: CL, BOP чи TOP. Це пишуть біля відмітки або в примітках креслення. На ізольованих лініях окремо вказують, чи враховано ізоляцію.",
+    "pl": "Zawsze sprawdzaj, do czego odnosi się rzędna: CL, BOP czy TOP. Pisze się to przy rzędnej albo w uwagach rysunku. Na liniach izolowanych podaje się osobno, czy uwzględniono izolację.",
+    "en": "Always check what the elevation refers to: CL, BOP or TOP. It is written next to the figure or in the drawing notes. On insulated lines the drawing states separately whether the insulation is included."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Координати на ізометрії",
+    "pl": "Współrzędne na izometrii",
+    "en": "Coordinates on the isometric"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "У ключових точках (початок, кінець, відводи, штуцери) ізометрія дає координати: E (схід), N (північ) і EL (висота). Різниця координат двох точок — це відстань між ними вздовж відповідної осі.",
+    "pl": "W kluczowych punktach (początek, koniec, kolana, króćce) izometria podaje współrzędne: E (wschód), N (północ) i EL (wysokość). Różnica współrzędnych dwóch punktów to odległość między nimi wzdłuż danej osi.",
+    "en": "At key points (start, end, elbows, nozzles) the iso gives coordinates: E (east), N (north) and EL (height). The difference between the coordinates of two points is the distance between them along that axis."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-05-coords.svg",
+   "caption": {
+    "uk": "Нижній відвід має координати E 12500, N 8400, EL +3500. Верхній — EL +6000. Висота стояка між осями відводів: 6000 − 3500 = 2500 мм.",
+    "pl": "Dolne kolano ma współrzędne E 12500, N 8400, EL +3500. Górne — EL +6000. Wysokość pionu między osiami kolan: 6000 − 3500 = 2500 mm.",
+    "en": "The lower elbow is at E 12500, N 8400, EL +3500. The upper one is at EL +6000. The riser height between the elbow centrelines is 6000 − 3500 = 2500 mm."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Якщо розмір на ізометрії не проставлено, але є відмітки або координати обох точок — розмір дорівнює їхній різниці. І навпаки: розмір і різниця координат мають збігатися — це ще одна перевірка креслення.",
+    "pl": "Jeśli wymiaru na izometrii nie podano, ale są rzędne lub współrzędne obu punktów — wymiar jest równy ich różnicy. I odwrotnie: wymiar i różnica współrzędnych muszą się zgadzać — to kolejna kontrola rysunku.",
+    "en": "If a dimension is missing but both points have elevations or coordinates, the dimension equals their difference. Conversely, the dimension and the coordinate difference must agree — one more check of the drawing."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як знайти точку на установці",
+    "pl": "Jak znaleźć punkt w instalacji",
+    "en": "Finding a point in a plant"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На установці координати прив'язані до сітки осей будівлі або естакади. Осі позначають буквами (A, B, C…) в одному напрямку і цифрами (1, 2, 3…) в іншому. Координати кожної осі є на плані розташування.",
+    "pl": "W instalacji współrzędne są powiązane z siatką osi budynku lub estakady. Osie oznacza się literami (A, B, C…) w jednym kierunku i cyframi (1, 2, 3…) w drugim. Współrzędne każdej osi są na planie sytuacyjnym.",
+    "en": "In a plant, coordinates are tied to the grid of the building or pipe rack. Grid lines are lettered (A, B, C…) in one direction and numbered (1, 2, 3…) in the other. The coordinate of each grid line is on the plot plan."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-05-grid.svg",
+   "caption": {
+    "uk": "План з осями A, B і 1, 2. Вісь A має координату E 10000, вісь 1 — N 5000. Точка E 12500 / N 8400 лежить на 2500 мм на схід від осі A і на 3400 мм на північ від осі 1.",
+    "pl": "Rzut z osiami A, B i 1, 2. Oś A ma współrzędną E 10000, oś 1 — N 5000. Punkt E 12500 / N 8400 leży 2500 mm na wschód od osi A i 3400 mm na północ od osi 1.",
+    "en": "Plan with grid lines A, B and 1, 2. Grid A is at E 10000, grid 1 at N 5000. Point E 12500 / N 8400 lies 2500 mm east of grid A and 3400 mm north of grid 1."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: розмітка точки на місці",
+    "pl": "Przykład: wyznaczenie punktu na miejscu",
+    "en": "Example: setting out a point on site"
+   },
+   "given": [
+    {
+     "uk": "Точка з ізометрії: E 12500, N 8400, EL +3500 (по осі труби).",
+     "pl": "Punkt z izometrii: E 12500, N 8400, EL +3500 (w osi rury).",
+     "en": "Point from the iso: E 12500, N 8400, EL +3500 (centreline)."
+    },
+    {
+     "uk": "Вісь A: E 10000. Вісь 1: N 5000. Чиста підлога: EL ±0.",
+     "pl": "Oś A: E 10000. Oś 1: N 5000. Posadzka: EL ±0.",
+     "en": "Grid A: E 10000. Grid 1: N 5000. Finished floor: EL ±0."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Від осі A на схід: 12500 − 10000 = 2500 мм.",
+     "pl": "Od osi A na wschód: 12500 − 10000 = 2500 mm.",
+     "en": "From grid A eastwards: 12500 − 10000 = 2500 mm."
+    },
+    {
+     "uk": "Від осі 1 на північ: 8400 − 5000 = 3400 мм.",
+     "pl": "Od osi 1 na północ: 8400 − 5000 = 3400 mm.",
+     "en": "From grid 1 northwards: 8400 − 5000 = 3400 mm."
+    },
+    {
+     "uk": "Від підлоги вгору: 3500 мм до осі труби.",
+     "pl": "Od posadzki w górę: 3500 mm do osi rury.",
+     "en": "Up from the floor: 3500 mm to the pipe centreline."
+    }
+   ],
+   "answer": {
+    "uk": "Точка: 2500 мм на схід від осі A, 3400 мм на північ від осі 1, вісь труби на висоті 3500 мм.",
+    "pl": "Punkt: 2500 mm na wschód od osi A, 3400 mm na północ od osi 1, oś rury na wysokości 3500 mm.",
+    "en": "The point is 2500 mm east of grid A, 3400 mm north of grid 1, with the pipe centreline 3500 mm above the floor."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "distance",
+   "text": {
+    "uk": "Орієнтовно оцінити відстань можна інструментом «Відстань» IZO (через камеру телефона). Для розмітки точок користуйтеся рулеткою.",
+    "pl": "Orientacyjnie odległość oszacujesz narzędziem „Odległość” w IZO (kamerą telefonu). Do wyznaczania punktów używaj taśmy mierniczej.",
+    "en": "The IZO distance tool (using the phone camera) gives a rough estimate of distance. For setting out points, use a tape measure."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Координати на судні",
+    "pl": "Współrzędne na statku",
+    "en": "Coordinates on a ship"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На судні замість сторін світу використовують три осі корпусу. Уздовж судна — номер шпангоута (Fr, frame) і відстань від нього. Поперек — відстань від діаметральної площини (CL) до лівого (PS) або правого (SB) борту. По висоті — від основної лінії (BL, baseline). Шпангоути зазвичай нумерують від кормового перпендикуляра (Fr 0) у бік носа, тому «Fr 45 + 300» — це 300 мм від шпангоута 45 у бік носа. Правило нумерації перевіряйте в документації верфі.",
+    "pl": "Na statku zamiast stron świata używa się trzech osi kadłuba. Wzdłuż statku — numer wręgu (Fr, frame) i odległość od niego. W poprzek — odległość od płaszczyzny symetrii (CL) do lewej (PS) lub prawej (SB) burty. W pionie — od płaszczyzny podstawowej (BL, baseline). Wręgi numeruje się zwykle od pionu rufowego (Fr 0) w stronę dziobu, więc „Fr 45 + 300” to 300 mm od wręgu 45 w stronę dziobu. Zasadę numeracji sprawdź w dokumentacji stoczni.",
+    "en": "On a ship three hull axes replace the compass. Along the ship — the frame number (Fr) and the distance from it. Across — the distance from the centreline (CL) to port (PS) or starboard (SB). Vertically — the height above the baseline (BL). Frames are usually numbered from the aft perpendicular (Fr 0) towards the bow, so 'Fr 45 + 300' means 300 mm forward of frame 45. Check the numbering rule in the yard's documentation."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-05-ship.svg",
+   "caption": {
+    "uk": "Ліворуч — вигляд збоку: точка на 300 мм у ніс від шпангоута 45 і на 4200 мм вище основної лінії. Праворуч — поперечний переріз (дивимось у ніс): та сама точка на 2500 мм від діаметральної площини до правого борту (SB).",
+    "pl": "Po lewej — widok z boku: punkt 300 mm w stronę dziobu od wręgu 45 i 4200 mm nad płaszczyzną podstawową. Po prawej — przekrój poprzeczny (patrzymy w stronę dziobu): ten sam punkt 2500 mm od płaszczyzny symetrii w stronę prawej burty (SB).",
+    "en": "Left — side view: the point is 300 mm forward of frame 45 and 4200 mm above the baseline. Right — cross-section looking forward: the same point is 2500 mm from the centreline towards starboard (SB)."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: точка на судні",
+    "pl": "Przykład: punkt na statku",
+    "en": "Example: a point on a ship"
+   },
+   "given": [
+    {
+     "uk": "На ізометрії: Fr 45 + 300, 2500 SB, 4200 ABL (above baseline).",
+     "pl": "Na izometrii: Fr 45 + 300, 2500 SB, 4200 ABL (above baseline).",
+     "en": "On the iso: Fr 45 + 300, 2500 SB, 4200 ABL (above baseline)."
+    },
+    {
+     "uk": "Шпангоути на палубі промарковані.",
+     "pl": "Wręgi na pokładzie są oznakowane.",
+     "en": "Frames are marked on the deck."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Знайдіть маркування шпангоута 45 і відміряйте 300 мм у бік носа.",
+     "pl": "Znajdź oznaczenie wręgu 45 i odmierz 300 mm w stronę dziobu.",
+     "en": "Find the frame 45 mark and measure 300 mm forward."
+    },
+    {
+     "uk": "Від діаметральної площини (CL) відміряйте 2500 мм у бік правого борту.",
+     "pl": "Od płaszczyzny symetrii (CL) odmierz 2500 mm w stronę prawej burty.",
+     "en": "From the centreline (CL) measure 2500 mm towards starboard."
+    },
+    {
+     "uk": "Висоту 4200 мм рахуйте від основної лінії. Якщо міряєте від палуби, відніміть висоту палуби над BL з креслення корпусу.",
+     "pl": "Wysokość 4200 mm licz od płaszczyzny podstawowej. Jeśli mierzysz od pokładu, odejmij wysokość pokładu nad BL z rysunku kadłuba.",
+     "en": "The 4200 mm height is from the baseline. If you measure from a deck, subtract the deck height above BL taken from the hull drawing."
+    }
+   ],
+   "answer": {
+    "uk": "Наприклад, палуба на 3000 мм над BL: точка на 4200 − 3000 = 1200 мм над палубою.",
+    "pl": "Na przykład pokład 3000 mm nad BL: punkt leży 4200 − 3000 = 1200 mm nad pokładem.",
+    "en": "For example, with the deck 3000 mm above BL: the point is 4200 − 3000 = 1200 mm above the deck."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Шпація (відстань між шпангоутами) може бути різною в різних частинах судна. Не множте номер шпангоута на шпацію «на око» — беріть положення шпангоута з таблиці шпангоутів або з маркування на корпусі.",
+    "pl": "Odstęp wręgowy może być różny w różnych częściach statku. Nie mnóż numeru wręgu przez odstęp „na oko” — położenie wręgu bierz z tabeli wręgów lub z oznakowania na kadłubie.",
+    "en": "Frame spacing can vary along the ship. Do not multiply the frame number by a spacing 'by eye' — take frame positions from the frame table or from the marks on the hull."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Горизонтальність труби і рівень опор перевіряйте рівнем IZO.",
+    "pl": "Poziom rury i podpór sprawdzaj poziomicą IZO.",
+    "en": "Check that pipes and supports are level with the IZO level."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "відмітка висоти",
+     "pl": "rzędna",
+     "en": "elevation (EL)"
+    },
+    {
+     "uk": "вісь труби",
+     "pl": "oś rury",
+     "en": "centreline (CL)"
+    },
+    {
+     "uk": "низ труби",
+     "pl": "spód rury",
+     "en": "bottom of pipe (BOP)"
+    },
+    {
+     "uk": "верх труби",
+     "pl": "wierzch rury",
+     "en": "top of pipe (TOP)"
+    },
+    {
+     "uk": "сітка осей",
+     "pl": "siatka osi",
+     "en": "grid lines"
+    },
+    {
+     "uk": "шпангоут",
+     "pl": "wręg",
+     "en": "frame (Fr)"
+    },
+    {
+     "uk": "основна лінія",
+     "pl": "płaszczyzna podstawowa",
+     "en": "baseline (BL)"
+    },
+    {
+     "uk": "правий / лівий борт",
+     "pl": "prawa / lewa burta",
+     "en": "starboard / port (SB / PS)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Труба DN100 (OD 114,3 мм), EL +3000 по осі. Яка відмітка низу труби (BOP)?",
+    "pl": "Rura DN100 (OD 114,3 mm), EL +3000 w osi. Jaka jest rzędna spodu rury (BOP)?",
+    "en": "Pipe DN100 (OD 114.3 mm), EL +3000 at centreline. What is the bottom of pipe (BOP)?"
+   },
+   "options": [
+    {
+     "uk": "+2900",
+     "pl": "+2900",
+     "en": "+2900"
+    },
+    {
+     "uk": "+2943",
+     "pl": "+2943",
+     "en": "+2943"
+    },
+    {
+     "uk": "+3057",
+     "pl": "+3057",
+     "en": "+3057"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "3000 − 114,3 / 2 = 3000 − 57,15 = 2942,85 ≈ +2943.",
+    "pl": "3000 − 114,3 / 2 = 3000 − 57,15 = 2942,85 ≈ +2943.",
+    "en": "3000 − 114.3 / 2 = 3000 − 57.15 = 2942.85 ≈ +2943."
+   }
+  },
+  {
+   "q": {
+    "uk": "Відвід внизу стояка EL +1800, вгорі EL +4200 (по осях). Розмір стояка між робочими точками?",
+    "pl": "Kolano na dole pionu EL +1800, na górze EL +4200 (w osiach). Wymiar pionu między punktami roboczymi?",
+    "en": "Elbow at the bottom of a riser EL +1800, at the top EL +4200 (centrelines). Riser dimension between work points?"
+   },
+   "options": [
+    {
+     "uk": "2400",
+     "pl": "2400",
+     "en": "2400"
+    },
+    {
+     "uk": "6000",
+     "pl": "6000",
+     "en": "6000"
+    },
+    {
+     "uk": "4200",
+     "pl": "4200",
+     "en": "4200"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "4200 − 1800 = 2400 мм.",
+    "pl": "4200 − 1800 = 2400 mm.",
+    "en": "4200 − 1800 = 2400 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Вісь C має координату E 22000. Точка на ізометрії: E 19500. Де вона?",
+    "pl": "Oś C ma współrzędną E 22000. Punkt na izometrii: E 19500. Gdzie leży?",
+    "en": "Grid C is at E 22000. A point on the iso is at E 19500. Where is it?"
+   },
+   "options": [
+    {
+     "uk": "2500 мм на схід від осі C",
+     "pl": "2500 mm na wschód od osi C",
+     "en": "2500 mm east of grid C"
+    },
+    {
+     "uk": "2500 мм на захід від осі C",
+     "pl": "2500 mm na zachód od osi C",
+     "en": "2500 mm west of grid C"
+    },
+    {
+     "uk": "19500 мм від осі C",
+     "pl": "19500 mm od osi C",
+     "en": "19500 mm from grid C"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "19500 менше за 22000, отже точка західніше: 22000 − 19500 = 2500 мм.",
+    "pl": "19500 jest mniejsze od 22000, więc punkt leży dalej na zachód: 22000 − 19500 = 2500 mm.",
+    "en": "19500 is less than 22000, so the point is to the west: 22000 − 19500 = 2500 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає SB у координатах судна?",
+    "pl": "Co oznacza SB we współrzędnych statku?",
+    "en": "What does SB mean in ship coordinates?"
+   },
+   "options": [
+    {
+     "uk": "Правий борт",
+     "pl": "Prawa burta",
+     "en": "Starboard"
+    },
+    {
+     "uk": "Лівий борт",
+     "pl": "Lewa burta",
+     "en": "Port side"
+    },
+    {
+     "uk": "Основна лінія",
+     "pl": "Płaszczyzna podstawowa",
+     "en": "Baseline"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "SB — starboard, правий борт (праворуч, якщо дивитися в ніс). PS — лівий борт, BL — основна лінія.",
+    "pl": "SB — starboard, prawa burta (po prawej, patrząc w stronę dziobu). PS — lewa burta, BL — płaszczyzna podstawowa.",
+    "en": "SB is starboard — the right-hand side looking forward. PS is port, BL is the baseline."
+   }
+  }
+ ]
+}

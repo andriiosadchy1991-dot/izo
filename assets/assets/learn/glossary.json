@@ -1,0 +1,1604 @@
+{
+ "terms": [
+  {
+   "uk": "корма (у бік корми)",
+   "pl": "rufa (w kierunku rufy)",
+   "en": "Aft",
+   "def": {
+    "uk": "Напрямок до кормової частини судна.",
+    "pl": "Kierunek w stronę tylnej części statku.",
+    "en": "Direction towards the stern of the ship."
+   }
+  },
+  {
+   "uk": "центрування (співвісність)",
+   "pl": "osiowanie (współosiowość)",
+   "en": "Alignment",
+   "def": {
+    "uk": "Встановлення труб і деталей на одну вісь перед прихваткою.",
+    "pl": "Ustawienie rur i kształtek w jednej osi przed sczepieniem.",
+    "en": "Setting pipes and fittings on one common axis before tacking."
+   }
+  },
+  {
+   "uk": "нерухома опора",
+   "pl": "punkt stały",
+   "en": "Anchor (support)",
+   "def": {
+    "uk": "Опора, яка повністю фіксує трубу в усіх напрямках.",
+    "pl": "Podpora, która całkowicie unieruchamia rurę we wszystkich kierunkach.",
+    "en": "Support that fixes the pipe completely in all directions."
+   }
+  },
+  {
+   "uk": "кутова шліфмашина (болгарка)",
+   "pl": "szlifierka kątowa",
+   "en": "Angle grinder",
+   "def": {
+    "uk": "Ручна машина з диском для різання, зачищення і шліфування.",
+    "pl": "Ręczna maszyna z tarczą do cięcia, czyszczenia i szlifowania.",
+    "en": "Hand-held machine with a disc for cutting, cleaning and grinding."
+   }
+  },
+  {
+   "uk": "виконавче креслення",
+   "pl": "rysunek powykonawczy",
+   "en": "As-built drawing",
+   "def": {
+    "uk": "Креслення, виправлене за фактично змонтованим станом.",
+    "pl": "Rysunek poprawiony według stanu faktycznie zmontowanego.",
+    "en": "Drawing corrected to show what was actually installed."
+   }
+  },
+  {
+   "uk": "захист кореня газом (піддув)",
+   "pl": "formowanie grani (gaz formujący)",
+   "en": "Back purging",
+   "def": {
+    "uk": "Подача інертного газу всередину труби для захисту кореня шва від окиснення.",
+    "pl": "Podawanie gazu obojętnego do wnętrza rury w celu ochrony grani przed utlenieniem.",
+    "en": "Feeding inert gas inside the pipe to protect the weld root from oxidation."
+   }
+  },
+  {
+   "uk": "підкладне кільце",
+   "pl": "pierścień podkładowy",
+   "en": "Backing ring",
+   "def": {
+    "uk": "Кільце всередині стику, на яке наплавляють корінь шва.",
+    "pl": "Pierścień wewnątrz złącza, na którym układa się grań spoiny.",
+    "en": "Ring placed inside the joint on which the weld root is deposited."
+   }
+  },
+  {
+   "uk": "кульовий кран",
+   "pl": "zawór kulowy",
+   "en": "Ball valve",
+   "def": {
+    "uk": "Арматура з кулею з отвором, що відкривається поворотом на 90°.",
+    "pl": "Armatura z kulą z otworem, otwierana obrotem o 90°.",
+    "en": "Valve with a bored ball that opens and closes with a quarter turn."
+   }
+  },
+  {
+   "uk": "баластний танк",
+   "pl": "zbiornik balastowy",
+   "en": "Ballast tank",
+   "def": {
+    "uk": "Танк, який заповнюють забортною водою для остійності та посадки судна.",
+    "pl": "Zbiornik napełniany wodą zaburtową dla stateczności i zanurzenia statku.",
+    "en": "Tank filled with sea water to control the ship's stability and trim."
+   }
+  },
+  {
+   "uk": "основна лінія (ОЛ)",
+   "pl": "płaszczyzna podstawowa (PP)",
+   "en": "Baseline (BL)",
+   "def": {
+    "uk": "Горизонтальна базова площина судна, від якої відміряють висоти.",
+    "pl": "Pozioma płaszczyzna odniesienia statku, od której mierzy się wysokości.",
+    "en": "Horizontal reference plane of the ship from which heights are measured."
+   }
+  },
+  {
+   "uk": "фаска (скіс кромки)",
+   "pl": "ukosowanie (ukos)",
+   "en": "Bevel",
+   "def": {
+    "uk": "Скошена кромка труби, підготовлена під стикове зварювання.",
+    "pl": "Skośnie przygotowana krawędź rury do spawania doczołowego.",
+    "en": "Angled edge of a pipe prepared for butt welding."
+   }
+  },
+  {
+   "uk": "кут скосу кромки",
+   "pl": "kąt ukosowania",
+   "en": "Bevel angle",
+   "def": {
+    "uk": "Кут фаски однієї кромки, типово 37,5° для труб.",
+    "pl": "Kąt ukosu jednej krawędzi, typowo 37,5° dla rur.",
+    "en": "Angle of the bevel on one edge, typically 37.5° for pipe."
+   }
+  },
+  {
+   "uk": "фаскознімна машина",
+   "pl": "ukosowarka",
+   "en": "Bevelling machine",
+   "def": {
+    "uk": "Машина для механічного зняття фаски на торці труби.",
+    "pl": "Maszyna do mechanicznego wykonywania ukosu na końcu rury.",
+    "en": "Machine that cuts a bevel on the pipe end mechanically."
+   }
+  },
+  {
+   "uk": "льяло (трюмні води)",
+   "pl": "zęza",
+   "en": "Bilge",
+   "def": {
+    "uk": "Найнижча частина корпусу, де збирається вода і масло.",
+    "pl": "Najniższa część kadłuba, gdzie zbiera się woda i olej.",
+    "en": "Lowest part of the hull where water and oil collect."
+   }
+  },
+  {
+   "uk": "специфікація матеріалів",
+   "pl": "zestawienie materiałów (BOM)",
+   "en": "Bill of materials (BOM)",
+   "def": {
+    "uk": "Перелік усіх труб, деталей, арматури і кріплень на кресленні.",
+    "pl": "Wykaz wszystkich rur, kształtek, armatury i elementów złącznych na rysunku.",
+    "en": "List of all pipes, fittings, valves and bolting on a drawing."
+   }
+  },
+  {
+   "uk": "фланцева заглушка (глухий фланець)",
+   "pl": "kołnierz zaślepiający",
+   "en": "Blind flange",
+   "def": {
+    "uk": "Фланець без отвору, яким закривають кінець лінії.",
+    "pl": "Kołnierz bez otworu, którym zamyka się koniec linii.",
+    "en": "Flange without a bore used to close the end of a line."
+   }
+  },
+  {
+   "uk": "секція (блок) корпусу",
+   "pl": "sekcja (blok) kadłuba",
+   "en": "Block (hull)",
+   "def": {
+    "uk": "Зібрана частина корпусу, з якої формують судно на стапелі.",
+    "pl": "Zmontowana część kadłuba, z której buduje się statek na pochylni.",
+    "en": "Pre-assembled part of the hull from which the ship is erected."
+   }
+  },
+  {
+   "uk": "відгалуження",
+   "pl": "odgałęzienie",
+   "en": "Branch",
+   "def": {
+    "uk": "Лінія, що відходить від основної труби.",
+    "pl": "Linia odchodząca od rury głównej.",
+    "en": "Line that leaves the main pipe."
+   }
+  },
+  {
+   "uk": "перебірка",
+   "pl": "gródź",
+   "en": "Bulkhead",
+   "def": {
+    "uk": "Вертикальна стінка, що ділить корпус судна на відсіки.",
+    "pl": "Pionowa ściana dzieląca kadłub statku na przedziały.",
+    "en": "Vertical wall that divides the ship's hull into compartments."
+   }
+  },
+  {
+   "uk": "проходка через перебірку",
+   "pl": "przejście grodziowe",
+   "en": "Bulkhead penetration",
+   "def": {
+    "uk": "Деталь, якою труба проходить крізь перебірку або палубу зі збереженням її непроникності.",
+    "pl": "Element, przez który rura przechodzi przez gródź lub pokład z zachowaniem szczelności.",
+    "en": "Fitting that lets a pipe pass through a bulkhead or deck while keeping it tight."
+   }
+  },
+  {
+   "uk": "стиковий шов",
+   "pl": "spoina doczołowa",
+   "en": "Butt weld",
+   "def": {
+    "uk": "Шов, що з'єднує дві деталі торець у торець.",
+    "pl": "Spoina łącząca dwa elementy czołami.",
+    "en": "Weld joining two parts end to end."
+   }
+  },
+  {
+   "uk": "дисковий затвор",
+   "pl": "przepustnica",
+   "en": "Butterfly valve",
+   "def": {
+    "uk": "Арматура з диском, що повертається на осі в потоці.",
+    "pl": "Armatura z dyskiem obracanym na osi w przepływie.",
+    "en": "Valve with a disc that rotates on a shaft in the flow."
+   }
+  },
+  {
+   "uk": "штангенциркуль",
+   "pl": "suwmiarka",
+   "en": "Calliper (vernier)",
+   "def": {
+    "uk": "Інструмент для точного вимірювання діаметрів і товщин.",
+    "pl": "Przyrząd do dokładnego pomiaru średnic i grubości.",
+    "en": "Tool for accurately measuring diameters and thicknesses."
+   }
+  },
+  {
+   "uk": "заглушка еліптична (кришка)",
+   "pl": "dennica",
+   "en": "Cap",
+   "def": {
+    "uk": "Приварна деталь, що закриває кінець труби (ASME B16.9).",
+    "pl": "Kształtka spawana zamykająca koniec rury (ASME B16.9).",
+    "en": "Butt-weld fitting that closes the end of a pipe (ASME B16.9)."
+   }
+  },
+  {
+   "uk": "вуглецева сталь",
+   "pl": "stal węglowa",
+   "en": "Carbon steel",
+   "def": {
+    "uk": "Звичайна конструкційна сталь без значних легувальних елементів.",
+    "pl": "Zwykła stal konstrukcyjna bez znaczących dodatków stopowych.",
+    "en": "Ordinary steel without significant alloying elements."
+   }
+  },
+  {
+   "uk": "осьова лінія",
+   "pl": "oś (linia osiowa)",
+   "en": "Centreline (CL)",
+   "def": {
+    "uk": "Лінія, що проходить через центр труби або деталі.",
+    "pl": "Linia przechodząca przez środek rury lub elementu.",
+    "en": "Line through the centre of a pipe or component."
+   }
+  },
+  {
+   "uk": "ручна таль",
+   "pl": "wciągnik łańcuchowy",
+   "en": "Chain block",
+   "def": {
+    "uk": "Ручний ланцюговий підйомник для підйому і точного встановлення вантажу.",
+    "pl": "Ręczny wciągnik łańcuchowy do podnoszenia i dokładnego ustawiania ładunku.",
+    "en": "Manual chain hoist for lifting and precise positioning of a load."
+   }
+  },
+  {
+   "uk": "зворотний клапан",
+   "pl": "zawór zwrotny",
+   "en": "Check valve",
+   "def": {
+    "uk": "Арматура, яка пропускає потік лише в одному напрямку.",
+    "pl": "Armatura przepuszczająca przepływ tylko w jednym kierunku.",
+    "en": "Valve that allows flow in one direction only."
+   }
+  },
+  {
+   "uk": "сюрвеєр класифікаційного товариства",
+   "pl": "inspektor towarzystwa klasyfikacyjnego",
+   "en": "Class surveyor",
+   "def": {
+    "uk": "Інспектор, який перевіряє судно на відповідність правилам класу.",
+    "pl": "Inspektor sprawdzający zgodność statku z przepisami klasyfikacyjnymi.",
+    "en": "Inspector who checks the ship against classification rules."
+   }
+  },
+  {
+   "uk": "класифікаційне товариство",
+   "pl": "towarzystwo klasyfikacyjne",
+   "en": "Classification society",
+   "def": {
+    "uk": "Організація, що встановлює правила будівництва суден і наглядає за ними (DNV, LR, BV, PRS).",
+    "pl": "Organizacja ustalająca przepisy budowy statków i nadzorująca ich budowę (DNV, LR, BV, PRS).",
+    "en": "Organisation that sets ship construction rules and supervises building (DNV, LR, BV, PRS)."
+   }
+  },
+  {
+   "uk": "концентричний перехід",
+   "pl": "zwężka koncentryczna",
+   "en": "Concentric reducer",
+   "def": {
+    "uk": "Перехід, у якого осі обох кінців збігаються.",
+    "pl": "Zwężka, której osie obu końców się pokrywają.",
+    "en": "Reducer whose two ends share the same axis."
+   }
+  },
+  {
+   "uk": "замкнений простір",
+   "pl": "przestrzeń zamknięta",
+   "en": "Confined space",
+   "def": {
+    "uk": "Простір з обмеженим входом і поганою вентиляцією, де можливі нестача кисню або гази.",
+    "pl": "Przestrzeń z ograniczonym wejściem i słabą wentylacją, gdzie może brakować tlenu lub gromadzić się gazy.",
+    "en": "Space with restricted access and poor ventilation where oxygen may be lacking or gases may collect."
+   }
+  },
+  {
+   "uk": "муфта",
+   "pl": "mufa",
+   "en": "Coupling",
+   "def": {
+    "uk": "Коротка деталь для з'єднання двох труб малого діаметра (різьбова або під зварювання).",
+    "pl": "Krótka kształtka do łączenia dwóch rur małej średnicy (gwintowana lub spawana).",
+    "en": "Short fitting joining two small-bore pipes (threaded or socket weld)."
+   }
+  },
+  {
+   "uk": "тріщина",
+   "pl": "pęknięcie",
+   "en": "Crack",
+   "def": {
+    "uk": "Розрив металу у шві або біля нього — неприпустимий дефект.",
+    "pl": "Rozdzielenie metalu w spoinie lub obok niej — wada niedopuszczalna.",
+    "en": "Fracture of the metal in or near a weld — an unacceptable defect."
+   }
+  },
+  {
+   "uk": "довжина заготовки",
+   "pl": "długość cięcia",
+   "en": "Cut length",
+   "def": {
+    "uk": "Довжина труби, яку треба відрізати для вузла.",
+    "pl": "Długość rury, którą trzeba uciąć do spoola.",
+    "en": "Length of pipe to be cut for a spool."
+   }
+  },
+  {
+   "uk": "відрізний круг",
+   "pl": "tarcza do cięcia",
+   "en": "Cutting disc",
+   "def": {
+    "uk": "Тонкий абразивний диск для різання, не для шліфування.",
+    "pl": "Cienka tarcza ścierna do cięcia, nie do szlifowania.",
+    "en": "Thin abrasive disc for cutting, not for grinding."
+   }
+  },
+  {
+   "uk": "палуба",
+   "pl": "pokład",
+   "en": "Deck",
+   "def": {
+    "uk": "Горизонтальне перекриття корпусу судна.",
+    "pl": "Poziome przekrycie kadłuba statku.",
+    "en": "Horizontal plating that forms a floor in the ship's hull."
+   }
+  },
+  {
+   "uk": "розрахунковий тиск",
+   "pl": "ciśnienie obliczeniowe",
+   "en": "Design pressure",
+   "def": {
+    "uk": "Тиск, на який розраховано трубопровід.",
+    "pl": "Ciśnienie, na które zaprojektowano rurociąg.",
+    "en": "Pressure the piping is designed for."
+   }
+  },
+  {
+   "uk": "номінальний діаметр DN",
+   "pl": "średnica nominalna DN",
+   "en": "DN (nominal diameter)",
+   "def": {
+    "uk": "Умовне позначення розміру труби, близьке до внутрішнього діаметра в мм.",
+    "pl": "Umowne oznaczenie wielkości rury, zbliżone do średnicy wewnętrznej w mm.",
+    "en": "Nominal pipe size designation, close to the bore in millimetres."
+   }
+  },
+  {
+   "uk": "подвійне дно",
+   "pl": "dno podwójne",
+   "en": "Double bottom",
+   "def": {
+    "uk": "Простір між зовнішньою обшивкою днища і настилом другого дна.",
+    "pl": "Przestrzeń między poszyciem dna a dnem wewnętrznym.",
+    "en": "Space between the bottom shell and the inner bottom (tank top)."
+   }
+  },
+  {
+   "uk": "дренаж (спускник)",
+   "pl": "odwodnienie (spust)",
+   "en": "Drain",
+   "def": {
+    "uk": "Штуцер з арматурою в нижній точці для зливу рідини.",
+    "pl": "Króciec z armaturą w najniższym punkcie do spuszczania cieczy.",
+    "en": "Connection with a valve at a low point for draining liquid."
+   }
+  },
+  {
+   "uk": "ексцентричний перехід",
+   "pl": "zwężka mimośrodowa",
+   "en": "Eccentric reducer",
+   "def": {
+    "uk": "Перехід, у якого одна сторона пряма, а осі кінців зміщені.",
+    "pl": "Zwężka z jedną stroną prostą i przesuniętymi osiami końców.",
+    "en": "Reducer with one flat side and offset end axes."
+   }
+  },
+  {
+   "uk": "відвід",
+   "pl": "kolano",
+   "en": "Elbow",
+   "def": {
+    "uk": "Деталь для зміни напрямку труби, зазвичай на 90° або 45°.",
+    "pl": "Kształtka do zmiany kierunku rury, zwykle o 90° lub 45°.",
+    "en": "Fitting that changes the direction of a pipe, usually by 90° or 45°."
+   }
+  },
+  {
+   "uk": "відмітка висоти",
+   "pl": "rzędna (poziom EL)",
+   "en": "Elevation (EL)",
+   "def": {
+    "uk": "Висота осі або низу труби над базовим рівнем.",
+    "pl": "Wysokość osi lub dołu rury nad poziomem odniesienia.",
+    "en": "Height of the pipe centreline or bottom above a reference level."
+   }
+  },
+  {
+   "uk": "небезпечна зона (зона заборони доступу)",
+   "pl": "strefa wykluczenia",
+   "en": "Exclusion zone",
+   "def": {
+    "uk": "Огороджена зона, куди заборонено заходити під час небезпечної операції.",
+    "pl": "Wygrodzona strefa, do której nie wolno wchodzić podczas niebezpiecznej operacji.",
+    "en": "Barricaded area that no one may enter during a hazardous operation."
+   }
+  },
+  {
+   "uk": "сильфонний компенсатор",
+   "pl": "kompensator mieszkowy",
+   "en": "Expansion joint (bellows)",
+   "def": {
+    "uk": "Гнучкий елемент, що сприймає теплове подовження труби.",
+    "pl": "Element elastyczny przejmujący wydłużenie cieplne rury.",
+    "en": "Flexible element that absorbs the thermal expansion of the pipe."
+   }
+  },
+  {
+   "uk": "монтажний шов",
+   "pl": "spoina montażowa",
+   "en": "Field weld (FW)",
+   "def": {
+    "uk": "Шов, який виконують на місці монтажу, а не в цеху.",
+    "pl": "Spoina wykonywana na miejscu montażu, a nie w warsztacie.",
+    "en": "Weld made at the installation site, not in the shop."
+   }
+  },
+  {
+   "uk": "кутовий шов",
+   "pl": "spoina pachwinowa",
+   "en": "Fillet weld",
+   "def": {
+    "uk": "Шов трикутного перерізу між двома поверхнями під кутом.",
+    "pl": "Spoina o przekroju trójkątnym między dwiema powierzchniami ustawionymi pod kątem.",
+    "en": "Weld of triangular cross-section joining two surfaces at an angle."
+   }
+  },
+  {
+   "uk": "пожежний спостерігач",
+   "pl": "dozór przeciwpożarowy",
+   "en": "Fire watch",
+   "def": {
+    "uk": "Працівник з вогнегасником, що стежить за вогневими роботами і після них.",
+    "pl": "Pracownik z gaśnicą pilnujący prac gorących i miejsca po ich zakończeniu.",
+    "en": "Person with an extinguisher who watches hot work and the area afterwards."
+   }
+  },
+  {
+   "uk": "збирання під зварювання",
+   "pl": "złożenie do spawania (fit-up)",
+   "en": "Fit-up",
+   "def": {
+    "uk": "Встановлення деталей у проєктне положення з потрібним зазором перед зварюванням.",
+    "pl": "Ustawienie elementów w położeniu projektowym z wymaganym odstępem przed spawaniem.",
+    "en": "Positioning parts in their design position with the required gap before welding."
+   }
+  },
+  {
+   "uk": "фланець",
+   "pl": "kołnierz",
+   "en": "Flange",
+   "def": {
+    "uk": "Диск з отворами під болти для рознімного з'єднання труб і арматури.",
+    "pl": "Tarcza z otworami na śruby do rozłącznego łączenia rur i armatury.",
+    "en": "Bolted ring for a detachable connection of pipes and valves."
+   }
+  },
+  {
+   "uk": "ущільнювальна поверхня фланця",
+   "pl": "przylga kołnierza",
+   "en": "Flange face",
+   "def": {
+    "uk": "Поверхня фланця, на яку лягає прокладка (RF, FF, RTJ).",
+    "pl": "Powierzchnia kołnierza, na której leży uszczelka (RF, FF, RTJ).",
+    "en": "Surface of the flange on which the gasket seats (RF, FF, RTJ)."
+   }
+  },
+  {
+   "uk": "промивання",
+   "pl": "płukanie",
+   "en": "Flushing",
+   "def": {
+    "uk": "Очищення трубопроводу від сміття потоком рідини або повітря.",
+    "pl": "Oczyszczanie rurociągu z zanieczyszczeń strumieniem cieczy lub powietrza.",
+    "en": "Cleaning debris out of a pipeline with a flow of liquid or air."
+   }
+  },
+  {
+   "uk": "ніс (у бік носа)",
+   "pl": "dziób (w kierunku dziobu)",
+   "en": "Forward (FWD)",
+   "def": {
+    "uk": "Напрямок до носової частини судна.",
+    "pl": "Kierunek w stronę przedniej części statku.",
+    "en": "Direction towards the bow of the ship."
+   }
+  },
+  {
+   "uk": "шпангоут",
+   "pl": "wręg (wręga)",
+   "en": "Frame (Fr)",
+   "def": {
+    "uk": "Поперечне ребро корпусу; номери шпангоутів задають положення вздовж судна.",
+    "pl": "Poprzeczne żebro kadłuba; numery wręgów określają położenie wzdłuż statku.",
+    "en": "Transverse rib of the hull; frame numbers give the position along the ship."
+   }
+  },
+  {
+   "uk": "прокладка",
+   "pl": "uszczelka",
+   "en": "Gasket",
+   "def": {
+    "uk": "Ущільнювальний елемент між фланцями.",
+    "pl": "Element uszczelniający między kołnierzami.",
+    "en": "Sealing element between flanges."
+   }
+  },
+  {
+   "uk": "засувка",
+   "pl": "zasuwa",
+   "en": "Gate valve",
+   "def": {
+    "uk": "Арматура з клином, що перекриває потік, рухаючись поперек нього.",
+    "pl": "Armatura z klinem zamykającym przepływ poprzez ruch w poprzek strumienia.",
+    "en": "Valve with a wedge that shuts off the flow by moving across it."
+   }
+  },
+  {
+   "uk": "запірний клапан (вентиль)",
+   "pl": "zawór grzybkowy",
+   "en": "Globe valve",
+   "def": {
+    "uk": "Арматура з тарілкою, придатна для регулювання потоку.",
+    "pl": "Armatura z grzybem, nadająca się do regulacji przepływu.",
+    "en": "Valve with a disc and seat, suitable for throttling flow."
+   }
+  },
+  {
+   "uk": "напрямна опора",
+   "pl": "prowadnica",
+   "en": "Guide (support)",
+   "def": {
+    "uk": "Опора, що дозволяє трубі рухатися лише вздовж осі.",
+    "pl": "Podpora pozwalająca rurze przesuwać się tylko wzdłuż osi.",
+    "en": "Support that lets the pipe move only along its axis."
+   }
+  },
+  {
+   "uk": "підвіска",
+   "pl": "wieszak",
+   "en": "Hanger",
+   "def": {
+    "uk": "Опора, на якій труба висить на тязі.",
+    "pl": "Podpora, na której rura wisi na cięgnie.",
+    "en": "Support from which the pipe hangs on a rod."
+   }
+  },
+  {
+   "uk": "зона термічного впливу",
+   "pl": "strefa wpływu ciepła (SWC)",
+   "en": "Heat affected zone (HAZ)",
+   "def": {
+    "uk": "Ділянка основного металу біля шва, властивості якої змінило нагрівання.",
+    "pl": "Obszar materiału rodzimego przy spoinie, którego własności zmieniło nagrzewanie.",
+    "en": "Area of base metal next to the weld whose properties were changed by heat."
+   }
+  },
+  {
+   "uk": "номер плавки",
+   "pl": "numer wytopu",
+   "en": "Heat number",
+   "def": {
+    "uk": "Номер на трубі або деталі, що пов'язує її з сертифікатом матеріалу.",
+    "pl": "Numer na rurze lub kształtce wiążący ją ze świadectwem materiałowym.",
+    "en": "Number on a pipe or fitting that links it to its material certificate."
+   }
+  },
+  {
+   "uk": "зміщення кромок",
+   "pl": "przesunięcie liniowe (hi-lo)",
+   "en": "Hi-lo (misalignment)",
+   "def": {
+    "uk": "Різниця рівня внутрішніх поверхонь двох труб у стику.",
+    "pl": "Różnica poziomu powierzchni wewnętrznych dwóch rur w złączu.",
+    "en": "Difference in level between the inside surfaces of two pipes at a joint."
+   }
+  },
+  {
+   "uk": "точка зупинки",
+   "pl": "punkt zatrzymania",
+   "en": "Hold point",
+   "def": {
+    "uk": "Етап, після якого роботу не продовжують без присутності або дозволу інспектора.",
+    "pl": "Etap, po którym pracy nie kontynuuje się bez obecności lub zgody inspektora.",
+    "en": "Stage beyond which work may not continue without the inspector's presence or release."
+   }
+  },
+  {
+   "uk": "час витримки",
+   "pl": "czas utrzymania ciśnienia",
+   "en": "Holding time",
+   "def": {
+    "uk": "Час, протягом якого випробувальний тиск тримають без підкачування.",
+    "pl": "Czas, przez który ciśnienie próbne utrzymuje się bez dopompowywania.",
+    "en": "Time for which the test pressure is held without further pumping."
+   }
+  },
+  {
+   "uk": "наряд-допуск на вогневі роботи",
+   "pl": "zezwolenie na prace pożarowo niebezpieczne",
+   "en": "Hot work permit",
+   "def": {
+    "uk": "Письмовий дозвіл на зварювання, різання та іншу роботу з вогнем у визначеному місці й час.",
+    "pl": "Pisemne zezwolenie na spawanie, cięcie i inne prace z ogniem w określonym miejscu i czasie.",
+    "en": "Written permission for welding, cutting and other fire-producing work at a set place and time."
+   }
+  },
+  {
+   "uk": "корпус судна",
+   "pl": "kadłub",
+   "en": "Hull",
+   "def": {
+    "uk": "Основна водонепроникна конструкція судна.",
+    "pl": "Główna wodoszczelna konstrukcja statku.",
+    "en": "Main watertight structure of the ship."
+   }
+  },
+  {
+   "uk": "гідравлічне випробування",
+   "pl": "próba hydrostatyczna (wodna)",
+   "en": "Hydrostatic test",
+   "def": {
+    "uk": "Випробування трубопроводу водою під тиском на міцність і герметичність.",
+    "pl": "Próba wytrzymałości i szczelności rurociągu wodą pod ciśnieniem.",
+    "en": "Strength and leak test of piping with water under pressure."
+   }
+  },
+  {
+   "uk": "непровар кореня",
+   "pl": "niepełny przetop (brak przetopu)",
+   "en": "Incomplete penetration",
+   "def": {
+    "uk": "Дефект, коли метал шва не проплавив корінь стику на всю товщину.",
+    "pl": "Wada, gdy spoina nie przetopiła grani złącza na całej grubości.",
+    "en": "Defect where the weld has not fused through the full root of the joint."
+   }
+  },
+  {
+   "uk": "настил другого дна",
+   "pl": "dno wewnętrzne",
+   "en": "Inner bottom (tank top)",
+   "def": {
+    "uk": "Верхній лист подвійного дна.",
+    "pl": "Górne poszycie dna podwójnego.",
+    "en": "Top plating of the double bottom."
+   }
+  },
+  {
+   "uk": "план контролю та випробувань",
+   "pl": "plan kontroli i badań (ITP)",
+   "en": "Inspection and test plan (ITP)",
+   "def": {
+    "uk": "Документ, що визначає, які перевірки виконують, ким і на якому етапі.",
+    "pl": "Dokument określający, jakie kontrole wykonuje się, przez kogo i na jakim etapie.",
+    "en": "Document defining which checks are made, by whom and at what stage."
+   }
+  },
+  {
+   "uk": "міжпрохідна температура",
+   "pl": "temperatura międzyściegowa",
+   "en": "Interpass temperature",
+   "def": {
+    "uk": "Температура шва перед накладанням наступного проходу.",
+    "pl": "Temperatura spoiny przed ułożeniem kolejnego ściegu.",
+    "en": "Temperature of the weld before the next pass is deposited."
+   }
+  },
+  {
+   "uk": "ізометрія (ізометричне креслення)",
+   "pl": "izometria (rysunek izometryczny)",
+   "en": "Isometric drawing",
+   "def": {
+    "uk": "Креслення лінії в аксонометрії з осями під 30°, з розмірами і специфікацією.",
+    "pl": "Rysunek linii w aksonometrii z osiami pod kątem 30°, z wymiarami i zestawieniem materiałów.",
+    "en": "Drawing of a line in 30° axonometric view with dimensions and a bill of materials."
+   }
+  },
+  {
+   "uk": "несплавлення",
+   "pl": "przyklejenie (brak wtopienia)",
+   "en": "Lack of fusion",
+   "def": {
+    "uk": "Дефект, коли метал шва не сплавився з кромкою або попереднім проходом.",
+    "pl": "Wada, gdy spoina nie stopiła się z krawędzią lub poprzednim ściegiem.",
+    "en": "Defect where weld metal has not fused with the edge or a previous pass."
+   }
+  },
+  {
+   "uk": "витік (протікання)",
+   "pl": "nieszczelność (wyciek)",
+   "en": "Leak",
+   "def": {
+    "uk": "Вихід середовища через шов, з'єднання або дефект.",
+    "pl": "Wydostawanie się medium przez spoinę, połączenie lub wadę.",
+    "en": "Escape of fluid through a weld, joint or defect."
+   }
+  },
+  {
+   "uk": "рим (вушко для підйому)",
+   "pl": "ucho do podnoszenia",
+   "en": "Lifting lug (pad eye)",
+   "def": {
+    "uk": "Приварене вушко для кріплення такелажу.",
+    "pl": "Przyspawane ucho do mocowania osprzętu dźwigowego.",
+    "en": "Welded eye for attaching lifting gear."
+   }
+  },
+  {
+   "uk": "номер лінії",
+   "pl": "numer linii",
+   "en": "Line number",
+   "def": {
+    "uk": "Позначення лінії з розміром, середовищем і класом трубопроводу.",
+    "pl": "Oznaczenie linii zawierające średnicę, medium i klasę rurociągu.",
+    "en": "Line designation giving size, service and piping class."
+   }
+  },
+  {
+   "uk": "блокування і маркування (LOTO)",
+   "pl": "blokada i oznakowanie (LOTO)",
+   "en": "Lock-out / tag-out (LOTO)",
+   "def": {
+    "uk": "Ізоляція джерел енергії замками і бірками перед роботою на системі.",
+    "pl": "Odcięcie źródeł energii kłódkami i zawieszkami przed pracą na instalacji.",
+    "en": "Isolating energy sources with locks and tags before working on a system."
+   }
+  },
+  {
+   "uk": "зварювання MAG (135)",
+   "pl": "spawanie MAG (135)",
+   "en": "MAG welding (135)",
+   "def": {
+    "uk": "Напівавтоматичне зварювання дротом в активному захисному газі.",
+    "pl": "Spawanie półautomatyczne drutem w osłonie gazu aktywnego.",
+    "en": "Semi-automatic welding with wire under an active shielding gas."
+   }
+  },
+  {
+   "uk": "лаз (горловина)",
+   "pl": "właz",
+   "en": "Manhole",
+   "def": {
+    "uk": "Отвір з кришкою для входу в танк або ємність.",
+    "pl": "Otwór z pokrywą do wejścia do zbiornika.",
+    "en": "Opening with a cover for entering a tank or vessel."
+   }
+  },
+  {
+   "uk": "розмітка",
+   "pl": "trasowanie",
+   "en": "Marking out",
+   "def": {
+    "uk": "Нанесення ліній різу та осей на трубу перед обробкою.",
+    "pl": "Nanoszenie linii cięcia i osi na rurę przed obróbką.",
+    "en": "Drawing cut lines and centrelines on a pipe before working it."
+   }
+  },
+  {
+   "uk": "сертифікат матеріалу (3.1)",
+   "pl": "świadectwo odbioru 3.1 (atest)",
+   "en": "Material certificate (3.1)",
+   "def": {
+    "uk": "Документ виробника з хімічним складом і механічними властивостями за EN 10204.",
+    "pl": "Dokument producenta ze składem chemicznym i własnościami mechanicznymi wg EN 10204.",
+    "en": "Manufacturer's document with chemical and mechanical properties per EN 10204."
+   }
+  },
+  {
+   "uk": "секторний відвід",
+   "pl": "kolano segmentowe",
+   "en": "Mitre bend",
+   "def": {
+    "uk": "Відвід, зварений з кількох косо відрізаних шматків труби.",
+    "pl": "Kolano zespawane z kilku skośnie ciętych odcinków rury.",
+    "en": "Bend welded from several pipe pieces cut at an angle."
+   }
+  },
+  {
+   "uk": "ручне дугове зварювання (111)",
+   "pl": "spawanie elektrodą otuloną (111)",
+   "en": "MMA welding (111)",
+   "def": {
+    "uk": "Зварювання покритими електродами.",
+    "pl": "Spawanie elektrodami otulonymi.",
+    "en": "Welding with coated (stick) electrodes."
+   }
+  },
+  {
+   "uk": "неруйнівний контроль",
+   "pl": "badania nieniszczące (NDT)",
+   "en": "NDT",
+   "def": {
+    "uk": "Методи перевірки швів без їх руйнування: VT, PT, MT, RT, UT.",
+    "pl": "Metody badania spoin bez ich niszczenia: VT, PT, MT, RT, UT.",
+    "en": "Methods of examining welds without destroying them: VT, PT, MT, RT, UT."
+   }
+  },
+  {
+   "uk": "штуцер (патрубок)",
+   "pl": "króciec",
+   "en": "Nozzle",
+   "def": {
+    "uk": "Короткий патрубок на трубі або обладнанні для приєднання лінії.",
+    "pl": "Krótki odcinek na rurze lub urządzeniu do przyłączenia linii.",
+    "en": "Short connection on a pipe or equipment for attaching a line."
+   }
+  },
+  {
+   "uk": "зміщення (обхід)",
+   "pl": "odsadzka",
+   "en": "Offset",
+   "def": {
+    "uk": "Зсув лінії вбік за допомогою двох відводів.",
+    "pl": "Przesunięcie linii w bok za pomocą dwóch kolan.",
+    "en": "Sideways shift of a line using two elbows."
+   }
+  },
+  {
+   "uk": "овальність",
+   "pl": "owalizacja",
+   "en": "Ovality",
+   "def": {
+    "uk": "Відхилення перерізу труби від кола.",
+    "pl": "Odchyłka przekroju rury od koła.",
+    "en": "Deviation of the pipe cross-section from a true circle."
+   }
+  },
+  {
+   "uk": "технологічна схема (P&ID)",
+   "pl": "schemat P&ID",
+   "en": "P&ID",
+   "def": {
+    "uk": "Схема трубопроводів, арматури і приладів системи.",
+    "pl": "Schemat rurociągów, armatury i aparatury instalacji.",
+    "en": "Diagram of a system's piping, valves and instruments."
+   }
+  },
+  {
+   "uk": "заглушка-лопатка",
+   "pl": "zaślepka łopatkowa",
+   "en": "Paddle blind (spade)",
+   "def": {
+    "uk": "Міжфланцева заглушка з хвостовиком.",
+    "pl": "Zaślepka międzykołnierzowa z uchwytem.",
+    "en": "Blind with a handle, inserted between flanges."
+   }
+  },
+  {
+   "uk": "наряд-допуск",
+   "pl": "zezwolenie na pracę",
+   "en": "Permit to work",
+   "def": {
+    "uk": "Письмовий дозвіл на виконання небезпечної роботи з переліком заходів безпеки.",
+    "pl": "Pisemne zezwolenie na niebezpieczną pracę z wykazem środków bezpieczeństwa.",
+    "en": "Written authorisation for hazardous work listing the safety measures."
+   }
+  },
+  {
+   "uk": "монтажник трубопроводів (трубник)",
+   "pl": "monter rurociągów (rurarz)",
+   "en": "Pipe fitter",
+   "def": {
+    "uk": "Фахівець, що виготовляє і монтує трубопроводи за кресленнями.",
+    "pl": "Fachowiec, który wykonuje i montuje rurociągi według rysunków.",
+    "en": "Tradesperson who fabricates and installs piping from drawings."
+   }
+  },
+  {
+   "uk": "естакада",
+   "pl": "estakada rurowa",
+   "en": "Pipe rack",
+   "def": {
+    "uk": "Конструкція, на якій прокладають групу трубопроводів.",
+    "pl": "Konstrukcja, na której prowadzi się grupę rurociągów.",
+    "en": "Structure carrying a group of pipelines."
+   }
+  },
+  {
+   "uk": "опорний башмак",
+   "pl": "płoza (podpora płozowa)",
+   "en": "Pipe shoe",
+   "def": {
+    "uk": "Приварна або хомутова опора під трубою, що ковзає по балці.",
+    "pl": "Spawana lub obejmowa podpora pod rurą, ślizgająca się po belce.",
+    "en": "Welded or clamped support under a pipe that slides on a beam."
+   }
+  },
+  {
+   "uk": "опора трубопроводу",
+   "pl": "podpora rurociągu",
+   "en": "Pipe support",
+   "def": {
+    "uk": "Конструкція, що тримає трубу і передає навантаження.",
+    "pl": "Konstrukcja utrzymująca rurę i przenosząca obciążenia.",
+    "en": "Structure that holds the pipe and carries its loads."
+   }
+  },
+  {
+   "uk": "пневматичне випробування",
+   "pl": "próba pneumatyczna",
+   "en": "Pneumatic test",
+   "def": {
+    "uk": "Випробування повітрям або азотом; небезпечніше за гідравлічне.",
+    "pl": "Próba powietrzem lub azotem; bardziej niebezpieczna niż wodna.",
+    "en": "Test with air or nitrogen; more hazardous than a hydrotest."
+   }
+  },
+  {
+   "uk": "пористість",
+   "pl": "porowatość",
+   "en": "Porosity",
+   "def": {
+    "uk": "Газові пори всередині або на поверхні шва.",
+    "pl": "Pory gazowe wewnątrz lub na powierzchni spoiny.",
+    "en": "Gas pores inside or on the surface of a weld."
+   }
+  },
+  {
+   "uk": "лівий борт",
+   "pl": "lewa burta",
+   "en": "Port side",
+   "def": {
+    "uk": "Лівий бік судна, якщо дивитися в ніс.",
+    "pl": "Lewa strona statku patrząc w kierunku dziobu.",
+    "en": "Left-hand side of the ship looking forward."
+   }
+  },
+  {
+   "uk": "термообробка після зварювання",
+   "pl": "obróbka cieplna po spawaniu",
+   "en": "Post-weld heat treatment (PWHT)",
+   "def": {
+    "uk": "Контрольоване нагрівання шва для зняття залишкових напружень.",
+    "pl": "Kontrolowane nagrzewanie spoiny w celu usunięcia naprężeń własnych.",
+    "en": "Controlled heating of a weld to relieve residual stresses."
+   }
+  },
+  {
+   "uk": "ЗІЗ (засоби індивідуального захисту)",
+   "pl": "ŚOI (środki ochrony indywidualnej)",
+   "en": "PPE",
+   "def": {
+    "uk": "Каска, окуляри, рукавиці, взуття та інше спорядження для захисту працівника.",
+    "pl": "Kask, okulary, rękawice, obuwie i inne wyposażenie chroniące pracownika.",
+    "en": "Helmet, glasses, gloves, shoes and other equipment protecting the worker."
+   }
+  },
+  {
+   "uk": "попереднє підігрівання",
+   "pl": "podgrzewanie wstępne",
+   "en": "Preheat",
+   "def": {
+    "uk": "Нагрівання кромок до заданої температури перед зварюванням.",
+    "pl": "Nagrzanie brzegów do zadanej temperatury przed spawaniem.",
+    "en": "Heating the joint to a set temperature before welding."
+   }
+  },
+  {
+   "uk": "клас тиску (PN / Class)",
+   "pl": "klasa ciśnieniowa (PN / Class)",
+   "en": "Pressure class (PN / Class)",
+   "def": {
+    "uk": "Позначення номінального тиску фланців і арматури, наприклад PN 16 або Class 150.",
+    "pl": "Oznaczenie ciśnienia nominalnego kołnierzy i armatury, np. PN 16 lub Class 150.",
+    "en": "Pressure rating of flanges and valves, e.g. PN 16 or Class 150."
+   }
+  },
+  {
+   "uk": "манометр",
+   "pl": "manometr",
+   "en": "Pressure gauge",
+   "def": {
+    "uk": "Прилад для вимірювання тиску.",
+    "pl": "Przyrząd do pomiaru ciśnienia.",
+    "en": "Instrument for measuring pressure."
+   }
+  },
+  {
+   "uk": "кутомір",
+   "pl": "kątomierz",
+   "en": "Protractor (angle finder)",
+   "def": {
+    "uk": "Інструмент для вимірювання кутів.",
+    "pl": "Przyrząd do pomiaru kątów.",
+    "en": "Tool for measuring angles."
+   }
+  },
+  {
+   "uk": "перелік недоліків (панч-лист)",
+   "pl": "lista usterek (punch list)",
+   "en": "Punch list",
+   "def": {
+    "uk": "Перелік незавершених робіт і дефектів, які треба усунути.",
+    "pl": "Wykaz niedokończonych prac i usterek do usunięcia.",
+    "en": "List of outstanding work and defects to be cleared."
+   }
+  },
+  {
+   "uk": "радіографічний контроль",
+   "pl": "badania radiograficzne (RT)",
+   "en": "Radiographic testing (RT)",
+   "def": {
+    "uk": "Просвічування шва рентгенівським або гамма-випромінюванням.",
+    "pl": "Prześwietlanie spoiny promieniowaniem rentgenowskim lub gamma.",
+    "en": "Examining a weld with X-rays or gamma rays."
+   }
+  },
+  {
+   "uk": "перехід",
+   "pl": "zwężka (redukcja)",
+   "en": "Reducer",
+   "def": {
+    "uk": "Деталь для з'єднання труб різних діаметрів.",
+    "pl": "Kształtka łącząca rury o różnych średnicach.",
+    "en": "Fitting that joins pipes of different diameters."
+   }
+  },
+  {
+   "uk": "підсилювальна накладка",
+   "pl": "nakładka wzmacniająca",
+   "en": "Reinforcement pad",
+   "def": {
+    "uk": "Кільцева накладка навколо врізки, що компенсує ослаблення стінки.",
+    "pl": "Pierścieniowa nakładka wokół odgałęzienia kompensująca osłabienie ścianki.",
+    "en": "Ring plate around a branch that compensates for the weakened wall."
+   }
+  },
+  {
+   "uk": "запобіжний клапан",
+   "pl": "zawór bezpieczeństwa",
+   "en": "Relief valve (PSV)",
+   "def": {
+    "uk": "Клапан, що автоматично скидає надлишковий тиск.",
+    "pl": "Zawór automatycznie upuszczający nadmiar ciśnienia.",
+    "en": "Valve that automatically releases excess pressure."
+   }
+  },
+  {
+   "uk": "ревізія (редакція креслення)",
+   "pl": "rewizja",
+   "en": "Revision",
+   "def": {
+    "uk": "Номер зміни креслення; працюють завжди за останньою.",
+    "pl": "Numer zmiany rysunku; pracuje się zawsze według najnowszej.",
+    "en": "Change number of a drawing; always work to the latest."
+   }
+  },
+  {
+   "uk": "просторове зміщення",
+   "pl": "odsadzka przestrzenna",
+   "en": "Rolling offset",
+   "def": {
+    "uk": "Зміщення лінії одночасно в двох площинах.",
+    "pl": "Przesunięcie linii jednocześnie w dwóch płaszczyznach.",
+    "en": "Offset of a line in two planes at once."
+   }
+  },
+  {
+   "uk": "притуплення",
+   "pl": "próg (wysokość progu)",
+   "en": "Root face",
+   "def": {
+    "uk": "Нескошена частина кромки біля кореня.",
+    "pl": "Nieukosowana część krawędzi przy grani.",
+    "en": "Unbevelled land at the root edge of the bevel."
+   }
+  },
+  {
+   "uk": "зазор у корені",
+   "pl": "odstęp w grani (szczelina)",
+   "en": "Root gap",
+   "def": {
+    "uk": "Відстань між кромками стику перед зварюванням.",
+    "pl": "Odległość między krawędziami złącza przed spawaniem.",
+    "en": "Gap between the joint edges before welding."
+   }
+  },
+  {
+   "uk": "кореневий шар",
+   "pl": "ścieg graniowy",
+   "en": "Root pass",
+   "def": {
+    "uk": "Перший прохід, що проплавляє корінь стику.",
+    "pl": "Pierwszy ścieg przetapiający grań złącza.",
+    "en": "First pass that fuses the root of the joint."
+   }
+  },
+  {
+   "uk": "сідлове вирізання",
+   "pl": "wycięcie siodłowe",
+   "en": "Saddle cut",
+   "def": {
+    "uk": "Фігурний різ торця відгалуження під форму основної труби.",
+    "pl": "Kształtowe cięcie końca odgałęzienia pod kształt rury głównej.",
+    "en": "Shaped cut on a branch end to fit the main pipe."
+   }
+  },
+  {
+   "uk": "риштування",
+   "pl": "rusztowanie",
+   "en": "Scaffold",
+   "def": {
+    "uk": "Тимчасова конструкція для роботи на висоті.",
+    "pl": "Tymczasowa konstrukcja do pracy na wysokości.",
+    "en": "Temporary structure for working at height."
+   }
+  },
+  {
+   "uk": "сортамент товщини стінки (Schedule)",
+   "pl": "Schedule (SCH)",
+   "en": "Schedule (SCH)",
+   "def": {
+    "uk": "Позначення товщини стінки труби за ASME, наприклад SCH 40.",
+    "pl": "Oznaczenie grubości ścianki rury wg ASME, np. SCH 40.",
+    "en": "ASME designation of pipe wall thickness, e.g. SCH 40."
+   }
+  },
+  {
+   "uk": "кінгстонна скриня (кінгстонний ящик)",
+   "pl": "skrzynia kingstonowa",
+   "en": "Sea chest",
+   "def": {
+    "uk": "Виїмка в обшивці нижче ватерлінії, через яку забирають забортну воду.",
+    "pl": "Wnęka w poszyciu poniżej wodnicy, przez którą pobiera się wodę zaburtową.",
+    "en": "Recess in the shell below the waterline through which sea water is taken in."
+   }
+  },
+  {
+   "uk": "безшовна труба",
+   "pl": "rura bez szwu",
+   "en": "Seamless pipe",
+   "def": {
+    "uk": "Труба, виготовлена без поздовжнього зварного шва.",
+    "pl": "Rura wykonana bez wzdłużnej spoiny.",
+    "en": "Pipe made without a longitudinal weld seam."
+   }
+  },
+  {
+   "uk": "зовнішня обшивка",
+   "pl": "poszycie zewnętrzne",
+   "en": "Shell plating",
+   "def": {
+    "uk": "Листи, що утворюють зовнішню оболонку корпусу.",
+    "pl": "Blachy tworzące zewnętrzną powłokę kadłuba.",
+    "en": "Plates forming the outer skin of the hull."
+   }
+  },
+  {
+   "uk": "цеховий шов",
+   "pl": "spoina warsztatowa",
+   "en": "Shop weld",
+   "def": {
+    "uk": "Шов, виконаний у цеху під час виготовлення вузла.",
+    "pl": "Spoina wykonana w warsztacie podczas prefabrykacji.",
+    "en": "Weld made in the shop during spool fabrication."
+   }
+  },
+  {
+   "uk": "строп",
+   "pl": "zawiesie",
+   "en": "Sling",
+   "def": {
+    "uk": "Канат, ланцюг або стрічка для зачеплення вантажу.",
+    "pl": "Lina, łańcuch lub taśma do zawieszenia ładunku.",
+    "en": "Rope, chain or webbing used to attach a load."
+   }
+  },
+  {
+   "uk": "плоский приварний фланець (SO)",
+   "pl": "kołnierz nasuwany (SO)",
+   "en": "Slip-on flange (SO)",
+   "def": {
+    "uk": "Фланець, що насувається на трубу і приварюється двома кутовими швами.",
+    "pl": "Kołnierz nasuwany na rurę i przyspawany dwiema spoinami pachwinowymi.",
+    "en": "Flange slipped over the pipe and attached with two fillet welds."
+   }
+  },
+  {
+   "uk": "ухил",
+   "pl": "spadek",
+   "en": "Slope (fall)",
+   "def": {
+    "uk": "Нахил лінії для стоку, задається в мм/м або %.",
+    "pl": "Nachylenie linii dla odpływu, podawane w mm/m lub %.",
+    "en": "Inclination of a line for drainage, given in mm/m or %."
+   }
+  },
+  {
+   "uk": "з'єднання в розтруб під зварювання (SW)",
+   "pl": "połączenie kielichowe spawane (SW)",
+   "en": "Socket weld (SW)",
+   "def": {
+    "uk": "З'єднання, де труба вставляється в розтруб і обварюється кутовим швом.",
+    "pl": "Połączenie, w którym rurę wsuwa się w kielich i spawa spoiną pachwinową.",
+    "en": "Joint where the pipe is inserted into a socket and fillet welded."
+   }
+  },
+  {
+   "uk": "окулярна заглушка",
+   "pl": "zaślepka okularowa",
+   "en": "Spectacle blind",
+   "def": {
+    "uk": "Перекидна заглушка з глухим диском і кільцем на одній перемичці.",
+    "pl": "Zaślepka obrotowa z pełną tarczą i pierścieniem na wspólnym łączniku.",
+    "en": "Reversible blind with a solid disc and a ring joined by a web."
+   }
+  },
+  {
+   "uk": "рівень (будівельний)",
+   "pl": "poziomica",
+   "en": "Spirit level",
+   "def": {
+    "uk": "Інструмент з бульбашкою для перевірки горизонталі і вертикалі.",
+    "pl": "Przyrząd z pęcherzykiem do sprawdzania poziomu i pionu.",
+    "en": "Bubble tool for checking level and plumb."
+   }
+  },
+  {
+   "uk": "вузол трубопроводу (спул)",
+   "pl": "spool (odcinek prefabrykowany)",
+   "en": "Spool",
+   "def": {
+    "uk": "Зварена в цеху частина трубопроводу, готова до монтажу.",
+    "pl": "Prefabrykowana w warsztacie część rurociągu gotowa do montażu.",
+    "en": "Shop-fabricated section of piping ready for installation."
+   }
+  },
+  {
+   "uk": "кутник",
+   "pl": "kątownik",
+   "en": "Square",
+   "def": {
+    "uk": "Інструмент для перевірки прямого кута.",
+    "pl": "Przyrząd do sprawdzania kąta prostego.",
+    "en": "Tool for checking a right angle."
+   }
+  },
+  {
+   "uk": "нержавна сталь",
+   "pl": "stal nierdzewna",
+   "en": "Stainless steel",
+   "def": {
+    "uk": "Сталь з хромом, стійка до корозії.",
+    "pl": "Stal z chromem, odporna na korozję.",
+    "en": "Chromium steel resistant to corrosion."
+   }
+  },
+  {
+   "uk": "правий борт",
+   "pl": "prawa burta",
+   "en": "Starboard",
+   "def": {
+    "uk": "Правий бік судна, якщо дивитися в ніс.",
+    "pl": "Prawa strona statku patrząc w kierunku dziobu.",
+    "en": "Right-hand side of the ship looking forward."
+   }
+  },
+  {
+   "uk": "сітчастий фільтр",
+   "pl": "filtr siatkowy (odmulacz)",
+   "en": "Strainer",
+   "def": {
+    "uk": "Пристрій із сіткою, що затримує тверді частинки в потоці.",
+    "pl": "Urządzenie z siatką zatrzymujące cząstki stałe w przepływie.",
+    "en": "Device with a screen that catches solid particles in the flow."
+   }
+  },
+  {
+   "uk": "патрубок з буртом під вільний фланець (стаб-енд)",
+   "pl": "wywinka",
+   "en": "Stub end",
+   "def": {
+    "uk": "Приварна деталь з буртом, на яку спирається вільний фланець.",
+    "pl": "Kształtka spawana z kołnierzem oporowym, na którym opiera się kołnierz luźny.",
+    "en": "Butt-weld fitting with a lap on which a loose (lap joint) flange bears."
+   }
+  },
+  {
+   "uk": "шпилька",
+   "pl": "szpilka (śruba dwustronna)",
+   "en": "Stud bolt",
+   "def": {
+    "uk": "Стрижень з різьбою по всій довжині і двома гайками для фланців.",
+    "pl": "Pręt gwintowany na całej długości z dwiema nakrętkami do kołnierzy.",
+    "en": "Fully threaded rod with two nuts used for flanges."
+   }
+  },
+  {
+   "uk": "прихватка",
+   "pl": "sczepina",
+   "en": "Tack weld",
+   "def": {
+    "uk": "Короткий шов, що тимчасово фіксує деталі перед зварюванням.",
+    "pl": "Krótka spoina tymczasowo mocująca elementy przed spawaniem.",
+    "en": "Short weld that holds parts in place before welding."
+   }
+  },
+  {
+   "uk": "відтяжка",
+   "pl": "lina kierunkowa",
+   "en": "Tag line",
+   "def": {
+    "uk": "Мотузка, якою з безпечної відстані спрямовують вантаж на крані.",
+    "pl": "Lina, którą z bezpiecznej odległości prowadzi się ładunek na dźwigu.",
+    "en": "Rope used to guide a crane load from a safe distance."
+   }
+  },
+  {
+   "uk": "виліт (розмір від центру до торця)",
+   "pl": "wymiar od osi do czoła",
+   "en": "Take-out (centre to end)",
+   "def": {
+    "uk": "Відстань від центру відводу чи трійника до його торця.",
+    "pl": "Odległość od środka kolana lub trójnika do jego czoła.",
+    "en": "Distance from the centre of an elbow or tee to its end."
+   }
+  },
+  {
+   "uk": "трійник",
+   "pl": "trójnik",
+   "en": "Tee",
+   "def": {
+    "uk": "Деталь з трьома кінцями для відгалуження; буває рівнопрохідна і перехідна.",
+    "pl": "Kształtka z trzema końcami do odgałęzienia; równoprzelotowa lub redukcyjna.",
+    "en": "Three-way fitting for a branch; equal or reducing."
+   }
+  },
+  {
+   "uk": "тест-пакет",
+   "pl": "pakiet próby (test pack)",
+   "en": "Test pack",
+   "def": {
+    "uk": "Комплект документів і креслень на ділянку, що випробовується за один раз.",
+    "pl": "Komplet dokumentów i rysunków dla odcinka poddawanego próbie za jednym razem.",
+    "en": "Set of documents and drawings for a section tested in one go."
+   }
+  },
+  {
+   "uk": "випробувальний тиск",
+   "pl": "ciśnienie próbne",
+   "en": "Test pressure",
+   "def": {
+    "uk": "Тиск, при якому випробовують трубопровід, вказаний у тест-пакеті.",
+    "pl": "Ciśnienie, przy którym wykonuje się próbę, podane w pakiecie próby.",
+    "en": "Pressure at which the piping is tested, stated in the test pack."
+   }
+  },
+  {
+   "uk": "різьбове з'єднання",
+   "pl": "połączenie gwintowane",
+   "en": "Threaded joint",
+   "def": {
+    "uk": "З'єднання труб і деталей за допомогою різьби.",
+    "pl": "Połączenie rur i kształtek za pomocą gwintu.",
+    "en": "Connection of pipes and fittings by screw threads."
+   }
+  },
+  {
+   "uk": "аргонодугове зварювання TIG (141)",
+   "pl": "spawanie TIG (141)",
+   "en": "TIG welding (141)",
+   "def": {
+    "uk": "Зварювання неплавким вольфрамовим електродом у захисті аргону.",
+    "pl": "Spawanie nietopliwą elektrodą wolframową w osłonie argonu.",
+    "en": "Welding with a non-consumable tungsten electrode under argon."
+   }
+  },
+  {
+   "uk": "допуск",
+   "pl": "tolerancja",
+   "en": "Tolerance",
+   "def": {
+    "uk": "Дозволене відхилення розміру від проєктного.",
+    "pl": "Dopuszczalna odchyłka wymiaru od projektowego.",
+    "en": "Permitted deviation of a dimension from the design value."
+   }
+  },
+  {
+   "uk": "динамометричний ключ",
+   "pl": "klucz dynamometryczny",
+   "en": "Torque wrench",
+   "def": {
+    "uk": "Ключ, що дозволяє затягнути болт із заданим моментом.",
+    "pl": "Klucz pozwalający dokręcić śrubę z zadanym momentem.",
+    "en": "Wrench for tightening a bolt to a set torque."
+   }
+  },
+  {
+   "uk": "простежуваність",
+   "pl": "identyfikowalność",
+   "en": "Traceability",
+   "def": {
+    "uk": "Можливість за документами встановити походження кожного матеріалу і шва.",
+    "pl": "Możliwość ustalenia na podstawie dokumentów pochodzenia każdego materiału i spoiny.",
+    "en": "Ability to trace the origin of every material and weld through records."
+   }
+  },
+  {
+   "uk": "отвори фланця симетрично до осі",
+   "pl": "otwory kołnierza symetrycznie do osi",
+   "en": "Two-holing (flange orientation)",
+   "def": {
+    "uk": "Встановлення фланця так, щоб вісь проходила між двома отворами, а не через отвір.",
+    "pl": "Ustawienie kołnierza tak, aby oś przechodziła między dwoma otworami, a nie przez otwór.",
+    "en": "Orienting a flange so the centreline falls between two bolt holes, not through one."
+   }
+  },
+  {
+   "uk": "U-подібний болт (хомут)",
+   "pl": "obejma U (strzemię)",
+   "en": "U-bolt",
+   "def": {
+    "uk": "Скоба у формі літери U для кріплення труби до опори.",
+    "pl": "Strzemię w kształcie litery U do mocowania rury do podpory.",
+    "en": "U-shaped bolt for clamping a pipe to a support."
+   }
+  },
+  {
+   "uk": "ультразвуковий контроль",
+   "pl": "badania ultradźwiękowe (UT)",
+   "en": "Ultrasonic testing (UT)",
+   "def": {
+    "uk": "Перевірка шва ультразвуком для виявлення внутрішніх дефектів.",
+    "pl": "Badanie spoiny ultradźwiękami w celu wykrycia wad wewnętrznych.",
+    "en": "Examining a weld with ultrasound to find internal defects."
+   }
+  },
+  {
+   "uk": "підріз",
+   "pl": "podtopienie",
+   "en": "Undercut",
+   "def": {
+    "uk": "Канавка в основному металі вздовж краю шва.",
+    "pl": "Rowek w materiale rodzimym wzdłuż brzegu spoiny.",
+    "en": "Groove melted into the base metal along the weld toe."
+   }
+  },
+  {
+   "uk": "рознімна муфта з накидною гайкою («американка»)",
+   "pl": "śrubunek",
+   "en": "Union",
+   "def": {
+    "uk": "Рознімне різьбове з'єднання для труб малого діаметра: накидна гайка стягує дві половинки, і трубу можна від'єднати, не обертаючи її.",
+    "pl": "Rozłączne połączenie gwintowane do rur małej średnicy: nakrętka łączy dwie połówki, więc rurę można odłączyć bez jej obracania.",
+    "en": "Detachable threaded joint for small-bore pipe: a nut pulls two halves together, so the pipe can be disconnected without turning it."
+   }
+  },
+  {
+   "uk": "арматура (клапан)",
+   "pl": "zawór (armatura)",
+   "en": "Valve",
+   "def": {
+    "uk": "Пристрій для перекриття або регулювання потоку.",
+    "pl": "Urządzenie do zamykania lub regulacji przepływu.",
+    "en": "Device for shutting off or controlling flow."
+   }
+  },
+  {
+   "uk": "повітровипускник",
+   "pl": "odpowietrzenie",
+   "en": "Vent",
+   "def": {
+    "uk": "Штуцер з арматурою у верхній точці для випуску повітря.",
+    "pl": "Króciec z armaturą w najwyższym punkcie do wypuszczania powietrza.",
+    "en": "Connection with a valve at a high point for releasing air."
+   }
+  },
+  {
+   "uk": "візуальний контроль",
+   "pl": "badania wizualne (VT)",
+   "en": "Visual testing (VT)",
+   "def": {
+    "uk": "Огляд шва неозброєним оком або з простими інструментами.",
+    "pl": "Oględziny spoiny okiem lub przy użyciu prostych przyrządów.",
+    "en": "Inspecting a weld by eye or with simple tools."
+   }
+  },
+  {
+   "uk": "водонепроникна перебірка",
+   "pl": "gródź wodoszczelna",
+   "en": "Watertight bulkhead",
+   "def": {
+    "uk": "Перебірка, що не пропускає воду між відсіками.",
+    "pl": "Gródź nieprzepuszczająca wody między przedziałami.",
+    "en": "Bulkhead that prevents water passing between compartments."
+   }
+  },
+  {
+   "uk": "схема зварних швів",
+   "pl": "mapa spoin",
+   "en": "Weld map",
+   "def": {
+    "uk": "Креслення з номерами всіх швів вузла або лінії.",
+    "pl": "Rysunek z numerami wszystkich spoin spoola lub linii.",
+    "en": "Drawing showing the numbers of all welds on a spool or line."
+   }
+  },
+  {
+   "uk": "фланець з шийкою (комірцевий)",
+   "pl": "kołnierz szyjkowy (WN)",
+   "en": "Weld neck flange (WN)",
+   "def": {
+    "uk": "Фланець з конічною шийкою, що приварюється до труби стиковим швом.",
+    "pl": "Kołnierz z szyjką stożkową, spawany z rurą spoiną doczołową.",
+    "en": "Flange with a tapered neck, butt welded to the pipe."
+   }
+  },
+  {
+   "uk": "клеймо зварника",
+   "pl": "numer (stempel) spawacza",
+   "en": "Welder ID",
+   "def": {
+    "uk": "Особистий номер зварника, яким позначають його шви.",
+    "pl": "Osobisty numer spawacza, którym oznacza się jego spoiny.",
+    "en": "Welder's personal number used to identify his welds."
+   }
+  },
+  {
+   "uk": "велдолет (вварний штуцер)",
+   "pl": "weldolet",
+   "en": "Weldolet",
+   "def": {
+    "uk": "Посилений штуцер, що приварюється на трубу для відгалуження.",
+    "pl": "Wzmocniony króciec przyspawany do rury w celu wykonania odgałęzienia.",
+    "en": "Reinforced branch fitting welded onto the run pipe."
+   }
+  },
+  {
+   "uk": "граничне робоче навантаження (WLL)",
+   "pl": "dopuszczalne obciążenie robocze (DOR)",
+   "en": "Working load limit (WLL)",
+   "def": {
+    "uk": "Найбільша вага, яку дозволено піднімати даним такелажем.",
+    "pl": "Największa masa, jaką wolno podnosić danym osprzętem.",
+    "en": "Maximum load the lifting gear is allowed to lift."
+   }
+  },
+  {
+   "uk": "технологічна карта зварювання (WPS)",
+   "pl": "instrukcja technologiczna spawania (WPS)",
+   "en": "WPS",
+   "def": {
+    "uk": "Документ з параметрами, за якими виконують шов.",
+    "pl": "Dokument z parametrami, według których wykonuje się spoinę.",
+    "en": "Document giving the parameters to which a weld is made."
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+<rect x="32" y="62" width="56" height="44" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2" rx="4"/>
+<text x="60" y="92" font-size="18" fill="#1D4ED8" text-anchor="middle" font-weight="bold">150</text>
+<polyline points="36,116 36,124 84,124 84,116" fill="none" stroke="#1D4ED8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60" y1="124" x2="60" y2="144" stroke="#1D4ED8" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="60" cy="156" r="10" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+<text x="60" y="160.3" font-size="12" fill="#1D4ED8" text-anchor="middle" font-weight="bold">1</text>
+<text x="93" y="92" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">-</text>
+<rect x="98" y="62" width="46" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="2" rx="4"/>
+<text x="121" y="92" font-size="18" fill="#D97706" text-anchor="middle" font-weight="bold">BW</text>
+<polyline points="102,116 102,124 140,124 140,116" fill="none" stroke="#D97706" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="121" y1="124" x2="121" y2="144" stroke="#D97706" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="121" cy="156" r="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+<text x="121" y="160.3" font-size="12" fill="#D97706" text-anchor="middle" font-weight="bold">2</text>
+<text x="149" y="92" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">-</text>
+<rect x="154" y="62" width="68" height="44" fill="#FFFFFF" stroke="#1F2933" stroke-width="2" rx="4"/>
+<text x="188" y="92" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">1203</text>
+<polyline points="158,116 158,124 218,124 218,116" fill="none" stroke="#1F2933" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="188" y1="124" x2="188" y2="144" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="188" cy="156" r="10" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="188" y="160.3" font-size="12" fill="#1F2933" text-anchor="middle" font-weight="bold">3</text>
+<text x="227" y="92" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">-</text>
+<rect x="232" y="62" width="56" height="44" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" rx="4"/>
+<text x="260" y="92" font-size="18" fill="#DC2626" text-anchor="middle" font-weight="bold">A1A</text>
+<polyline points="236,116 236,124 284,124 284,116" fill="none" stroke="#DC2626" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="124" x2="260" y2="144" stroke="#DC2626" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="260" cy="156" r="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/>
+<text x="260" y="160.3" font-size="12" fill="#DC2626" text-anchor="middle" font-weight="bold">4</text>
+<text x="293" y="92" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">-</text>
+<rect x="298" y="62" width="30" height="44" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" rx="4"/>
+<text x="313" y="92" font-size="18" fill="#6B7280" text-anchor="middle" font-weight="bold">H</text>
+<polyline points="302,116 302,124 324,124 324,116" fill="none" stroke="#6B7280" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="313" y1="124" x2="313" y2="144" stroke="#6B7280" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="313" cy="156" r="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.2"/>
+<text x="313" y="160.3" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="bold">5</text>
+</svg>

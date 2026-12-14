@@ -1,0 +1,432 @@
+{
+ "id": "iso-03",
+ "title": {
+  "uk": "Шви та спули",
+  "pl": "Spoiny i spoole",
+  "en": "Welds and spools"
+ },
+ "summary": {
+  "uk": "Цехові і монтажні шви, FFW з припуском, номери швів і як лінію ділять на спули.",
+  "pl": "Spoiny warsztatowe i montażowe, FFW z naddatkiem, numery spoin i podział linii na spoole.",
+  "en": "Shop and field welds, field fit welds with extra length, weld numbers and how a line is split into spools."
+ },
+ "minutes": 8,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Трубопровід рідко везуть на об'єкт однією деталлю. Його ділять на спули (spool) — збірні секції, які зварюють у цеху, а на місці з'єднують між собою. Ізометрія показує, які шви роблять у цеху, які на монтажі і де закінчується кожен спул.",
+    "pl": "Rurociągu rzadko przywozi się na budowę w jednym kawałku. Dzieli się go na spoole (spool) — segmenty prefabrykowane, spawane w warsztacie i łączone na miejscu. Izometria pokazuje, które spoiny wykonuje się w warsztacie, które na montażu i gdzie kończy się każdy spool.",
+    "en": "A pipeline is rarely delivered as one piece. It is split into spools — prefabricated sections welded in the shop and joined together on site. The isometric shows which welds are made in the shop, which on site, and where each spool ends."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Цеховий шов і монтажний шов",
+    "pl": "Spoina warsztatowa i spoina montażowa",
+    "en": "Shop weld and field weld"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Цеховий шов (shop weld) зварюють у цеху, на стенді, у зручному положенні. Монтажний шов (FW — field weld) зварюють уже на місці, коли спули встановлені. На кресленні монтажний шов позначають окремим знаком і підписом FW.",
+    "pl": "Spoinę warsztatową (shop weld) wykonuje się w warsztacie, na stanowisku, w wygodnej pozycji. Spoinę montażową (FW — field weld) wykonuje się już na miejscu, gdy spoole są zamontowane. Na rysunku spoinę montażową oznacza się osobnym symbolem i opisem FW.",
+    "en": "A shop weld is made in the fabrication shop, on a bench, in a convenient position. A field weld (FW) is made on site after the spools are in place. On the drawing a field weld has its own symbol and the label FW."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-03-shop-field.svg",
+   "caption": {
+    "uk": "Чорні крапки — цехові шви. Червоний кружок з хрестиком і підпис FW — монтажний шов: тут лінію з'єднують на місці.",
+    "pl": "Czarne kropki to spoiny warsztatowe. Czerwone kółko z krzyżykiem i opis FW — spoina montażowa: tu linię łączy się na miejscu.",
+    "en": "Black dots are shop welds. The red circle with a cross and the FW label mark a field weld: the line is joined here on site."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Знак монтажного шва в різних САПР різний (кружок, хрестик, прапорець, підпис FW). Шукайте його в легенді креслення.",
+    "pl": "Symbol spoiny montażowej w różnych programach CAD jest różny (kółko, krzyżyk, chorągiewka, opis FW). Szukaj go w legendzie rysunku.",
+    "en": "The field weld symbol differs between CAD systems (circle, cross, flag, FW label). Look it up in the drawing legend."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Монтажний шов з припуском (FFW)",
+    "pl": "Spoina montażowa z naddatkiem (FFW)",
+    "en": "Field fit weld (FFW)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Будівля, судно чи обладнання ніколи не збігаються з моделлю до міліметра. Тому в деяких місцях проєктант ставить FFW — field fit weld, монтажний шов з припуском. Трубу в спулі роблять довшою на задану величину, а на місці підганяють за фактом.",
+    "pl": "Budynek, statek czy urządzenie nigdy nie zgadzają się z modelem co do milimetra. Dlatego w niektórych miejscach projektant daje FFW — field fit weld, spoinę montażową z naddatkiem. Rurę w spoolu wykonuje się dłuższą o zadaną wartość, a na miejscu dopasowuje się ją do stanu faktycznego.",
+    "en": "Buildings, ships and equipment never match the model to the millimetre. So at some points the designer places an FFW — a field fit weld. The pipe in the spool is made longer by a set amount and trimmed to fit on site."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-03-ffw.svg",
+   "caption": {
+    "uk": "Спул SP-01 закінчується в місці FFW. L — розмір з креслення до точки шва; +100 — припуск (помаранчевий), який залишають на трубі. На місці трубу примірюють до SP-02, відрізають зайве, знімають фаску і зварюють.",
+    "pl": "Spool SP-01 kończy się w miejscu FFW. L — wymiar z rysunku do punktu spoiny; +100 — naddatek (pomarańczowy) pozostawiony na rurze. Na miejscu rurę przymierza się do SP-02, odcina nadmiar, ukosuje i spawa.",
+    "en": "Spool SP-01 ends at the FFW. L is the drawing dimension to the weld point; +100 is the extra length (orange) left on the pipe. On site the pipe is offered up to SP-02, the excess is cut off, the end is bevelled and welded."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: довжина труби з припуском",
+    "pl": "Przykład: długość rury z naddatkiem",
+    "en": "Example: pipe length with field fit allowance"
+   },
+   "given": [
+    {
+     "uk": "За кресленням труба в спулі від торця відводу до точки FFW: 1240 мм.",
+     "pl": "Według rysunku rura w spoolu od końca kolana do punktu FFW: 1240 mm.",
+     "en": "Per drawing, the pipe in the spool from the elbow end to the FFW point: 1240 mm."
+    },
+    {
+     "uk": "Припуск FFW за кресленням: +100 мм.",
+     "pl": "Naddatek FFW według rysunku: +100 mm.",
+     "en": "FFW allowance per drawing: +100 mm."
+    },
+    {
+     "uk": "Зазор під зварювання з боку відводу: 3 мм.",
+     "pl": "Odstęp grani od strony kolana: 3 mm.",
+     "en": "Root gap at the elbow end: 3 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Довжина до точки шва: 1240 − 3 = 1237 мм.",
+     "pl": "Długość do punktu spoiny: 1240 − 3 = 1237 mm.",
+     "en": "Length to the weld point: 1240 − 3 = 1237 mm."
+    },
+    {
+     "uk": "Додаємо припуск: 1237 + 100 = 1337 мм.",
+     "pl": "Dodajemy naddatek: 1237 + 100 = 1337 mm.",
+     "en": "Add the allowance: 1237 + 100 = 1337 mm."
+    },
+    {
+     "uk": "Кінець з припуском не робимо під фаску — фаску знімуть на місці після підгонки.",
+     "pl": "Końca z naddatkiem nie ukosujemy — ukos wykona się na miejscu po dopasowaniu.",
+     "en": "Do not bevel the end with the allowance — it is bevelled on site after fitting."
+    }
+   ],
+   "answer": {
+    "uk": "Відрізати 1337 мм, кінець FFW залишити рівним (без фаски) і позначити «FFW +100».",
+    "pl": "Uciąć 1337 mm, koniec FFW zostawić prosty (bez ukosu) i oznaczyć „FFW +100”.",
+    "en": "Cut 1337 mm, leave the FFW end square (no bevel) and mark it 'FFW +100'."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Величину припуску (наприклад +50, +100 або +150 мм) беруть з креслення або зі стандарту верфі чи замовника. Не додавайте припуск «від себе» на шви, де його немає на кресленні.",
+    "pl": "Wartość naddatku (np. +50, +100 lub +150 mm) bierze się z rysunku albo ze standardu stoczni lub klienta. Nie dodawaj naddatku „od siebie” na spoinach, gdzie go nie ma na rysunku.",
+    "en": "Take the allowance (e.g. +50, +100 or +150 mm) from the drawing or from the yard's or client's standard. Do not add an allowance of your own at welds where the drawing shows none."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Номери швів",
+    "pl": "Numery spoin",
+    "en": "Weld numbers"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Кожен шов на ізометрії має свій номер. За ним ведуть журнал зварювання: хто зварив, яким способом, чи проконтрольовано (візуально, рентгеном тощо). Номери зазвичай йдуть по порядку вздовж лінії.",
+    "pl": "Każda spoina na izometrii ma swój numer. Według niego prowadzi się dziennik spawania: kto spawał, jaką metodą, czy została skontrolowana (wizualnie, RT itp.). Numery zwykle idą po kolei wzdłuż linii.",
+    "en": "Every weld on the iso has its own number. The welding log is kept by these numbers: who welded it, with which procedure, and whether it was inspected (visual, radiography, etc.). Numbers usually run in order along the line."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-03-weld-numbers.svg",
+   "caption": {
+    "uk": "Шви пронумеровано від 1 до 9 вздовж лінії. Шов 4 — монтажний (FW), тому його номер червоний. Ці номери ставлять маркером біля шва на трубі.",
+    "pl": "Spoiny ponumerowane od 1 do 9 wzdłuż linii. Spoina 4 jest montażowa (FW), dlatego jej numer jest czerwony. Te numery pisze się markerem przy spoinie na rurze.",
+    "en": "The welds are numbered 1 to 9 along the line. Weld 4 is a field weld (FW), so its number is red. These numbers are written with a marker next to each weld on the pipe."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Пишіть номер шва і номер спулу маркером на трубі одразу після зварювання. Без маркування контролер не знайде шов у журналі, а спул легко переплутати на складі.",
+    "pl": "Pisz numer spoiny i numer spoolu markerem na rurze zaraz po spawaniu. Bez oznaczenia kontroler nie znajdzie spoiny w dzienniku, a spool łatwo pomylić na składowisku.",
+    "en": "Write the weld number and spool number on the pipe with a marker straight after welding. Without marking, the inspector cannot find the weld in the log and spools get mixed up in the laydown area."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Спули та їх межі",
+    "pl": "Spoole i ich granice",
+    "en": "Spools and spool boundaries"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Межа спулу проходить там, де лінію з'єднують на місці: на монтажному шві (FW або FFW) або на фланцевому з'єднанні. Кожен спул має номер (наприклад SP-01) і окремий рядок у переліку спулів.",
+    "pl": "Granica spoolu przebiega tam, gdzie linię łączy się na miejscu: na spoinie montażowej (FW lub FFW) albo na połączeniu kołnierzowym. Każdy spool ma numer (np. SP-01) i osobną pozycję w wykazie spooli.",
+    "en": "A spool boundary is wherever the line is joined on site: at a field weld (FW or FFW) or at a flanged joint. Each spool has a number (e.g. SP-01) and its own line in the spool list."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-03-spools.svg",
+   "caption": {
+    "uk": "Лінію поділено на два спули. SP-01 (чорний) — від фланця до монтажного шва FW. SP-02 (помаранчевий) — від FW до фланцевого з'єднання; далі лінія йде на кресленні 1234-02. Червоний пунктир — межі спулів.",
+    "pl": "Linię podzielono na dwa spoole. SP-01 (czarny) — od kołnierza do spoiny montażowej FW. SP-02 (pomarańczowy) — od FW do połączenia kołnierzowego; dalej linia biegnie na rysunku 1234-02. Czerwona przerywana — granice spooli.",
+    "en": "The line is split into two spools. SP-01 (black) runs from the flange to the field weld FW. SP-02 (orange) runs from the FW to the flanged joint; the line continues on drawing 1234-02. Red dashed lines are the spool boundaries."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Як проєктант вирішує, де різати лінію на спули:",
+    "pl": "Jak projektant decyduje, gdzie podzielić linię na spoole:",
+    "en": "How the designer decides where to split a line into spools:"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Розмір для транспорту: спул має пройти у ворота цеху, на вантажівку, в люк або двері на судні.",
+     "pl": "Wymiar do transportu: spool musi zmieścić się w bramie hali, na ciężarówce, we włazie lub drzwiach na statku.",
+     "en": "Transport size: the spool must fit through the shop door, on a truck, through a hatch or door on a ship."
+    },
+    {
+     "uk": "Вага: спул має бути під силу крану або талі на місці.",
+     "pl": "Masa: spool musi dać się podnieść dźwigiem lub wciągnikiem na miejscu.",
+     "en": "Weight: the spool must be within the capacity of the crane or hoist on site."
+    },
+    {
+     "uk": "Монтаж: має бути можливість завести спул на місце між конструкціями і закріпити.",
+     "pl": "Montaż: spool musi dać się wprowadzić na miejsce między konstrukcjami i zamocować.",
+     "en": "Installation: it must be possible to manoeuvre the spool between structures and fix it in place."
+    },
+    {
+     "uk": "Допуски: у місцях, де будівля чи корпус можуть відрізнятися від моделі, ставлять FFW.",
+     "pl": "Tolerancje: w miejscach, gdzie budynek lub kadłub może się różnić od modelu, daje się FFW.",
+     "en": "Tolerances: FFWs are placed where the building or hull may differ from the model."
+    },
+    {
+     "uk": "Обробка поверхні: спули після цинкування або фарбування не можна різати і зварювати без дозволу.",
+     "pl": "Obróbka powierzchni: spooli po cynkowaniu lub malowaniu nie wolno ciąć ani spawać bez zgody.",
+     "en": "Surface treatment: galvanised or painted spools must not be cut or welded without approval."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: скільки спулів і швів",
+    "pl": "Przykład: ile spooli i spoin",
+    "en": "Example: how many spools and welds"
+   },
+   "given": [
+    {
+     "uk": "Та сама лінія, що на двох малюнках вище: 9 швів, з них шов 4 — FW. На кінці лінії — фланцеве з'єднання з наступним кресленням.",
+     "pl": "Ta sama linia co na dwóch rysunkach powyżej: 9 spoin, w tym spoina 4 to FW. Na końcu linii — połączenie kołnierzowe z kolejnym rysunkiem.",
+     "en": "The same line as in the two pictures above: 9 welds, weld 4 is an FW. At the end of the line there is a flanged joint to the next drawing."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Межі спулів: шов 4 (FW) і кінцеве фланцеве з'єднання. Отже, на цьому аркуші 2 спули.",
+     "pl": "Granice spooli: spoina 4 (FW) i końcowe połączenie kołnierzowe. Zatem na tym arkuszu są 2 spoole.",
+     "en": "Spool boundaries: weld 4 (FW) and the end flanged joint. So this sheet has 2 spools."
+    },
+    {
+     "uk": "SP-01: шви 1, 2, 3 — цехові.",
+     "pl": "SP-01: spoiny 1, 2, 3 — warsztatowe.",
+     "en": "SP-01: welds 1, 2, 3 — shop welds."
+    },
+    {
+     "uk": "SP-02: шви 5, 6, 7, 8, 9 — цехові.",
+     "pl": "SP-02: spoiny 5, 6, 7, 8, 9 — warsztatowe.",
+     "en": "SP-02: welds 5, 6, 7, 8, 9 — shop welds."
+    },
+    {
+     "uk": "На монтажі: 1 зварний шов (4) і 1 фланцеве з'єднання.",
+     "pl": "Na montażu: 1 spoina (4) i 1 połączenie kołnierzowe.",
+     "en": "On site: one weld (4) and one flanged joint."
+    }
+   ],
+   "answer": {
+    "uk": "2 спули, 8 цехових швів, 1 монтажний шов і 1 фланцеве з'єднання на місці.",
+    "pl": "2 spoole, 8 spoin warsztatowych, 1 spoina montażowa i 1 połączenie kołnierzowe na miejscu.",
+    "en": "2 spools, 8 shop welds, 1 field weld and 1 flanged joint on site."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "спул (збірна секція)",
+     "pl": "spool (segment)",
+     "en": "spool"
+    },
+    {
+     "uk": "цеховий шов",
+     "pl": "spoina warsztatowa",
+     "en": "shop weld"
+    },
+    {
+     "uk": "монтажний шов",
+     "pl": "spoina montażowa",
+     "en": "field weld (FW)"
+    },
+    {
+     "uk": "монтажний шов з припуском",
+     "pl": "spoina montażowa z naddatkiem",
+     "en": "field fit weld (FFW)"
+    },
+    {
+     "uk": "припуск",
+     "pl": "naddatek",
+     "en": "allowance / extra length"
+    },
+    {
+     "uk": "номер шва",
+     "pl": "numer spoiny",
+     "en": "weld number"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що означає FW на ізометрії?",
+    "pl": "Co oznacza FW na izometrii?",
+    "en": "What does FW mean on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "Фланцеве з'єднання",
+     "pl": "Połączenie kołnierzowe",
+     "en": "Flanged joint"
+    },
+    {
+     "uk": "Шов, який зварюють на місці монтажу",
+     "pl": "Spoinę wykonywaną na miejscu montażu",
+     "en": "A weld made on site"
+    },
+    {
+     "uk": "Шов з повним проваром",
+     "pl": "Spoinę z pełnym przetopem",
+     "en": "A full-penetration weld"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "FW — field weld, монтажний шов. Його зварюють після встановлення спулів.",
+    "pl": "FW — field weld, spoina montażowa. Wykonuje się ją po zamontowaniu spooli.",
+    "en": "FW is a field weld, made after the spools are installed."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо потрібен FFW з припуском?",
+    "pl": "Po co jest FFW z naddatkiem?",
+    "en": "Why is an FFW with extra length used?"
+   },
+   "options": [
+    {
+     "uk": "Щоб підігнати трубу за фактичним розміром на місці",
+     "pl": "Żeby dopasować rurę do rzeczywistego wymiaru na miejscu",
+     "en": "To fit the pipe to the actual site dimension"
+    },
+    {
+     "uk": "Щоб зекономити трубу",
+     "pl": "Żeby zaoszczędzić rurę",
+     "en": "To save pipe"
+    },
+    {
+     "uk": "Щоб не робити фаску",
+     "pl": "Żeby nie ukosować",
+     "en": "To avoid bevelling"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Будівля чи корпус відрізняються від моделі. Припуск дозволяє відрізати трубу точно за місцем.",
+    "pl": "Budynek lub kadłub różnią się od modelu. Naddatek pozwala uciąć rurę dokładnie na miejscu.",
+    "en": "The building or hull differs from the model. The allowance lets you cut the pipe exactly to fit."
+   }
+  },
+  {
+   "q": {
+    "uk": "Труба в спулі до точки FFW — 860 мм (вже з урахуванням зазору), припуск +100. Скільки відрізати?",
+    "pl": "Rura w spoolu do punktu FFW — 860 mm (już z odstępem grani), naddatek +100. Ile uciąć?",
+    "en": "Pipe in the spool to the FFW point is 860 mm (gap already deducted), allowance +100. What do you cut?"
+   },
+   "options": [
+    {
+     "uk": "760 мм",
+     "pl": "760 mm",
+     "en": "760 mm"
+    },
+    {
+     "uk": "860 мм",
+     "pl": "860 mm",
+     "en": "860 mm"
+    },
+    {
+     "uk": "960 мм",
+     "pl": "960 mm",
+     "en": "960 mm"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Припуск додають: 860 + 100 = 960 мм. Кінець FFW залишають без фаски.",
+    "pl": "Naddatek się dodaje: 860 + 100 = 960 mm. Koniec FFW zostawia się bez ukosu.",
+    "en": "The allowance is added: 860 + 100 = 960 mm. The FFW end is left unbevelled."
+   }
+  },
+  {
+   "q": {
+    "uk": "Де зазвичай проходить межа спулу?",
+    "pl": "Gdzie zwykle przebiega granica spoolu?",
+    "en": "Where does a spool boundary usually lie?"
+   },
+   "options": [
+    {
+     "uk": "На кожному відводі",
+     "pl": "Na każdym kolanie",
+     "en": "At every elbow"
+    },
+    {
+     "uk": "На монтажному шві або фланцевому з'єднанні",
+     "pl": "Na spoinie montażowej lub połączeniu kołnierzowym",
+     "en": "At a field weld or a flanged joint"
+    },
+    {
+     "uk": "Посередині кожної труби",
+     "pl": "W środku każdej rury",
+     "en": "In the middle of every pipe"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Спул закінчується там, де лінію з'єднують на місці: FW, FFW або фланці.",
+    "pl": "Spool kończy się tam, gdzie linię łączy się na miejscu: FW, FFW lub kołnierze.",
+    "en": "A spool ends where the line is joined on site: FW, FFW or flanges."
+   }
+  }
+ ]
+}

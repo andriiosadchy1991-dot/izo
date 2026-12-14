@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<rect x="8" y="8" width="344" height="224" fill="none" stroke="#1F2933" stroke-width="1.4" rx="0"/>
+<line x1="228" y1="8" x2="228" y2="232" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<rect x="228" y="8" width="124" height="90" fill="#EEF2F7" stroke="#1F2933" stroke-width="1" rx="0"/>
+<line x1="228" y1="22" x2="352" y2="22" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="34" x2="352" y2="34" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="46" x2="352" y2="46" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="58" x2="352" y2="58" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="70" x2="352" y2="70" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="82" x2="352" y2="82" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="94" x2="352" y2="94" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="244" y1="8" x2="244" y2="98" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="300" y1="8" x2="300" y2="98" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="322" y1="8" x2="322" y2="98" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<rect x="228" y="98" width="124" height="48" fill="#FDF3E3" stroke="#1F2933" stroke-width="1" rx="0"/>
+<line x1="228" y1="110" x2="352" y2="110" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="122" x2="352" y2="122" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="228" y1="134" x2="352" y2="134" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="260" y1="98" x2="260" y2="146" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<rect x="228" y="146" width="124" height="40" fill="none" stroke="#1F2933" stroke-width="1" rx="0"/>
+<line x1="236" y1="158" x2="330" y2="158" stroke="#6B7280" stroke-width="1" stroke-linecap="butt"/>
+<line x1="236" y1="168" x2="330" y2="168" stroke="#6B7280" stroke-width="1" stroke-linecap="butt"/>
+<line x1="236" y1="178" x2="300" y2="178" stroke="#6B7280" stroke-width="1" stroke-linecap="butt"/>
+<rect x="228" y="186" width="124" height="46" fill="#E5E7EB" stroke="#1F2933" stroke-width="1" rx="0"/>
+<line x1="228" y1="202" x2="352" y2="202" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<line x1="290" y1="186" x2="290" y2="232" stroke="#6B7280" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="296" y="228" font-family="sans-serif" font-size="9" text-anchor="start" fill="#1F2933">REV 2</text>
+<polyline points="30,120 90.6,155 168.6,110 168.6,60 211.9,85" fill="none" stroke="#1F2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="84.6" cy="151.5" r="2.4" fill="#1F2933"/>
+<circle cx="96.7" cy="151.5" r="2.4" fill="#1F2933"/>
+<circle cx="162.5" cy="113.5" r="2.4" fill="#1F2933"/>
+<circle cx="168.6" cy="103" r="2.4" fill="#1F2933"/>
+<circle cx="168.6" cy="67" r="2.4" fill="#1F2933"/>
+<circle cx="174.6" cy="63.5" r="2.4" fill="#1F2933"/>
+<line x1="30" y1="126" x2="30" y2="114" stroke="#1F2933" stroke-width="2" stroke-linecap="butt"/>
+<line x1="211.9" y1="91" x2="211.9" y2="79" stroke="#1F2933" stroke-width="2" stroke-linecap="butt"/>
+<line x1="26.1" y1="207.2" x2="39.5" y2="199.5" stroke="#1F2933" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="45.6,196 39.5,203.5 36.1,197.5" fill="#1F2933"/>
+<text x="51.6" y="192" font-family="sans-serif" font-size="10" text-anchor="start" fill="#1F2933" font-weight="bold">N</text>
+<circle cx="118" cy="200" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="118" y="204" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#D97706">A</text>
+<circle cx="290" cy="53" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="290" y="57" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#D97706">B</text>
+<circle cx="290" cy="122" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="290" y="126" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#D97706">C</text>
+<circle cx="340" cy="166" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="340" y="170" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#D97706">D</text>
+<circle cx="259" cy="218" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+<text x="259" y="222" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#D97706">E</text>
+</svg>

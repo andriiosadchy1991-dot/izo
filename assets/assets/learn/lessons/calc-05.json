@@ -1,0 +1,516 @@
+{
+ "id": "calc-05",
+ "title": {
+  "uk": "Сегментні відводи",
+  "pl": "Kolana segmentowe",
+  "en": "Mitre (segmented) bends"
+ },
+ "summary": {
+  "uk": "Кількість частин і кут різу, довжини сегментів по горловині і спинці та розмітка різу ординатами.",
+  "pl": "Liczba części i kąt cięcia, długości segmentów po gardzieli i grzbiecie oraz trasowanie cięcia rzędnymi.",
+  "en": "Number of pieces and cut angle, segment lengths at throat and back, and laying out the cut with ordinates."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Сегментний (секторний) відвід — mitre bend — зварюють із кількох відрізків труби, зрізаних під кутом. Його роблять там, де немає готового відводу потрібного діаметра або радіуса: на великих діаметрах, на лініях низького тиску, у вентиляції та газовідводах.",
+    "pl": "Kolano segmentowe — mitre bend — spawa się z kilku odcinków rury ciętych pod kątem. Wykonuje się je tam, gdzie nie ma gotowego kolana o potrzebnej średnicy lub promieniu: na dużych średnicach, na liniach niskociśnieniowych, w wentylacji i kanałach spalin.",
+    "en": "A mitre (segmented) bend is welded from several pieces of pipe cut at an angle. It is used where no ready-made elbow of the required size or radius is available: on large diameters, low-pressure lines, ventilation and exhaust ducts."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Сегментні відводи на технологічних трубопроводах тиску допускаються лише тоді, коли їх дозволяє специфікація. Норми (наприклад, ASME B31.3, EN 13480) обмежують їх застосування і вимагають окремого розрахунку на тиск. Не замінюйте заводський відвід сегментним без погодження.",
+    "pl": "Kolana segmentowe na rurociągach technologicznych ciśnieniowych są dopuszczalne tylko wtedy, gdy zezwala na to specyfikacja. Normy (np. ASME B31.3, EN 13480) ograniczają ich stosowanie i wymagają osobnych obliczeń wytrzymałościowych. Nie zastępuj kolana fabrycznego segmentowym bez uzgodnienia.",
+    "en": "Mitre bends on process pressure piping are allowed only where the piping specification permits them. Codes such as ASME B31.3 and EN 13480 restrict their use and require separate pressure design. Do not replace a factory elbow with a mitre without approval."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Деталі сегментного відводу",
+    "pl": "Części kolana segmentowego",
+    "en": "Parts of a mitre bend"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-05-mitre.svg",
+   "caption": {
+    "uk": "Відвід 90° з 4 частин, R — радіус по осі. Кінцеві частини 1 і 4 — половинні сегменти, середні 2 і 3 — повні. Площини швів (червоні) ділять кут: 15° + 30° + 30° + 15°.",
+    "pl": "Kolano 90° z 4 części, R — promień po osi. Części końcowe 1 i 4 to półsegmenty, środkowe 2 i 3 — pełne segmenty. Płaszczyzny spoin (czerwone) dzielą kąt: 15° + 30° + 30° + 15°.",
+    "en": "A 4-piece 90° mitre bend, R — centreline radius. End pieces 1 and 4 are half segments, middle pieces 2 and 3 are full segments. The weld planes (red) split the angle: 15° + 30° + 30° + 15°."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "У цьому уроці використовуємо найпоширенішу умову: відвід з n частин має два кінцеві півсегменти і n − 2 повних сегменти, а швів — n − 1. Кожен шов повертає трубу на 2α, де α — кут різу кожного торця, відміряний від перпендикуляра до осі труби.",
+    "pl": "W tej lekcji przyjmujemy najczęstszą zasadę: kolano z n części ma dwa półsegmenty końcowe i n − 2 pełnych segmentów, a spoin — n − 1. Każda spoina skręca rurę o 2α, gdzie α to kąt cięcia każdego czoła, mierzony od płaszczyzny prostopadłej do osi rury.",
+    "en": "This lesson uses the most common convention: a bend of n pieces has two end half segments and n − 2 full segments, with n − 1 welds. Each weld turns the pipe by 2α, where α is the cut angle of each end, measured from the plane square to the pipe axis."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "α = θ / (2 · (n − 1))",
+   "where": [
+    {
+     "uk": "α — кут різу одного торця (від перпендикуляра до осі)",
+     "pl": "α — kąt cięcia jednego czoła (od płaszczyzny prostopadłej do osi)",
+     "en": "α — cut angle of one end (from the square plane)"
+    },
+    {
+     "uk": "θ — кут відводу (наприклад, 90°)",
+     "pl": "θ — kąt kolana (np. 90°)",
+     "en": "θ — bend angle (e.g. 90°)"
+    },
+    {
+     "uk": "n — кількість частин, разом із двома кінцевими",
+     "pl": "n — liczba części razem z dwoma końcowymi",
+     "en": "n — number of pieces, including both end pieces"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-05-pieces.svg",
+   "caption": {
+    "uk": "Відвід 90° з 3, 4 і 5 частин. Що більше частин, то менший кут різу і плавніший потік.",
+    "pl": "Kolano 90° z 3, 4 i 5 części. Im więcej części, tym mniejszy kąt cięcia i łagodniejszy przepływ.",
+    "en": "A 90° bend made of 3, 4 and 5 pieces. More pieces mean a smaller cut angle and a smoother flow."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Частин n",
+     "pl": "Części n",
+     "en": "Pieces n"
+    },
+    {
+     "uk": "Швів",
+     "pl": "Spoin",
+     "en": "Welds"
+    },
+    {
+     "uk": "Кут різу α",
+     "pl": "Kąt cięcia α",
+     "en": "Cut angle α"
+    },
+    {
+     "uk": "Поворот на шов",
+     "pl": "Zmiana kierunku na spoinę",
+     "en": "Turn per weld"
+    }
+   ],
+   "rows": [
+    [
+     "2",
+     "1",
+     "45°",
+     "90°"
+    ],
+    [
+     "3",
+     "2",
+     "22.5°",
+     "45°"
+    ],
+    [
+     "4",
+     "3",
+     "15°",
+     "30°"
+    ],
+    [
+     "5",
+     "4",
+     "11.25°",
+     "22.5°"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Деякі довідники і верфі рахують сегменти інакше (наприклад, усі частини повні, а кінці — прямі патрубки). Перед роботою з'ясуйте, яку умову використовує креслення: від неї залежать кут різу і довжини.",
+    "pl": "Niektóre poradniki i stocznie liczą segmenty inaczej (np. wszystkie części pełne, a końce to proste króćce). Przed pracą ustal, jaką zasadę przyjmuje rysunek: od niej zależą kąt cięcia i długości.",
+    "en": "Some handbooks and yards count segments differently (for example, all pieces full and the ends as straight tangents). Before you start, find out which convention the drawing uses: the cut angle and lengths depend on it."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Довжини сегмента",
+    "pl": "Długości segmentu",
+    "en": "Segment lengths"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Повний сегмент має форму трапеції: найкоротший бік — горловина (throat, внутрішній радіус), найдовший — спинка (back, зовнішній радіус). Довжина по осі — посередині.",
+    "pl": "Pełny segment ma kształt trapezu: najkrótszy bok to gardziel (throat, promień wewnętrzny), najdłuższy — grzbiet (back, promień zewnętrzny). Długość po osi jest pośrodku.",
+    "en": "A full segment is a trapezoid: the shortest side is the throat (inside radius), the longest is the back (outside radius). The centreline length lies in between."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "Lcl = 2·R·tan α     Lthr = 2·(R − r)·tan α     Lback = 2·(R + r)·tan α",
+   "where": [
+    {
+     "uk": "R — радіус відводу по осі, мм",
+     "pl": "R — promień kolana po osi, mm",
+     "en": "R — bend centreline radius, mm"
+    },
+    {
+     "uk": "r — зовнішній радіус труби (OD / 2), мм",
+     "pl": "r — promień zewnętrzny rury (OD / 2), mm",
+     "en": "r — pipe outside radius (OD / 2), mm"
+    },
+    {
+     "uk": "Кінцевий півсегмент має рівно половину цих довжин (плюс прямий патрубок, якщо він є)",
+     "pl": "Półsegment końcowy ma dokładnie połowę tych długości (plus prosty króciec, jeśli jest)",
+     "en": "An end half segment has exactly half these lengths (plus any straight tangent)"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-05-segment.svg",
+   "caption": {
+    "uk": "Повний сегмент DN200 (OD 219,1) при R = 300 мм і α = 15°: спинка 219,5, вісь 160,8, горловина 102,1 мм.",
+    "pl": "Pełny segment DN200 (OD 219,1) przy R = 300 mm i α = 15°: grzbiet 219,5, oś 160,8, gardziel 102,1 mm.",
+    "en": "A full DN200 segment (OD 219.1) with R = 300 mm and α = 15°: back 219.5, centreline 160.8, throat 102.1 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Відвід 90° DN200 з 4 частин, R = 300 мм",
+    "pl": "Kolano 90° DN200 z 4 części, R = 300 mm",
+    "en": "4-piece 90° bend, DN200, R = 300 mm"
+   },
+   "given": [
+    {
+     "uk": "OD = 219,1 мм, r = 109,55 мм",
+     "pl": "OD = 219,1 mm, r = 109,55 mm",
+     "en": "OD = 219.1 mm, r = 109.55 mm"
+    },
+    {
+     "uk": "θ = 90°, n = 4, R = 300 мм",
+     "pl": "θ = 90°, n = 4, R = 300 mm",
+     "en": "θ = 90°, n = 4, R = 300 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "α = 90 / (2 × 3) = 15°, tan 15° = 0,2679",
+     "pl": "α = 90 / (2 × 3) = 15°, tan 15° = 0,2679",
+     "en": "α = 90 / (2 × 3) = 15°, tan 15° = 0.2679"
+    },
+    {
+     "uk": "Повний сегмент по осі: 2 × 300 × 0,2679 = 160,8 мм",
+     "pl": "Pełny segment po osi: 2 × 300 × 0,2679 = 160,8 mm",
+     "en": "Full segment, centreline: 2 × 300 × 0.2679 = 160.8 mm"
+    },
+    {
+     "uk": "Горловина: 2 × (300 − 109,55) × 0,2679 = 102,1 мм",
+     "pl": "Gardziel: 2 × (300 − 109,55) × 0,2679 = 102,1 mm",
+     "en": "Throat: 2 × (300 − 109.55) × 0.2679 = 102.1 mm"
+    },
+    {
+     "uk": "Спинка: 2 × (300 + 109,55) × 0,2679 = 219,5 мм",
+     "pl": "Grzbiet: 2 × (300 + 109,55) × 0,2679 = 219,5 mm",
+     "en": "Back: 2 × (300 + 109.55) × 0.2679 = 219.5 mm"
+    },
+    {
+     "uk": "Кінцевий півсегмент: вісь 80,4, горловина 51,0, спинка 109,7 мм",
+     "pl": "Półsegment końcowy: oś 80,4, gardziel 51,0, grzbiet 109,7 mm",
+     "en": "End half segment: centreline 80.4, throat 51.0, back 109.7 mm"
+    },
+    {
+     "uk": "Take-out готового відводу: E = R · tan(θ/2) = 300 × tan 45° = 300 мм — як у гладкого відводу.",
+     "pl": "Take-out gotowego kolana: E = R · tan(θ/2) = 300 × tan 45° = 300 mm — jak w kolanie gładkim.",
+     "en": "Take-out of the finished bend: E = R · tan(θ/2) = 300 × tan 45° = 300 mm — the same as a smooth elbow."
+    }
+   ],
+   "answer": {
+    "uk": "2 повні сегменти (219,5 / 102,1 мм) і 2 півсегменти (109,7 / 51,0 мм), кут різу 15° на кожному торці.",
+    "pl": "2 pełne segmenty (219,5 / 102,1 mm) i 2 półsegmenty (109,7 / 51,0 mm), kąt cięcia 15° na każdym czole.",
+    "en": "2 full segments (219.5 / 102.1 mm) and 2 half segments (109.7 / 51.0 mm), 15° cut on every end."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Розмітка різу на трубі",
+    "pl": "Trasowanie cięcia na rurze",
+    "en": "Marking the cut on the pipe"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Косий різ на трубі розмічають ординатами. Коло труби ділять на 12 (або 16) рівних частин і від прямої (перпендикулярної) лінії відкладають на кожній лінії поділу свою відстань. Через отримані точки проводять плавну лінію — це і є лінія різу.",
+    "pl": "Ukośne cięcie na rurze trasuje się rzędnymi. Obwód rury dzieli się na 12 (lub 16) równych części i od linii prostej (prostopadłej) odkłada się na każdej linii podziału swoją odległość. Przez otrzymane punkty prowadzi się płynną linię — to jest linia cięcia.",
+    "en": "A mitre cut is laid out with ordinates. The pipe circumference is divided into 12 (or 16) equal parts, and on each division line a set distance is measured from a square line. A smooth line through the points is the cut line."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "h = r · tan α · (1 − cos φ)",
+   "where": [
+    {
+     "uk": "h — ордината від прямої лінії через точку горловини, відкладена в бік кінця труби, мм",
+     "pl": "h — rzędna od linii prostej przez punkt gardzieli, odkładana w stronę końca rury, mm",
+     "en": "h — ordinate from the square line through the throat point, measured towards the pipe end, mm"
+    },
+    {
+     "uk": "φ — кут лінії поділу від горловини: 0°, 30°, 60° … 180°",
+     "pl": "φ — kąt linii podziału od gardzieli: 0°, 30°, 60° … 180°",
+     "en": "φ — angle of the division line from the throat: 0°, 30°, 60° … 180°"
+    },
+    {
+     "uk": "крок поділу по колу = π · OD / 12",
+     "pl": "podziałka na obwodzie = π · OD / 12",
+     "en": "division spacing on the circumference = π · OD / 12"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-05-layout.svg",
+   "caption": {
+    "uk": "Розгортка різу α = 15° для DN200: 12 поділок по 57,4 мм, ординати від прямої лінії через горловину (лінія 0) до спинки (лінія 6). Вертикальний масштаб збільшено.",
+    "pl": "Rozwinięcie cięcia α = 15° dla DN200: 12 działek po 57,4 mm, rzędne od linii prostej przez gardziel (linia 0) do grzbietu (linia 6). Skala pionowa powiększona.",
+    "en": "Development of a 15° cut on DN200: 12 divisions of 57.4 mm, ordinates from the square line through the throat (line 0) to the back (line 6). Vertical scale enlarged."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Ординати для DN200, α = 15°",
+    "pl": "Rzędne dla DN200, α = 15°",
+    "en": "Ordinates for DN200, α = 15°"
+   },
+   "given": [
+    {
+     "uk": "r = 109,55 мм, tan 15° = 0,2679, r · tan α = 29,35 мм",
+     "pl": "r = 109,55 mm, tan 15° = 0,2679, r · tan α = 29,35 mm",
+     "en": "r = 109.55 mm, tan 15° = 0.2679, r · tan α = 29.35 mm"
+    },
+    {
+     "uk": "Коло: π × 219,1 = 688,3 мм, крок 688,3 / 12 = 57,4 мм",
+     "pl": "Obwód: π × 219,1 = 688,3 mm, podziałka 688,3 / 12 = 57,4 mm",
+     "en": "Circumference: π × 219.1 = 688.3 mm, spacing 688.3 / 12 = 57.4 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Лінія 0 (φ = 0°): 0 мм; лінія 1 (30°): 3,9 мм",
+     "pl": "Linia 0 (φ = 0°): 0 mm; linia 1 (30°): 3,9 mm",
+     "en": "Line 0 (φ = 0°): 0 mm; line 1 (30°): 3.9 mm"
+    },
+    {
+     "uk": "Лінія 2 (60°): 14,7; лінія 3 (90°): 29,4; лінія 4 (120°): 44,0 мм",
+     "pl": "Linia 2 (60°): 14,7; linia 3 (90°): 29,4; linia 4 (120°): 44,0 mm",
+     "en": "Line 2 (60°): 14.7; line 3 (90°): 29.4; line 4 (120°): 44.0 mm"
+    },
+    {
+     "uk": "Лінія 5 (150°): 54,8; лінія 6 (180°, спинка): 58,7 мм",
+     "pl": "Linia 5 (150°): 54,8; linia 6 (180°, grzbiet): 58,7 mm",
+     "en": "Line 5 (150°): 54.8; line 6 (180°, back): 58.7 mm"
+    },
+    {
+     "uk": "Лінії 7–11 повторюють 5–1 у зворотному порядку.",
+     "pl": "Linie 7–11 powtarzają 5–1 w odwrotnej kolejności.",
+     "en": "Lines 7–11 repeat 5–1 in reverse order."
+    }
+   ],
+   "answer": {
+    "uk": "Різниця між горловиною і спинкою на одному торці — 58,7 мм; для повного сегмента вона подвоюється: 219,5 − 102,1 = 117,4 мм.",
+    "pl": "Różnica między gardzielą a grzbietem na jednym czole wynosi 58,7 mm; dla pełnego segmentu podwaja się: 219,5 − 102,1 = 117,4 mm.",
+    "en": "The throat-to-back difference on one end is 58.7 mm; for a full segment it doubles: 219.5 − 102.1 = 117.4 mm."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Шаблон із картону або тонкої бляхи, вирізаний по розгортці, обгортають навколо труби й обводять крейдою чи маркером. Сусідні сегменти можна вирізати з однієї труби підряд, повертаючи кожен наступний на 180°: так майже не буде відходів.",
+    "pl": "Szablon z tektury lub cienkiej blachy wycięty wg rozwinięcia owija się wokół rury i obrysowuje kredą lub markerem. Sąsiednie segmenty można wycinać z jednej rury kolejno, obracając każdy następny o 180°: odpadów prawie nie ma.",
+    "en": "A template of card or thin sheet cut to the development is wrapped round the pipe and traced with chalk or marker. Adjacent segments can be cut from one length in a row, turning each next one through 180°: there is almost no waste."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.miter",
+   "text": {
+    "uk": "Порахувати кут різу, довжини сегментів і ординати для свого діаметра (калькулятор «Секторний відвід»). У калькуляторі задають кількість швів — це n − 1, а ординати він дає для 16 частин кола (φ через 22,5°) за тією самою формулою.",
+    "pl": "Oblicz kąt cięcia, długości segmentów i rzędne dla swojej średnicy (kalkulator „Kolano segmentowe”). W kalkulatorze podaje się liczbę spoin — to n − 1, a rzędne są podane dla 16 części obwodu (φ co 22,5°) według tego samego wzoru.",
+    "en": "Calculate the cut angle, segment lengths and ordinates for your size (the Mitre bend calculator). The calculator asks for the number of welds — that is n − 1 — and gives ordinates for 16 divisions of the circle (φ every 22.5°) using the same formula."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "сегментний відвід",
+     "pl": "kolano segmentowe",
+     "en": "mitre bend"
+    },
+    {
+     "uk": "сегмент / півсегмент",
+     "pl": "segment / półsegment",
+     "en": "segment / half segment"
+    },
+    {
+     "uk": "горловина",
+     "pl": "gardziel",
+     "en": "throat"
+    },
+    {
+     "uk": "спинка",
+     "pl": "grzbiet",
+     "en": "back"
+    },
+    {
+     "uk": "ордината",
+     "pl": "rzędna",
+     "en": "ordinate"
+    },
+    {
+     "uk": "розгортка",
+     "pl": "rozwinięcie",
+     "en": "development (stretch-out)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Відвід 90° з 3 частин. Який кут різу α кожного торця?",
+    "pl": "Kolano 90° z 3 części. Jaki jest kąt cięcia α każdego czoła?",
+    "en": "A 3-piece 90° bend. What is the cut angle α of each end?"
+   },
+   "options": [
+    {
+     "uk": "45°",
+     "pl": "45°",
+     "en": "45°"
+    },
+    {
+     "uk": "30°",
+     "pl": "30°",
+     "en": "30°"
+    },
+    {
+     "uk": "22,5°",
+     "pl": "22,5°",
+     "en": "22.5°"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "α = 90 / (2 × (3 − 1)) = 22,5°. Два шви, кожен повертає трубу на 45°.",
+    "pl": "α = 90 / (2 × (3 − 1)) = 22,5°. Dwie spoiny, każda skręca rurę o 45°.",
+    "en": "α = 90 / (2 × (3 − 1)) = 22.5°. Two welds, each turning the pipe by 45°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Скільки швів у відводі з 5 частин?",
+    "pl": "Ile spoin ma kolano z 5 części?",
+    "en": "How many welds does a 5-piece bend have?"
+   },
+   "options": [
+    {
+     "uk": "5",
+     "pl": "5",
+     "en": "5"
+    },
+    {
+     "uk": "4",
+     "pl": "4",
+     "en": "4"
+    },
+    {
+     "uk": "3",
+     "pl": "3",
+     "en": "3"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Швів завжди на один менше, ніж частин: n − 1 = 4.",
+    "pl": "Spoin jest zawsze o jedną mniej niż części: n − 1 = 4.",
+    "en": "There is always one weld fewer than pieces: n − 1 = 4."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яка частина повного сегмента найкоротша?",
+    "pl": "Która część pełnego segmentu jest najkrótsza?",
+    "en": "Which side of a full segment is the shortest?"
+   },
+   "options": [
+    {
+     "uk": "Горловина (внутрішній бік)",
+     "pl": "Gardziel (strona wewnętrzna)",
+     "en": "The throat (inside)"
+    },
+    {
+     "uk": "Спинка (зовнішній бік)",
+     "pl": "Grzbiet (strona zewnętrzna)",
+     "en": "The back (outside)"
+    },
+    {
+     "uk": "Довжина по осі",
+     "pl": "Długość po osi",
+     "en": "The centreline"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Горловина лежить на радіусі R − r, тому вона найкоротша; спинка на R + r — найдовша.",
+    "pl": "Gardziel leży na promieniu R − r, więc jest najkrótsza; grzbiet na R + r — najdłuższy.",
+    "en": "The throat lies on radius R − r, so it is the shortest; the back on R + r is the longest."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому дорівнює ордината на спинці (φ = 180°) для різу α на трубі з радіусом r?",
+    "pl": "Ile wynosi rzędna na grzbiecie (φ = 180°) dla cięcia α na rurze o promieniu r?",
+    "en": "What is the ordinate at the back (φ = 180°) for a cut α on a pipe of radius r?"
+   },
+   "options": [
+    {
+     "uk": "r · tan α",
+     "pl": "r · tan α",
+     "en": "r · tan α"
+    },
+    {
+     "uk": "2 · r · tan α",
+     "pl": "2 · r · tan α",
+     "en": "2 · r · tan α"
+    },
+    {
+     "uk": "0",
+     "pl": "0",
+     "en": "0"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "h = r · tan α · (1 − cos 180°) = r · tan α · 2. Для DN200, α = 15° це 58,7 мм.",
+    "pl": "h = r · tan α · (1 − cos 180°) = r · tan α · 2. Dla DN200, α = 15° to 58,7 mm.",
+    "en": "h = r · tan α · (1 − cos 180°) = r · tan α · 2. For DN200, α = 15° it is 58.7 mm."
+   }
+  }
+ ]
+}

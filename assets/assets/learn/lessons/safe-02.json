@@ -1,0 +1,625 @@
+{
+ "id": "safe-02",
+ "title": {
+  "uk": "Випробування тиском",
+  "pl": "Próby ciśnieniowe",
+  "en": "Pressure testing"
+ },
+ "summary": {
+  "uk": "Тест-пакет, заглушки, гідро- і пневмовипробування, витримка, огляд, свідки, злив і промивання.",
+  "pl": "Pakiet próby, zaślepki, próba wodna i pneumatyczna, utrzymanie, oględziny, świadkowie, spust i płukanie.",
+  "en": "Test pack, blinds, hydrostatic and pneumatic tests, holding, inspection, witnesses, draining and flushing."
+ },
+ "minutes": 13,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Після зварювання і монтажу кожен трубопровід випробовують тиском. Випробування підтверджує дві речі: **міцність** (труба, шви і з'єднання витримують тиск із запасом) і **герметичність** (ніде не тече). Поки лінію не випробувано і результат не підписано, вона не може бути введена в роботу.",
+    "pl": "Po spawaniu i montażu każdy rurociąg poddaje się próbie ciśnieniowej. Próba potwierdza dwie rzeczy: **wytrzymałość** (rura, spoiny i połączenia wytrzymują ciśnienie z zapasem) i **szczelność** (nigdzie nie cieknie). Dopóki linia nie przeszła próby i wynik nie został podpisany, nie może zostać uruchomiona.",
+    "en": "After welding and installation, every pipeline is pressure tested. The test confirms two things: **strength** (the pipe, welds and joints withstand the pressure with a margin) and **tightness** (nothing leaks). Until the line has been tested and the result signed off, it cannot be put into service."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Тиск і порядок випробування визначає норма проєкту: ASME B31.3 для технологічних трубопроводів, EN 13480 для промислових трубопроводів у Європі, правила класифікаційного товариства для суднових систем. Значення в цьому уроці — типові; специфікація проєкту та процедура випробування завжди мають пріоритет.",
+    "pl": "Ciśnienie i przebieg próby określa norma projektu: ASME B31.3 dla rurociągów procesowych, EN 13480 dla rurociągów przemysłowych w Europie, przepisy towarzystwa klasyfikacyjnego dla instalacji okrętowych. Wartości w tej lekcji są typowe; specyfikacja projektu i procedura próby zawsze mają pierwszeństwo.",
+    "en": "The test pressure and sequence are set by the project code: ASME B31.3 for process piping, EN 13480 for industrial piping in Europe, and classification society rules for ship systems. The values in this lesson are typical; the project specification and the test procedure always take precedence."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Тест-пакет",
+    "pl": "Pakiet próby (test pack)",
+    "en": "The test pack"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Тест-пакет** (test pack) — це комплект документів на одну ділянку, яку випробовують за один раз. Межі ділянки позначають на ізометріях і на технологічній схемі (P&ID). Монтажник готує ділянку саме за тест-пакетом: ставить заглушки на межах, вентилі на верхніх точках і дренажі на нижніх.",
+    "pl": "**Pakiet próby** (test pack) to komplet dokumentów dla jednego odcinka, który poddaje się próbie za jednym razem. Granice odcinka zaznacza się na izometriach i na schemacie P&ID. Monter przygotowuje odcinek właśnie według pakietu: zakłada zaślepki na granicach, odpowietrzenia w punktach najwyższych i odwodnienia w najniższych.",
+    "en": "A **test pack** is the set of documents for one section that is tested in one go. Its limits are marked on the isometrics and on the P&ID (piping and instrumentation diagram). The fitter prepares the section according to the test pack: blinds at the limits, vents at high points and drains at low points."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-02-testpack.svg",
+   "caption": {
+    "uk": "Ізометрія з тест-пакетом TP-01. Ділянка, що випробовується, виділена маркером. 1 — межі випробування: заглушки; за ними (пунктир) лінія не входить у випробування. V — повітровипускник у найвищій точці; D — дренаж у найнижчій точці; P — підключення насоса; 2 — арматура всередині ділянки під час випробування відкрита.",
+    "pl": "Izometria z pakietem próby TP-01. Odcinek objęty próbą zaznaczony markerem. 1 — granice próby: zaślepki; za nimi (linia przerywana) rurociąg nie jest objęty próbą. V — odpowietrzenie w najwyższym punkcie; D — odwodnienie w najniższym punkcie; P — przyłącze pompy; 2 — armatura wewnątrz odcinka w czasie próby jest otwarta.",
+    "en": "Isometric with test pack TP-01. The section under test is highlighted. 1 — test limits: blinds; beyond them (dashed) the line is not part of the test. V — vent at the highest point; D — drain at the lowest point; P — pump connection; 2 — valves inside the section are open during the test."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Позначені ізометрії та P&ID з межами випробування.",
+     "pl": "Oznaczone izometrie i P&ID z granicami próby.",
+     "en": "Marked-up isometrics and P&ID showing the test limits."
+    },
+    {
+     "uk": "Перелік ліній з розрахунковим і випробувальним тиском та середовищем випробування.",
+     "pl": "Wykaz linii z ciśnieniem obliczeniowym i próbnym oraz medium próby.",
+     "en": "Line list with design pressure, test pressure and test medium."
+    },
+    {
+     "uk": "Журнал зварних швів і підтвердження, що неруйнівний контроль і термообробка виконані та прийняті.",
+     "pl": "Rejestr spoin i potwierdzenie, że badania nieniszczące i obróbka cieplna zostały wykonane i przyjęte.",
+     "en": "Weld log and confirmation that NDT and heat treatment are complete and accepted."
+    },
+    {
+     "uk": "Перелік заглушок, сертифікати калібрування манометрів, налаштування запобіжного клапана.",
+     "pl": "Wykaz zaślepek, świadectwa wzorcowania manometrów, nastawa zaworu bezpieczeństwa.",
+     "en": "Blind list, pressure gauge calibration certificates, relief valve setting."
+    },
+    {
+     "uk": "Перелік недоліків (punch list) і протокол випробування для підписів.",
+     "pl": "Lista usterek (punch list) i protokół próby do podpisu.",
+     "en": "Punch list and the test certificate for signatures."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Зварні шви на час випробування мають бути відкриті: без фарби та ізоляції, якщо специфікація прямо не дозволяє інакше. Інакше інспектор не побачить витоку.",
+    "pl": "Spoiny na czas próby muszą być odkryte: bez farby i izolacji, chyba że specyfikacja wyraźnie pozwala inaczej. Inaczej inspektor nie zobaczy nieszczelności.",
+    "en": "Welds must be left exposed for the test — no paint or insulation — unless the specification explicitly allows otherwise. Otherwise the inspector cannot see a leak."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Підготовка: заглушки, арматура, опори",
+    "pl": "Przygotowanie: zaślepki, armatura, podpory",
+    "en": "Preparation: blinds, valves, supports"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Заглушка** відокремлює ділянку випробування від решти системи. Вона повинна бути розрахована на випробувальний тиск: товщину визначає інженер, а не «що знайшлося на складі». Кожну тимчасову заглушку нумерують, вносять у перелік і знімають після випробування.",
+    "pl": "**Zaślepka** oddziela odcinek próby od reszty instalacji. Musi być obliczona na ciśnienie próbne: grubość określa inżynier, a nie „to, co było w magazynie”. Każdą tymczasową zaślepkę numeruje się, wpisuje do wykazu i zdejmuje po próbie.",
+    "en": "A **blind** separates the test section from the rest of the system. It must be rated for the test pressure: its thickness is determined by an engineer, not by \"whatever was in the store\". Every temporary blind is numbered, entered in the blind list and removed after the test."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-02-blinds.svg",
+   "caption": {
+    "uk": "1 — окулярна заглушка, глуха сторона (лінію закрито); 2 — її відкрита сторона (кільце, лінія працює); 3 — заглушка-лопатка; 4 — проставне кільце до неї, часто з отвором у хвостовику для розпізнавання; 5 — заглушка між двома фланцями, хвостовик видно зовні; 6 — прокладки з обох боків. P — сторона тиску.",
+    "pl": "1 — zaślepka okularowa, strona pełna (linia zamknięta); 2 — jej strona otwarta (pierścień, linia pracuje); 3 — zaślepka łopatkowa; 4 — pierścień dystansowy do niej, często z otworem w uchwycie dla rozróżnienia; 5 — zaślepka między dwoma kołnierzami, uchwyt widoczny na zewnątrz; 6 — uszczelki po obu stronach. P — strona ciśnienia.",
+    "en": "1 — spectacle blind, solid side (line closed); 2 — its open side (ring, line in service); 3 — paddle blind (spade); 4 — matching paddle spacer, often with a hole in the handle for identification; 5 — blind between two flanges, with the handle visible from outside; 6 — gaskets on both sides. P — pressure side."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Контрольні клапани, вимірювальні прилади, насоси і фільтри зазвичай знімають або відокремлюють і замінюють тимчасовими вставками.",
+     "pl": "Zawory regulacyjne, przyrządy pomiarowe, pompy i filtry zwykle demontuje się lub odcina i zastępuje wstawkami tymczasowymi.",
+     "en": "Control valves, instruments, pumps and filters are usually removed or isolated and replaced with temporary spool pieces."
+    },
+    {
+     "uk": "Арматура всередині ділянки — відкрита. Не випробовуйте на закриту засувку тиском, вищим за допустимий для її затвора.",
+     "pl": "Armatura wewnątrz odcinka — otwarta. Nie obciążaj zamkniętej zasuwy ciśnieniem próbnym wyższym niż dopuszczalne dla jej zamknięcia (gniazda).",
+     "en": "Valves inside the section are open. Never test against a closed valve at a pressure higher than its seat is rated for."
+    },
+    {
+     "uk": "Перевірте напрямок зворотних клапанів: вони можуть відрізати частину ділянки.",
+     "pl": "Sprawdź kierunek zaworów zwrotnych: mogą odciąć część odcinka.",
+     "en": "Check the direction of check valves: they can cut off part of the section."
+    },
+    {
+     "uk": "Газові та повітряні лінії при гідровипробуванні наповнені водою, яка значно важча за газ. Можуть знадобитися тимчасові опори.",
+     "pl": "Linie gazowe i powietrzne przy próbie wodnej są wypełnione wodą, znacznie cięższą od gazu. Mogą być potrzebne podpory tymczasowe.",
+     "en": "Gas and air lines are full of water during a hydrotest, which is much heavier than gas. Temporary supports may be needed."
+    },
+    {
+     "uk": "Сильфонні компенсатори без обмежувачів можуть розтягнутися під тиском — їх фіксують або знімають за процедурою.",
+     "pl": "Kompensatory mieszkowe bez ograniczników mogą rozciągnąć się pod ciśnieniem — blokuje się je lub demontuje według procedury.",
+     "en": "Bellows expansion joints without restraints can stretch under pressure — they are locked or removed according to the procedure."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Гідравлічне випробування",
+    "pl": "Próba hydrostatyczna",
+    "en": "Hydrostatic test"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Гідравлічне випробування** (hydrotest) — випробування водою. Це основний метод, бо вода майже не стискається: якщо шов розірветься, тиск падає миттєво, і вивільнена енергія мала. За ASME B31.3 типовий випробувальний тиск — не менше ніж **1,5 × розрахунковий тиск**; для ліній з високою розрахунковою температурою інженер збільшує його з урахуванням властивостей матеріалу.",
+    "pl": "**Próba hydrostatyczna** (próba wodna) to próba wodą. Jest to metoda podstawowa, bo woda prawie się nie spręża: jeśli spoina pęknie, ciśnienie spada natychmiast, a uwolniona energia jest mała. Według ASME B31.3 typowe ciśnienie próbne to co najmniej **1,5 × ciśnienie obliczeniowe**; dla linii o wysokiej temperaturze obliczeniowej inżynier zwiększa je z uwzględnieniem własności materiału.",
+    "en": "A **hydrostatic test** (hydrotest) is a test with water. It is the preferred method because water hardly compresses: if a weld fails, the pressure drops instantly and little energy is released. Under ASME B31.3 the typical test pressure is at least **1.5 × design pressure**; for lines with a high design temperature the engineer increases it to account for the material properties."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-02-hydro-setup.svg",
+   "caption": {
+    "uk": "Схема гідровипробування. P — випробувальний насос; PSV — запобіжний клапан, налаштований трохи вище за випробувальний тиск; PI — два калібровані манометри: біля насоса і у верхній точці; V — повітровипускник у верхній точці; D — дренаж у нижній; 1 — заглушки. Різниця висот 12 м означає, що манометр унизу показує більше, ніж нагорі.",
+    "pl": "Schemat próby wodnej. P — pompa próbna; PSV — zawór bezpieczeństwa nastawiony nieco powyżej ciśnienia próbnego; PI — dwa wzorcowane manometry: przy pompie i w najwyższym punkcie; V — odpowietrzenie w najwyższym punkcie; D — odwodnienie w najniższym; 1 — zaślepki. Różnica wysokości 12 m oznacza, że manometr na dole wskazuje więcej niż na górze.",
+    "en": "Hydrotest arrangement. P — test pump; PSV — relief valve set slightly above the test pressure; PI — two calibrated gauges: at the pump and at the high point; V — vent at the high point; D — drain at the low point; 1 — blinds. The 12 m difference in height means the lower gauge reads more than the upper one."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Заповнюйте знизу, повітря випускайте з усіх верхніх точок, поки не піде рівний струмінь води без бульбашок. Повітряна подушка робить випробування небезпечним і тиск нестабільним.",
+     "pl": "Napełniaj od dołu, powietrze wypuszczaj ze wszystkich najwyższych punktów, aż popłynie równy strumień wody bez pęcherzyków. Poduszka powietrzna czyni próbę niebezpieczną, a ciśnienie niestabilnym.",
+     "en": "Fill from the bottom and vent from every high point until a steady stream of water flows without bubbles. An air pocket makes the test dangerous and the pressure unstable."
+    },
+    {
+     "uk": "Вода — чиста; для нержавної сталі — з низьким вмістом хлоридів, межу вказує специфікація.",
+     "pl": "Woda — czysta; dla stali nierdzewnej — o niskiej zawartości chlorków, granicę podaje specyfikacja.",
+     "en": "Use clean water; for stainless steel use water with low chloride content, with the limit given in the specification."
+    },
+    {
+     "uk": "Манометри — калібровані, з чинним сертифікатом. Шкалу підбирають так, щоб випробувальний тиск був приблизно посередині: часто рекомендують верхню межу шкали від 1,5 до 4 значень випробувального тиску.",
+     "pl": "Manometry — wzorcowane, z ważnym świadectwem. Zakres dobiera się tak, by ciśnienie próbne było mniej więcej w środku skali: często zaleca się górną granicę skali od 1,5 do 4 wartości ciśnienia próbnego.",
+     "en": "Gauges must be calibrated with a valid certificate. Choose the range so that the test pressure is roughly mid-scale: a full-scale value of 1.5 to 4 times the test pressure is commonly recommended."
+    },
+    {
+     "uk": "Піднімайте тиск поступово. Сонце нагріває воду в трубі, і тиск росте сам — стежте за манометром.",
+     "pl": "Podnoś ciśnienie stopniowo. Słońce nagrzewa wodę w rurze i ciśnienie rośnie samo — obserwuj manometr.",
+     "en": "Raise the pressure gradually. Sunshine warms the water in the pipe and the pressure rises by itself — watch the gauge."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Випробувальний тиск і показ манометра біля насоса",
+    "pl": "Ciśnienie próbne i wskazanie manometru przy pompie",
+    "en": "Test pressure and the reading at the pump gauge"
+   },
+   "given": [
+    {
+     "uk": "Розрахунковий тиск лінії — 10 бар, норма — ASME B31.3, температурна поправка не потрібна.",
+     "pl": "Ciśnienie obliczeniowe linii — 10 bar, norma — ASME B31.3, poprawka temperaturowa nie jest potrzebna.",
+     "en": "Design pressure 10 bar, code ASME B31.3, no temperature correction needed."
+    },
+    {
+     "uk": "Процедура вимагає 15 бар у найвищій точці. Насос стоїть на 12 м нижче.",
+     "pl": "Procedura wymaga 15 bar w najwyższym punkcie. Pompa stoi 12 m niżej.",
+     "en": "The procedure requires 15 bar at the highest point. The pump is 12 m lower."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Випробувальний тиск: 1,5 × 10 = 15 бар.",
+     "pl": "Ciśnienie próbne: 1,5 × 10 = 15 bar.",
+     "en": "Test pressure: 1.5 × 10 = 15 bar."
+    },
+    {
+     "uk": "Стовп води 1 м дає ≈ 0,098 бар. Для 12 м: 12 × 0,098 ≈ 1,18 бар.",
+     "pl": "Słup wody 1 m daje ≈ 0,098 bar. Dla 12 m: 12 × 0,098 ≈ 1,18 bar.",
+     "en": "A 1 m column of water gives ≈ 0.098 bar. For 12 m: 12 × 0.098 ≈ 1.18 bar."
+    },
+    {
+     "uk": "Показ біля насоса: 15 + 1,18 ≈ 16,2 бар.",
+     "pl": "Wskazanie przy pompie: 15 + 1,18 ≈ 16,2 bar.",
+     "en": "Reading at the pump: 15 + 1.18 ≈ 16.2 bar."
+    },
+    {
+     "uk": "Манометр: шкала 0–25 бар підходить (15 бар — у середній частині шкали). Шкала 0–16 бар — ні: 15 бар нагорі було б на самому кінці шкали, а 16,2 бар біля насоса — взагалі за її межею.",
+     "pl": "Manometr: zakres 0–25 bar jest odpowiedni (15 bar w środkowej części skali). Zakres 0–16 bar — nie: 15 bar na górze byłoby na samym końcu skali, a 16,2 bar przy pompie — w ogóle poza nią.",
+     "en": "Gauge: a 0–25 bar range is suitable (15 bar is in the middle part of the scale). A 0–16 bar range is not: 15 bar at the top would be at the very end of the scale, and 16.2 bar at the pump would be off the scale."
+    }
+   ],
+   "answer": {
+    "uk": "Нагорі 15 бар, біля насоса ≈ 16,2 бар. Перевірте за процедурою, що тиск у найнижчій точці не перевищує дозволеного максимуму.",
+    "pl": "Na górze 15 bar, przy pompie ≈ 16,2 bar. Sprawdź według procedury, czy ciśnienie w najniższym punkcie nie przekracza dopuszczalnego maksimum.",
+    "en": "15 bar at the top, ≈ 16.2 bar at the pump. Check against the procedure that the pressure at the lowest point does not exceed the permitted maximum."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Витримка і огляд",
+    "pl": "Czas utrzymania i oględziny",
+    "en": "Holding time and leak inspection"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Після підйому тиску його **витримують** — тримають без підкачування і стежать, чи не падає показ. ASME B31.3 вимагає для гідровипробування щонайменше 10 хвилин; проєкти часто встановлюють 30 хвилин, годину або більше. Потім усі з'єднання оглядають.",
+    "pl": "Po podniesieniu ciśnienie **utrzymuje się** — bez dopompowywania, obserwując, czy wskazanie nie spada. ASME B31.3 wymaga dla próby wodnej co najmniej 10 minut; projekty często ustalają 30 minut, godzinę lub dłużej. Następnie ogląda się wszystkie połączenia.",
+    "en": "Once the pressure is reached, it is **held** — without further pumping, while watching whether the reading drops. ASME B31.3 requires at least 10 minutes for a hydrotest; projects often specify 30 minutes, an hour or longer. Then every joint is inspected."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-02-chart.svg",
+   "caption": {
+    "uk": "Приклад для розрахункового тиску 10 бар. 1 — поступовий підйом до 15 бар; 2 — витримка на випробувальному тиску, щонайменше 10 хвилин або скільки вимагає процедура; 3 — зниження до розрахункового тиску і огляд усіх швів і фланців; 4 — повільне скидання тиску, потім злив.",
+    "pl": "Przykład dla ciśnienia obliczeniowego 10 bar. 1 — stopniowe podnoszenie do 15 bar; 2 — utrzymanie ciśnienia próbnego, co najmniej 10 minut lub tyle, ile wymaga procedura; 3 — obniżenie do ciśnienia obliczeniowego i oględziny wszystkich spoin i kołnierzy; 4 — powolny zrzut ciśnienia, następnie spust.",
+    "en": "Example for a design pressure of 10 bar. 1 — gradual rise to 15 bar; 2 — hold at test pressure, at least 10 minutes or as long as the procedure requires; 3 — reduce to design pressure and inspect all welds and flanges; 4 — slow depressurisation, then draining."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перед випробуванням висушіть поверхні швів, щоб побачити навіть краплю.",
+     "pl": "Przed próbą osusz powierzchnie spoin, aby zobaczyć nawet kroplę.",
+     "en": "Dry the weld surfaces before the test so that even a single drop can be seen."
+    },
+    {
+     "uk": "Пройдіть усю лінію: кожен шов, фланець, різьбове з'єднання, сальники арматури.",
+     "pl": "Przejdź całą linię: każda spoina, kołnierz, połączenie gwintowane, dławice armatury.",
+     "en": "Walk the whole line: every weld, flange, threaded joint and valve gland."
+    },
+    {
+     "uk": "Витік позначте маркером і внесіть у протокол. Падіння тиску без видимого витоку теж треба з'ясувати: температура, пропускання арматури, повітря в системі.",
+     "pl": "Nieszczelność oznacz markerem i wpisz do protokołu. Spadek ciśnienia bez widocznego wycieku też trzeba wyjaśnić: temperatura, przepuszczanie armatury, powietrze w instalacji.",
+     "en": "Mark a leak with a marker and record it. A pressure drop with no visible leak must also be explained: temperature, a passing valve, air in the system."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ніколи не підтягуйте болти, не підварюйте і не стукайте по трубі під тиском. Спершу скиньте тиск до нуля, усуньте дефект, потім випробовуйте повторно.",
+    "pl": "Nigdy nie dokręcaj śrub, nie spawaj i nie uderzaj w rurę pod ciśnieniem. Najpierw zrzuć ciśnienie do zera, usuń wadę, potem powtórz próbę.",
+    "en": "Never tighten bolts, weld or strike a pipe under pressure. First release the pressure to zero, repair the defect, then repeat the test."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Пневматичне випробування",
+    "pl": "Próba pneumatyczna",
+    "en": "Pneumatic test"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Пневматичне випробування** — випробування повітрям або азотом. Його застосовують лише тоді, коли воду використати не можна: наприклад, лінія не витримає ваги води, або залишки вологи неприпустимі. Тиск нижчий — за ASME B31.3 типово **1,1 × розрахунковий тиск**, — але небезпека значно вища.",
+    "pl": "**Próba pneumatyczna** to próba powietrzem lub azotem. Stosuje się ją tylko wtedy, gdy nie można użyć wody: na przykład linia nie wytrzyma masy wody albo pozostałości wilgoci są niedopuszczalne. Ciśnienie jest niższe — według ASME B31.3 typowo **1,1 × ciśnienie obliczeniowe** — ale zagrożenie jest znacznie większe.",
+    "en": "A **pneumatic test** uses air or nitrogen. It is used only when water cannot be used: for example, when the line cannot carry the weight of water, or when any residual moisture is unacceptable. The pressure is lower — typically **1.1 × design pressure** under ASME B31.3 — but the hazard is far greater."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Газ стискається і накопичує енергію. Наприклад, 1 м³ при 10 бар: у воді накопичено близько 0,2 кДж, у повітрі — близько 1,4 МДж, тобто в тисячі разів більше. Якщо шов розірветься, повітря розширюється з вибухом і кидає уламки та заглушки на десятки метрів.",
+    "pl": "Gaz się spręża i magazynuje energię. Na przykład 1 m³ przy 10 bar: w wodzie zgromadzone jest ok. 0,2 kJ, w powietrzu — ok. 1,4 MJ, czyli tysiące razy więcej. Jeżeli spoina pęknie, powietrze rozpręża się wybuchowo i wyrzuca odłamki i zaślepki na dziesiątki metrów.",
+    "en": "Gas compresses and stores energy. For example, 1 m³ at 10 bar: water stores about 0.2 kJ, air about 1.4 MJ — thousands of times more. If a weld fails, the air expands explosively and throws fragments and blinds tens of metres."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-02-zone.svg",
+   "caption": {
+    "uk": "1 — огороджена зона заборони доступу з табличками, розмір розраховує інженер; 2 — найнебезпечніший напрямок — по осі заглушок і заглушених торців, там не стоять навіть за огородженням; 3 — оператор поза зоною, тиск подають і контролюють дистанційно; 4 — попереджувальні знаки на межі.",
+    "pl": "1 — wygrodzona strefa wykluczenia z tablicami, jej wielkość oblicza inżynier; 2 — najgroźniejszy kierunek — w osi zaślepek i zaślepionych końców, tam nie stoi się nawet za ogrodzeniem; 3 — operator poza strefą, ciśnienie podaje się i kontroluje zdalnie; 4 — znaki ostrzegawcze na granicy.",
+    "en": "1 — barricaded exclusion zone with signs; its size is calculated by an engineer; 2 — the most dangerous direction is along the axis of blinds and capped ends — nobody stands there, even outside the barrier; 3 — operator outside the zone, pressure applied and monitored remotely; 4 — warning signs at the boundary."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Пневматичне випробування — лише з письмовим дозволом і за окремою процедурою.",
+     "pl": "Próba pneumatyczna — tylko z pisemnym zezwoleniem i według osobnej procedury.",
+     "en": "A pneumatic test only with written approval and under a separate procedure."
+    },
+    {
+     "uk": "Тиск піднімають ступенями. B31.3: спершу до меншого з двох значень — половини випробувального тиску або 170 кПа (≈ 1,7 бар), попередня перевірка на витоки, далі ступенями приблизно по 1/10 випробувального тиску з витримкою.",
+     "pl": "Ciśnienie podnosi się stopniami. B31.3: najpierw do mniejszej z dwóch wartości — połowy ciśnienia próbnego lub 170 kPa (≈ 1,7 bar), wstępne sprawdzenie szczelności, dalej stopniami ok. 1/10 ciśnienia próbnego z przerwami.",
+     "en": "The pressure is raised in steps. B31.3: first to the lower of half the test pressure or 170 kPa (≈ 1.7 bar) for a preliminary leak check, then in steps of about 1/10 of the test pressure, holding at each step."
+    },
+    {
+     "uk": "Огляд виконують після зниження до розрахункового тиску; витоки шукають мильним розчином — з'являються бульбашки.",
+     "pl": "Oględziny wykonuje się po obniżeniu do ciśnienia obliczeniowego; nieszczelności szuka się roztworem mydlanym — pojawiają się pęcherzyki.",
+     "en": "Inspection is done after reducing to design pressure; leaks are found with soap solution — bubbles appear."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Хто присутній і хто підписує",
+    "pl": "Kto jest obecny i kto podpisuje",
+    "en": "Who witnesses and signs"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Випробування — це **точка зупинки** (hold point) у плані контролю: без представників сторін його не проводять. Зазвичай присутні контролер ВТК підрядника (QC), інспектор замовника або незалежний інспектор, а для суднових систем — **сюрвеєр класифікаційного товариства** (DNV, LR, BV, ABS, PRS, RINA тощо). Усі вони підписують протокол.",
+    "pl": "Próba to **punkt zatrzymania** (hold point) w planie kontroli: nie przeprowadza się jej bez przedstawicieli stron. Zwykle obecni są kontroler jakości wykonawcy (QC), inspektor klienta lub niezależny inspektor, a dla instalacji okrętowych — **inspektor towarzystwa klasyfikacyjnego** (DNV, LR, BV, ABS, PRS, RINA itd.). Wszyscy podpisują protokół.",
+    "en": "The test is a **hold point** in the inspection and test plan: it is not carried out without the parties present. Usually the contractor's QC inspector, the client's inspector or a third-party inspector attend, and for ship systems the **class surveyor** (DNV, LR, BV, ABS, PRS, RINA, etc.). They all sign the test certificate."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Після випробування: злив, відновлення, промивання",
+    "pl": "Po próbie: spust, przywrócenie, płukanie",
+    "en": "After the test: draining, reinstatement, flushing"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Тиск скидають повільно і контрольовано.",
+     "pl": "Ciśnienie zrzuca się powoli i w sposób kontrolowany.",
+     "en": "Release the pressure slowly and under control."
+    },
+    {
+     "uk": "Перед зливом відкрийте верхні повітровипускники, інакше утвориться вакуум, який може пошкодити тонкостінні ділянки та ємності.",
+     "pl": "Przed spustem otwórz górne odpowietrzenia, inaczej powstanie podciśnienie, które może uszkodzić cienkościenne odcinki i zbiorniki.",
+     "en": "Open the high-point vents before draining; otherwise a vacuum forms that can damage thin-walled sections and vessels."
+    },
+    {
+     "uk": "Злийте воду повністю, за потреби продуйте і висушіть — особливо нержавну сталь і лінії, де волога неприпустима.",
+     "pl": "Spuść wodę całkowicie, w razie potrzeby przedmuchaj i osusz — zwłaszcza stal nierdzewną i linie, w których wilgoć jest niedopuszczalna.",
+     "en": "Drain completely; blow through and dry where required — especially stainless steel and lines where moisture is not allowed."
+    },
+    {
+     "uk": "Зніміть усі тимчасові заглушки за переліком, поставте нові постійні прокладки, поверніть прилади й арматуру на місце.",
+     "pl": "Zdejmij wszystkie zaślepki tymczasowe według wykazu, załóż nowe uszczelki docelowe, zamontuj z powrotem przyrządy i armaturę.",
+     "en": "Remove all temporary blinds according to the blind list, fit new permanent gaskets and reinstall instruments and valves."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Промивання** видаляє з труби окалину, бризки, пил від шліфування та інше сміття. Його виконують водою, повітрям або робочим середовищем зі швидкістю, вищою за робочу, з тимчасовими сітками перед обладнанням. Для систем мастила і гідравліки на суднах виконують промивання маслом до заданого класу чистоти (часто за ISO 4406), і сітки контролюють, поки вони не залишаться чистими.",
+    "pl": "**Płukanie** usuwa z rury zgorzelinę, rozpryski, pył ze szlifowania i inne zanieczyszczenia. Wykonuje się je wodą, powietrzem lub medium roboczym z prędkością większą od roboczej, z tymczasowymi sitami przed urządzeniami. Dla instalacji olejowych i hydraulicznych na statkach wykonuje się płukanie olejem do zadanej klasy czystości (często według ISO 4406), a sita kontroluje się, dopóki nie pozostaną czyste.",
+    "en": "**Flushing** removes mill scale, weld spatter, grinding dust and other debris from the pipe. It is done with water, air or the service fluid at a velocity higher than in operation, with temporary strainers ahead of equipment. For lube oil and hydraulic systems on ships, oil flushing is carried out to a specified cleanliness class (often per ISO 4406), and the screens are checked until they stay clean."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Чистота починається при монтажі: закривайте торці труб заглушками, не залишайте всередині електроди, рукавиці і ганчірки. Знайдена після пуску ганчірка в насосі коштує набагато дорожче за заглушку.",
+    "pl": "Czystość zaczyna się przy montażu: zamykaj końce rur zaślepkami, nie zostawiaj w środku elektrod, rękawic i szmat. Szmata znaleziona w pompie po uruchomieniu kosztuje dużo więcej niż zaślepka.",
+    "en": "Cleanliness starts during installation: cap the pipe ends and never leave electrodes, gloves or rags inside. A rag found in a pump after start-up costs far more than an end cap."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "гідравлічне випробування",
+     "pl": "próba hydrostatyczna",
+     "en": "hydrostatic test"
+    },
+    {
+     "uk": "пневматичне випробування",
+     "pl": "próba pneumatyczna",
+     "en": "pneumatic test"
+    },
+    {
+     "uk": "випробувальний тиск",
+     "pl": "ciśnienie próbne",
+     "en": "test pressure"
+    },
+    {
+     "uk": "розрахунковий тиск",
+     "pl": "ciśnienie obliczeniowe",
+     "en": "design pressure"
+    },
+    {
+     "uk": "тест-пакет",
+     "pl": "pakiet próby",
+     "en": "test pack"
+    },
+    {
+     "uk": "окулярна заглушка",
+     "pl": "zaślepka okularowa",
+     "en": "spectacle blind"
+    },
+    {
+     "uk": "повітровипускник",
+     "pl": "odpowietrzenie",
+     "en": "vent"
+    },
+    {
+     "uk": "дренаж",
+     "pl": "odwodnienie",
+     "en": "drain"
+    },
+    {
+     "uk": "час витримки",
+     "pl": "czas utrzymania ciśnienia",
+     "en": "holding time"
+    },
+    {
+     "uk": "промивання",
+     "pl": "płukanie",
+     "en": "flushing"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Розрахунковий тиск 16 бар, норма ASME B31.3, без температурної поправки. Який типовий тиск гідровипробування?",
+    "pl": "Ciśnienie obliczeniowe 16 bar, norma ASME B31.3, bez poprawki temperaturowej. Jakie jest typowe ciśnienie próby wodnej?",
+    "en": "Design pressure 16 bar, ASME B31.3, no temperature correction. What is the typical hydrotest pressure?"
+   },
+   "options": [
+    {
+     "uk": "17,6 бар",
+     "pl": "17,6 bar",
+     "en": "17.6 bar"
+    },
+    {
+     "uk": "24 бар",
+     "pl": "24 bar",
+     "en": "24 bar"
+    },
+    {
+     "uk": "32 бар",
+     "pl": "32 bar",
+     "en": "32 bar"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1,5 × 16 = 24 бар. 17,6 бар (1,1 × 16) — це типовий пневматичний тиск. Остаточне значення завжди з тест-пакета.",
+    "pl": "1,5 × 16 = 24 bar. 17,6 bar (1,1 × 16) to typowe ciśnienie próby pneumatycznej. Ostateczna wartość zawsze z pakietu próby.",
+    "en": "1.5 × 16 = 24 bar. 17.6 bar (1.1 × 16) is the typical pneumatic test pressure. The final value always comes from the test pack."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо випускати повітря з верхніх точок під час заповнення?",
+    "pl": "Po co wypuszczać powietrze z najwyższych punktów podczas napełniania?",
+    "en": "Why vent air from the high points while filling?"
+   },
+   "options": [
+    {
+     "uk": "Щоб вода швидше набиралася",
+     "pl": "Żeby woda szybciej się napełniała",
+     "en": "So that the water fills faster"
+    },
+    {
+     "uk": "Повітряна подушка накопичує енергію і робить тиск нестабільним",
+     "pl": "Poduszka powietrzna magazynuje energię i czyni ciśnienie niestabilnym",
+     "en": "An air pocket stores energy and makes the pressure unstable"
+    },
+    {
+     "uk": "Так вимагає лише класифікаційне товариство",
+     "pl": "Wymaga tego tylko towarzystwo klasyfikacyjne",
+     "en": "Only the classification society requires it"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Стиснене повітря поводиться як пружина: при розриві воно вивільняє енергію, а при зміні температури тиск «гуляє». Повністю заповнена водою система безпечніша і стабільніша.",
+    "pl": "Sprężone powietrze działa jak sprężyna: przy pęknięciu uwalnia energię, a przy zmianie temperatury ciśnienie „pływa”. Instalacja całkowicie wypełniona wodą jest bezpieczniejsza i stabilniejsza.",
+    "en": "Compressed air acts like a spring: on failure it releases energy, and with temperature changes the pressure drifts. A system completely filled with water is safer and more stable."
+   }
+  },
+  {
+   "q": {
+    "uk": "Під час витримки ви помітили краплю на фланці. Що робити?",
+    "pl": "Podczas utrzymania ciśnienia zauważyłeś kroplę na kołnierzu. Co robisz?",
+    "en": "During the hold you notice a drip at a flange. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Одразу підтягнути болти під тиском",
+     "pl": "Od razu dokręcić śruby pod ciśnieniem",
+     "en": "Tighten the bolts straight away under pressure"
+    },
+    {
+     "uk": "Позначити, повідомити, скинути тиск, усунути і випробувати повторно",
+     "pl": "Oznaczyć, zgłosić, zrzucić ciśnienie, usunąć i powtórzyć próbę",
+     "en": "Mark it, report it, depressurise, repair and retest"
+    },
+    {
+     "uk": "Протерти і продовжити",
+     "pl": "Wytrzeć i kontynuować",
+     "en": "Wipe it and carry on"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Роботи на системі під тиском заборонені. Витік фіксують у протоколі, тиск скидають, дефект усувають, і випробування повторюють у присутності інспекторів.",
+    "pl": "Prace na instalacji pod ciśnieniem są zabronione. Nieszczelność wpisuje się do protokołu, zrzuca ciśnienie, usuwa wadę i powtarza próbę w obecności inspektorów.",
+    "en": "Working on a pressurised system is forbidden. The leak is recorded, the pressure released, the defect repaired and the test repeated with the inspectors present."
+   }
+  },
+  {
+   "q": {
+    "uk": "Де найнебезпечніше стояти під час пневматичного випробування?",
+    "pl": "Gdzie najniebezpieczniej stać podczas próby pneumatycznej?",
+    "en": "Where is the most dangerous place to stand during a pneumatic test?"
+   },
+   "options": [
+    {
+     "uk": "По осі заглушок і заглушених торців",
+     "pl": "W osi zaślepek i zaślepionych końców",
+     "en": "In line with blinds and capped ends"
+    },
+    {
+     "uk": "Біля дистанційного манометра поза зоною",
+     "pl": "Przy zdalnym manometrze poza strefą",
+     "en": "At the remote gauge outside the zone"
+    },
+    {
+     "uk": "Збоку від труби за огородженням",
+     "pl": "Z boku rury za ogrodzeniem",
+     "en": "To the side of the pipe outside the barrier"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Якщо заглушка або торець не витримають, їх викине вздовж осі труби з великою енергією. Тому цей напрямок закривають повністю.",
+    "pl": "Jeżeli zaślepka lub koniec nie wytrzymają, zostaną wyrzucone wzdłuż osi rury z dużą energią. Dlatego ten kierunek zamyka się całkowicie.",
+    "en": "If a blind or end cap fails, it is thrown along the pipe axis with great energy. That direction is therefore closed off completely."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що треба зробити перед зливом води після випробування?",
+    "pl": "Co należy zrobić przed spuszczeniem wody po próbie?",
+    "en": "What must be done before draining the water after the test?"
+   },
+   "options": [
+    {
+     "uk": "Закрити всі повітровипускники",
+     "pl": "Zamknąć wszystkie odpowietrzenia",
+     "en": "Close all vents"
+    },
+    {
+     "uk": "Відкрити верхні повітровипускники, щоб не утворився вакуум",
+     "pl": "Otworzyć górne odpowietrzenia, aby nie powstało podciśnienie",
+     "en": "Open the high-point vents so that no vacuum forms"
+    },
+    {
+     "uk": "Зняти заглушки під тиском",
+     "pl": "Zdjąć zaślepki pod ciśnieniem",
+     "en": "Remove the blinds under pressure"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Без доступу повітря вода, що витікає, створює розрідження. Воно може зім'яти тонкостінну трубу або ємність і заважає повному зливу.",
+    "pl": "Bez dopływu powietrza wypływająca woda wytwarza podciśnienie. Może ono zgnieść cienkościenną rurę lub zbiornik i utrudnia całkowity spust.",
+    "en": "Without air coming in, the outflowing water creates a vacuum. It can collapse a thin-walled pipe or vessel and prevents complete draining."
+   }
+  }
+ ]
+}

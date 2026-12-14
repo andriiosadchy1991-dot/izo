@@ -1,0 +1,426 @@
+{
+ "id": "bas-04",
+ "title": {
+  "uk": "Одиниці і вимірювання",
+  "pl": "Jednostki i pomiary",
+  "en": "Units and measuring"
+ },
+ "summary": {
+  "uk": "Міліметри і дюйми, робота з рулеткою, вимір «від 100», кутник, рівень і звички точного виміру.",
+  "pl": "Milimetry i cale, praca z taśmą, pomiar „od 100”, kątownik, poziomica i nawyki dokładnego pomiaru.",
+  "en": "Millimetres and inches, using a tape, burning 100 mm, square, level and accuracy habits."
+ },
+ "minutes": 8,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Трубник щодня міряє: довжини труб, відстані між осями, кути, ухили. Помилка в 5 мм на одному відрізку може дати перекіс фланця або стик, який не зійдеться на місці. Тому вимірювання — це навичка, яку тренують так само, як різання чи збирання.",
+    "pl": "Rurarz mierzy codziennie: długości rur, odległości między osiami, kąty, spadki. Błąd 5 mm na jednym odcinku może dać krzywy kołnierz albo złącze, które nie zejdzie się na miejscu. Dlatego mierzenie to umiejętność, którą ćwiczy się tak samo jak cięcie czy składanie.",
+    "en": "A pipe fitter measures every day: pipe lengths, centre-to-centre distances, angles, slopes. A 5 mm error on one piece can twist a flange or leave a joint that will not meet on site. Measuring is a skill you practise just like cutting or fit-up."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Міліметри і дюйми",
+    "pl": "Milimetry i cale",
+    "en": "Millimetres and inches"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометрії в Європі і на більшості верфей мають розміри в **міліметрах**. Але розміри труб, фітингів і фланців часто подають у **дюймах** (2\", 6\"), а в американських проєктах дюймами записані і довжини. Один дюйм дорівнює рівно 25,4 мм.",
+    "pl": "Izometrie w Europie i na większości stoczni mają wymiary w **milimetrach**. Ale rozmiary rur, kształtek i kołnierzy często podaje się w **calach** (2\", 6\"), a w projektach amerykańskich w calach są też długości. Jeden cal to dokładnie 25,4 mm.",
+    "en": "In Europe and in most shipyards isometric dimensions are in **millimetres**. But pipe, fitting and flange sizes are often given in **inches** (2\", 6\"), and on American projects lengths are in inches too. One inch is exactly 25.4 mm."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "mm = in × 25.4      in = mm ÷ 25.4      1 ft = 12\" = 304.8 mm",
+   "where": [
+    {
+     "uk": "in — дюйми; ft — фути; 1 фут = 12 дюймів",
+     "pl": "in — cale; ft — stopy; 1 stopa = 12 cali",
+     "en": "in — inches; ft — feet; 1 foot = 12 inches"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-04-inch.svg",
+   "caption": {
+    "uk": "Дюймова шкала ділиться навпіл знову і знову: 1/2, 1/4, 1/8, 1/16 дюйма. Чим коротша риска, тим менша частка. Нижня шкала в міліметрах показує, що 1\" = 25,4 мм.",
+    "pl": "Skala calowa dzieli się na pół raz za razem: 1/2, 1/4, 1/8, 1/16 cala. Im krótsza kreska, tym mniejsza część. Dolna skala w milimetrach pokazuje, że 1\" = 25,4 mm.",
+    "en": "An inch scale is halved again and again: 1/2, 1/4, 1/8, 1/16 inch. The shorter the tick, the smaller the fraction. The millimetre scale below shows that 1\" = 25.4 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Перевести дюйми в міліметри",
+    "pl": "Przeliczyć cale na milimetry",
+    "en": "Convert inches to millimetres"
+   },
+   "given": [
+    {
+     "uk": "На американській ізометрії: 2' 6 3/8\" (2 фути 6 і 3/8 дюйма).",
+     "pl": "Na amerykańskiej izometrii: 2' 6 3/8\" (2 stopy 6 i 3/8 cala).",
+     "en": "An American isometric shows 2' 6 3/8\" (2 feet 6 and 3/8 inches)."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Фути в дюйми: 2 × 12 = 24\". Разом 24 + 6 = 30\".",
+     "pl": "Stopy na cale: 2 × 12 = 24\". Razem 24 + 6 = 30\".",
+     "en": "Feet to inches: 2 × 12 = 24\". Total 24 + 6 = 30\"."
+    },
+    {
+     "uk": "Дріб у десятковий: 3/8 = 3 ÷ 8 = 0,375. Разом 30,375\".",
+     "pl": "Ułamek na dziesiętny: 3/8 = 3 ÷ 8 = 0,375. Razem 30,375\".",
+     "en": "Fraction to decimal: 3/8 = 3 ÷ 8 = 0.375. Total 30.375\"."
+    },
+    {
+     "uk": "30,375 × 25,4 = 771,5 мм.",
+     "pl": "30,375 × 25,4 = 771,5 mm.",
+     "en": "30.375 × 25.4 = 771.5 mm."
+    }
+   ],
+   "answer": {
+    "uk": "2' 6 3/8\" ≈ 771,5 мм; на рулетці відмірюємо 771,5 мм (або 771 мм, якщо точність ±1 мм допускається).",
+    "pl": "2' 6 3/8\" ≈ 771,5 mm; na taśmie odmierzamy 771,5 mm (albo 771 mm, jeśli dopuszczalna jest dokładność ±1 mm).",
+    "en": "2' 6 3/8\" ≈ 771.5 mm; measure 771.5 mm on the tape (or 771 mm if ±1 mm is acceptable)."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Не округлюй проміжні результати. Переводь у міліметри одним рахунком наприкінці, а не кожну частину окремо.",
+    "pl": "Nie zaokrąglaj wyników pośrednich. Przeliczaj na milimetry jednym rachunkiem na końcu, a nie każdą część osobno.",
+    "en": "Do not round intermediate results. Convert to millimetres in one step at the end, not part by part."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Рулетка: як працює гачок",
+    "pl": "Taśma: jak działa haczyk",
+    "en": "Tape measure: how the hook works"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-04-hook.svg",
+   "caption": {
+    "uk": "A — зовнішній вимір: гачок зачеплений за край труби і відтягнутий; нуль — внутрішня сторона гачка. B — внутрішній вимір: гачок упирається в стінку і зсувається всередину; нуль — зовнішня сторона гачка. Гачок рухається рівно на свою товщину.",
+    "pl": "A — pomiar zewnętrzny: haczyk zaczepiony o krawędź rury i odciągnięty; zero — wewnętrzna strona haczyka. B — pomiar wewnętrzny: haczyk oparty o ścianę i wsunięty; zero — zewnętrzna strona haczyka. Haczyk przesuwa się dokładnie o swoją grubość.",
+    "en": "A — outside measurement: the hook is caught on the pipe end and pulled; zero is the inner face of the hook. B — inside measurement: the hook is pushed against a wall; zero is the outer face of the hook. The hook moves by exactly its own thickness."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Хиткий гачок — це не дефект, а компенсація його товщини. Якщо гачок погнутий або заклепки розхиталися, рулетка помиляється на 1–2 мм. Таку рулетку замінюють.",
+    "pl": "Luźny haczyk to nie wada, tylko kompensacja jego grubości. Jeśli haczyk jest wygięty albo nity są wyrobione, taśma przekłamuje o 1–2 mm. Taką taśmę się wymienia.",
+    "en": "The loose hook is not a fault; it compensates for its own thickness. If the hook is bent or the rivets are worn, the tape is out by 1–2 mm. Replace such a tape."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Вимір «від 100»",
+    "pl": "Pomiar „od 100”",
+    "en": "Burning 100 mm"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-04-burn.svg",
+   "caption": {
+    "uk": "Коли гачок не можна використати (пошкоджений, немає краю, потрібна висока точність), край деталі ставлять на позначку 100 мм. Від показу віднімають 100: 1350 − 100 = 1250 мм.",
+    "pl": "Gdy nie można użyć haczyka (uszkodzony, brak krawędzi, potrzebna duża dokładność), krawędź elementu ustawia się na kresce 100 mm. Od odczytu odejmuje się 100: 1350 − 100 = 1250 mm.",
+    "en": "When the hook cannot be used (damaged, no edge to catch, high accuracy needed), put the edge on the 100 mm mark. Subtract 100 from the reading: 1350 − 100 = 1250 mm."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Цей прийом англійською називають «burn an inch» (у дюймовій системі — від 1\"). Головне — не забути відняти. Найчастіша помилка новачка — відрізати трубу на 100 мм коротше або довше.",
+    "pl": "Po angielsku ten sposób nazywa się „burn an inch” (w systemie calowym — od 1\"). Najważniejsze, aby nie zapomnieć odjąć. Najczęstszy błąd początkującego to ucięcie rury o 100 mm za krótko lub za długo.",
+    "en": "This is called \"burning an inch\" (in imperial units you start from 1\"). The key is not to forget the subtraction. The most common beginner error is a pipe cut 100 mm too short or too long."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Пиши на трубі тільки остаточний розмір різу, а не показ рулетки. Напис «1350» на трубі, яку треба різати на 1250, — готова помилка для наступної людини.",
+    "pl": "Na rurze pisz tylko ostateczny wymiar cięcia, a nie odczyt z taśmy. Napis „1350” na rurze, którą trzeba uciąć na 1250, to gotowy błąd dla następnej osoby.",
+    "en": "Write only the final cut length on the pipe, never the tape reading. \"1350\" on a pipe that must be cut to 1250 is a mistake waiting for the next person."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Кутник і рівень",
+    "pl": "Kątownik i poziomica",
+    "en": "Square and level"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-04-square-level.svg",
+   "caption": {
+    "uk": "A — кутник: колодка лежить на трубі, лінійка притиснута до торця. Помаранчева лінія — місце прилягання: якщо тут видно просвіт, різ не під прямим кутом. B — рівень на горизонтальній трубі: бульбашка між рисками.",
+    "pl": "A — kątownik: stopka leży na rurze, ramię przyłożone do czoła. Pomarańczowa linia to miejsce przylegania: jeśli widać tu prześwit, cięcie nie jest pod kątem prostym. B — poziomica na poziomej rurze: pęcherzyk między kreskami.",
+    "en": "A — square: the stock lies on the pipe, the blade against the cut end. The orange line is where they touch: if light shows through there, the cut is not square. B — level on a horizontal pipe: the bubble sits between the lines."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перевіряй торець кутником у двох-чотирьох місцях по колу, бо труба може бути відрізана косо лише з одного боку.",
+     "pl": "Sprawdzaj czoło kątownikiem w dwóch–czterech miejscach na obwodzie, bo rura może być ucięta krzywo tylko z jednej strony.",
+     "en": "Check the end with the square at two to four places around the pipe: it may be off on one side only."
+    },
+    {
+     "uk": "Рівень став на чисту поверхню труби, не на шов чи бруд.",
+     "pl": "Poziomicę stawiaj na czystą powierzchnię rury, nie na spoinę ani brud.",
+     "en": "Put the level on clean pipe surface, not on a weld or dirt."
+    },
+    {
+     "uk": "На судні «горизонталь» — це не завжди рівень: судно на стапелі може мати диферент. Розміри беруть від конструкцій (палуба, шпангоут, перебірка), як вказано на кресленні.",
+     "pl": "Na statku „poziom” to nie zawsze poziomica: statek na pochylni może mieć przegłębienie. Wymiary bierze się od konstrukcji (pokład, wręg, gródź), jak podaje rysunek.",
+     "en": "On a ship \"level\" is not always level: a hull on the berth may have trim. Dimensions are taken from the structure (deck, frame, bulkhead) as the drawing says."
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Електронний рівень IZO показує нахил труби в градусах і в мм/м. Перед роботою відкалібруй його на рівній поверхні.",
+    "pl": "Elektroniczna poziomica IZO pokazuje nachylenie rury w stopniach i w mm/m. Przed pracą skalibruj ją na płaskiej powierzchni.",
+    "en": "The IZO digital level shows pipe inclination in degrees and in mm/m. Calibrate it on a flat surface before use."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "distance",
+   "text": {
+    "uk": "Інструмент «Відстань» допомагає оцінити великі відстані на об'єкті. Для розмірів різу завжди перевіряй рулеткою.",
+    "pl": "Narzędzie „Odległość” pomaga oszacować duże odległości na obiekcie. Wymiary cięcia zawsze sprawdzaj taśmą.",
+    "en": "The Distance tool helps estimate long distances on site. Always confirm cut lengths with a tape."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Звички точного виміру",
+    "pl": "Nawyki dokładnego pomiaru",
+    "en": "Accuracy habits"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Міряй двічі, ріж один раз.** Другий вимір роби з іншого боку або іншою рулеткою.",
+     "pl": "**Dwa razy mierz, raz tnij.** Drugi pomiar wykonaj z drugiej strony albo inną taśmą.",
+     "en": "**Measure twice, cut once.** Take the second measurement from the other end or with another tape."
+    },
+    {
+     "uk": "Тримай рулетку натягнутою і паралельно осі труби; провисання на 3 м дає кілька міліметрів похибки.",
+     "pl": "Trzymaj taśmę napiętą i równolegle do osi rury; ugięcie na 3 m daje kilka milimetrów błędu.",
+     "en": "Keep the tape tight and parallel to the pipe axis; sag over 3 m adds several millimetres."
+    },
+    {
+     "uk": "Дивись на шкалу прямо, а не збоку, щоб не помилитися на риску.",
+     "pl": "Patrz na skalę prosto, nie z boku, aby nie pomylić się o kreskę.",
+     "en": "Read the scale straight on, not from the side, so you do not misread by a tick."
+    },
+    {
+     "uk": "Розмічай тонким маркером або рисувалкою (чертилкою) і ріж по одній стороні лінії, завжди по тій самій.",
+     "pl": "Trasuj cienkim markerem lub rysikiem i tnij po jednej stronie linii, zawsze tej samej.",
+     "en": "Mark with a fine marker or scriber and always cut on the same side of the line."
+    },
+    {
+     "uk": "Звіряй рулетки бригади між собою: дві різні рулетки можуть розходитися на 1–2 мм на 5 м.",
+     "pl": "Porównuj taśmy w brygadzie: dwie różne taśmy mogą się różnić o 1–2 mm na 5 m.",
+     "en": "Compare the crew's tapes: two tapes can differ by 1–2 mm over 5 m."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Допуски на довжину і положення задає креслення, специфікація або стандарт верфі. Типово для спулів дають ±3 мм на розмір, але орієнтуйся тільки на документи свого проєкту.",
+    "pl": "Tolerancje długości i położenia podaje rysunek, specyfikacja lub norma stoczni. Typowo dla segmentów jest ±3 mm na wymiar, ale kieruj się wyłącznie dokumentami swojego projektu.",
+    "en": "Length and position tolerances come from the drawing, the specification or the yard standard. A typical spool tolerance is ±3 mm per dimension, but always follow your own project documents."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "рулетка",
+     "pl": "taśma miernicza",
+     "en": "tape measure"
+    },
+    {
+     "uk": "гачок рулетки",
+     "pl": "haczyk taśmy",
+     "en": "tape hook"
+    },
+    {
+     "uk": "кутник",
+     "pl": "kątownik",
+     "en": "square"
+    },
+    {
+     "uk": "рівень",
+     "pl": "poziomica",
+     "en": "spirit level"
+    },
+    {
+     "uk": "розмітка",
+     "pl": "trasowanie",
+     "en": "marking out"
+    },
+    {
+     "uk": "дюйм",
+     "pl": "cal",
+     "en": "inch"
+    },
+    {
+     "uk": "допуск",
+     "pl": "tolerancja",
+     "en": "tolerance"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Скільки міліметрів в 1 дюймі?",
+    "pl": "Ile milimetrów ma 1 cal?",
+    "en": "How many millimetres are in 1 inch?"
+   },
+   "options": [
+    {
+     "uk": "25,0",
+     "pl": "25,0",
+     "en": "25.0"
+    },
+    {
+     "uk": "25,4",
+     "pl": "25,4",
+     "en": "25.4"
+    },
+    {
+     "uk": "24,5",
+     "pl": "24,5",
+     "en": "24.5"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1\" = 25,4 мм точно. Використання 25 дає похибку 4 мм на кожні 10 дюймів.",
+    "pl": "1\" = 25,4 mm dokładnie. Użycie 25 daje błąd 4 mm na każde 10 cali.",
+    "en": "1\" = 25.4 mm exactly. Using 25 gives a 4 mm error every 10 inches."
+   }
+  },
+  {
+   "q": {
+    "uk": "Ти міряєш «від 100», рулетка показує 862 мм. Яка справжня довжина?",
+    "pl": "Mierzysz „od 100”, taśma pokazuje 862 mm. Jaka jest rzeczywista długość?",
+    "en": "You burn 100 mm and the tape reads 862 mm. What is the real length?"
+   },
+   "options": [
+    {
+     "uk": "862 мм",
+     "pl": "862 mm",
+     "en": "862 mm"
+    },
+    {
+     "uk": "762 мм",
+     "pl": "762 mm",
+     "en": "762 mm"
+    },
+    {
+     "uk": "962 мм",
+     "pl": "962 mm",
+     "en": "962 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Від показу віднімаємо 100: 862 − 100 = 762 мм.",
+    "pl": "Od odczytu odejmujemy 100: 862 − 100 = 762 mm.",
+    "en": "Subtract 100 from the reading: 862 − 100 = 762 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому гачок рулетки хитається?",
+    "pl": "Dlaczego haczyk taśmy jest luźny?",
+    "en": "Why does the tape hook move?"
+   },
+   "options": [
+    {
+     "uk": "Це знос, рулетку треба викинути",
+     "pl": "To zużycie, taśmę trzeba wyrzucić",
+     "en": "It is wear and the tape must be thrown away"
+    },
+    {
+     "uk": "Він компенсує свою товщину при зовнішньому і внутрішньому вимірі",
+     "pl": "Kompensuje swoją grubość przy pomiarze zewnętrznym i wewnętrznym",
+     "en": "It compensates for its thickness in outside and inside measurements"
+    },
+    {
+     "uk": "Щоб рулетку легше було змотувати",
+     "pl": "Aby łatwiej zwijać taśmę",
+     "en": "To make the tape easier to retract"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Гачок зсувається на свою товщину, тому нуль правильний і при зачепленні, і при упорі.",
+    "pl": "Haczyk przesuwa się o swoją grubość, więc zero jest poprawne i przy zaczepieniu, i przy oparciu.",
+    "en": "The hook moves by its own thickness so that zero is correct whether it is hooked or pushed."
+   }
+  },
+  {
+   "q": {
+    "uk": "Скільки це 1 1/2\" у міліметрах?",
+    "pl": "Ile to 1 1/2\" w milimetrach?",
+    "en": "What is 1 1/2\" in millimetres?"
+   },
+   "options": [
+    {
+     "uk": "38,1 мм",
+     "pl": "38,1 mm",
+     "en": "38.1 mm"
+    },
+    {
+     "uk": "37,5 мм",
+     "pl": "37,5 mm",
+     "en": "37.5 mm"
+    },
+    {
+     "uk": "40,0 мм",
+     "pl": "40,0 mm",
+     "en": "40.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "1,5 × 25,4 = 38,1 мм. Пам'ятай: це довжина, а не розмір труби NPS 1 1/2 (у неї OD 48,3 мм).",
+    "pl": "1,5 × 25,4 = 38,1 mm. Pamiętaj: to długość, a nie rozmiar rury NPS 1 1/2 (jej OD to 48,3 mm).",
+    "en": "1.5 × 25.4 = 38.1 mm. Remember: this is a length, not the NPS 1 1/2 pipe size (whose OD is 48.3 mm)."
+   }
+  }
+ ]
+}

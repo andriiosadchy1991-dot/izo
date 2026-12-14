@@ -1,0 +1,571 @@
+{
+ "id": "bas-02",
+ "title": {
+  "uk": "Розміри труб: DN, NPS, OD і стінка",
+  "pl": "Rozmiary rur: DN, NPS, OD i ścianka",
+  "en": "Pipe sizes: DN, NPS, OD and wall"
+ },
+ "summary": {
+  "uk": "Чим умовний розмір відрізняється від реального діаметра, що таке Schedule і як читати 168,3 × 7,1.",
+  "pl": "Czym rozmiar nominalny różni się od rzeczywistej średnicy, co to jest Schedule i jak czytać 168,3 × 7,1.",
+  "en": "How nominal size differs from the real diameter, what a schedule is and how to read 168.3 × 7.1."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перше, що треба вміти, — правильно прочитати розмір труби. На кресленні і в специфікації він записаний умовно (DN 100 або 4\"), а в руках ти тримаєш трубу з реальним зовнішнім діаметром 114,3 мм. Ці два числа не збігаються, і це нормально.",
+    "pl": "Pierwsza umiejętność to poprawne odczytanie rozmiaru rury. Na rysunku i w zestawieniu jest on zapisany umownie (DN 100 lub 4\"), a w ręku trzymasz rurę o rzeczywistej średnicy zewnętrznej 114,3 mm. Te dwie liczby się nie zgadzają i to jest normalne.",
+    "en": "The first skill is reading a pipe size correctly. On the drawing and the BOM it is written as a nominal size (DN 100 or 4\"), but the pipe in your hands has a real outside diameter of 114.3 mm. The two numbers are different, and that is normal."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Зовнішній діаметр, внутрішній діаметр, стінка",
+    "pl": "Średnica zewnętrzna, wewnętrzna, ścianka",
+    "en": "Outside diameter, inside diameter, wall"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-02-od-id.svg",
+   "caption": {
+    "uk": "OD — зовнішній діаметр; ID — внутрішній діаметр; t — товщина стінки. Внутрішній діаметр дорівнює зовнішньому мінус дві стінки.",
+    "pl": "OD — średnica zewnętrzna; ID — średnica wewnętrzna; t — grubość ścianki. Średnica wewnętrzna to zewnętrzna minus dwie ścianki.",
+    "en": "OD — outside diameter; ID — inside diameter; t — wall thickness. The inside diameter is the outside diameter minus two walls."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "ID = OD − 2 · t",
+   "where": [
+    {
+     "uk": "OD — зовнішній діаметр, мм",
+     "pl": "OD — średnica zewnętrzna, mm",
+     "en": "OD — outside diameter, mm"
+    },
+    {
+     "uk": "t — товщина стінки, мм",
+     "pl": "t — grubość ścianki, mm",
+     "en": "t — wall thickness, mm"
+    },
+    {
+     "uk": "ID — внутрішній діаметр, мм",
+     "pl": "ID — średnica wewnętrzna, mm",
+     "en": "ID — inside diameter, mm"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "DN і NPS — це назви, а не розміри",
+    "pl": "DN i NPS to nazwy, a nie wymiary",
+    "en": "DN and NPS are names, not measurements"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**DN** (diamètre nominal — номінальний розмір, умовний прохід) — європейське позначення в міліметрах: DN 50, DN 100. **NPS** (Nominal Pipe Size) — американське, в дюймах: 2\", 4\". DN 100 і NPS 4 — це той самий розмір. Жоден реальний діаметр труби DN 100 не дорівнює 100 мм.",
+    "pl": "**DN** (średnica nominalna) — oznaczenie europejskie w milimetrach: DN 50, DN 100. **NPS** (Nominal Pipe Size) — amerykańskie, w calach: 2\", 4\". DN 100 i NPS 4 to ten sam rozmiar. Żadna rzeczywista średnica rury DN 100 nie wynosi 100 mm.",
+    "en": "**DN** (diamètre nominal) is the European designation in millimetres: DN 50, DN 100. **NPS** (Nominal Pipe Size) is the American one, in inches: 2\", 4\". DN 100 and NPS 4 are the same size. No real diameter of a DN 100 pipe is exactly 100 mm."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-02-dn.svg",
+   "caption": {
+    "uk": "Труба DN 100 / NPS 4: зовнішній діаметр 114,3 мм, при SCH 40 внутрішній 102,3 мм. Помаранчевий пунктир — «умовні» 100 мм, яких на трубі ніде не виміряти.",
+    "pl": "Rura DN 100 / NPS 4: średnica zewnętrzna 114,3 mm, przy SCH 40 wewnętrzna 102,3 mm. Pomarańczowa przerywana linia — „umowne” 100 mm, których nigdzie na rurze nie zmierzysz.",
+    "en": "A DN 100 / NPS 4 pipe: outside diameter 114.3 mm, inside diameter 102.3 mm at SCH 40. The orange dashed circle is the \"nominal\" 100 mm that you cannot measure anywhere on the pipe."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Для одного DN зовнішній діаметр **постійний**, незалежно від товщини стінки. Тому фітинги і фланці одного DN підходять до труб різної товщини по зовнішньому діаметру — але не обов'язково по стінці.",
+    "pl": "Dla danego DN średnica zewnętrzna jest **stała**, niezależnie od grubości ścianki. Dlatego kształtki i kołnierze jednego DN pasują do rur o różnych grubościach po średnicy zewnętrznej — ale niekoniecznie po ściance.",
+    "en": "For a given DN the outside diameter is **fixed**, whatever the wall thickness. That is why fittings and flanges of one DN match pipes of different walls on the outside diameter — but not necessarily on the wall."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Товщина стінки: Schedule, STD, XS",
+    "pl": "Grubość ścianki: Schedule, STD, XS",
+    "en": "Wall thickness: schedule, STD, XS"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-02-schedules.svg",
+   "caption": {
+    "uk": "Три труби NPS 4 з однаковим зовнішнім діаметром 114,3 мм. Чим більший номер Schedule, тим товща стінка і менший внутрішній діаметр. Масштаб реальний.",
+    "pl": "Trzy rury NPS 4 o tej samej średnicy zewnętrznej 114,3 mm. Im większy numer Schedule, tym grubsza ścianka i mniejsza średnica wewnętrzna. Skala rzeczywista.",
+    "en": "Three NPS 4 pipes with the same 114.3 mm outside diameter. The higher the schedule number, the thicker the wall and the smaller the bore. Drawn to true scale."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**SCH 10, 40, 80, 160** — серії товщин за ASME B36.10M (вуглецева сталь). Для нержавійки є серії з літерою S (SCH 10S, 40S) за ASME B36.19M.",
+     "pl": "**SCH 10, 40, 80, 160** — szeregi grubości wg ASME B36.10M (stal węglowa). Dla stali nierdzewnej są szeregi z literą S (SCH 10S, 40S) wg ASME B36.19M.",
+     "en": "**SCH 10, 40, 80, 160** — wall series in ASME B36.10M (carbon steel). Stainless has series with an S (SCH 10S, 40S) in ASME B36.19M."
+    },
+    {
+     "uk": "**STD** (standard) збігається з SCH 40 до NPS 10 включно; **XS** (extra strong) збігається з SCH 80 до NPS 8 включно. На більших діаметрах вони різні.",
+     "pl": "**STD** (standard) pokrywa się z SCH 40 do NPS 10 włącznie; **XS** (extra strong) pokrywa się z SCH 80 do NPS 8 włącznie. Przy większych średnicach się różnią.",
+     "en": "**STD** (standard) equals SCH 40 up to and including NPS 10; **XS** (extra strong) equals SCH 80 up to and including NPS 8. Above that they differ."
+    },
+    {
+     "uk": "Однаковий Schedule на різних DN — це **різна** товщина в мм. SCH 40 для 2\" — 3,91 мм, для 6\" — 7,11 мм.",
+     "pl": "Ten sam Schedule przy różnych DN to **różna** grubość w mm. SCH 40 dla 2\" — 3,91 mm, dla 6\" — 7,11 mm.",
+     "en": "The same schedule on different sizes is a **different** thickness in mm. SCH 40 is 3.91 mm on 2\" and 7.11 mm on 6\"."
+    },
+    {
+     "uk": "У європейських проєктах стінку часто пишуть просто в міліметрах (див. нижче).",
+     "pl": "W projektach europejskich ściankę często podaje się po prostu w milimetrach (patrz niżej).",
+     "en": "On European projects the wall is often given simply in millimetres (see below)."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Таблиця поширених розмірів",
+    "pl": "Tabela popularnych rozmiarów",
+    "en": "Table of common sizes"
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "DN",
+     "pl": "DN",
+     "en": "DN"
+    },
+    {
+     "uk": "NPS, дюйми",
+     "pl": "NPS, cale",
+     "en": "NPS, in"
+    },
+    {
+     "uk": "OD ASME, мм",
+     "pl": "OD ASME, mm",
+     "en": "OD ASME, mm"
+    },
+    {
+     "uk": "OD EN, мм",
+     "pl": "OD EN, mm",
+     "en": "OD EN, mm"
+    },
+    {
+     "uk": "t SCH 40, мм",
+     "pl": "t SCH 40, mm",
+     "en": "t SCH 40, mm"
+    },
+    {
+     "uk": "t SCH 80, мм",
+     "pl": "t SCH 80, mm",
+     "en": "t SCH 80, mm"
+    }
+   ],
+   "rows": [
+    [
+     "15",
+     "1/2",
+     "21.3",
+     "21.3",
+     "2.77",
+     "3.73"
+    ],
+    [
+     "20",
+     "3/4",
+     "26.7",
+     "26.9",
+     "2.87",
+     "3.91"
+    ],
+    [
+     "25",
+     "1",
+     "33.4",
+     "33.7",
+     "3.38",
+     "4.55"
+    ],
+    [
+     "32",
+     "1 1/4",
+     "42.2",
+     "42.4",
+     "3.56",
+     "4.85"
+    ],
+    [
+     "40",
+     "1 1/2",
+     "48.3",
+     "48.3",
+     "3.68",
+     "5.08"
+    ],
+    [
+     "50",
+     "2",
+     "60.3",
+     "60.3",
+     "3.91",
+     "5.54"
+    ],
+    [
+     "65",
+     "2 1/2",
+     "73.0",
+     "76.1",
+     "5.16",
+     "7.01"
+    ],
+    [
+     "80",
+     "3",
+     "88.9",
+     "88.9",
+     "5.49",
+     "7.62"
+    ],
+    [
+     "100",
+     "4",
+     "114.3",
+     "114.3",
+     "6.02",
+     "8.56"
+    ],
+    [
+     "125",
+     "5",
+     "141.3",
+     "139.7",
+     "6.55",
+     "9.53"
+    ],
+    [
+     "150",
+     "6",
+     "168.3",
+     "168.3",
+     "7.11",
+     "10.97"
+    ],
+    [
+     "200",
+     "8",
+     "219.1",
+     "219.1",
+     "8.18",
+     "12.70"
+    ],
+    [
+     "250",
+     "10",
+     "273.0",
+     "273.0",
+     "9.27",
+     "15.09"
+    ],
+    [
+     "300",
+     "12",
+     "323.8",
+     "323.9",
+     "10.31",
+     "17.48"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Колонка «OD ASME» — за ASME B36.10M, «OD EN» — найпоширеніший ряд за EN 10220. Для більшості розмірів вони однакові, але DN 20, 25, 32, 65, 125 і 300 відрізняються. DN 65 у Європі найчастіше 76,1 мм, а в американському стандарті — 73,0 мм.",
+    "pl": "Kolumna „OD ASME” — wg ASME B36.10M, „OD EN” — najczęstszy szereg wg EN 10220. Dla większości rozmiarów są takie same, ale DN 20, 25, 32, 65, 125 i 300 się różnią. DN 65 w Europie to najczęściej 76,1 mm, a w normie amerykańskiej 73,0 mm.",
+    "en": "The \"OD ASME\" column is from ASME B36.10M, \"OD EN\" is the most common series of EN 10220. For most sizes they are the same, but DN 20, 25, 32, 65, 125 and 300 differ. DN 65 in Europe is usually 76.1 mm, in the American standard 73.0 mm."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.pipes",
+   "text": {
+    "uk": "Повна таблиця діаметрів, товщин і мас — у довіднику труб IZO.",
+    "pl": "Pełna tabela średnic, grubości i mas — w tabelach rur IZO.",
+    "en": "The full table of diameters, walls and weights is in the IZO pipe tables."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Метричне позначення: 168,3 × 7,1",
+    "pl": "Oznaczenie metryczne: 168,3 × 7,1",
+    "en": "Metric designation: 168.3 × 7.1"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-02-designation.svg",
+   "caption": {
+    "uk": "Перше число — зовнішній діаметр (синій), друге — товщина стінки (помаранчевий). Внутрішній діаметр рахують: 168,3 − 2 × 7,1 = 154,1 мм.",
+    "pl": "Pierwsza liczba to średnica zewnętrzna (niebieska), druga to grubość ścianki (pomarańczowa). Średnicę wewnętrzną liczy się: 168,3 − 2 × 7,1 = 154,1 mm.",
+    "en": "The first number is the outside diameter (blue), the second is the wall thickness (orange). The bore is calculated: 168.3 − 2 × 7.1 = 154.1 mm."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "У Європі і на верфях трубу часто записують саме так: **OD × t** у міліметрах, наприклад 168,3 × 7,1 або 60,3 × 3,9. Це DN 150 і DN 50 відповідно. Читай перше число як зовнішній діаметр, друге — як стінку.",
+    "pl": "W Europie i na stoczniach rurę często zapisuje się właśnie tak: **OD × t** w milimetrach, np. 168,3 × 7,1 albo 60,3 × 3,9. To odpowiednio DN 150 i DN 50. Pierwszą liczbę czytaj jako średnicę zewnętrzną, drugą jako ściankę.",
+    "en": "In Europe and in shipyards a pipe is often written exactly like this: **OD × t** in millimetres, for example 168.3 × 7.1 or 60.3 × 3.9. These are DN 150 and DN 50. Read the first number as the outside diameter and the second as the wall."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Розшифрувати трубу і знайти внутрішній діаметр",
+    "pl": "Rozszyfrować rurę i obliczyć średnicę wewnętrzną",
+    "en": "Decode a pipe and find its bore"
+   },
+   "given": [
+    {
+     "uk": "У специфікації: 6\" SCH 40.",
+     "pl": "W zestawieniu: 6\" SCH 40.",
+     "en": "The BOM says: 6\" SCH 40."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "6\" = NPS 6 = DN 150. За таблицею OD = 168,3 мм.",
+     "pl": "6\" = NPS 6 = DN 150. Z tabeli OD = 168,3 mm.",
+     "en": "6\" = NPS 6 = DN 150. From the table, OD = 168.3 mm."
+    },
+    {
+     "uk": "SCH 40 для NPS 6: t = 7,11 мм.",
+     "pl": "SCH 40 dla NPS 6: t = 7,11 mm.",
+     "en": "SCH 40 for NPS 6: t = 7.11 mm."
+    },
+    {
+     "uk": "ID = 168,3 − 2 × 7,11 = 154,08 мм.",
+     "pl": "ID = 168,3 − 2 × 7,11 = 154,08 mm.",
+     "en": "ID = 168.3 − 2 × 7.11 = 154.08 mm."
+    }
+   ],
+   "answer": {
+    "uk": "Труба 168,3 × 7,11 мм, внутрішній діаметр ≈ 154,1 мм.",
+    "pl": "Rura 168,3 × 7,11 mm, średnica wewnętrzna ≈ 154,1 mm.",
+    "en": "Pipe 168.3 × 7.11 mm, bore ≈ 154.1 mm."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Чому зовнішній діаметр такий важливий",
+    "pl": "Dlaczego średnica zewnętrzna jest tak ważna",
+    "en": "Why the outside diameter matters"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/bas-02-fit.svg",
+   "caption": {
+    "uk": "Вгорі: труба і фітинг з однаковим OD 168,3 — поверхні в одну лінію. Внизу: фітинг з OD 159,0 (інший ряд розмірів) — на стику утворюється сходинка, правильний шов зробити не можна.",
+    "pl": "U góry: rura i kształtka o tej samej OD 168,3 — powierzchnie w jednej linii. Na dole: kształtka o OD 159,0 (inny szereg wymiarów) — na złączu powstaje uskok, poprawnej spoiny nie da się wykonać.",
+    "en": "Top: pipe and fitting with the same 168.3 OD — surfaces line up. Bottom: a fitting with 159.0 OD (a different size series) — the joint has a step and a correct weld is impossible."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Стикові фітинги, фланці під приварку і муфти підбирають саме за зовнішнім діаметром. Якщо зовнішні діаметри різні, стінки не збіжаться, і зварник не зможе виконати якісний корінь шва.",
+    "pl": "Kształtki doczołowe, kołnierze do przyspawania i mufy dobiera się właśnie po średnicy zewnętrznej. Jeśli średnice zewnętrzne są różne, ścianki się nie pokryją i spawacz nie wykona poprawnej grani.",
+    "en": "Butt-weld fittings, weld flanges and couplings are matched by outside diameter. If the ODs differ, the walls will not line up and the welder cannot make a sound root."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Труби з міді, мідно-нікелевого сплаву і деякі суднові труби мають власні ряди зовнішніх діаметрів. Перед різанням рулеткою або штангенциркулем перевір реальний OD труби і фітинга, а не тільки бирку.",
+    "pl": "Rury miedziane, z miedzionikla i niektóre rury okrętowe mają własne szeregi średnic zewnętrznych. Przed cięciem zmierz taśmą lub suwmiarką rzeczywistą OD rury i kształtki, nie tylko etykietę.",
+    "en": "Copper, copper-nickel and some marine pipes have their own OD series. Before cutting, measure the real OD of the pipe and the fitting with a tape or calliper — do not rely on the label alone."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Швидка перевірка OD рулеткою: обмотай трубу і виміряй довжину кола, потім поділи на 3,14. Для DN 100: 359 мм ÷ 3,14 ≈ 114,3 мм.",
+    "pl": "Szybkie sprawdzenie OD taśmą: owiń rurę, zmierz obwód i podziel przez 3,14. Dla DN 100: 359 mm ÷ 3,14 ≈ 114,3 mm.",
+    "en": "Quick OD check with a tape: wrap it round the pipe, read the circumference and divide by 3.14. For DN 100: 359 mm ÷ 3.14 ≈ 114.3 mm."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "умовний прохід",
+     "pl": "średnica nominalna",
+     "en": "nominal size (DN / NPS)"
+    },
+    {
+     "uk": "зовнішній діаметр",
+     "pl": "średnica zewnętrzna",
+     "en": "outside diameter (OD)"
+    },
+    {
+     "uk": "внутрішній діаметр",
+     "pl": "średnica wewnętrzna",
+     "en": "inside diameter (ID, bore)"
+    },
+    {
+     "uk": "товщина стінки",
+     "pl": "grubość ścianki",
+     "en": "wall thickness"
+    },
+    {
+     "uk": "безшовна труба",
+     "pl": "rura bez szwu",
+     "en": "seamless pipe"
+    },
+    {
+     "uk": "зварна труба",
+     "pl": "rura ze szwem",
+     "en": "welded pipe"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який зовнішній діаметр має труба DN 100 (NPS 4)?",
+    "pl": "Jaką średnicę zewnętrzną ma rura DN 100 (NPS 4)?",
+    "en": "What is the outside diameter of a DN 100 (NPS 4) pipe?"
+   },
+   "options": [
+    {
+     "uk": "100,0 мм",
+     "pl": "100,0 mm",
+     "en": "100.0 mm"
+    },
+    {
+     "uk": "114,3 мм",
+     "pl": "114,3 mm",
+     "en": "114.3 mm"
+    },
+    {
+     "uk": "102,3 мм",
+     "pl": "102,3 mm",
+     "en": "102.3 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "DN — це умовна назва. Реальний OD труби DN 100 — 114,3 мм; 102,3 мм — це внутрішній діаметр при SCH 40.",
+    "pl": "DN to nazwa umowna. Rzeczywista OD rury DN 100 to 114,3 mm; 102,3 mm to średnica wewnętrzna przy SCH 40.",
+    "en": "DN is a nominal name. The real OD of DN 100 is 114.3 mm; 102.3 mm is the bore at SCH 40."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що змінюється, коли для того ж DN беруть SCH 80 замість SCH 40?",
+    "pl": "Co się zmienia, gdy dla tego samego DN bierze się SCH 80 zamiast SCH 40?",
+    "en": "What changes when you take SCH 80 instead of SCH 40 for the same DN?"
+   },
+   "options": [
+    {
+     "uk": "Зовнішній діаметр збільшується",
+     "pl": "Rośnie średnica zewnętrzna",
+     "en": "The outside diameter grows"
+    },
+    {
+     "uk": "Стінка товщає, внутрішній діаметр зменшується",
+     "pl": "Ścianka jest grubsza, średnica wewnętrzna maleje",
+     "en": "The wall gets thicker and the bore gets smaller"
+    },
+    {
+     "uk": "Нічого, це лише інша назва",
+     "pl": "Nic, to tylko inna nazwa",
+     "en": "Nothing, it is just another name"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "OD для одного DN постійний. Schedule задає товщину стінки, тому змінюється лише внутрішній діаметр.",
+    "pl": "OD dla danego DN jest stała. Schedule określa grubość ścianki, więc zmienia się tylko średnica wewnętrzna.",
+    "en": "The OD of a DN is fixed. The schedule sets the wall, so only the bore changes."
+   }
+  },
+  {
+   "q": {
+    "uk": "Труба 114,3 × 6,0. Який внутрішній діаметр?",
+    "pl": "Rura 114,3 × 6,0. Jaka jest średnica wewnętrzna?",
+    "en": "Pipe 114.3 × 6.0. What is the bore?"
+   },
+   "options": [
+    {
+     "uk": "108,3 мм",
+     "pl": "108,3 mm",
+     "en": "108.3 mm"
+    },
+    {
+     "uk": "102,3 мм",
+     "pl": "102,3 mm",
+     "en": "102.3 mm"
+    },
+    {
+     "uk": "120,3 мм",
+     "pl": "120,3 mm",
+     "en": "120.3 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "ID = OD − 2·t = 114,3 − 12,0 = 102,3 мм. Стінку віднімають двічі.",
+    "pl": "ID = OD − 2·t = 114,3 − 12,0 = 102,3 mm. Ściankę odejmuje się dwa razy.",
+    "en": "ID = OD − 2·t = 114.3 − 12.0 = 102.3 mm. The wall is subtracted twice."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому важливо, щоб OD труби і фітинга збігалися?",
+    "pl": "Dlaczego OD rury i kształtki muszą się zgadzać?",
+    "en": "Why must the OD of pipe and fitting match?"
+   },
+   "options": [
+    {
+     "uk": "Щоб стик був без сходинки і шов вийшов якісним",
+     "pl": "Aby złącze nie miało uskoku i spoina była poprawna",
+     "en": "So the joint has no step and the weld is sound"
+    },
+    {
+     "uk": "Тільки для гарного вигляду",
+     "pl": "Tylko dla wyglądu",
+     "en": "Only for looks"
+    },
+    {
+     "uk": "Це важливо тільки для фланців",
+     "pl": "To ważne tylko dla kołnierzy",
+     "en": "It matters only for flanges"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Різні OD дають сходинку на стику. Такий стик не можна правильно зварити без спеціального переходу.",
+    "pl": "Różne OD dają uskok na złączu. Takiego złącza nie da się poprawnie zespawać bez specjalnego przejścia.",
+    "en": "Different ODs leave a step at the joint, which cannot be welded properly without a proper transition piece."
+   }
+  }
+ ]
+}

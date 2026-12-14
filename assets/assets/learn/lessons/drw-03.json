@@ -1,0 +1,378 @@
+{
+ "id": "drw-03",
+ "title": {
+  "uk": "План і ізометрія",
+  "pl": "Rzut i izometria",
+  "en": "Plan versus isometric"
+ },
+ "summary": {
+  "uk": "Одна траса на плані, фасаді та ізометрії; чому ізометрія не в масштабі і що на ній є для виготовлення.",
+  "pl": "Jedna trasa w rzucie, widoku i na izometrii; dlaczego izometria nie jest w skali i co zawiera do wykonania.",
+  "en": "One route on a plan, an elevation and an isometric; why isometrics are not to scale and what they carry for fabrication."
+ },
+ "minutes": 8,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ту саму трубу можна показати по-різному. На **плані і фасадах** (креслення розташування) вона розкладена на кілька плоских видів у масштабі. На **ізометрії** вся траса показана одним об'ємним малюнком. Монтажник має вміти переходити від одного до іншого.",
+    "pl": "Tę samą rurę można pokazać różnie. Na **rzucie i widokach** (rysunek rozmieszczenia) jest rozłożona na kilka płaskich widoków w skali. Na **izometrii** cała trasa jest pokazana jednym przestrzennym rysunkiem. Monter musi umieć przechodzić od jednego do drugiego.",
+    "en": "The same pipe can be shown in different ways. On a **plan and elevations** (layout drawing) it is split into several flat views drawn to scale. On an **isometric** the whole route is shown in one 3D picture. A fitter must be able to move between the two."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Траса на плані і фасаді",
+    "pl": "Trasa w rzucie i widoku",
+    "en": "The route in plan and elevation"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-03-plan-elev.svg",
+   "caption": {
+    "uk": "Траса від A до B: на схід 2000 мм, угору 1000 мм, на північ 1500 мм. Зліва план: підйом не видно, на повороті тільки коло. Справа фасад (вид на північ): видно підйом, а ділянка на північ іде від нас і видна як коло в точці B.",
+    "pl": "Trasa od A do B: na wschód 2000 mm, w górę 1000 mm, na północ 1500 mm. Po lewej rzut z góry: wzniesienia nie widać, w miejscu skrętu jest tylko okrąg. Po prawej widok (patrząc na północ): widać wzniesienie, a odcinek na północ biegnie od nas i widać go jako okrąg w punkcie B.",
+    "en": "Route from A to B: 2000 mm east, 1000 mm up, 1500 mm north. Left, the plan: the rise is invisible, only a circle at the turn. Right, the elevation looking north: the rise is visible, while the north run goes away from you and shows as a circle at B."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Жоден з цих видів сам по собі не дає повної картини. Щоб зрозуміти трасу, треба тримати в голові обидва: план дає довжини на схід і північ, фасад — висоти.",
+    "pl": "Żaden z tych widoków sam nie daje pełnego obrazu. Aby zrozumieć trasę, trzeba mieć w głowie oba: rzut daje długości na wschód i północ, widok — wysokości.",
+    "en": "Neither view on its own gives the full picture. To understand the route you need both in your head: the plan gives the east and north lengths, the elevation gives the heights."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Та сама траса на ізометрії",
+    "pl": "Ta sama trasa na izometrii",
+    "en": "The same route on an isometric"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-03-iso.svg",
+   "caption": {
+    "uk": "Та сама траса A–B на ізометрії. Горизонтальні напрямки нахилені на 30° до горизонталі, вертикаль лишається вертикаллю. Стрілка N показує північ. Усі три розміри видно на одному малюнку.",
+    "pl": "Ta sama trasa A–B na izometrii. Kierunki poziome są nachylone pod kątem 30° do poziomu, pion zostaje pionem. Strzałka N pokazuje północ. Wszystkie trzy wymiary widać na jednym rysunku.",
+    "en": "The same route A–B on an isometric. Horizontal directions are drawn at 30° to the horizontal, verticals stay vertical. The N arrow shows north. All three dimensions appear in one picture."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Три осі ізометрії: схід–захід і північ–південь — під 30° до горизонталі, верх–низ — вертикально.",
+     "pl": "Trzy osie izometrii: wschód–zachód i północ–południe — pod kątem 30° do poziomu, góra–dół — pionowo.",
+     "en": "The three isometric axes: east–west and north–south at 30° to the horizontal, up–down vertical."
+    },
+    {
+     "uk": "Орієнтація задана стрілкою півночі. Зазвичай її малюють угору-праворуч або угору-ліворуч.",
+     "pl": "Orientację wyznacza strzałka północy. Zwykle rysuje się ją w górę w prawo albo w górę w lewo.",
+     "en": "Orientation is set by the north arrow, usually drawn pointing up-right or up-left."
+    },
+    {
+     "uk": "Кожен відрізок малюють паралельно одній з трьох осей. Похилі ділянки показують окремо, з трикутником зміщення.",
+     "pl": "Każdy odcinek rysuje się równolegle do jednej z trzech osi. Odcinki ukośne pokazuje się osobno, z trójkątem przesunięcia.",
+     "en": "Every run is drawn parallel to one of the three axes. Sloping or skewed runs are shown separately with an offset triangle."
+    },
+    {
+     "uk": "Символи фітингів, арматури і швів на ізометріях — за ISO 6412 або за легендою проєкту.",
+     "pl": "Symbole kształtek, armatury i spoin na izometriach — wg ISO 6412 lub legendy projektu.",
+     "en": "Symbols for fittings, valves and welds on isometrics follow ISO 6412 or the project legend."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ізометрія не в масштабі",
+    "pl": "Izometria nie jest w skali",
+    "en": "An isometric is not to scale"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-03-nts.svg",
+   "caption": {
+    "uk": "Ділянка 3000 мм намальована лише трохи довшою за ділянку 1200 мм, а підйом 500 мм — майже такий самий. NTS (not to scale) — «не в масштабі». Довжини беруть тільки з розмірів.",
+    "pl": "Odcinek 3000 mm narysowano tylko trochę dłuższy niż odcinek 1200 mm, a wzniesienie 500 mm — prawie takie samo. NTS (not to scale) — „nie w skali”. Długości bierze się wyłącznie z wymiarów.",
+    "en": "The 3000 mm run is drawn only slightly longer than the 1200 mm run, and the 500 mm rise is almost the same length. NTS means not to scale. Lengths come only from the dimensions."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Ізометрію малюють так, щоб усе вмістилося і читалося, а не щоб зберегти пропорції. Тому на ній проставляють **кожен** розмір, потрібний для виготовлення. Якщо якогось розміру не вистачає, його не міряють з креслення — його з'ясовують.",
+    "pl": "Izometrię rysuje się tak, aby wszystko się zmieściło i było czytelne, a nie aby zachować proporcje. Dlatego podaje się na niej **każdy** wymiar potrzebny do wykonania. Jeśli jakiegoś wymiaru brakuje, nie mierzy się go z rysunku — trzeba go wyjaśnić.",
+    "en": "An isometric is drawn so that everything fits and is readable, not to keep proportions. That is why it carries **every** dimension needed for fabrication. If a dimension is missing, you do not measure the drawing — you ask."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Що ще є на ізометрії для виготовлення",
+    "pl": "Co jeszcze jest na izometrii do wykonania",
+    "en": "What else a fabrication isometric shows"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-03-iso-info.svg",
+   "caption": {
+    "uk": "Ізометрія спула: розміри всіх ділянок; W1–W5 — номери цехових швів; FW — монтажний шов; 1, 2, 3 — позиції специфікації (труба, відвід, фланець); EL +3500 — висотна відмітка осі верхньої ділянки; N — північ.",
+    "pl": "Izometria segmentu: wymiary wszystkich odcinków; W1–W5 — numery spoin warsztatowych; FW — spoina montażowa; 1, 2, 3 — pozycje zestawienia (rura, kolano, kołnierz); EL +3500 — rzędna osi górnego odcinka; N — północ.",
+    "en": "A spool isometric: dimensions of every run; W1–W5 — shop weld numbers; FW — field weld; 1, 2, 3 — BOM item numbers (pipe, elbow, flange); EL +3500 — elevation of the upper run's centreline; N — north."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Розміри** — від осі до осі, від осі до торця фланця або до відмітки. Як саме — вказано на кресленні.",
+     "pl": "**Wymiary** — od osi do osi, od osi do czoła kołnierza lub do rzędnej. Jak dokładnie — podaje rysunek.",
+     "en": "**Dimensions** — centre to centre, centre to flange face or to a level. Which one is shown on the drawing."
+    },
+    {
+     "uk": "**Відмітки (EL)** — висота осі труби над базою: палубою, основною лінією судна або нулем майданчика.",
+     "pl": "**Rzędne (EL)** — wysokość osi rury nad bazą: pokładem, linią bazową statku lub zerem terenu.",
+     "en": "**Elevations (EL)** — the height of the pipe centreline above a datum: a deck, the ship's baseline or site zero."
+    },
+    {
+     "uk": "**Номери швів** — потрібні для журналу зварювання і контролю.",
+     "pl": "**Numery spoin** — potrzebne do dziennika spawania i kontroli.",
+     "en": "**Weld numbers** — needed for the welding log and inspection."
+    },
+    {
+     "uk": "**Позиції специфікації** — номери в колах, що відповідають рядкам BOM.",
+     "pl": "**Pozycje zestawienia** — numery w kółkach odpowiadające wierszom BOM.",
+     "en": "**BOM item numbers** — numbers in circles that match the lines of the BOM."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Перевести план і фасад в ізометрію",
+    "pl": "Przenieść rzut i widok na izometrię",
+    "en": "Turn a plan and elevation into an isometric"
+   },
+   "given": [
+    {
+     "uk": "План: від A на схід 2000 мм, потім поворот; від повороту на північ 1500 мм до B. Фасад: на повороті підйом 1000 мм.",
+     "pl": "Rzut: od A na wschód 2000 mm, potem skręt; od skrętu na północ 1500 mm do B. Widok: w miejscu skrętu wzniesienie 1000 mm.",
+     "en": "Plan: from A east 2000 mm, then a turn; from the turn north 1500 mm to B. Elevation: at the turn a rise of 1000 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Намалюй стрілку півночі і три осі.",
+     "pl": "Narysuj strzałkę północy i trzy osie.",
+     "en": "Draw the north arrow and the three axes."
+    },
+    {
+     "uk": "Від A проведи лінію вздовж осі схід–захід, підпиши 2000.",
+     "pl": "Od A poprowadź linię wzdłuż osi wschód–zachód, opisz 2000.",
+     "en": "From A draw a line along the east–west axis and write 2000."
+    },
+    {
+     "uk": "З її кінця — вертикально вгору, підпиши 1000.",
+     "pl": "Z jej końca — pionowo w górę, opisz 1000.",
+     "en": "From its end go straight up and write 1000."
+    },
+    {
+     "uk": "Звідти — вздовж осі північ–південь у бік N, підпиши 1500, познач B.",
+     "pl": "Stamtąd — wzdłuż osi północ–południe w stronę N, opisz 1500, oznacz B.",
+     "en": "From there go along the north–south axis towards N, write 1500, mark B."
+    },
+    {
+     "uk": "Перевір загальні габарити: схід 2000, північ 1500, висота 1000 — ті самі, що на плані й фасаді.",
+     "pl": "Sprawdź wymiary całkowite: wschód 2000, północ 1500, wysokość 1000 — takie same jak w rzucie i widoku.",
+     "en": "Check the overall sizes: east 2000, north 1500, height 1000 — the same as on the plan and elevation."
+    }
+   ],
+   "answer": {
+    "uk": "Отримуєш ізометрію, як на малюнку вище: три ділянки, два відводи, три розміри.",
+    "pl": "Otrzymujesz izometrię jak na rysunku wyżej: trzy odcinki, dwa kolana, trzy wymiary.",
+    "en": "You get the isometric shown above: three runs, two elbows, three dimensions."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Щоб «прочитати» ізометрію на місці, стань так, щоб стрілка N на кресленні показувала на справжню північ (або на ніс судна, якщо так прийнято на проєкті). Тоді ліве і праве на папері збігаються з лівим і правим навколо тебе.",
+    "pl": "Aby „odczytać” izometrię na miejscu, stań tak, aby strzałka N na rysunku wskazywała rzeczywistą północ (albo dziób statku, jeśli tak przyjęto w projekcie). Wtedy lewo i prawo na papierze zgadzają się z lewym i prawym wokół ciebie.",
+    "en": "To read an isometric on site, stand so that the drawing's N arrow points to true north (or to the bow of the ship, if the project uses that convention). Then left and right on paper match left and right around you."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Плани і фасади ніколи не використовують для розмірів різу, якщо є ізометрія. Ізометрія — робочий документ для виготовлення спула; план показує, як лінія вписується в установку чи судно.",
+    "pl": "Rzutów i widoków nigdy nie używa się do wymiarów cięcia, jeśli jest izometria. Izometria to dokument roboczy do wykonania segmentu; rzut pokazuje, jak linia mieści się w instalacji lub na statku.",
+    "en": "Never take cutting lengths from plans and elevations when an isometric exists. The isometric is the working document for building the spool; the plan shows how the line fits into the plant or ship."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "ізометрія",
+     "pl": "izometria",
+     "en": "isometric"
+    },
+    {
+     "uk": "креслення розташування",
+     "pl": "rysunek rozmieszczenia",
+     "en": "general arrangement (GA)"
+    },
+    {
+     "uk": "не в масштабі",
+     "pl": "nie w skali",
+     "en": "not to scale (NTS)"
+    },
+    {
+     "uk": "висотна відмітка",
+     "pl": "rzędna",
+     "en": "elevation (EL)"
+    },
+    {
+     "uk": "стрілка півночі",
+     "pl": "strzałka północy",
+     "en": "north arrow"
+    },
+    {
+     "uk": "номер шва",
+     "pl": "numer spoiny",
+     "en": "weld number"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Під яким кутом до горизонталі малюють горизонтальні напрямки на ізометрії?",
+    "pl": "Pod jakim kątem do poziomu rysuje się kierunki poziome na izometrii?",
+    "en": "At what angle to the horizontal are horizontal directions drawn on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "45°",
+     "pl": "45°",
+     "en": "45°"
+    },
+    {
+     "uk": "30°",
+     "pl": "30°",
+     "en": "30°"
+    },
+    {
+     "uk": "60°",
+     "pl": "60°",
+     "en": "60°"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Обидві горизонтальні осі — під 30° до горизонталі, вертикальна вісь вертикальна.",
+    "pl": "Obie osie poziome są pod kątem 30° do poziomu, oś pionowa jest pionowa.",
+    "en": "Both horizontal axes are at 30° to the horizontal; the vertical axis is vertical."
+   }
+  },
+  {
+   "q": {
+    "uk": "На ізометрії не вистачає одного розміру. Що робиш?",
+    "pl": "Na izometrii brakuje jednego wymiaru. Co robisz?",
+    "en": "One dimension is missing on the isometric. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Міряю лінійкою на кресленні",
+     "pl": "Mierzę linijką na rysunku",
+     "en": "Measure it on the drawing with a rule"
+    },
+    {
+     "uk": "З'ясовую розмір у майстра або інженера",
+     "pl": "Wyjaśniam wymiar z mistrzem lub inżynierem",
+     "en": "Get the dimension from the foreman or engineer"
+    },
+    {
+     "uk": "Беру такий самий, як у сусідньої ділянки",
+     "pl": "Biorę taki sam jak sąsiedni odcinek",
+     "en": "Use the same as the next run"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Ізометрія не в масштабі (NTS), тому вимір з паперу нічого не означає.",
+    "pl": "Izometria nie jest w skali (NTS), więc pomiar z papieru nic nie znaczy.",
+    "en": "An isometric is not to scale (NTS), so measuring the paper means nothing."
+   }
+  },
+  {
+   "q": {
+    "uk": "На плані на повороті труби видно лише коло. Що це означає?",
+    "pl": "Na rzucie w miejscu skrętu rury widać tylko okrąg. Co to oznacza?",
+    "en": "On the plan only a circle is visible at a turn. What does it mean?"
+   },
+   "options": [
+    {
+     "uk": "Там стоїть фланець",
+     "pl": "Tam jest kołnierz",
+     "en": "There is a flange"
+    },
+    {
+     "uk": "Труба йде вертикально вгору або вниз",
+     "pl": "Rura biegnie pionowo w górę lub w dół",
+     "en": "The pipe runs vertically up or down"
+    },
+    {
+     "uk": "Там заглушка",
+     "pl": "Tam jest dennica",
+     "en": "There is a cap"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Вертикальна труба на виді зверху виглядає як коло. Напрямок і висоту показує фасад або відмітки.",
+    "pl": "Pionowa rura w widoku z góry wygląda jak okrąg. Kierunek i wysokość pokazuje widok lub rzędne.",
+    "en": "A vertical pipe seen from above looks like a circle. The elevation or levels tell you the direction and height."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає EL +3500 на ізометрії?",
+    "pl": "Co oznacza EL +3500 na izometrii?",
+    "en": "What does EL +3500 mean on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "Довжина труби 3500 мм",
+     "pl": "Długość rury 3500 mm",
+     "en": "The pipe is 3500 mm long"
+    },
+    {
+     "uk": "Вісь труби на 3500 мм вище бази",
+     "pl": "Oś rury jest 3500 mm nad bazą",
+     "en": "The pipe centreline is 3500 mm above the datum"
+    },
+    {
+     "uk": "Тиск випробування",
+     "pl": "Ciśnienie próby",
+     "en": "The test pressure"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "EL — висотна відмітка осі труби відносно бази, заданої на проєкті.",
+    "pl": "EL to rzędna osi rury względem bazy przyjętej w projekcie.",
+    "en": "EL is the elevation of the pipe centreline relative to the project datum."
+   }
+  }
+ ]
+}

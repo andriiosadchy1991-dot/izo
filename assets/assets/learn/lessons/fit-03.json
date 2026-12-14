@@ -1,0 +1,576 @@
+{
+ "id": "fit-03",
+ "title": {
+  "uk": "Фланці, прокладки, кріплення",
+  "pl": "Kołnierze, uszczelki, złącza śrubowe",
+  "en": "Flanges, gaskets and bolting"
+ },
+ "summary": {
+  "uk": "Типи фланців і ущільнювальних поверхонь, класи тиску, прокладки, порядок затягування і довжина шпильки.",
+  "pl": "Rodzaje kołnierzy i powierzchni uszczelniających, klasy ciśnienia, uszczelki, kolejność dokręcania i długość szpilki.",
+  "en": "Flange and face types, pressure classes, gaskets, tightening sequence and stud length."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Типи фланців",
+    "pl": "Rodzaje kołnierzy",
+    "en": "Flange types"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Фланець** — розбірне з’єднання: два фланці стягують болтами (шпильками) через прокладку. Сталеві фланці для NPS до 24\" виготовляють за **ASME B16.5**, у Європі — за **EN 1092-1**. Тип фланця визначає специфікація трубопроводу.",
+    "pl": "**Kołnierz** to połączenie rozłączne: dwa kołnierze skręca się śrubami (szpilkami) przez uszczelkę. Kołnierze stalowe do NPS 24\" produkuje się według **ASME B16.5**, w Europie według **EN 1092-1**. Rodzaj kołnierza określa specyfikacja rurociągu.",
+    "en": "A **flange** is a bolted, removable joint: two flanges are pulled together with bolts (studs) through a gasket. Steel flanges up to NPS 24\" are made to **ASME B16.5**, in Europe to **EN 1092-1**. The flange type is set by the piping specification."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-03-flange-types.svg",
+   "caption": {
+    "uk": "Половинні розрізи п’яти основних типів фланців (вісь труби — штрихпунктир знизу). Червоним — шви. WN — з шийкою, SO — плоский приварний, SW — під зварювання в розтруб, LJ — вільний на відбортовці, BL — заглушка.",
+    "pl": "Półprzekroje pięciu podstawowych rodzajów kołnierzy (oś rury — linia kreska-kropka u dołu). Na czerwono — spoiny. WN — szyjkowy, SO — nasuwany, SW — z gniazdem do spawania kielichowego, LJ — luźny na wywijce, BL — zaślepiający.",
+    "en": "Half sections of the five main flange types (pipe centreline dash-dot at the bottom). Welds in red. WN — weld neck, SO — slip-on, SW — socket weld, LJ — lap joint on a stub end, BL — blind."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**WN (weld neck)** — фланець з конічною шийкою, приварюється стиковим швом. Найнадійніший: для високого тиску, температури і вібрації. Шов можна перевірити рентгеном.",
+     "pl": "**WN (weld neck)** — kołnierz z szyjką stożkową, spawany spoiną doczołową. Najbardziej niezawodny: na wysokie ciśnienie, temperaturę i drgania. Spoinę można prześwietlić.",
+     "en": "**WN (weld neck)** — a flange with a tapered hub, butt-welded to the pipe. The most reliable type: for high pressure, temperature and vibration. The weld can be radiographed."
+    },
+    {
+     "uk": "**SO (slip-on)** — труба вставляється у фланець і приварюється двома кутовими швами: зовні і всередині. Торець труби не доводять до дзеркала фланця, щоб внутрішній шов не виступав за поверхню ущільнення.",
+     "pl": "**SO (slip-on)** — rurę wsuwa się w kołnierz i spawa dwiema spoinami pachwinowymi: na zewnątrz i wewnątrz. Końca rury nie doprowadza się do lica kołnierza, aby spoina wewnętrzna nie wystawała ponad powierzchnię uszczelniającą.",
+     "en": "**SO (slip-on)** — the pipe slides into the flange and is fillet-welded outside and inside. The pipe end is set back from the flange face so the inside weld does not stand proud of the sealing face."
+    },
+    {
+     "uk": "**SW (socket weld)** — для малих діаметрів (зазвичай до 2\"). Труба входить у розтруб, перед зварюванням її відтягують на ~1.5 мм від дна розтруба.",
+     "pl": "**SW (socket weld)** — dla małych średnic (zwykle do 2\"). Rura wchodzi w gniazdo, przed spawaniem odsuwa się ją o ok. 1,5 mm od dna gniazda.",
+     "en": "**SW (socket weld)** — for small bores (usually up to 2\"). The pipe goes into the socket and is pulled back about 1.5 mm from the bottom before welding."
+    },
+    {
+     "uk": "**LJ (lap joint)** — вільний фланець, що сидить на відбортовці (stub end). Фланець обертається, тому отвори легко суміщаються. Часто на нержавіючих лініях: фланець з вуглецевої сталі, відбортовка — з нержавійки.",
+     "pl": "**LJ (lap joint)** — kołnierz luźny osadzony na wywijce (stub end). Kołnierz się obraca, więc otwory łatwo ustawić. Często na liniach nierdzewnych: kołnierz ze stali węglowej, wywijka nierdzewna.",
+     "en": "**LJ (lap joint)** — a loose flange riding on a stub end. The flange rotates, so bolt holes are easy to line up. Common on stainless lines: carbon steel flange, stainless stub end."
+    },
+    {
+     "uk": "**BL (blind)** — заглушка: глухий диск, що закриває кінець лінії або патрубок.",
+     "pl": "**BL (blind)** — kołnierz zaślepiający: pełna tarcza zamykająca koniec linii lub króciec.",
+     "en": "**BL (blind)** — a solid disc that closes the end of a line or a nozzle."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ущільнювальні поверхні",
+    "pl": "Powierzchnie uszczelniające",
+    "en": "Flange faces"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-03-faces.svg",
+   "caption": {
+    "uk": "Три типи ущільнювальної поверхні в розрізі двох фланців. Оранжевим — прокладка. FF — плоска поверхня, прокладка на всю площу. RF — виступ, прокладка лише на виступі. RTJ — канавка під металеве кільце.",
+    "pl": "Trzy rodzaje powierzchni uszczelniającej w przekroju dwóch kołnierzy. Na pomarańczowo — uszczelka. FF — płaska, uszczelka na całej powierzchni. RF — z przylgą, uszczelka tylko na przyldze. RTJ — rowek na pierścień metalowy.",
+    "en": "Three face types in section through two flanges. Gasket in orange. FF — flat face, full-face gasket. RF — raised face, gasket on the raised face only. RTJ — groove for a metal ring."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**RF (raised face)** — найпоширеніший. Висота виступу 1.6 мм для класів 150 і 300, 6.4 мм — від класу 400.",
+     "pl": "**RF (raised face)** — najczęstsza. Wysokość przylgi 1,6 mm dla klas 150 i 300, 6,4 mm od klasy 400.",
+     "en": "**RF (raised face)** — the most common. Raised face height 1.6 mm for Class 150 and 300, 6.4 mm from Class 400 up."
+    },
+    {
+     "uk": "**FF (flat face)** — для чавунної арматури, насосів, пластикових і склопластикових труб, низького тиску.",
+     "pl": "**FF (flat face)** — dla armatury żeliwnej, pomp, rur z tworzyw i GRP, niskich ciśnień.",
+     "en": "**FF (flat face)** — for cast iron valves and pumps, plastic and GRP pipe, low pressure."
+    },
+    {
+     "uk": "**RTJ (ring type joint)** — канавка з металевим кільцем (R, RX, BX). Для високого тиску і температури.",
+     "pl": "**RTJ (ring type joint)** — rowek z pierścieniem metalowym (R, RX, BX). Na wysokie ciśnienie i temperaturę.",
+     "en": "**RTJ (ring type joint)** — a groove with a metal ring (R, RX, BX). For high pressure and temperature."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Не з’єднуйте фланець RF з чавунним фланцем FF: при затягуванні чавунний фланець може тріснути. Робіть як вказано в специфікації — зазвичай FF з обох боків і прокладка на всю площу.",
+    "pl": "Nie łącz kołnierza RF z żeliwnym kołnierzem FF: przy dokręcaniu kołnierz żeliwny może pęknąć. Postępuj według specyfikacji — zwykle FF z obu stron i uszczelka na całą powierzchnię.",
+    "en": "Do not bolt an RF flange to a cast iron FF flange: the cast iron can crack when the bolts are tightened. Follow the specification — usually FF on both sides with a full-face gasket."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Класи тиску і PN",
+    "pl": "Klasy ciśnienia i PN",
+    "en": "Pressure classes and PN"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "За ASME B16.5 фланці мають **класи** 150, 300, 400, 600, 900, 1500, 2500. За EN 1092-1 — **PN** (тиск у барах): PN 6, 10, 16, 25, 40, 63, 100 тощо. Допустимий тиск залежить від матеріалу і температури: наприклад, фланець класу 150 з вуглецевої сталі A105 при кімнатній температурі витримує близько 19.6 бар.",
+    "pl": "Według ASME B16.5 kołnierze mają **klasy** 150, 300, 400, 600, 900, 1500, 2500. Według EN 1092-1 — **PN** (ciśnienie w barach): PN 6, 10, 16, 25, 40, 63, 100 itd. Dopuszczalne ciśnienie zależy od materiału i temperatury: np. kołnierz klasy 150 ze stali węglowej A105 w temperaturze otoczenia wytrzymuje ok. 19,6 bar.",
+    "en": "ASME B16.5 flanges come in **classes** 150, 300, 400, 600, 900, 1500, 2500. EN 1092-1 flanges are rated **PN** (pressure in bar): PN 6, 10, 16, 25, 40, 63, 100 and so on. The allowed pressure depends on material and temperature: for example, a Class 150 A105 carbon steel flange is good for about 19.6 bar at ambient temperature."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Клас 150 не дорівнює PN 16, клас 300 не дорівнює PN 40. Діаметр кола болтів і кількість отворів у ASME і EN різні — такі фланці, як правило, не стикуються. Перевіряйте маркування на фланці.",
+    "pl": "Klasa 150 to nie PN 16, klasa 300 to nie PN 40. Średnica podziałowa i liczba otworów w ASME i EN są różne — takie kołnierze z reguły do siebie nie pasują. Sprawdzaj cechowanie na kołnierzu.",
+    "en": "Class 150 is not PN 16, and Class 300 is not PN 40. Bolt circle and number of holes differ between ASME and EN — such flanges generally do not mate. Check the marking on the flange."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Основні розміри фланця",
+    "pl": "Główne wymiary kołnierza",
+    "en": "Main flange dimensions"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-03-flange-dims.svg",
+   "caption": {
+    "uk": "Фланець 6\" клас 150: OD — зовнішній діаметр, BC — діаметр кола болтів (у EN — PCD або k), 8 отворів Ø22, b — товщина, f — висота виступу RF. Отвори розташовані симетрично відносно осей, на осях отворів немає.",
+    "pl": "Kołnierz 6\" klasy 150: OD — średnica zewnętrzna, BC — średnica podziałowa otworów (w EN — PCD lub k), 8 otworów Ø22, b — grubość, f — wysokość przylgi RF. Otwory leżą symetrycznie względem osi, na osiach nie ma otworów.",
+    "en": "6\" Class 150 flange: OD — outside diameter, BC — bolt circle (PCD or k in EN), 8 holes Ø22, b — thickness, f — raised face height. Holes are symmetrical about the centrelines; there is no hole on a centreline."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "NPS",
+    {
+     "uk": "OD, мм",
+     "pl": "OD, mm",
+     "en": "OD, mm"
+    },
+    {
+     "uk": "BC, мм",
+     "pl": "BC, mm",
+     "en": "BC, mm"
+    },
+    {
+     "uk": "Отвори",
+     "pl": "Otwory",
+     "en": "Holes"
+    },
+    {
+     "uk": "Шпилька",
+     "pl": "Szpilka",
+     "en": "Stud"
+    }
+   ],
+   "rows": [
+    [
+     "2",
+     "152",
+     "120.7",
+     "4 × Ø19",
+     "5/8\""
+    ],
+    [
+     "3",
+     "191",
+     "152.4",
+     "4 × Ø19",
+     "5/8\""
+    ],
+    [
+     "4",
+     "229",
+     "190.5",
+     "8 × Ø19",
+     "5/8\""
+    ],
+    [
+     "6",
+     "279",
+     "241.3",
+     "8 × Ø22",
+     "3/4\""
+    ],
+    [
+     "8",
+     "343",
+     "298.5",
+     "8 × Ø22",
+     "3/4\""
+    ],
+    [
+     "10",
+     "406",
+     "362.0",
+     "12 × Ø25",
+     "7/8\""
+    ],
+    [
+     "12",
+     "483",
+     "431.8",
+     "12 × Ø25",
+     "7/8\""
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Таблиця — для класу 150 за ASME B16.5. Для інших класів і для EN 1092-1 розміри інші; беріть їх з таблиць стандарту або каталогу.",
+    "pl": "Tabela dotyczy klasy 150 wg ASME B16.5. Dla innych klas i dla EN 1092-1 wymiary są inne; należy je brać z tabel normy lub katalogu.",
+    "en": "The table is for Class 150 to ASME B16.5. Other classes and EN 1092-1 have different dimensions; take them from the standard’s tables or a catalogue."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Прокладки",
+    "pl": "Uszczelki",
+    "en": "Gaskets"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Листові неметалеві** (безазбестові волокна, графіт, PTFE) — для RF і FF низьких класів.",
+     "pl": "**Płaskie niemetalowe** (płyty z włókien bezazbestowych, grafit, PTFE) — dla RF i FF niskich klas.",
+     "en": "**Non-metallic sheet** (compressed non-asbestos fibre, graphite, PTFE) — for RF and FF in low classes."
+    },
+    {
+     "uk": "**Спірально-навиті (spiral wound)** за ASME B16.20 — металева стрічка з графітом або PTFE, з центрувальним кільцем. Найчастіше на RF.",
+     "pl": "**Spiralne (spiral wound)** wg ASME B16.20 — taśma metalowa z grafitem lub PTFE, z pierścieniem centrującym. Najczęściej na RF.",
+     "en": "**Spiral wound** to ASME B16.20 — metal strip wound with graphite or PTFE, with a centring ring. Most common on RF."
+    },
+    {
+     "uk": "**Кільцеві металеві (RTJ)** — тільки для фланців RTJ, кожне кільце одноразове.",
+     "pl": "**Pierścieniowe metalowe (RTJ)** — tylko dla kołnierzy RTJ, każdy pierścień jednorazowy.",
+     "en": "**Metal ring gaskets (RTJ)** — for RTJ flanges only, each ring is single-use."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Прокладка завжди нова, потрібного розміру, класу і матеріалу за специфікацією. Перевірте дзеркала фланців: подряпини поперек канавок, сліди від шліфування і бризки зварювання призводять до протікання.",
+    "pl": "Uszczelka zawsze nowa, o właściwym rozmiarze, klasie i materiale według specyfikacji. Sprawdź lica kołnierzy: rysy w poprzek rowków, ślady szlifowania i odpryski spawalnicze powodują nieszczelności.",
+    "en": "The gasket is always new, of the correct size, class and material to the specification. Inspect the flange faces: radial scratches, grinder marks and weld spatter cause leaks."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Затягування болтів",
+    "pl": "Dokręcanie śrub",
+    "en": "Bolt tightening"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Болти затягують **хрестом (зіркою)**, у кілька проходів, щоб прокладка стискалася рівномірно. Якщо затягнути болти по колу один за одним, фланці перекосяться і з’єднання протікатиме. Рекомендації щодо збирання фланцевих з’єднань дає **ASME PCC-1**.",
+    "pl": "Śruby dokręca się **na krzyż (gwiaździście)**, w kilku przejściach, aby uszczelka była ściskana równomiernie. Jeżeli dokręcić śruby po kolei po obwodzie, kołnierze się przekoszą i połączenie będzie cieknąć. Zalecenia dotyczące montażu połączeń kołnierzowych podaje **ASME PCC-1**.",
+    "en": "Bolts are tightened in a **cross (star) pattern** in several passes so the gasket is compressed evenly. Tightening round the circle one after another tilts the flanges and the joint will leak. Guidance on assembling bolted flange joints is given in **ASME PCC-1**."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-03-bolt-sequence.svg",
+   "caption": {
+    "uk": "Порядок затягування 8 болтів: 1–2, 3–4 (навхрест), потім 5–6, 7–8. Типові проходи: 30 %, 60 %, 100 % від заданого моменту, потім контрольний прохід по колу на 100 %, доки гайки не перестануть провертатися.",
+    "pl": "Kolejność dokręcania 8 śrub: 1–2, 3–4 (na krzyż), potem 5–6, 7–8. Typowe przejścia: 30 %, 60 %, 100 % zadanego momentu, potem przejście kontrolne po obwodzie na 100 %, aż nakrętki przestaną się obracać.",
+    "en": "Tightening order for 8 bolts: 1–2, 3–4 (across), then 5–6, 7–8. Typical passes: 30 %, 60 %, 100 % of the specified torque, then a check pass round the circle at 100 % until the nuts no longer turn."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Спочатку затягніть усі гайки рукою, перевірте рівний зазор між фланцями щупом або лінійкою в 4 точках. Момент затягування і кількість проходів беріть з процедури проєкту.",
+    "pl": "Najpierw dokręć wszystkie nakrętki ręcznie i sprawdź równą szczelinę między kołnierzami szczelinomierzem lub linijką w 4 punktach. Moment dokręcania i liczbę przejść bierz z procedury projektu.",
+    "en": "First run all nuts up by hand and check that the gap between the flanges is even at 4 points with feeler gauges or a rule. Take the torque and number of passes from the project procedure."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Довжина шпильки",
+    "pl": "Długość szpilki",
+    "en": "Stud bolt length"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-03-bolt-length.svg",
+   "caption": {
+    "uk": "Шпилька має виходити з кожної гайки на 2–3 витки (оранжеві рамки). L — довжина шпильки, b — товщина фланця з виступом, s — товщина прокладки, m — висота гайки, P — крок різьби.",
+    "pl": "Szpilka powinna wystawać z każdej nakrętki na 2–3 zwoje (pomarańczowe ramki). L — długość szpilki, b — grubość kołnierza z przylgą, s — grubość uszczelki, m — wysokość nakrętki, P — skok gwintu.",
+    "en": "The stud must stick out of each nut by 2–3 threads (orange boxes). L — stud length, b — flange thickness including raised face, s — gasket thickness, m — nut height, P — thread pitch."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L ≈ 2·b + s + 2·m + 2·(2…3)·P",
+   "where": [
+    {
+     "uk": "b — товщина фланця разом з виступом RF, мм",
+     "pl": "b — grubość kołnierza razem z przylgą RF, mm",
+     "en": "b — flange thickness including raised face, mm"
+    },
+    {
+     "uk": "s — товщина прокладки (стиснутої), мм",
+     "pl": "s — grubość uszczelki (ściśniętej), mm",
+     "en": "s — gasket thickness (compressed), mm"
+    },
+    {
+     "uk": "m — висота гайки, мм",
+     "pl": "m — wysokość nakrętki, mm",
+     "en": "m — nut height, mm"
+    },
+    {
+     "uk": "P — крок різьби, мм (3/4\" UNC: 2.54 мм)",
+     "pl": "P — skok gwintu, mm (3/4\" UNC: 2,54 mm)",
+     "en": "P — thread pitch, mm (3/4\" UNC: 2.54 mm)"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: шпилька для фланців 6\" клас 150 RF",
+    "pl": "Przykład: szpilka do kołnierzy 6\" klasy 150 RF",
+    "en": "Example: stud for 6\" Class 150 RF flanges"
+   },
+   "given": [
+    {
+     "uk": "Товщина фланця 25.4 мм + виступ 1.6 мм: b = 27 мм",
+     "pl": "Grubość kołnierza 25,4 mm + przylga 1,6 mm: b = 27 mm",
+     "en": "Flange thickness 25.4 mm + raised face 1.6 mm: b = 27 mm"
+    },
+    {
+     "uk": "Спірально-навита прокладка після стиснення s ≈ 3.2 мм",
+     "pl": "Uszczelka spiralna po ściśnięciu s ≈ 3,2 mm",
+     "en": "Spiral wound gasket, compressed: s ≈ 3.2 mm"
+    },
+    {
+     "uk": "Гайка 3/4\" (важка шестигранна) m ≈ 19 мм, крок P = 2.54 мм",
+     "pl": "Nakrętka 3/4\" (ciężka sześciokątna) m ≈ 19 mm, skok P = 2,54 mm",
+     "en": "3/4\" heavy hex nut m ≈ 19 mm, pitch P = 2.54 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "2·b = 54 мм; 2·m = 38 мм",
+     "pl": "2·b = 54 mm; 2·m = 38 mm",
+     "en": "2·b = 54 mm; 2·m = 38 mm"
+    },
+    {
+     "uk": "Запас 2 × 3 витки × 2.54 = 15 мм",
+     "pl": "Zapas 2 × 3 zwoje × 2,54 = 15 mm",
+     "en": "Allowance 2 × 3 threads × 2.54 = 15 mm"
+    },
+    {
+     "uk": "L ≈ 54 + 3.2 + 38 + 15 = 110 мм",
+     "pl": "L ≈ 54 + 3,2 + 38 + 15 = 110 mm",
+     "en": "L ≈ 54 + 3.2 + 38 + 15 = 110 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Потрібна шпилька 3/4\" довжиною близько **110 мм** (по 3 витки над гайками, спірально-навита прокладка). Для порівняння: таблиця ASME B16.5 для цього фланця RF дає 3/4\" × 100 мм (≈ 4\"), вона розрахована на мінімальний виступ. Остаточну довжину завжди беріть з таблиці кріплення у специфікації проєкту.",
+    "pl": "Potrzebna szpilka 3/4\" o długości ok. **110 mm** (po 3 zwoje ponad nakrętkami, uszczelka spiralna). Dla porównania tabela ASME B16.5 podaje dla tego kołnierza RF 3/4\" × 100 mm (≈ 4\"), liczone z minimalnym wystawaniem. Ostateczną długość zawsze bierz z tabeli złączy w specyfikacji projektu.",
+    "en": "A 3/4\" stud of about **110 mm** is needed (3 threads beyond each nut, spiral wound gasket). For comparison, the ASME B16.5 table gives 3/4\" × 100 mm (≈ 4\") for this RF flange, based on minimum projection. Always take the final length from the bolting table in the project specification."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Шпилька має повністю проходити крізь гайку, інакше не всі витки гайки працюють (ASME B31.3 допускає недохід не більше ніж на один виток). Занадто довга шпилька заважає ключу і гірше захищена від корозії.",
+    "pl": "Szpilka musi w pełni przechodzić przez nakrętkę, inaczej nie wszystkie zwoje nakrętki pracują (ASME B31.3 dopuszcza brak najwyżej jednego zwoju). Zbyt długa szpilka przeszkadza kluczowi i gorzej znosi korozję.",
+    "en": "The stud must pass completely through the nut, otherwise not all nut threads carry load (ASME B31.3 accepts at most one thread short). A stud that is too long gets in the way of the spanner and corrodes more."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "фланець з шийкою (приварний встик)",
+     "pl": "kołnierz szyjkowy",
+     "en": "weld neck flange (WN)"
+    },
+    {
+     "uk": "плоский приварний фланець",
+     "pl": "kołnierz nasuwany",
+     "en": "slip-on flange (SO)"
+    },
+    {
+     "uk": "вільний фланець",
+     "pl": "kołnierz luźny",
+     "en": "lap joint flange (LJ)"
+    },
+    {
+     "uk": "заглушка (фланцева)",
+     "pl": "kołnierz zaślepiający",
+     "en": "blind flange (BL)"
+    },
+    {
+     "uk": "прокладка",
+     "pl": "uszczelka",
+     "en": "gasket"
+    },
+    {
+     "uk": "шпилька",
+     "pl": "szpilka",
+     "en": "stud bolt"
+    },
+    {
+     "uk": "коло болтів",
+     "pl": "średnica podziałowa",
+     "en": "bolt circle"
+    },
+    {
+     "uk": "затягування хрестом",
+     "pl": "dokręcanie na krzyż",
+     "en": "cross-pattern tightening"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який тип фланця приварюється до труби стиковим швом?",
+    "pl": "Który rodzaj kołnierza spawa się z rurą spoiną doczołową?",
+    "en": "Which flange type is butt-welded to the pipe?"
+   },
+   "options": [
+    {
+     "uk": "SO",
+     "pl": "SO",
+     "en": "SO"
+    },
+    {
+     "uk": "WN",
+     "pl": "WN",
+     "en": "WN"
+    },
+    {
+     "uk": "LJ",
+     "pl": "LJ",
+     "en": "LJ"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Weld neck має шийку, кінець якої зварюється з трубою стиковим швом. SO приварюється кутовими швами, LJ взагалі не приварюється — приварюється відбортовка.",
+    "pl": "Weld neck ma szyjkę, której koniec spawa się z rurą doczołowo. SO spawa się spoinami pachwinowymi, LJ nie jest spawany wcale — spawana jest wywijka.",
+    "en": "A weld neck has a hub whose end is butt-welded to the pipe. SO is fillet-welded, and an LJ flange is not welded at all — the stub end is."
+   }
+  },
+  {
+   "q": {
+    "uk": "У якому порядку затягують болти фланця?",
+    "pl": "W jakiej kolejności dokręca się śruby kołnierza?",
+    "en": "In what order are flange bolts tightened?"
+   },
+   "options": [
+    {
+     "uk": "По колу, кожен болт одразу на повний момент",
+     "pl": "Po obwodzie, każda śruba od razu pełnym momentem",
+     "en": "Round the circle, each bolt straight to full torque"
+    },
+    {
+     "uk": "Хрестом, у кілька проходів з наростанням моменту",
+     "pl": "Na krzyż, w kilku przejściach z rosnącym momentem",
+     "en": "Cross pattern, in several passes of increasing torque"
+    },
+    {
+     "uk": "Довільно, головне — повний момент",
+     "pl": "Dowolnie, byle pełnym momentem",
+     "en": "Any order, as long as it reaches full torque"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Затягування хрестом у кілька проходів рівномірно стискає прокладку і не перекошує фланці.",
+    "pl": "Dokręcanie na krzyż w kilku przejściach równomiernie ściska uszczelkę i nie przekosza kołnierzy.",
+    "en": "A cross pattern in several passes compresses the gasket evenly and keeps the flanges parallel."
+   }
+  },
+  {
+   "q": {
+    "uk": "Скільки витків шпильки зазвичай має виходити з гайки?",
+    "pl": "Ile zwojów szpilki powinno zwykle wystawać z nakrętki?",
+    "en": "How many threads should normally stick out of the nut?"
+   },
+   "options": [
+    {
+     "uk": "0 — врівень з гайкою достатньо завжди",
+     "pl": "0 — równo z nakrętką zawsze wystarczy",
+     "en": "0 — flush with the nut is always enough"
+    },
+    {
+     "uk": "2–3 витки",
+     "pl": "2–3 zwoje",
+     "en": "2–3 threads"
+    },
+    {
+     "uk": "10 і більше",
+     "pl": "10 i więcej",
+     "en": "10 or more"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Типова вимога — 2–3 витки над гайкою. Точне правило дає специфікація проєкту.",
+    "pl": "Typowe wymaganie to 2–3 zwoje ponad nakrętką. Dokładną zasadę podaje specyfikacja projektu.",
+    "en": "The typical requirement is 2–3 threads beyond the nut. The project specification gives the exact rule."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чи можна з’єднати фланець ASME клас 150 з фланцем EN PN 16 того ж діаметра?",
+    "pl": "Czy można połączyć kołnierz ASME klasy 150 z kołnierzem EN PN 16 tej samej średnicy?",
+    "en": "Can an ASME Class 150 flange be bolted to an EN PN 16 flange of the same size?"
+   },
+   "options": [
+    {
+     "uk": "Так, це одне й те саме",
+     "pl": "Tak, to jest to samo",
+     "en": "Yes, they are the same"
+    },
+    {
+     "uk": "Як правило, ні: різні кола болтів і кількість отворів",
+     "pl": "Z reguły nie: inne średnice podziałowe i liczba otworów",
+     "en": "As a rule, no: bolt circles and number of holes differ"
+    },
+    {
+     "uk": "Так, якщо поставити товстішу прокладку",
+     "pl": "Tak, jeśli da się grubszą uszczelkę",
+     "en": "Yes, with a thicker gasket"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Стандарти ASME B16.5 і EN 1092-1 мають різні розміри. Без перехідної деталі, передбаченої проєктом, такі фланці не з’єднують.",
+    "pl": "Normy ASME B16.5 i EN 1092-1 mają różne wymiary. Bez łącznika przewidzianego w projekcie takich kołnierzy się nie łączy.",
+    "en": "ASME B16.5 and EN 1092-1 have different dimensions. Such flanges are not joined without an adapter specified by the project."
+   }
+  }
+ ]
+}

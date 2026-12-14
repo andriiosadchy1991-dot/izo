@@ -1,0 +1,555 @@
+{
+ "id": "calc-06",
+ "title": {
+  "uk": "Сідловий різ відгалуження та ухил",
+  "pl": "Cięcie siodłowe odgałęzienia i spadek",
+  "en": "Branch saddle cut and slope"
+ },
+ "summary": {
+  "uk": "Розмітка сідлового різу ординатами, переведення ухилу між %, мм/м, 1:n і градусами, падіння та перевірка рівнем.",
+  "pl": "Trasowanie cięcia siodłowego rzędnymi, przeliczanie spadku między %, mm/m, 1:n i stopniami, obniżenie i sprawdzanie poziomicą.",
+  "en": "Laying out a saddle cut with ordinates, converting slope between %, mm/m, 1:n and degrees, working out the fall and checking with a level."
+ },
+ "minutes": 10,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Цей урок поєднує дві теми, з якими монтажник стикається щодня: як вирізати кінець відгалуження під трубу (сідло, «риб'ячий рот») і як задати та перевірити ухил трубопроводу.",
+    "pl": "Ta lekcja łączy dwa tematy, z którymi monter styka się codziennie: jak wyciąć koniec odgałęzienia pod rurę (siodło, „rybi pysk”) i jak nadać oraz sprawdzić spadek rurociągu.",
+    "en": "This lesson covers two things a fitter meets every day: how to cut the end of a branch to fit a pipe (saddle or fish-mouth cut) and how to set and check the slope of a line."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Сідловий різ відгалуження",
+    "pl": "Cięcie siodłowe odgałęzienia",
+    "en": "Saddle cut for a branch"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Коли патрубок (branch) приварюють збоку до магістральної труби (header) без трійника, його кінець має повторити форму магістралі. Такий різ називають сідловим або «риб'ячим ротом».",
+    "pl": "Gdy króciec (odgałęzienie) przyspawa się z boku do rury głównej (kolektora) bez trójnika, jego koniec musi powtórzyć kształt rury głównej. Takie cięcie nazywa się siodłowym lub „rybim pyskiem”.",
+    "en": "When a branch is welded onto the side of a header pipe without a tee, its end must follow the shape of the header. This is called a saddle or fish-mouth cut."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-06-saddle.svg",
+   "caption": {
+    "uk": "Вид уздовж магістралі. Ліворуч — рівнопрохідне відгалуження DN100 на DN100: глибина вирізу h дорівнює радіусу. Праворуч — DN50 на DN100: виріз неглибокий.",
+    "pl": "Widok wzdłuż rury głównej. Po lewej — odgałęzienie równoprzelotowe DN100 na DN100: głębokość wycięcia h równa się promieniowi. Po prawej — DN50 na DN100: wycięcie płytkie.",
+    "en": "View along the header. Left — an equal branch DN100 on DN100: the cut depth h equals the radius. Right — DN50 on DN100: the cut is shallow."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Розмітка така сама, як у сегментного відводу: коло патрубка ділять на 12 частин і на кожній лінії відкладають ординату від прямої лінії. Пряма лінія проходить через найдовші точки — ті, що лежать уздовж осі магістралі.",
+    "pl": "Trasowanie jest takie samo jak w kolanie segmentowym: obwód króćca dzieli się na 12 części i na każdej linii odkłada rzędną od linii prostej. Linia prosta przechodzi przez najdłuższe punkty — te, które leżą wzdłuż osi rury głównej.",
+    "en": "The layout works like a mitre: divide the branch circumference into 12 parts and on each line measure an ordinate from a square line. The square line passes through the longest points — the ones lying along the header axis."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "h = R − √(R² − (r · sin φ)²)",
+   "where": [
+    {
+     "uk": "R — зовнішній радіус магістралі, мм",
+     "pl": "R — promień zewnętrzny rury głównej, mm",
+     "en": "R — header outside radius, mm"
+    },
+    {
+     "uk": "r — зовнішній радіус патрубка, мм",
+     "pl": "r — promień zewnętrzny króćca, mm",
+     "en": "r — branch outside radius, mm"
+    },
+    {
+     "uk": "φ — кут лінії поділу, 0° — уздовж осі магістралі, 90° — збоку",
+     "pl": "φ — kąt linii podziału, 0° — wzdłuż osi rury głównej, 90° — z boku",
+     "en": "φ — angle of the division line, 0° along the header axis, 90° at the side"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-06-template.svg",
+   "caption": {
+    "uk": "Розгортка для DN100 на DN100 (OD 114,3): 12 поділок по 29,9 мм, ординати 0 – 7,7 – 28,6 – 57,2 мм. Помаранчеве — частина, яку вирізають.",
+    "pl": "Rozwinięcie dla DN100 na DN100 (OD 114,3): 12 działek po 29,9 mm, rzędne 0 – 7,7 – 28,6 – 57,2 mm. Na pomarańczowo — część do wycięcia.",
+    "en": "Development for DN100 on DN100 (OD 114.3): 12 divisions of 29.9 mm, ordinates 0 – 7.7 – 28.6 – 57.2 mm. Orange is the part to cut away."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Ординати для DN50 на DN100",
+    "pl": "Rzędne dla DN50 na DN100",
+    "en": "Ordinates for DN50 on DN100"
+   },
+   "given": [
+    {
+     "uk": "R = 114,3 / 2 = 57,15 мм; r = 60,3 / 2 = 30,15 мм",
+     "pl": "R = 114,3 / 2 = 57,15 mm; r = 60,3 / 2 = 30,15 mm",
+     "en": "R = 114.3 / 2 = 57.15 mm; r = 60.3 / 2 = 30.15 mm"
+    },
+    {
+     "uk": "Крок поділу: π × 60,3 / 12 = 15,8 мм",
+     "pl": "Podziałka: π × 60,3 / 12 = 15,8 mm",
+     "en": "Division spacing: π × 60.3 / 12 = 15.8 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "φ = 0°: h = 0",
+     "pl": "φ = 0°: h = 0",
+     "en": "φ = 0°: h = 0"
+    },
+    {
+     "uk": "φ = 30°: h = 57,15 − √(57,15² − 15,08²) = 2,0 мм",
+     "pl": "φ = 30°: h = 57,15 − √(57,15² − 15,08²) = 2,0 mm",
+     "en": "φ = 30°: h = 57.15 − √(57.15² − 15.08²) = 2.0 mm"
+    },
+    {
+     "uk": "φ = 60°: h = 6,3 мм; φ = 90°: h = 8,6 мм",
+     "pl": "φ = 60°: h = 6,3 mm; φ = 90°: h = 8,6 mm",
+     "en": "φ = 60°: h = 6.3 mm; φ = 90°: h = 8.6 mm"
+    },
+    {
+     "uk": "Далі симетрично: 6,3 – 2,0 – 0 – 2,0 – 6,3 – 8,6 – 6,3 – 2,0",
+     "pl": "Dalej symetrycznie: 6,3 – 2,0 – 0 – 2,0 – 6,3 – 8,6 – 6,3 – 2,0",
+     "en": "Then symmetrically: 6.3 – 2.0 – 0 – 2.0 – 6.3 – 8.6 – 6.3 – 2.0"
+    }
+   ],
+   "answer": {
+    "uk": "Найглибший виріз — 8,6 мм з боків патрубка. Для рівнопрохідного DN100 на DN100 він становив би 57,2 мм.",
+    "pl": "Najgłębsze wycięcie — 8,6 mm po bokach króćca. Dla równoprzelotowego DN100 na DN100 wynosiłoby 57,2 mm.",
+    "en": "The deepest cut is 8.6 mm at the sides of the branch. For an equal DN100 on DN100 it would be 57.2 mm."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Формула тут подана по зовнішніх діаметрах — для шаблона цього досить. Точна форма залежить ще від того, чи патрубок стоїть на трубі (set-on), чи вставлений у неї (set-in), від товщини стінки і фаски — це коригують під час підгонки. Калькулятор IZO рахує так само, по зовнішніх діаметрах, але ділить коло на 16 частин і вміє рахувати врізку під кутом 30–90°.",
+    "pl": "Wzór podano tu według średnic zewnętrznych — dla szablonu to wystarcza. Dokładny kształt zależy jeszcze od tego, czy króciec jest nasadzany (set-on), czy wstawiany (set-in), od grubości ścianki i ukosowania — to koryguje się przy dopasowaniu. Kalkulator IZO liczy tak samo, według średnic zewnętrznych, ale dzieli obwód na 16 części i potrafi policzyć wcinkę pod kątem 30–90°.",
+    "en": "The formula here uses outside diameters, which is enough for a template. The exact shape also depends on whether the branch is set on or set in, on wall thickness and on the bevel — these are corrected during fit-up. The IZO calculator works the same way, on outside diameters, but divides the circle into 16 parts and can also handle branches at 30–90°."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.branch",
+   "text": {
+    "uk": "Порахувати ординати сідлового різу для свого діаметра (калькулятор «Врізка (шаблон)»)",
+    "pl": "Oblicz rzędne cięcia siodłowego dla swojej średnicy (kalkulator „Wcinka (szablon)”)",
+    "en": "Calculate saddle-cut ordinates for your sizes (the Branch (template) calculator)"
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ухил трубопроводу",
+    "pl": "Spadek rurociągu",
+    "en": "Slope of a line"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Самопливні, дренажні та конденсатні лінії прокладають з ухилом, щоб рідина стікала в потрібний бік. На кресленні ухил записують по-різному: у відсотках, у мм на метр, як 1:n або в градусах. Це одне й те саме, тільки в різних одиницях.",
+    "pl": "Linie grawitacyjne, odwadniające i kondensatu układa się ze spadkiem, aby ciecz spływała we właściwą stronę. Na rysunku spadek zapisuje się różnie: w procentach, w mm na metr, jako 1:n lub w stopniach. To jest to samo, tylko w różnych jednostkach.",
+    "en": "Gravity, drain and condensate lines are laid to a fall so the liquid runs the right way. Drawings write slope in different ways: as a percentage, in mm per metre, as 1:n or in degrees. It is all the same thing in different units."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-06-slope.svg",
+   "caption": {
+    "uk": "Ухил: падіння Δh на довжині L. Ухил 1:100 — це 1 %, 10 мм на метр або 0,57°. Кут на рисунку збільшено.",
+    "pl": "Spadek: obniżenie Δh na długości L. Spadek 1:100 to 1 %, 10 mm na metr lub 0,57°. Kąt na rysunku powiększony.",
+    "en": "Slope: a fall Δh over a length L. A 1:100 slope is 1 %, 10 mm per metre or 0.57°. The angle in the figure is exaggerated."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "Δh = L · i / 100      мм/м = i · 10      n = 100 / i      α = arctan(i / 100)",
+   "where": [
+    {
+     "uk": "i — ухил у відсотках",
+     "pl": "i — spadek w procentach",
+     "en": "i — slope in percent"
+    },
+    {
+     "uk": "L — довжина ділянки, Δh — падіння, в однакових одиницях",
+     "pl": "L — długość odcinka, Δh — obniżenie, w tych samych jednostkach",
+     "en": "L — length of the run, Δh — fall, in the same units"
+    },
+    {
+     "uk": "n — знаменник у записі 1:n, α — кут у градусах",
+     "pl": "n — mianownik w zapisie 1:n, α — kąt w stopniach",
+     "en": "n — the number in 1:n, α — angle in degrees"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Відсотки",
+     "pl": "Procenty",
+     "en": "Percent"
+    },
+    {
+     "uk": "мм/м",
+     "pl": "mm/m",
+     "en": "mm/m"
+    },
+    "1 : n",
+    {
+     "uk": "Градуси",
+     "pl": "Stopnie",
+     "en": "Degrees"
+    }
+   ],
+   "rows": [
+    [
+     "0.5 %",
+     "5",
+     "1 : 200",
+     "0.29°"
+    ],
+    [
+     "1 %",
+     "10",
+     "1 : 100",
+     "0.57°"
+    ],
+    [
+     "2 %",
+     "20",
+     "1 : 50",
+     "1.15°"
+    ],
+    [
+     "5 %",
+     "50",
+     "1 : 20",
+     "2.86°"
+    ],
+    [
+     "10 %",
+     "100",
+     "1 : 10",
+     "5.71°"
+    ]
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Падіння дренажної лінії",
+    "pl": "Obniżenie linii odwadniającej",
+    "en": "Fall of a drain line"
+   },
+   "given": [
+    {
+     "uk": "Довжина L = 12,5 м = 12500 мм, ухил 1:100",
+     "pl": "Długość L = 12,5 m = 12500 mm, spadek 1:100",
+     "en": "Length L = 12.5 m = 12,500 mm, slope 1:100"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "1:100 = 1 % = 10 мм/м",
+     "pl": "1:100 = 1 % = 10 mm/m",
+     "en": "1:100 = 1 % = 10 mm/m"
+    },
+    {
+     "uk": "Δh = 12,5 × 10 = 125 мм",
+     "pl": "Δh = 12,5 × 10 = 125 mm",
+     "en": "Δh = 12.5 × 10 = 125 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Кінець лінії на 125 мм нижче від початку.",
+    "pl": "Koniec linii jest 125 mm niżej niż początek.",
+    "en": "The end of the line is 125 mm lower than the start."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Відмітка кінця ділянки",
+    "pl": "Rzędna końca odcinka",
+    "en": "Elevation at the end of a run"
+   },
+   "given": [
+    {
+     "uk": "Початок по осі: EL +3,200 м",
+     "pl": "Początek po osi: EL +3,200 m",
+     "en": "Start on centreline: EL +3.200 m"
+    },
+    {
+     "uk": "Довжина 8 м, ухил 2 % униз за потоком",
+     "pl": "Długość 8 m, spadek 2 % w dół z przepływem",
+     "en": "Length 8 m, slope 2 % falling with the flow"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Δh = 8000 × 2 / 100 = 160 мм",
+     "pl": "Δh = 8000 × 2 / 100 = 160 mm",
+     "en": "Δh = 8000 × 2 / 100 = 160 mm"
+    },
+    {
+     "uk": "EL кінця = 3,200 − 0,160 = 3,040 м",
+     "pl": "EL końca = 3,200 − 0,160 = 3,040 m",
+     "en": "End EL = 3.200 − 0.160 = 3.040 m"
+    }
+   ],
+   "answer": {
+    "uk": "Кінець ділянки по осі: EL +3,040 м.",
+    "pl": "Koniec odcinka po osi: EL +3,040 m.",
+    "en": "End of the run on centreline: EL +3.040 m."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перевірка ухилу рівнем",
+    "pl": "Sprawdzanie spadku poziomicą",
+    "en": "Checking slope with a level"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Звичайний рівень показує лише горизонталь. Щоб перевірити ухил, рівень виставляють горизонтально, спираючи одним кінцем на трубу, і вимірюють зазор під другим кінцем. Зазор дорівнює ухилу, помноженому на довжину рівня.",
+    "pl": "Zwykła poziomica pokazuje tylko poziom. Aby sprawdzić spadek, poziomicę ustawia się poziomo, opierając jednym końcem o rurę, i mierzy szczelinę pod drugim końcem. Szczelina równa się spadkowi pomnożonemu przez długość poziomicy.",
+    "en": "An ordinary level shows only horizontal. To check a slope, hold the level horizontal with one end resting on the pipe and measure the gap under the other end. The gap equals the slope times the length of the level."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-06-level.svg",
+   "caption": {
+    "uk": "Рівень 600 мм на трубі з ухилом 1 %: бульбашка посередині, під нижнім кінцем — 6 мм. Ухил на рисунку збільшено.",
+    "pl": "Poziomica 600 mm na rurze ze spadkiem 1 %: pęcherzyk na środku, pod niższym końcem — 6 mm. Spadek na rysunku powiększony.",
+    "en": "A 600 mm level on a pipe at 1 % slope: bubble centred, 6 mm gap under the low end. The slope in the figure is exaggerated."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Рівень 600 мм: 1 % → 6 мм, 2 % → 12 мм, 0,5 % → 3 мм.",
+     "pl": "Poziomica 600 mm: 1 % → 6 mm, 2 % → 12 mm, 0,5 % → 3 mm.",
+     "en": "600 mm level: 1 % → 6 mm, 2 % → 12 mm, 0.5 % → 3 mm."
+    },
+    {
+     "uk": "Рівень 1000 мм: зазор у мм дорівнює ухилу в мм/м.",
+     "pl": "Poziomica 1000 mm: szczelina w mm równa się spadkowi w mm/m.",
+     "en": "1000 mm level: the gap in mm equals the slope in mm/m."
+    },
+    {
+     "uk": "Інклінометр або цифровий рівень показує кут: 1 % ≈ 0,57°.",
+     "pl": "Inklinometr lub poziomica cyfrowa pokazuje kąt: 1 % ≈ 0,57°.",
+     "en": "An inclinometer or digital level reads the angle: 1 % ≈ 0.57°."
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Виміряти ухил труби телефоном (градуси та відсотки)",
+    "pl": "Zmierz spadek rury telefonem (stopnie i procenty)",
+    "en": "Measure the pipe slope with the phone (degrees and percent)"
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.slope",
+   "text": {
+    "uk": "Перевести ухил між %, мм/м і градусами та порахувати падіння («Перепад висоти h»). Запис 1:n переведіть самі: 1:n = 100 / n %.",
+    "pl": "Przelicz spadek między %, mm/m i stopniami oraz oblicz obniżenie („Różnica wysokości h”). Zapis 1:n przelicz sam: 1:n = 100 / n %.",
+    "en": "Convert slope between %, mm/m and degrees and work out the fall ('Height drop h'). Convert 1:n yourself: 1:n = 100 / n %."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ухил 0,5 % — це лише 0,29°. Похибка 0,1° на телефоні чи дешевому інклінометрі вже дає близько 1,7 мм на метр, тобто третину такого ухилу. Перед виміром калібруйте прилад на рівній поверхні, а малі ухили перевіряйте рулеткою від нівелірної лінії (лазер, гідрорівень) на довгій базі.",
+    "pl": "Spadek 0,5 % to tylko 0,29°. Błąd 0,1° w telefonie lub tanim inklinometrze daje już ok. 1,7 mm na metr, czyli jedną trzecią takiego spadku. Przed pomiarem skalibruj przyrząd na równej powierzchni, a małe spadki sprawdzaj miarką od linii niwelacyjnej (laser, wężowa poziomica) na długiej bazie.",
+    "en": "A 0.5 % slope is only 0.29°. An error of 0.1° on a phone or a cheap inclinometer already means about 1.7 mm per metre — a third of that slope. Calibrate the instrument on a level surface before measuring, and check small slopes with a tape from a reference line (laser, water level) over a long base."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Завжди уточнюйте напрямок ухилу: на ізометрії його показують стрілкою. Ухил «не в той бік» на дренажі означає повторний монтаж.",
+    "pl": "Zawsze sprawdzaj kierunek spadku: na izometrii pokazuje się go strzałką. Spadek „w złą stronę” na odwodnieniu oznacza ponowny montaż.",
+    "en": "Always confirm the direction of fall: the isometric shows it with an arrow. A drain sloped the wrong way means re-doing the work."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "сідловий різ",
+     "pl": "cięcie siodłowe",
+     "en": "saddle (fish-mouth) cut"
+    },
+    {
+     "uk": "магістраль / відгалуження",
+     "pl": "rura główna / odgałęzienie",
+     "en": "header / branch"
+    },
+    {
+     "uk": "ухил",
+     "pl": "spadek",
+     "en": "slope (fall)"
+    },
+    {
+     "uk": "падіння",
+     "pl": "obniżenie",
+     "en": "fall (drop)"
+    },
+    {
+     "uk": "відмітка",
+     "pl": "rzędna",
+     "en": "elevation (EL)"
+    },
+    {
+     "uk": "рівень / інклінометр",
+     "pl": "poziomica / inklinometr",
+     "en": "spirit level / inclinometer"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Рівнопрохідне відгалуження DN100 на DN100. Яка найбільша глибина сідлового вирізу?",
+    "pl": "Odgałęzienie równoprzelotowe DN100 na DN100. Jaka jest największa głębokość wycięcia siodłowego?",
+    "en": "Equal branch DN100 on DN100. What is the maximum depth of the saddle cut?"
+   },
+   "options": [
+    {
+     "uk": "Радіус труби, 57,2 мм",
+     "pl": "Promień rury, 57,2 mm",
+     "en": "The pipe radius, 57.2 mm"
+    },
+    {
+     "uk": "Діаметр труби, 114,3 мм",
+     "pl": "Średnica rury, 114,3 mm",
+     "en": "The pipe diameter, 114.3 mm"
+    },
+    {
+     "uk": "Близько 8,6 мм",
+     "pl": "Około 8,6 mm",
+     "en": "About 8.6 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "При φ = 90° і r = R: h = R − √(R² − R²) = R. Бічні стінки патрубка доходять до рівня осі магістралі.",
+    "pl": "Przy φ = 90° i r = R: h = R − √(R² − R²) = R. Boczne ścianki króćca dochodzą do poziomu osi rury głównej.",
+    "en": "At φ = 90° with r = R: h = R − √(R² − R²) = R. The branch side walls reach down to the header centreline."
+   }
+  },
+  {
+   "q": {
+    "uk": "Ухил 2 %. Скільки це мм на метр і в записі 1:n?",
+    "pl": "Spadek 2 %. Ile to mm na metr i w zapisie 1:n?",
+    "en": "A 2 % slope. What is it in mm per metre and as 1:n?"
+   },
+   "options": [
+    {
+     "uk": "2 мм/м, 1:200",
+     "pl": "2 mm/m, 1:200",
+     "en": "2 mm/m, 1:200"
+    },
+    {
+     "uk": "20 мм/м, 1:20",
+     "pl": "20 mm/m, 1:20",
+     "en": "20 mm/m, 1:20"
+    },
+    {
+     "uk": "20 мм/м, 1:50",
+     "pl": "20 mm/m, 1:50",
+     "en": "20 mm/m, 1:50"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "мм/м = 2 × 10 = 20; n = 100 / 2 = 50.",
+    "pl": "mm/m = 2 × 10 = 20; n = 100 / 2 = 50.",
+    "en": "mm/m = 2 × 10 = 20; n = 100 / 2 = 50."
+   }
+  },
+  {
+   "q": {
+    "uk": "Лінія 12,5 м з ухилом 1:100. Яке падіння?",
+    "pl": "Linia 12,5 m ze spadkiem 1:100. Jakie jest obniżenie?",
+    "en": "A 12.5 m line at 1:100. What is the fall?"
+   },
+   "options": [
+    {
+     "uk": "12,5 мм",
+     "pl": "12,5 mm",
+     "en": "12.5 mm"
+    },
+    {
+     "uk": "125 мм",
+     "pl": "125 mm",
+     "en": "125 mm"
+    },
+    {
+     "uk": "1250 мм",
+     "pl": "1250 mm",
+     "en": "1250 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1:100 = 10 мм/м, 12,5 × 10 = 125 мм.",
+    "pl": "1:100 = 10 mm/m, 12,5 × 10 = 125 mm.",
+    "en": "1:100 = 10 mm/m, 12.5 × 10 = 125 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Рівень 600 мм стоїть горизонтально на трубі з ухилом 1 %. Який зазор під нижнім кінцем?",
+    "pl": "Poziomica 600 mm stoi poziomo na rurze ze spadkiem 1 %. Jaka jest szczelina pod niższym końcem?",
+    "en": "A 600 mm level is held horizontal on a pipe at 1 % slope. What is the gap under the low end?"
+   },
+   "options": [
+    {
+     "uk": "6 мм",
+     "pl": "6 mm",
+     "en": "6 mm"
+    },
+    {
+     "uk": "1 мм",
+     "pl": "1 mm",
+     "en": "1 mm"
+    },
+    {
+     "uk": "10 мм",
+     "pl": "10 mm",
+     "en": "10 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "600 × 1 / 100 = 6 мм. 10 мм було б на рівні довжиною 1 м.",
+    "pl": "600 × 1 / 100 = 6 mm. 10 mm byłoby przy poziomicy o długości 1 m.",
+    "en": "600 × 1 / 100 = 6 mm. 10 mm would be on a 1 m level."
+   }
+  }
+ ]
+}

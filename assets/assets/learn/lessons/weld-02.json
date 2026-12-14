@@ -1,0 +1,434 @@
+{
+ "id": "weld-02",
+ "title": {
+  "uk": "Співвісність і перпендикулярність",
+  "pl": "Współosiowość i prostopadłość",
+  "en": "Alignment and squareness"
+ },
+ "summary": {
+  "uk": "Перевірка 90° косинцем, правило двох отворів, рівень на фланці і трубі, збирання фланця з відводом.",
+  "pl": "Sprawdzanie 90° kątownikiem, zasada dwóch otworów, poziomica na kołnierzu i rurze, składanie kołnierza z kolanem.",
+  "en": "Checking 90° with a square, the two-hole rule, using a level on flanges and pipes, fitting a flange to an elbow."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Правильний розмір — це ще не все. Деталі мають стояти під правильними кутами: фланець перпендикулярно до труби, отвори фланця — в правильному положенні, площини відводів — як на кресленні. Помилка в 1° на фланці дає перекіс, який потім не стягнеш болтами.",
+    "pl": "Właściwy wymiar to jeszcze nie wszystko. Elementy muszą stać pod właściwymi kątami: kołnierz prostopadle do rury, otwory kołnierza we właściwym położeniu, płaszczyzny kolan jak na rysunku. Błąd 1° na kołnierzu daje przekoszenie, którego potem nie ściągnie się śrubami.",
+    "en": "The right length is not everything. Parts must also sit at the right angles: the flange square to the pipe, the bolt holes in the right position, elbow planes as on the drawing. A 1° error on a flange gives a misalignment that bolts will not pull out."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перевірка 90° косинцем",
+    "pl": "Sprawdzanie 90° kątownikiem",
+    "en": "Checking 90° with a square"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-02-square.svg",
+   "caption": {
+    "uk": "Перевірка перпендикулярності фланця до труби. Косинець прикладають короткою стороною до дзеркала фланця, довга сторона йде вздовж труби. Відстані a1 і a2 від косинця до труби мають бути однакові.",
+    "pl": "Sprawdzanie prostopadłości kołnierza do rury. Kątownik przykłada się krótszym ramieniem do lica kołnierza, dłuższe ramię biegnie wzdłuż rury. Odległości a1 i a2 od kątownika do rury muszą być jednakowe.",
+    "en": "Checking that a flange is square to the pipe. Place the short leg of the square against the flange face with the long leg along the pipe. The distances a1 and a2 from the square to the pipe must be equal."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Перевіряйте у двох положеннях, повернутих на 90° (наприклад, зверху і збоку). Одне положення покаже перекіс лише в одній площині.",
+    "pl": "Sprawdzaj w dwóch położeniach obróconych o 90° (np. z góry i z boku). Jedno położenie pokaże przekoszenie tylko w jednej płaszczyźnie.",
+    "en": "Check in two positions 90° apart (e.g. top and side). One position only shows tilt in one plane."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: наскільки перекошений фланець",
+    "pl": "Przykład: jak bardzo przekoszony jest kołnierz",
+    "en": "Example: how far out of square is the flange"
+   },
+   "given": [
+    {
+     "uk": "Фланець 6\" клас 150, OD = 279 мм",
+     "pl": "Kołnierz 6\" klasy 150, OD = 279 mm",
+     "en": "6\" Class 150 flange, OD = 279 mm"
+    },
+    {
+     "uk": "Відстань між точками виміру вздовж труби 400 мм",
+     "pl": "Odległość między punktami pomiaru wzdłuż rury 400 mm",
+     "en": "Distance between measuring points along the pipe 400 mm"
+    },
+    {
+     "uk": "Виміряно a1 = 30.0 мм, a2 = 31.5 мм",
+     "pl": "Zmierzono a1 = 30,0 mm, a2 = 31,5 mm",
+     "en": "Measured a1 = 30.0 mm, a2 = 31.5 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Різниця: 31.5 − 30.0 = 1.5 мм на 400 мм",
+     "pl": "Różnica: 31,5 − 30,0 = 1,5 mm na 400 mm",
+     "en": "Difference: 31.5 − 30.0 = 1.5 mm over 400 mm"
+    },
+    {
+     "uk": "Кут: arctan(1.5 / 400) ≈ 0.21°",
+     "pl": "Kąt: arctan(1,5 / 400) ≈ 0,21°",
+     "en": "Angle: arctan(1.5 / 400) ≈ 0.21°"
+    },
+    {
+     "uk": "Перекіс по дзеркалу: 279 × 1.5 / 400 ≈ 1.0 мм",
+     "pl": "Przekoszenie na licu: 279 × 1,5 / 400 ≈ 1,0 mm",
+     "en": "Tilt across the face: 279 × 1.5 / 400 ≈ 1.0 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Дзеркало перекошене приблизно на **1 мм** по діаметру (0.2°). Типовий допуск — близько 0.8 мм (див. урок «Допуски і контроль спулу»), тож цей фланець поза допуском: розріжте прихватки і виправте. Остаточно діє допуск зі специфікації.",
+    "pl": "Lico jest przekoszone o ok. **1 mm** na średnicy (0,2°). Typowa tolerancja to ok. 0,8 mm (patrz lekcja „Tolerancje i kontrola spoola”), więc ten kołnierz jest poza tolerancją: rozciąć sczepy i poprawić. Ostatecznie obowiązuje tolerancja ze specyfikacji.",
+    "en": "The face is out by about **1 mm** across its diameter (0.2°). A typical tolerance is about 0.8 mm (see the lesson on spool tolerances), so this flange is out: cut the tacks and correct it. The specification tolerance always governs."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Правило «двох отворів»",
+    "pl": "Zasada „dwóch otworów”",
+    "en": "The two-hole rule"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Якщо на кресленні не вказано інше, отвори фланця розташовують **симетрично відносно головних осей**: вертикальна і горизонтальна осі проходять між двома отворами, а не через отвір. Англійською це називають «two-holing» або «straddling the centrelines».",
+    "pl": "Jeżeli rysunek nie mówi inaczej, otwory kołnierza rozmieszcza się **symetrycznie względem głównych osi**: oś pionowa i pozioma przechodzą między dwoma otworami, a nie przez otwór. Po angielsku nazywa się to „two-holing” lub „straddling the centrelines”.",
+    "en": "Unless the drawing says otherwise, flange bolt holes are set **symmetrically about the principal centrelines**: the vertical and horizontal centrelines pass between two holes, not through a hole. This is called “two-holing” or “straddling the centrelines”."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-02-two-hole.svg",
+   "caption": {
+    "uk": "Ліворуч правильно: осі проходять між отворами. Праворуч неправильно: отвори лежать на осях. Такий фланець не з’єднається з обладнанням чи іншим фланцем, змонтованим за правилом.",
+    "pl": "Po lewej poprawnie: osie przechodzą między otworami. Po prawej błędnie: otwory leżą na osiach. Taki kołnierz nie połączy się z urządzeniem ani z innym kołnierzem zamontowanym według zasady.",
+    "en": "Left, correct: the centrelines pass between holes. Right, wrong: holes lie on the centrelines. Such a flange will not mate with equipment or with another flange fitted to the rule."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "α = 180° / n",
+   "where": [
+    {
+     "uk": "α — кут від осі до найближчого отвору",
+     "pl": "α — kąt od osi do najbliższego otworu",
+     "en": "α — angle from the centreline to the nearest hole"
+    },
+    {
+     "uk": "n — кількість отворів (4 → 45°, 8 → 22.5°, 12 → 15°)",
+     "pl": "n — liczba otworów (4 → 45°, 8 → 22,5°, 12 → 15°)",
+     "en": "n — number of holes (4 → 45°, 8 → 22.5°, 12 → 15°)"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: перевірка двох отворів рулеткою",
+    "pl": "Przykład: sprawdzenie dwóch otworów taśmą",
+    "en": "Example: checking two-holing with a tape"
+   },
+   "given": [
+    {
+     "uk": "Фланець 4\" клас 150: 8 отворів, BC = 190.5 мм",
+     "pl": "Kołnierz 4\" klasy 150: 8 otworów, BC = 190,5 mm",
+     "en": "4\" Class 150 flange: 8 holes, BC = 190.5 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "α = 180° / 8 = 22.5°",
+     "pl": "α = 180° / 8 = 22,5°",
+     "en": "α = 180° / 8 = 22.5°"
+    },
+    {
+     "uk": "Відстань від центру отвору до вертикальної осі: (190.5 / 2) × sin 22.5° = 95.25 × 0.383 = 36.5 мм",
+     "pl": "Odległość środka otworu od osi pionowej: (190,5 / 2) × sin 22,5° = 95,25 × 0,383 = 36,5 mm",
+     "en": "Distance from the hole centre to the vertical centreline: (190.5 / 2) × sin 22.5° = 95.25 × 0.383 = 36.5 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Обидва верхні отвори мають бути на **36.5 мм** ліворуч і праворуч від вертикальної осі (між їхніми центрами 73 мм).",
+    "pl": "Oba górne otwory muszą być **36,5 mm** w lewo i w prawo od osi pionowej (między ich środkami 73 mm).",
+    "en": "Both top holes must be **36.5 mm** left and right of the vertical centreline (73 mm between their centres)."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Фланці до насосів, апаратів і клапанів орієнтують за отворами відповідного патрубка обладнання. Якщо на кресленні є примітка про поворот отворів — вона має перевагу над загальним правилом.",
+    "pl": "Kołnierze do pomp, aparatów i zaworów orientuje się według otworów odpowiedniego króćca urządzenia. Jeżeli na rysunku jest uwaga o obrocie otworów, ma ona pierwszeństwo przed zasadą ogólną.",
+    "en": "Flanges that mate with pumps, vessels and valves are oriented to the holes of the matching nozzle. If the drawing has a note about rotated holes, it overrides the general rule."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Рівень на фланці і трубі",
+    "pl": "Poziomica na kołnierzu i rurze",
+    "en": "Using a level on flanges and pipes"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-02-level.svg",
+   "caption": {
+    "uk": "Ліворуч: рівень лежить на двох штифтах у верхніх отворах — якщо бульбашка по центру, отвори стоять за правилом двох отворів. Праворуч: рівень приставлений вертикально до дзеркала фланця на горизонтальній трубі — дзеркало має бути вертикальним.",
+    "pl": "Po lewej: poziomica leży na dwóch trzpieniach w górnych otworach — jeżeli pęcherzyk jest na środku, otwory są ustawione według zasady dwóch otworów. Po prawej: poziomica przyłożona pionowo do lica kołnierza na poziomej rurze — lico musi być pionowe.",
+    "en": "Left: the level rests on two pins in the top holes — if the bubble is centred, the holes straddle the centreline. Right: the level held vertically against the face of a flange on a horizontal pipe — the face must be plumb."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Спочатку виставте по рівню саму трубу: на горизонтальній ділянці рівень лежить на трубі вздовж осі.",
+     "pl": "Najpierw wypoziomuj samą rurę: na odcinku poziomym poziomica leży na rurze wzdłuż osi.",
+     "en": "First level the pipe itself: on a horizontal run, lay the level on the pipe along its axis."
+    },
+    {
+     "uk": "Потім перевірте дзеркало фланця: на горизонтальній трубі — по вертикалі, на вертикальній трубі — по горизонталі у двох напрямках під 90°.",
+     "pl": "Potem sprawdź lico kołnierza: na rurze poziomej — w pionie, na rurze pionowej — w poziomie w dwóch kierunkach pod 90°.",
+     "en": "Then check the flange face: on a horizontal pipe it must be plumb; on a vertical pipe it must be level in two directions 90° apart."
+    },
+    {
+     "uk": "Положення отворів перевіряйте рівнем на двох штифтах або спеціальним фланцевим рівнем.",
+     "pl": "Położenie otworów sprawdzaj poziomicą na dwóch trzpieniach lub specjalną poziomicą kołnierzową.",
+     "en": "Check the hole position with a level on two pins or a dedicated flange level."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Перевірте сам рівень: прикладіть, запам’ятайте показ, розверніть на 180° на тому самому місці і прикладіть знову. Якщо покази різні, рівень (або датчик телефону) потребує калібрування.",
+    "pl": "Sprawdź samą poziomicę: przyłóż, zapamiętaj wskazanie, obróć o 180° w tym samym miejscu i przyłóż ponownie. Jeżeli wskazania się różnią, poziomica (lub czujnik telefonu) wymaga kalibracji.",
+    "en": "Check the level itself: take a reading, turn it 180° on the same spot and read again. If the readings differ, the level (or the phone sensor) needs calibrating."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Рівень IZO: покладіть телефон на трубу або приставте до дзеркала фланця, щоб побачити нахил у градусах.",
+    "pl": "Poziomica IZO: połóż telefon na rurze lub przyłóż do lica kołnierza, aby zobaczyć nachylenie w stopniach.",
+    "en": "IZO level: lay the phone on the pipe or hold it against the flange face to read the tilt in degrees."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як виставити фланець на відвід",
+    "pl": "Jak ustawić kołnierz na kolanie",
+    "en": "Fitting a flange to an elbow"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/weld-02-elbow-flange.svg",
+   "caption": {
+    "uk": "Збирання «відвід + фланець». Горизонтальну ділянку виставляють по рівню, потім фланець на вертикальному кінці: дзеркало горизонтальне в обох напрямках, тобто під 90° до осі цього кінця.",
+    "pl": "Składanie „kolano + kołnierz”. Odcinek poziomy ustawia się poziomicą, potem kołnierz na pionowym końcu: lico poziome w obu kierunkach, czyli pod 90° do osi tego końca.",
+    "en": "Fitting an elbow and flange. Level the horizontal leg first, then the flange on the vertical end: its face must be level in both directions, i.e. at 90° to that leg’s centreline."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Відцентруйте фланець на відводі: однаковий зазор і зміщення кромок по колу.",
+     "pl": "Wyśrodkuj kołnierz na kolanie: jednakowy odstęp i przesunięcie krawędzi na obwodzie.",
+     "en": "Centre the flange on the elbow: even gap and hi-lo all round."
+    },
+    {
+     "uk": "Розверніть фланець так, щоб площина відводу проходила між двома отворами (правило двох отворів), якщо креслення не вимагає іншого.",
+     "pl": "Obróć kołnierz tak, aby płaszczyzna kolana przechodziła między dwoma otworami (zasada dwóch otworów), jeżeli rysunek nie wymaga inaczej.",
+     "en": "Rotate the flange so the plane of the elbow passes between two holes (two-hole rule), unless the drawing says otherwise."
+    },
+    {
+     "uk": "Прихопіть одну точку, перевірте рівень і отвори, далі прихоплюйте навпроти. Остаточно перевірте після всіх прихваток.",
+     "pl": "Sczep w jednym punkcie, sprawdź poziom i otwory, dalej sczepiaj naprzeciwko. Ostatecznie sprawdź po wszystkich sczepach.",
+     "en": "Tack one point, check the level and holes, then tack opposite. Check again after all tacks."
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "tool": "protractor",
+   "text": {
+    "uk": "Транспортир IZO: виміряйте кут між трубою і фланцем або кут повороту відводу.",
+    "pl": "Kątomierz IZO: zmierz kąt między rurą a kołnierzem lub kąt obrotu kolana.",
+    "en": "IZO protractor: measure the angle between pipe and flange or the roll angle of an elbow."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "косинець",
+     "pl": "kątownik",
+     "en": "square"
+    },
+    {
+     "uk": "рівень",
+     "pl": "poziomica",
+     "en": "spirit level"
+    },
+    {
+     "uk": "дзеркало фланця",
+     "pl": "lico kołnierza",
+     "en": "flange face"
+    },
+    {
+     "uk": "правило двох отворів",
+     "pl": "zasada dwóch otworów",
+     "en": "two-hole rule"
+    },
+    {
+     "uk": "перпендикулярність",
+     "pl": "prostopadłość",
+     "en": "squareness"
+    },
+    {
+     "uk": "штифт",
+     "pl": "trzpień",
+     "en": "pin"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Як мають стояти отвори фланця з 8 отворами, якщо креслення нічого не вказує?",
+    "pl": "Jak powinny być ustawione otwory kołnierza z 8 otworami, jeżeli rysunek nic nie mówi?",
+    "en": "How should the holes of an 8-hole flange be set if the drawing says nothing?"
+   },
+   "options": [
+    {
+     "uk": "Один отвір строго вгорі на вертикальній осі",
+     "pl": "Jeden otwór dokładnie u góry na osi pionowej",
+     "en": "One hole exactly at the top on the vertical centreline"
+    },
+    {
+     "uk": "Осі проходять між отворами, отвори під 22.5° від осі",
+     "pl": "Osie przechodzą między otworami, otwory pod 22,5° od osi",
+     "en": "Centrelines pass between holes, holes at 22.5° from the centreline"
+    },
+    {
+     "uk": "Будь-як, болти все одно підійдуть",
+     "pl": "Dowolnie, śruby i tak wejdą",
+     "en": "Any way, the bolts will fit anyway"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Загальне правило — «два отвори»: α = 180° / 8 = 22.5°.",
+    "pl": "Zasada ogólna — „dwa otwory”: α = 180° / 8 = 22,5°.",
+    "en": "The general rule is two-holing: α = 180° / 8 = 22.5°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому перпендикулярність фланця перевіряють у двох положеннях косинця?",
+    "pl": "Dlaczego prostopadłość kołnierza sprawdza się w dwóch położeniach kątownika?",
+    "en": "Why is flange squareness checked with the square in two positions?"
+   },
+   "options": [
+    {
+     "uk": "Одне положення показує перекіс лише в одній площині",
+     "pl": "Jedno położenie pokazuje przekoszenie tylko w jednej płaszczyźnie",
+     "en": "One position only shows tilt in one plane"
+    },
+    {
+     "uk": "Щоб усереднити похибку рулетки",
+     "pl": "Aby uśrednić błąd taśmy",
+     "en": "To average out tape errors"
+    },
+    {
+     "uk": "Так вимагає зварник",
+     "pl": "Tak wymaga spawacz",
+     "en": "The welder demands it"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Фланець може бути перекошений угору-вниз або вліво-вправо; потрібні дві перевірки під 90°.",
+    "pl": "Kołnierz może być przekoszony w górę-dół lub w lewo-prawo; potrzebne są dwa sprawdzenia pod 90°.",
+    "en": "A flange can tilt up/down or left/right; two checks 90° apart are needed."
+   }
+  },
+  {
+   "q": {
+    "uk": "Фланець з 12 отворами: який кут від вертикальної осі до найближчого отвору?",
+    "pl": "Kołnierz z 12 otworami: jaki jest kąt od osi pionowej do najbliższego otworu?",
+    "en": "A 12-hole flange: what is the angle from the vertical centreline to the nearest hole?"
+   },
+   "options": [
+    {
+     "uk": "15°",
+     "pl": "15°",
+     "en": "15°"
+    },
+    {
+     "uk": "30°",
+     "pl": "30°",
+     "en": "30°"
+    },
+    {
+     "uk": "22.5°",
+     "pl": "22,5°",
+     "en": "22.5°"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "α = 180° / 12 = 15°. Кут між сусідніми отворами — 30°.",
+    "pl": "α = 180° / 12 = 15°. Kąt między sąsiednimi otworami — 30°.",
+    "en": "α = 180° / 12 = 15°. The angle between neighbouring holes is 30°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Як перевірити, чи правильно показує рівень?",
+    "pl": "Jak sprawdzić, czy poziomica wskazuje poprawnie?",
+    "en": "How do you check that a level reads correctly?"
+   },
+   "options": [
+    {
+     "uk": "Порівняти з рівнем колеги",
+     "pl": "Porównać z poziomicą kolegi",
+     "en": "Compare with a colleague’s level"
+    },
+    {
+     "uk": "Виміряти, розвернути на 180° на тому ж місці і виміряти ще раз",
+     "pl": "Zmierzyć, obrócić o 180° w tym samym miejscu i zmierzyć ponownie",
+     "en": "Read it, turn it 180° on the same spot and read again"
+    },
+    {
+     "uk": "Струснути",
+     "pl": "Potrząsnąć",
+     "en": "Shake it"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Якщо після розвороту показ інший, похибка самого рівня — половина різниці.",
+    "pl": "Jeżeli po obrocie wskazanie jest inne, błąd samej poziomicy to połowa różnicy.",
+    "en": "If the reading changes after turning, the level’s own error is half the difference."
+   }
+  }
+ ]
+}

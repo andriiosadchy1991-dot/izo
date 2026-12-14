@@ -1,0 +1,508 @@
+{
+ "id": "fit-02",
+ "title": {
+  "uk": "Трійники, переходи, врізки",
+  "pl": "Trójniki, zwężki, odgałęzienia",
+  "en": "Tees, reducers and branches"
+ },
+ "summary": {
+  "uk": "Розміри трійників і переходів за ASME B16.9, коли ставити ексцентричний перехід і як роблять врізки.",
+  "pl": "Wymiary trójników i zwężek wg ASME B16.9, kiedy stosować zwężkę mimośrodową i jak wykonuje się odgałęzienia.",
+  "en": "Tee and reducer dimensions to ASME B16.9, when to use an eccentric reducer and how branches are made."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Трійник",
+    "pl": "Trójnik",
+    "en": "The tee"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Трійник** — фасонна деталь для відгалуження: прохід (run) і відгалуження (branch). Якщо всі три кінці одного діаметра, це **рівнопрохідний трійник**. Якщо відгалуження менше — **перехідний трійник** (reducing tee).",
+    "pl": "**Trójnik** to kształtka do wykonania odgałęzienia: przelot (run) i odgałęzienie (branch). Jeżeli wszystkie trzy końce mają tę samą średnicę, jest to **trójnik równoprzelotowy**. Jeżeli odgałęzienie jest mniejsze — **trójnik redukcyjny** (reducing tee).",
+    "en": "A **tee** is a fitting for a branch: it has a run and a branch. If all three ends are the same size, it is an **equal (straight) tee**. If the branch is smaller, it is a **reducing tee**."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-02-tee.svg",
+   "caption": {
+    "uk": "Рівнопрохідний трійник: C — від центру (оранжева точка) до торця проходу, M — від центру до торця відгалуження. Для рівного трійника C = M.",
+    "pl": "Trójnik równoprzelotowy: C — od środka (pomarańczowy punkt) do czoła przelotu, M — od środka do czoła odgałęzienia. Dla trójnika równoprzelotowego C = M.",
+    "en": "Equal tee: C is from the centre (orange point) to the end of the run, M is from the centre to the end of the branch. For an equal tee, C = M."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Центр трійника — це робоча точка, перетин осей проходу і відгалуження. Як і для відводу, від розмірів з креслення віднімають C або M залежно від того, в якому напрямку йде труба.",
+    "pl": "Środek trójnika to punkt roboczy, przecięcie osi przelotu i odgałęzienia. Tak jak dla kolana, od wymiarów z rysunku odejmuje się C albo M, zależnie od kierunku, w którym idzie rura.",
+    "en": "The centre of the tee is the working point, where the run and branch centrelines cross. As with an elbow, you subtract C or M from the drawing dimensions, depending on which direction the pipe leaves the tee."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-02-reducing-tee.svg",
+   "caption": {
+    "uk": "Перехідний трійник: розмір C такий самий, як у рівного трійника того ж діаметра проходу, а M зазвичай менший. Точне M беріть з таблиці виробника або ASME B16.9.",
+    "pl": "Trójnik redukcyjny: wymiar C jest taki sam jak w trójniku równoprzelotowym o tej samej średnicy przelotu, a M jest zwykle mniejszy. Dokładne M należy wziąć z tabeli producenta lub ASME B16.9.",
+    "en": "Reducing tee: C is the same as for an equal tee of the same run size, while M is usually smaller. Take the exact M from the maker’s table or ASME B16.9."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "NPS",
+    "DN",
+    {
+     "uk": "C = M, мм",
+     "pl": "C = M, mm",
+     "en": "C = M, mm"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     "25",
+     "38"
+    ],
+    [
+     "1 1/2",
+     "40",
+     "57"
+    ],
+    [
+     "2",
+     "50",
+     "64"
+    ],
+    [
+     "3",
+     "80",
+     "86"
+    ],
+    [
+     "4",
+     "100",
+     "105"
+    ],
+    [
+     "6",
+     "150",
+     "143"
+    ],
+    [
+     "8",
+     "200",
+     "178"
+    ],
+    [
+     "10",
+     "250",
+     "216"
+    ],
+    [
+     "12",
+     "300",
+     "254"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Переходи: концентричний і ексцентричний",
+    "pl": "Zwężki: koncentryczna i mimośrodowa",
+    "en": "Reducers: concentric and eccentric"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Перехід** з’єднує труби різних діаметрів. У **концентричного** переходу осі обох кінців збігаються. У **ексцентричного** — одна твірна пряма (плоска сторона), а осі зміщені на e = (D − d)/2.",
+    "pl": "**Zwężka** łączy rury o różnych średnicach. W **zwężce koncentrycznej** osie obu końców się pokrywają. W **zwężce mimośrodowej** jedna tworząca jest prosta (płaska strona), a osie są przesunięte o e = (D − d)/2.",
+    "en": "A **reducer** joins pipes of different sizes. On a **concentric** reducer the centrelines of both ends coincide. On an **eccentric** reducer one side is straight (the flat side) and the centrelines are offset by e = (D − d)/2."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-02-reducers.svg",
+   "caption": {
+    "uk": "Ліворуч концентричний перехід (CONC), праворуч ексцентричний (ECC) з плоскою стороною зверху (FOT). H — будівельна довжина переходу, e — зміщення осей.",
+    "pl": "Po lewej zwężka koncentryczna (CONC), po prawej mimośrodowa (ECC) z płaską stroną u góry (FOT). H — długość zabudowy zwężki, e — przesunięcie osi.",
+    "en": "Left: concentric reducer (CONC). Right: eccentric reducer (ECC) with the flat side on top (FOT). H is the reducer length, e is the centreline offset."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**FOT (flat on top)** — плоска сторона зверху. Обов’язково на всмоктуванні насоса: у верхній частині не збирається повітря.",
+     "pl": "**FOT (flat on top)** — płaska strona u góry. Obowiązkowo na ssaniu pompy: w górnej części nie gromadzi się powietrze.",
+     "en": "**FOT (flat on top)** — flat side up. Required on pump suction: no air can collect at the top."
+    },
+    {
+     "uk": "**FOB (flat on bottom)** — плоска сторона знизу. Застосовують на естакадах, щоб низ труби (BOP) був на одному рівні для опор, і там, де лінію треба повністю дренувати.",
+     "pl": "**FOB (flat on bottom)** — płaska strona u dołu. Stosuje się na estakadach, aby spód rury (BOP) był na jednym poziomie dla podpór, oraz tam, gdzie linię trzeba całkowicie odwodnić.",
+     "en": "**FOB (flat on bottom)** — flat side down. Used on pipe racks so the bottom of pipe (BOP) stays at one level for the supports, and where the line must drain completely."
+    },
+    {
+     "uk": "На вертикальних ділянках і на нагнітанні насоса зазвичай ставлять концентричні переходи.",
+     "pl": "Na odcinkach pionowych i na tłoczeniu pompy zwykle montuje się zwężki koncentryczne.",
+     "en": "On vertical runs and on pump discharge, concentric reducers are normally used."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-02-pump-suction.svg",
+   "caption": {
+    "uk": "Всмоктування насоса. Зверху правильно: FOT, повітря проходить у насос разом з потоком. Знизу неправильно: FOB, під верхньою стінкою утворюється повітряний мішок (червоне), що призводить до кавітації і пошкодження насоса.",
+    "pl": "Ssanie pompy. U góry poprawnie: FOT, powietrze przechodzi do pompy razem z przepływem. U dołu błędnie: FOB, pod górną ścianką tworzy się poduszka powietrzna (czerwone), co prowadzi do kawitacji i uszkodzenia pompy.",
+    "en": "Pump suction. Top, correct: FOT, any air is carried into the pump with the flow. Bottom, wrong: FOB, an air pocket forms under the top wall (red), causing cavitation and pump damage."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ексцентричний перехід легко змонтувати перевернутим. Перед прихваткою перевірте за кресленням, де має бути плоска сторона (FOT/FOB), і перевірте її рівнем.",
+    "pl": "Zwężkę mimośrodową łatwo zamontować odwrotnie. Przed sczepieniem sprawdź na rysunku, gdzie ma być płaska strona (FOT/FOB), i sprawdź ją poziomicą.",
+    "en": "An eccentric reducer is easy to fit upside down. Before tacking, check on the drawing where the flat side must be (FOT/FOB) and check it with a level."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Перехід (NPS)",
+     "pl": "Zwężka (NPS)",
+     "en": "Reducer (NPS)"
+    },
+    {
+     "uk": "H, мм",
+     "pl": "H, mm",
+     "en": "H, mm"
+    }
+   ],
+   "rows": [
+    [
+     "2 × 1",
+     "76"
+    ],
+    [
+     "3 × 2",
+     "89"
+    ],
+    [
+     "4 × 3",
+     "102"
+    ],
+    [
+     "6 × 4",
+     "140"
+    ],
+    [
+     "8 × 6",
+     "152"
+    ],
+    [
+     "10 × 8",
+     "178"
+    ],
+    [
+     "12 × 10",
+     "203"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Довжина H за ASME B16.9 залежить від більшого діаметра і однакова для концентричного та ексцентричного переходу.",
+    "pl": "Długość H wg ASME B16.9 zależy od większej średnicy i jest taka sama dla zwężki koncentrycznej i mimośrodowej.",
+    "en": "The length H to ASME B16.9 depends on the large end and is the same for concentric and eccentric reducers."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Приклад: трійник, перехід і відвід в одній лінії",
+    "pl": "Przykład: trójnik, zwężka i kolano w jednej linii",
+    "en": "Example: tee, reducer and elbow in one line"
+   },
+   "given": [
+    {
+     "uk": "Від центру трійника 6\" до робочої точки відводу 4\" LR 90° на кресленні 700 мм",
+     "pl": "Od środka trójnika 6\" do punktu roboczego kolana 4\" LR 90° na rysunku 700 mm",
+     "en": "From the centre of a 6\" tee to the working point of a 4\" LR 90° elbow: 700 mm on the drawing"
+    },
+    {
+     "uk": "Перехід 6 × 4 приварюється прямо до трійника",
+     "pl": "Zwężka 6 × 4 jest spawana bezpośrednio do trójnika",
+     "en": "A 6 × 4 reducer is welded directly to the tee"
+    },
+    {
+     "uk": "Зазор 3 мм, швів 3 (трійник–перехід, перехід–труба, труба–відвід)",
+     "pl": "Szczelina 3 mm, 3 spoiny (trójnik–zwężka, zwężka–rura, rura–kolano)",
+     "en": "Gap 3 mm, 3 welds (tee–reducer, reducer–pipe, pipe–elbow)"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Трійник 6\": C = 143 мм",
+     "pl": "Trójnik 6\": C = 143 mm",
+     "en": "6\" tee: C = 143 mm"
+    },
+    {
+     "uk": "Перехід 6 × 4: H = 140 мм",
+     "pl": "Zwężka 6 × 4: H = 140 mm",
+     "en": "6 × 4 reducer: H = 140 mm"
+    },
+    {
+     "uk": "Відвід 4\" LR 90°: T = 152 мм",
+     "pl": "Kolano 4\" LR 90°: T = 152 mm",
+     "en": "4\" LR 90° elbow: T = 152 mm"
+    },
+    {
+     "uk": "L = 700 − 143 − 140 − 152 − 3 × 3 = 256 мм",
+     "pl": "L = 700 − 143 − 140 − 152 − 3 × 3 = 256 mm",
+     "en": "L = 700 − 143 − 140 − 152 − 3 × 3 = 256 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Труба 4\" довжиною **256 мм**.",
+    "pl": "Rura 4\" o długości **256 mm**.",
+    "en": "A 4\" pipe **256 mm** long."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Врізки та відгалуження без трійника",
+    "pl": "Wcinki i odgałęzienia bez trójnika",
+    "en": "Branch connections without a tee"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Відгалуження можна зробити без трійника — прямо на трубі. Тип з’єднання завжди визначає специфікація трубопроводу (branch table). Самовільно міняти тип не можна.",
+    "pl": "Odgałęzienie można wykonać bez trójnika — bezpośrednio na rurze. Rodzaj połączenia zawsze określa specyfikacja rurociągu (tabela odgałęzień). Nie wolno samowolnie zmieniać rodzaju.",
+    "en": "A branch can be made without a tee — directly on the pipe. The connection type is always set by the piping specification (branch table). Never change it on your own."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/fit-02-branches.svg",
+   "caption": {
+    "uk": "Чотири типи врізок у розрізі. SET-ON: труба відгалуження стоїть на трубі проходу, отвір дорівнює внутрішньому діаметру. SET-IN: труба вставлена в отвір по зовнішньому діаметру. WOL (weldolet): кована бобишка під стикове зварювання. SOL (sockolet): бобишка з розтрубом під зварювання в розтруб, з зазором g. Червоним — шви.",
+    "pl": "Cztery rodzaje wcinek w przekroju. SET-ON: rura odgałęzienia stoi na rurze przelotowej, otwór równy średnicy wewnętrznej. SET-IN: rura wstawiona w otwór o średnicy zewnętrznej. WOL (weldolet): kuty króciec do spawania doczołowego. SOL (sockolet): króciec z gniazdem do spawania kielichowego, ze szczeliną g. Na czerwono — spoiny.",
+    "en": "Four branch types in section. SET-ON: the branch pipe sits on the run pipe, hole equals the bore. SET-IN: the branch is inserted into a hole the size of its OD. WOL (weldolet): a forged outlet for a butt weld. SOL (sockolet): an outlet with a socket for a socket weld, with gap g. Welds in red."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Weldolet (WOL)** — кована фасонна бобишка (MSS SP-97). Її приварюють до труби проходу швом з повним проплавленням (по фасці бобишки), а трубу відгалуження — стиковим швом до бобишки.",
+     "pl": "**Weldolet (WOL)** — kuty króciec (MSS SP-97). Do rury przelotowej spawa się go spoiną z pełnym przetopem (na ukosowaniu króćca), a rurę odgałęzienia — spoiną doczołową do króćca.",
+     "en": "**Weldolet (WOL)** — a forged outlet (MSS SP-97). It is welded to the run pipe with a full-penetration weld (on its own bevel), and the branch pipe is butt-welded to it."
+    },
+    {
+     "uk": "**Sockolet (SOL)** — те саме, але з розтрубом під зварювання в розтруб, для малих діаметрів. **Threadolet** — з різьбою.",
+     "pl": "**Sockolet (SOL)** — to samo, ale z gniazdem do spawania kielichowego, dla małych średnic. **Threadolet** — z gwintem.",
+     "en": "**Sockolet (SOL)** — the same, but with a socket for a socket weld, for small bores. A **threadolet** is threaded."
+    },
+    {
+     "uk": "**Set-on і set-in** — пряма врізка трубою в трубу. Торець відгалуження вирізають по формі труби проходу («сідло»). За розрахунком може знадобитися накладка (reinforcing pad).",
+     "pl": "**Set-on i set-in** — bezpośrednie wcięcie rury w rurę. Koniec odgałęzienia wycina się według kształtu rury przelotowej („siodło”). Z obliczeń może wynikać potrzeba nakładki wzmacniającej (reinforcing pad).",
+     "en": "**Set-on and set-in** — a direct pipe-to-pipe branch. The branch end is cut to fit the run pipe (a “saddle” or “fish-mouth”). Calculation may require a reinforcing pad."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Висоту врізки на кресленні рахують від осі труби проходу. Для weldolet відстань від осі до торця бобишки береться з каталогу виробника.",
+    "pl": "Wysokość odgałęzienia na rysunku liczy się od osi rury przelotowej. Dla weldoleta odległość od osi do czoła króćca bierze się z katalogu producenta.",
+    "en": "Branch height on the drawing is measured from the run pipe centreline. For a weldolet, the centreline-to-end distance comes from the maker’s catalogue."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.branch",
+   "text": {
+    "uk": "Калькулятор врізки: розгортка «сідла» для відгалуження будь-якого діаметра і кута.",
+    "pl": "Kalkulator odgałęzienia: rozwinięcie „siodła” dla odgałęzienia o dowolnej średnicy i kącie.",
+    "en": "Branch calculator: saddle template for a branch of any size and angle."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "трійник",
+     "pl": "trójnik",
+     "en": "tee"
+    },
+    {
+     "uk": "перехідний трійник",
+     "pl": "trójnik redukcyjny",
+     "en": "reducing tee"
+    },
+    {
+     "uk": "концентричний перехід",
+     "pl": "zwężka koncentryczna",
+     "en": "concentric reducer"
+    },
+    {
+     "uk": "ексцентричний перехід",
+     "pl": "zwężka mimośrodowa",
+     "en": "eccentric reducer"
+    },
+    {
+     "uk": "плоска сторона зверху / знизу",
+     "pl": "płaska strona u góry / u dołu",
+     "en": "flat on top / flat on bottom"
+    },
+    {
+     "uk": "врізка",
+     "pl": "odgałęzienie (wcinka)",
+     "en": "branch connection"
+    },
+    {
+     "uk": "накладка",
+     "pl": "nakładka wzmacniająca",
+     "en": "reinforcing pad"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Який перехід ставлять на горизонтальне всмоктування насоса?",
+    "pl": "Jaką zwężkę montuje się na poziomym ssaniu pompy?",
+    "en": "Which reducer goes on a horizontal pump suction?"
+   },
+   "options": [
+    {
+     "uk": "Концентричний",
+     "pl": "Koncentryczną",
+     "en": "Concentric"
+    },
+    {
+     "uk": "Ексцентричний, плоска сторона зверху (FOT)",
+     "pl": "Mimośrodową, płaska strona u góry (FOT)",
+     "en": "Eccentric, flat on top (FOT)"
+    },
+    {
+     "uk": "Ексцентричний, плоска сторона знизу (FOB)",
+     "pl": "Mimośrodową, płaska strona u dołu (FOB)",
+     "en": "Eccentric, flat on bottom (FOB)"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "FOT не дає утворитися повітряному мішку перед насосом, тому немає кавітації.",
+    "pl": "FOT nie pozwala na powstanie poduszki powietrznej przed pompą, więc nie ma kawitacji.",
+    "en": "FOT prevents an air pocket before the pump, so there is no cavitation."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яке зміщення осей e має ексцентричний перехід 6 × 4 (OD 168.3 і 114.3 мм)?",
+    "pl": "Jakie przesunięcie osi e ma zwężka mimośrodowa 6 × 4 (OD 168,3 i 114,3 mm)?",
+    "en": "What is the centreline offset e of a 6 × 4 eccentric reducer (OD 168.3 and 114.3 mm)?"
+   },
+   "options": [
+    {
+     "uk": "54 мм",
+     "pl": "54 mm",
+     "en": "54 mm"
+    },
+    {
+     "uk": "27 мм",
+     "pl": "27 mm",
+     "en": "27 mm"
+    },
+    {
+     "uk": "140 мм",
+     "pl": "140 mm",
+     "en": "140 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "e = (168.3 − 114.3) / 2 = 27 мм.",
+    "pl": "e = (168,3 − 114,3) / 2 = 27 mm.",
+    "en": "e = (168.3 − 114.3) / 2 = 27 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Від центру трійника 4\" до робочої точки відводу 4\" LR 90° — 500 мм. Зазор 3 мм, 2 шви. Довжина труби?",
+    "pl": "Od środka trójnika 4\" do punktu roboczego kolana 4\" LR 90° jest 500 mm. Szczelina 3 mm, 2 spoiny. Długość rury?",
+    "en": "From the centre of a 4\" tee to the working point of a 4\" LR 90° elbow is 500 mm. Gap 3 mm, 2 welds. Pipe length?"
+   },
+   "options": [
+    {
+     "uk": "237 мм",
+     "pl": "237 mm",
+     "en": "237 mm"
+    },
+    {
+     "uk": "243 мм",
+     "pl": "243 mm",
+     "en": "243 mm"
+    },
+    {
+     "uk": "343 мм",
+     "pl": "343 mm",
+     "en": "343 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "L = 500 − 105 (C трійника) − 152 (відвід) − 2 × 3 = 237 мм.",
+    "pl": "L = 500 − 105 (C trójnika) − 152 (kolano) − 2 × 3 = 237 mm.",
+    "en": "L = 500 − 105 (tee C) − 152 (elbow) − 2 × 3 = 237 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чим set-in відрізняється від set-on?",
+    "pl": "Czym różni się set-in od set-on?",
+    "en": "How does set-in differ from set-on?"
+   },
+   "options": [
+    {
+     "uk": "Set-in — труба відгалуження вставлена в отвір у трубі проходу",
+     "pl": "Set-in — rura odgałęzienia jest wstawiona w otwór w rurze przelotowej",
+     "en": "Set-in — the branch pipe is inserted into a hole in the run pipe"
+    },
+    {
+     "uk": "Set-in — це бобишка з різьбою",
+     "pl": "Set-in to króciec gwintowany",
+     "en": "Set-in is a threaded outlet"
+    },
+    {
+     "uk": "Нічим, це синоніми",
+     "pl": "Niczym, to synonimy",
+     "en": "No difference, they are synonyms"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "У set-on труба стоїть на поверхні труби проходу (отвір = внутрішній діаметр), у set-in — проходить крізь стінку (отвір = зовнішній діаметр).",
+    "pl": "W set-on rura stoi na powierzchni rury przelotowej (otwór = średnica wewnętrzna), w set-in przechodzi przez ściankę (otwór = średnica zewnętrzna).",
+    "en": "In set-on the branch sits on the run surface (hole = bore); in set-in it passes through the wall (hole = OD)."
+   }
+  }
+ ]
+}

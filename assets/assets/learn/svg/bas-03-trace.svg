@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+<rect x="14" y="16" width="74" height="96" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2"/>
+<text x="51" y="36" font-size="14" fill="#1F2933" text-anchor="middle" font-weight="bold">3.1</text>
+<text x="51" y="52" font-size="10" fill="#1F2933" text-anchor="middle">EN 10204</text>
+<line x1="24" y1="64" x2="78" y2="64" stroke="#9CA3AF" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="72" x2="78" y2="72" stroke="#9CA3AF" stroke-width="1" stroke-linecap="round"/>
+<line x1="24" y1="80" x2="78" y2="80" stroke="#9CA3AF" stroke-width="1" stroke-linecap="round"/>
+<text x="51" y="100" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">4A7731</text>
+<line x1="96" y1="64" x2="122" y2="64" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="126,64 119,66.5 119,61.5" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130" y="50" width="216" height="28" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<text x="238" y="69" font-size="12" fill="#D97706" text-anchor="middle" font-weight="bold">4A7731</text>
+<line x1="130" y1="92" x2="346" y2="92" stroke="#1D4ED8" stroke-width="1" stroke-linecap="round"/>
+<polygon points="346,92 340,94.1 340,89.9" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="130,92 136,89.9 136,94.1" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238" y="89.8" font-size="11" fill="#1D4ED8" text-anchor="middle">6000</text>
+<line x1="210" y1="44" x2="210" y2="84" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="286" y1="44" x2="286" y2="84" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="340" y1="44" x2="340" y2="84" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+<line x1="238" y1="104" x2="238" y2="128" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="238,132 235.6,125 240.4,125" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="100" y="140" width="80" height="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<text x="140" y="158" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">4A7731</text>
+<rect x="196" y="140" width="76" height="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<text x="234" y="158" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">4A7731</text>
+<rect x="288" y="140" width="60" height="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<text x="318" y="158" font-size="11" fill="#D97706" text-anchor="middle" font-weight="bold">4A7731</text>
+<line x1="140" y1="176" x2="140" y2="196" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="140,200 137.6,193 142.4,193" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84" y="204" width="112" height="26" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="4"/>
+<text x="140" y="222" font-size="11" fill="#1F2933" text-anchor="middle" font-weight="bold">SP-02 / 4A7731</text>
+</svg>

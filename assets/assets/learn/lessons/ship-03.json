@@ -1,0 +1,505 @@
+{
+ "id": "ship-03",
+ "title": {
+  "uk": "Секції, блоки та етапи монтажу",
+  "pl": "Sekcje, bloki i etapy wyposażania",
+  "en": "Sections, blocks and outfitting stages"
+ },
+ "summary": {
+  "uk": "Як судно збирають з блоків, навіщо спули мають монтажні шви і вставки, і як працювати в тісних місцях.",
+  "pl": "Jak statek składa się z bloków, po co spoolom spoiny montażowe i wstawki oraz jak pracować w ciasnych miejscach.",
+  "en": "How a ship is built from blocks, why spools have field welds and closing pieces, and how to work in tight spaces."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Сучасне судно не будують «з нуля» на стапелі. Його збирають із великих готових частин — **секцій** і **блоків**. Їх зварюють і оснащують у цеху, а потім кран ставить їх на місце в доку чи на стапелі.",
+    "pl": "Nowoczesnego statku nie buduje się „od zera” na pochylni. Składa się go z dużych gotowych części — **sekcji** i **bloków**. Spawa się je i wyposaża w hali, a potem dźwig stawia je na miejsce w doku lub na pochylni.",
+    "en": "A modern ship is not built “from scratch” on the berth. It is assembled from large prefabricated parts — **sections** and **blocks**. They are welded and outfitted in the shop, then a crane sets them in place in the dock or on the berth."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Поділ судна на блоки",
+    "pl": "Podział statku na bloki",
+    "en": "Dividing the ship into blocks"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-03-blocks.svg",
+   "caption": {
+    "uk": "Судно, поділене на блоки (червоні штрихові лінії — монтажні стики блоків). Номери блоків умовні; кожна верф має свою систему. Блок 131 (сірий) займає від Fr 60 до Fr 80 і має власні креслення.",
+    "pl": "Statek podzielony na bloki (czerwone linie przerywane — styki montażowe bloków). Numery bloków są przykładowe; każda stocznia ma własny system. Blok 131 (szary) obejmuje od Fr 60 do Fr 80 i ma własne rysunki.",
+    "en": "A ship divided into blocks (red dashed lines — block erection joints). Block numbers are examples; every yard has its own system. Block 131 (grey) runs from Fr 60 to Fr 80 and has its own drawings."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Межа між блоками — **монтажний стик** (англ. erection joint або block butt). На ньому корпусники зварюють обшивку і набір уже на судні. Усе, що перетинає цей стик, зокрема труби, з'єднують в останню чергу.",
+    "pl": "Granica między blokami to **styk montażowy** (ang. erection joint, block butt). Na nim kadłubowcy spawają poszycie i wiązania już na statku. Wszystko, co przechodzi przez ten styk, w tym rury, łączy się na końcu.",
+    "en": "The boundary between blocks is the **erection joint** (block butt). Here the hull workers weld the plating and structure on board. Everything that crosses this joint, including pipes, is connected last."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Етапи монтажу труб",
+    "pl": "Etapy montażu rur",
+    "en": "Pipe outfitting stages"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-03-stages.svg",
+   "caption": {
+    "uk": "1 — попередній монтаж у блоці: блок лежить догори дном, труби (синя і помаранчева) монтують над палубою «зверху вниз», зручно і безпечно. 2 — блок перевертають і кран ставить його на судно. 3 — монтаж на борту: між блоками ставлять замикальні вставки (чорні) і зварюють монтажні шви (червоні).",
+    "pl": "1 — wstępny montaż w bloku: blok leży odwrócony, rury (niebieska i pomarańczowa) montuje się nad pokładem „z góry”, wygodnie i bezpiecznie. 2 — blok obraca się i dźwig stawia go na statku. 3 — montaż na statku: między blokami wstawia się wstawki zamykające (czarne) i spawa spoiny montażowe (czerwone).",
+    "en": "1 — pre-outfitting in the block: the block lies upside down and pipes (blue and orange) are fitted above the deck, working downhand — easy and safe. 2 — the block is turned over and the crane sets it on the ship. 3 — on-board outfitting: closing pieces (black) are fitted between blocks and field welds (red) are made."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Попередній монтаж у блоці** (pre-outfitting): труби, опори, прохідники ставлять ще в цеху. Роботи там швидше, безпечніше і якісніше, ніж на судні.",
+     "pl": "**Wyposażanie wstępne w bloku** (pre-outfitting): rury, podpory, przejścia montuje się jeszcze w hali. Praca jest tam szybsza, bezpieczniejsza i lepszej jakości niż na statku.",
+     "en": "**Pre-outfitting in the block**: pipes, supports and penetrations are installed in the shop. Work there is faster, safer and of better quality than on board."
+    },
+    {
+     "uk": "**Монтаж блоку на судні** (erection): блок ставлять і зварюють з сусідніми.",
+     "pl": "**Montaż bloku na statku** (erection): blok stawia się i spawa z sąsiednimi.",
+     "en": "**Block erection**: the block is set in place and welded to its neighbours."
+    },
+    {
+     "uk": "**Монтаж на борту** (on-board outfitting): з'єднання труб через стики блоків, великі труби й обладнання, підгонка, потім випробування.",
+     "pl": "**Wyposażanie na statku** (on-board outfitting): łączenie rur przez styki bloków, duże rury i urządzenia, pasowanie, potem próby.",
+     "en": "**On-board outfitting**: connecting pipes across block joints, large pipes and equipment, final fitting, then testing."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Монтажні шви і замикальні вставки",
+    "pl": "Spoiny montażowe i wstawki zamykające",
+    "en": "Field welds and closing pieces"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-03-joint.svg",
+   "caption": {
+    "uk": "Червона штрихова лінія — стик блоків A і B. 1 — спули обох блоків закінчуються, наприклад, за 300 мм від стику; між ними на борту ставлять замикальну вставку C і зварюють два монтажні шви FW. 2 — спул має припуск +50 мм (помаранчевий): на борту його приміряють, розмічають, відрізають зайве, знімають фаску і зварюють шов FFW.",
+    "pl": "Czerwona linia przerywana — styk bloków A i B. 1 — spoole obu bloków kończą się np. 300 mm od styku; między nimi na statku wstawia się wstawkę zamykającą C i spawa dwie spoiny montażowe FW. 2 — spool ma naddatek +50 mm (pomarańczowy): na statku przymierza się go, trasuje, odcina nadmiar, ukosuje i spawa spoinę FFW.",
+    "en": "Red dashed line — joint between blocks A and B. 1 — the spools of both blocks end, for example, 300 mm from the joint; on board a closing piece C is fitted between them and two field welds FW are made. 2 — a spool has +50 mm extra length (orange): on board it is offered up, marked, cut, bevelled and welded with a field-fit weld FFW."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Блоки ніколи не стають ідеально: зварювальна усадка і допуски монтажу дають розбіжність у кілька міліметрів, іноді більше. Тому труби не роблять «встик» через межу блоку. Залишають відстань від стику, а розрив закривають **замикальною вставкою** (closing piece, loose piece), яку міряють і виготовляють по місцю.",
+    "pl": "Bloki nigdy nie stają idealnie: skurcz spawalniczy i tolerancje montażu dają odchyłkę kilku milimetrów, czasem większą. Dlatego rur nie robi się „na styk” przez granicę bloku. Zostawia się odstęp od styku, a przerwę zamyka **wstawką zamykającą** (closing piece, loose piece), mierzoną i wykonywaną na miejscu.",
+    "en": "Blocks never land perfectly: welding shrinkage and erection tolerances give a few millimetres of mismatch, sometimes more. So pipes are not made to meet exactly across a block joint. They stop short of the joint, and the gap is closed by a **closing piece** (loose piece) that is measured and made on site."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**FW** (field weld) — монтажний шов, який зварюють на судні, без припуску.",
+     "pl": "**FW** (field weld) — spoina montażowa wykonywana na statku, bez naddatku.",
+     "en": "**FW** (field weld) — a weld made on board, no extra length."
+    },
+    {
+     "uk": "**FFW** (field fit weld) — монтажний шов із припуском: кінець спула довший (наприклад, +50 мм) і обрізається по місцю.",
+     "pl": "**FFW** (field fit weld) — spoina montażowa z naddatkiem: koniec spoola jest dłuższy (np. +50 mm) i przycinany na miejscu.",
+     "en": "**FFW** (field fit weld) — a field weld with extra length: the spool end is longer (e.g. +50 mm) and cut to fit on site."
+    },
+    {
+     "uk": "**Loose piece** — окремий елемент, що постачається не привареним (коліно, вставка) для підгонки на місці.",
+     "pl": "**Loose piece** — luźny element dostarczany nieprzyspawany (kolano, wstawka) do dopasowania na miejscu.",
+     "en": "**Loose piece** — a separate item supplied unwelded (elbow, pipe piece) to be fitted on site."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Довжина замикальної вставки",
+    "pl": "Długość wstawki zamykającej",
+    "en": "Length of a closing piece"
+   },
+   "given": [
+    {
+     "uk": "Блоки зварені. Між торцями двох спулів по осі труби — 612 мм.",
+     "pl": "Bloki zespawane. Między czołami dwóch spooli w osi rury — 612 mm.",
+     "en": "The blocks are welded. Between the ends of the two spools along the pipe axis: 612 mm."
+    },
+    {
+     "uk": "Зазор у корені шва за WPS — 2 мм на кожен шов.",
+     "pl": "Odstęp w grani spoiny wg WPS — 2 mm na każdą spoinę.",
+     "en": "Root gap per the WPS: 2 mm per weld."
+    },
+    {
+     "uk": "Осі труб співвісні (без зміщення).",
+     "pl": "Osie rur są współosiowe (bez przesunięcia).",
+     "en": "The pipe axes are aligned (no offset)."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Два шви → два зазори: 2 × 2 = 4 мм.",
+     "pl": "Dwie spoiny → dwa odstępy: 2 × 2 = 4 mm.",
+     "en": "Two welds → two gaps: 2 × 2 = 4 mm."
+    },
+    {
+     "uk": "Довжина вставки: 612 − 4 = 608 мм.",
+     "pl": "Długość wstawki: 612 − 4 = 608 mm.",
+     "en": "Piece length: 612 − 4 = 608 mm."
+    },
+    {
+     "uk": "Перед різанням ще раз виміряйте в двох площинах (згори і збоку), щоб переконатися в співвісності.",
+     "pl": "Przed cięciem zmierz jeszcze raz w dwóch płaszczyznach (z góry i z boku), żeby potwierdzić współosiowość.",
+     "en": "Before cutting, measure again in two planes (top and side) to confirm alignment."
+    }
+   ],
+   "answer": {
+    "uk": "Вставка 608 мм з фасками на обох кінцях. Якщо осі зміщені, вставка буде косою — розрахуйте її як зміщення (offset).",
+    "pl": "Wstawka 608 mm z ukosowaniem na obu końcach. Jeśli osie są przesunięte, wstawka będzie ukośna — policz ją jak odsadzkę (offset).",
+    "en": "A 608 mm piece bevelled at both ends. If the axes are offset, the piece will be angled — calculate it as an offset."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.offset",
+   "text": {
+    "uk": "Якщо кінці спулів не на одній осі, вставку роблять як зміщення з двома відводами. Калькулятор зміщення IZO за величиною зміщення і вибраним кутом відводів порахує довжину різу вставки.",
+    "pl": "Jeśli końce spooli nie leżą w jednej osi, wstawkę wykonuje się jako odsadzkę z dwoma kolanami. Kalkulator odsadzki IZO na podstawie wielkości przesunięcia i wybranego kąta kolan policzy długość cięcia wstawki.",
+    "en": "If the spool ends are not on one axis, the piece is made as an offset with two elbows. Given the offset and the chosen elbow angle, the IZO offset calculator works out the cut length of the piece."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Креслення блоку",
+    "pl": "Rysunek bloku",
+    "en": "The block drawing"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Креслення блоку (block outfitting drawing) показує лише те, що монтують у цьому блоці. На ньому шукайте:",
+    "pl": "Rysunek wyposażenia bloku (block outfitting drawing) pokazuje tylko to, co montuje się w tym bloku. Szukaj na nim:",
+    "en": "A block outfitting drawing shows only what is installed in that block. Look for:"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "номер блоку і межі по шпангоутах (наприклад, Fr 60–Fr 80), палубах і бортах;",
+     "pl": "numeru bloku i granic według wręgów (np. Fr 60–Fr 80), pokładów i burt;",
+     "en": "the block number and its limits in frames (e.g. Fr 60–Fr 80), decks and sides;"
+    },
+    {
+     "uk": "напрямок погляду кожного виду (у ніс, у корму, згори, знизу) — особливо якщо блок монтують догори дном;",
+     "pl": "kierunku patrzenia każdego widoku (na dziób, na rufę, z góry, z dołu) — szczególnie gdy blok montuje się odwrócony;",
+     "en": "the viewing direction of each view (forward, aft, from above, from below) — especially if the block is outfitted upside down;"
+    },
+    {
+     "uk": "номери спулів, опор і прохідників та їхні координати (Fr, CL, BL);",
+     "pl": "numerów spooli, podpór i przejść oraz ich współrzędnych (Fr, CL, BL);",
+     "en": "spool, support and penetration numbers and their coordinates (Fr, CL, BL);"
+    },
+    {
+     "uk": "позначки «монтувати на борту», FW/FFW, loose pieces;",
+     "pl": "oznaczeń „montaż na statku”, FW/FFW, loose pieces;",
+     "en": "“fit on board” notes, FW/FFW and loose pieces;"
+    },
+    {
+     "uk": "ревізію креслення — працюйте тільки з чинною.",
+     "pl": "rewizji rysunku — pracuj tylko z aktualną.",
+     "en": "the drawing revision — work only to the current one."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Робота в тісних місцях",
+    "pl": "Praca w ciasnych miejscach",
+    "en": "Working in tight spaces"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-03-manhole.svg",
+   "caption": {
+    "uk": "Лаз у флорі 600 × 400 мм (масштаб). Фланець DN 150 PN 16 (зовнішній діаметр 285 мм, синій) проходить. Фланець DN 300 PN 16 (460 мм, червоний) не пролізе.",
+    "pl": "Właz w denniku 600 × 400 mm (w skali). Kołnierz DN 150 PN 16 (średnica zewnętrzna 285 mm, niebieski) przejdzie. Kołnierz DN 300 PN 16 (460 mm, czerwony) nie przejdzie.",
+    "en": "A 600 × 400 mm manhole in a floor (to scale). A DN 150 PN 16 flange (outside diameter 285 mm, blue) passes through. A DN 300 PN 16 flange (460 mm, red) does not."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Подвійне дно, кофердами й піки — тісні відсіки з доступом через лази. Перш ніж нести спул, перевірте, чи пройде найбільша його частина (фланець, коліно, трійник) крізь найменший лаз на шляху. Великі спули заносять у блок до того, як його закриють.",
+    "pl": "Dno podwójne, koferdamy i skrajniki to ciasne przestrzenie z dostępem przez włazy. Zanim poniesiesz spool, sprawdź, czy jego największa część (kołnierz, kolano, trójnik) przejdzie przez najmniejszy właz na drodze. Duże spoole wnosi się do bloku, zanim zostanie zamknięty.",
+    "en": "Double bottoms, cofferdams and peaks are tight spaces reached through manholes. Before carrying a spool in, check that its largest part (flange, elbow, tee) will pass through the smallest manhole on the way. Large spools are put into the block before it is closed."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Чи пролізе спул крізь лаз",
+    "pl": "Czy spool przejdzie przez właz",
+    "en": "Will the spool pass the manhole"
+   },
+   "given": [
+    {
+     "uk": "Лаз 600 × 400 мм.",
+     "pl": "Właz 600 × 400 mm.",
+     "en": "Manhole 600 × 400 mm."
+    },
+    {
+     "uk": "Спул DN 150 з фланцями PN 16 (D = 285 мм) і спул DN 300 з фланцями PN 16 (D = 460 мм), фланці за EN 1092-1.",
+     "pl": "Spool DN 150 z kołnierzami PN 16 (D = 285 mm) i spool DN 300 z kołnierzami PN 16 (D = 460 mm), kołnierze wg EN 1092-1.",
+     "en": "A DN 150 spool with PN 16 flanges (D = 285 mm) and a DN 300 spool with PN 16 flanges (D = 460 mm), flanges to EN 1092-1."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Порівнюємо діаметр фланця з меншим розміром лазу: 285 < 400 — проходить.",
+     "pl": "Porównujemy średnicę kołnierza z mniejszym wymiarem włazu: 285 < 400 — przechodzi.",
+     "en": "Compare the flange diameter with the smaller manhole dimension: 285 < 400 — it passes."
+    },
+    {
+     "uk": "460 > 400 — прямо не проходить. Нахилом інколи вдається провести короткий спул, але на це не розраховують: перевір заздалегідь (шаблоном або на кресленні).",
+     "pl": "460 > 400 — prosto nie przejdzie. Pochylając, czasem da się przeprowadzić krótki spool, ale nie można na to liczyć: sprawdź wcześniej (szablonem lub na rysunku).",
+     "en": "460 > 400 — it will not pass straight. A short spool can sometimes be tilted through, but do not count on it: check in advance (with a template or on the drawing)."
+    }
+   ],
+   "answer": {
+    "uk": "Спул DN 150 можна заносити через лаз. Спул DN 300 треба поставити в блок до закриття або узгодити поділ на частини.",
+    "pl": "Spool DN 150 można wnieść przez właz. Spool DN 300 trzeba wstawić do bloku przed zamknięciem albo uzgodnić podział na części.",
+    "en": "The DN 150 spool can go in through the manhole. The DN 300 spool must be placed in the block before it is closed, or a split must be agreed."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Танки, подвійне дно, кофердами — замкнені простори. Там може бракувати кисню або бути шкідливі гази. Не входьте без дозволу на роботу (permit), заміру газу, вентиляції і спостерігача біля входу. Зварювання і різання там — тільки з окремим дозволом на вогневі роботи.",
+    "pl": "Zbiorniki, dno podwójne, koferdamy to przestrzenie zamknięte. Może tam brakować tlenu albo być szkodliwe gazy. Nie wchodź bez pozwolenia na pracę (permit), pomiaru gazów, wentylacji i asekuranta przy wejściu. Spawanie i cięcie tam — tylko z osobnym pozwoleniem na prace pożarowo niebezpieczne.",
+    "en": "Tanks, double bottoms and cofferdams are confined spaces. There may be too little oxygen or harmful gases. Do not enter without a work permit, a gas test, ventilation and a standby person at the entrance. Welding and cutting there only with a separate hot work permit."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "секція / блок",
+     "pl": "sekcja / blok",
+     "en": "section / block"
+    },
+    {
+     "uk": "монтажний стик блоків",
+     "pl": "styk montażowy bloków",
+     "en": "erection joint, block butt"
+    },
+    {
+     "uk": "попередній монтаж у блоці",
+     "pl": "wyposażanie wstępne w bloku",
+     "en": "pre-outfitting"
+    },
+    {
+     "uk": "монтаж на борту",
+     "pl": "wyposażanie na statku",
+     "en": "on-board outfitting"
+    },
+    {
+     "uk": "монтажний шов",
+     "pl": "spoina montażowa",
+     "en": "field weld (FW)"
+    },
+    {
+     "uk": "шов із припуском",
+     "pl": "spoina z naddatkiem",
+     "en": "field fit weld (FFW)"
+    },
+    {
+     "uk": "замикальна вставка",
+     "pl": "wstawka zamykająca",
+     "en": "closing piece, loose piece"
+    },
+    {
+     "uk": "лаз",
+     "pl": "właz",
+     "en": "manhole"
+    },
+    {
+     "uk": "замкнений простір",
+     "pl": "przestrzeń zamknięta",
+     "en": "confined space"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Навіщо спули, що перетинають стик блоків, закінчують не доходячи до стику?",
+    "pl": "Po co spoole przechodzące przez styk bloków kończy się przed stykiem?",
+    "en": "Why do spools crossing a block joint stop short of it?"
+   },
+   "options": [
+    {
+     "uk": "Щоб зекономити трубу",
+     "pl": "Żeby zaoszczędzić rurę",
+     "en": "To save pipe"
+    },
+    {
+     "uk": "Бо блоки стають з похибкою, і розрив закривають вставкою, виміряною по місцю",
+     "pl": "Bo bloki stają z odchyłką, a przerwę zamyka się wstawką mierzoną na miejscu",
+     "en": "Because blocks land with some mismatch, and the gap is closed with a piece measured on site"
+    },
+    {
+     "uk": "Бо так легше фарбувати",
+     "pl": "Bo tak łatwiej malować",
+     "en": "Because it is easier to paint"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Усадка і допуски монтажу дають розбіжність. Вставка, виміряна після зварювання блоків, її компенсує.",
+    "pl": "Skurcz i tolerancje montażu dają odchyłkę. Wstawka mierzona po zespawaniu bloków ją kompensuje.",
+    "en": "Shrinkage and erection tolerances cause mismatch. A piece measured after the blocks are welded compensates for it."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що означає FFW на ізометрії?",
+    "pl": "Co oznacza FFW na izometrii?",
+    "en": "What does FFW mean on an isometric?"
+   },
+   "options": [
+    {
+     "uk": "Шов, виконаний у цеху",
+     "pl": "Spoina wykonana w hali",
+     "en": "A shop weld"
+    },
+    {
+     "uk": "Монтажний шов із припуском на підгонку",
+     "pl": "Spoina montażowa z naddatkiem do pasowania",
+     "en": "A field weld with extra length for fitting"
+    },
+    {
+     "uk": "Фланцеве з'єднання",
+     "pl": "Połączenie kołnierzowe",
+     "en": "A flanged joint"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "FFW — field fit weld: кінець спула довший і обрізається по місцю на борту.",
+    "pl": "FFW — field fit weld: koniec spoola jest dłuższy i przycina się go na miejscu na statku.",
+    "en": "FFW — field fit weld: the spool end is longer and is cut to fit on board."
+   }
+  },
+  {
+   "q": {
+    "uk": "Між торцями спулів 845 мм, зазор у корені 3 мм на шов. Яка довжина вставки?",
+    "pl": "Między czołami spooli 845 mm, odstęp w grani 3 mm na spoinę. Jaka jest długość wstawki?",
+    "en": "845 mm between spool ends, root gap 3 mm per weld. What is the piece length?"
+   },
+   "options": [
+    {
+     "uk": "842 мм",
+     "pl": "842 mm",
+     "en": "842 mm"
+    },
+    {
+     "uk": "839 мм",
+     "pl": "839 mm",
+     "en": "839 mm"
+    },
+    {
+     "uk": "851 мм",
+     "pl": "851 mm",
+     "en": "851 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Два шви: 2 × 3 = 6 мм. 845 − 6 = 839 мм.",
+    "pl": "Dwie spoiny: 2 × 3 = 6 mm. 845 − 6 = 839 mm.",
+    "en": "Two welds: 2 × 3 = 6 mm. 845 − 6 = 839 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому труби часто монтують у блоці, коли він лежить догори дном?",
+    "pl": "Dlaczego rury często montuje się w bloku, gdy leży odwrócony?",
+    "en": "Why are pipes often installed in a block while it lies upside down?"
+   },
+   "options": [
+    {
+     "uk": "Так вимагає клас",
+     "pl": "Tak wymaga towarzystwo klasyfikacyjne",
+     "en": "Class requires it"
+    },
+    {
+     "uk": "Труби під палубою стають доступні зверху — робота зручніша, швидша і безпечніша",
+     "pl": "Rury pod pokładem stają się dostępne z góry — praca jest wygodniejsza, szybsza i bezpieczniejsza",
+     "en": "Pipes under the deck become reachable from above — work is easier, faster and safer"
+    },
+    {
+     "uk": "Щоб вода стікала",
+     "pl": "Żeby woda spływała",
+     "en": "So that water drains"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "У перевернутому блоці стеля стає підлогою: менше роботи над головою і на риштуваннях.",
+    "pl": "W odwróconym bloku sufit staje się podłogą: mniej pracy nad głową i na rusztowaniach.",
+    "en": "In an inverted block the ceiling becomes the floor: less overhead work and less scaffolding."
+   }
+  },
+  {
+   "q": {
+    "uk": "Що обов'язково перед входом у танк подвійного дна?",
+    "pl": "Co jest obowiązkowe przed wejściem do zbiornika dna podwójnego?",
+    "en": "What is mandatory before entering a double-bottom tank?"
+   },
+   "options": [
+    {
+     "uk": "Тільки ліхтарик",
+     "pl": "Tylko latarka",
+     "en": "Only a torch"
+    },
+    {
+     "uk": "Дозвіл на роботу, замір газу, вентиляція і спостерігач біля входу",
+     "pl": "Pozwolenie na pracę, pomiar gazów, wentylacja i asekurant przy wejściu",
+     "en": "A work permit, gas test, ventilation and a standby person at the entrance"
+    },
+    {
+     "uk": "Нічого, якщо робота коротка",
+     "pl": "Nic, jeśli praca jest krótka",
+     "en": "Nothing if the job is short"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Замкнений простір може бути смертельно небезпечним навіть для короткої роботи.",
+    "pl": "Przestrzeń zamknięta może być śmiertelnie niebezpieczna nawet przy krótkiej pracy.",
+    "en": "A confined space can be deadly even for a short job."
+   }
+  }
+ ]
+}

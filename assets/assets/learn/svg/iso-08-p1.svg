@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170">
+<line x1="17" y1="59" x2="17" y2="101" stroke="#1F2933" stroke-width="5" stroke-linecap="butt"/>
+<rect x="17" y="67" width="43" height="26" fill="#FDE7C8" stroke="#1F2933" stroke-width="1.3" rx="0"/>
+<rect x="67" y="67" width="186" height="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.3" rx="0"/>
+<text x="160" y="77" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1F2933" font-weight="bold">1</text>
+<rect x="260" y="67" width="80" height="26" fill="#FDE7C8" stroke="#1F2933" stroke-width="1.3" rx="0"/>
+<line x1="8" y1="80" x2="346" y2="80" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="6 3 1 3"/>
+<line x1="14" y1="60" x2="14" y2="24" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="340" y1="60" x2="340" y2="24" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="14" y1="28" x2="340" y2="28" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="14,28 20.5,25.5 20.5,30.5" fill="#1D4ED8"/>
+<polygon points="340,28 333.5,30.5 333.5,25.5" fill="#1D4ED8"/>
+<text x="177" y="24.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">2000</text>
+<line x1="14" y1="96" x2="14" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="60" y1="96" x2="60" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="14" y1="116" x2="60" y2="116" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="14,116 20.5,113.5 20.5,118.5" fill="#1D4ED8"/>
+<polygon points="60,116 53.5,118.5 53.5,113.5" fill="#1D4ED8"/>
+<text x="37" y="127.8" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">76.2</text>
+<text x="63.5" y="138" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#DC2626" font-weight="bold">3</text>
+<line x1="63.5" y1="127" x2="63.5" y2="98" stroke="#DC2626" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="67" y1="96" x2="67" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="253" y1="96" x2="253" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="67" y1="116" x2="253" y2="116" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="67,116 73.5,113.5 73.5,118.5" fill="#1D4ED8"/>
+<polygon points="253,116 246.5,118.5 246.5,113.5" fill="#1D4ED8"/>
+<text x="160" y="127.8" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">1765.4</text>
+<text x="256.5" y="138" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#DC2626" font-weight="bold">3</text>
+<line x1="256.5" y1="127" x2="256.5" y2="98" stroke="#DC2626" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="260" y1="96" x2="260" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="340" y1="96" x2="340" y2="120" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="260" y1="116" x2="340" y2="116" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="260,116 266.5,113.5 266.5,118.5" fill="#1D4ED8"/>
+<polygon points="340,116 333.5,118.5 333.5,113.5" fill="#1D4ED8"/>
+<text x="300" y="127.8" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">152.4</text>
+</svg>

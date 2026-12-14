@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190">
+<rect x="24" y="72" width="60" height="26" fill="#FDE7C8" stroke="#1F2933" stroke-width="1.4" rx="0"/>
+<rect x="276" y="72" width="60" height="26" fill="#FDE7C8" stroke="#1F2933" stroke-width="1.4" rx="0"/>
+<rect x="92" y="72" width="176" height="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.4" rx="0"/>
+<line x1="18" y1="85" x2="342" y2="85" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="6 3 1 3"/>
+<circle cx="24" cy="85" r="4" fill="none" stroke="#D97706" stroke-width="1.6"/>
+<circle cx="336" cy="85" r="4" fill="none" stroke="#D97706" stroke-width="1.6"/>
+<text x="54" y="81" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1F2933" font-weight="bold">T</text>
+<text x="306" y="81" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1F2933" font-weight="bold">T</text>
+<text x="180" y="81" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#1F2933" font-weight="bold">L</text>
+<line x1="24" y1="79" x2="24" y2="30" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="336" y1="79" x2="336" y2="30" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="24" y1="34" x2="336" y2="34" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="24,34 30.5,31.5 30.5,36.5" fill="#1D4ED8"/>
+<polygon points="336,34 329.5,36.5 329.5,31.5" fill="#1D4ED8"/>
+<text x="180" y="30.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">C = 1500</text>
+<line x1="24" y1="101" x2="24" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="84" y1="101" x2="84" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="84" y1="101" x2="84" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="92" y1="101" x2="92" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="92" y1="101" x2="92" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="268" y1="101" x2="268" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="268" y1="101" x2="268" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="276" y1="101" x2="276" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="276" y1="101" x2="276" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="336" y1="101" x2="336" y2="147" stroke="#1D4ED8" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="24" y1="135" x2="84" y2="135" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="24,135 30.5,132.5 30.5,137.5" fill="#1D4ED8"/>
+<polygon points="84,135 77.5,137.5 77.5,132.5" fill="#1D4ED8"/>
+<text x="54" y="131.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">152.4</text>
+<line x1="92" y1="135" x2="268" y2="135" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="92,135 98.5,132.5 98.5,137.5" fill="#1D4ED8"/>
+<polygon points="268,135 261.5,137.5 261.5,132.5" fill="#1D4ED8"/>
+<text x="180" y="131.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">L = 1189</text>
+<line x1="276" y1="135" x2="336" y2="135" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="276,135 282.5,132.5 282.5,137.5" fill="#1D4ED8"/>
+<polygon points="336,135 329.5,137.5 329.5,132.5" fill="#1D4ED8"/>
+<text x="306" y="131.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">152.4</text>
+<text x="88" y="165" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#DC2626" font-weight="bold">3</text>
+<line x1="88" y1="155" x2="88" y2="139" stroke="#DC2626" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="272" y="165" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#DC2626" font-weight="bold">3</text>
+<line x1="272" y1="155" x2="272" y2="139" stroke="#DC2626" stroke-width="0.8" stroke-linecap="butt"/>
+</svg>

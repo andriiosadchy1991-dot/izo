@@ -1,0 +1,476 @@
+{
+ "id": "ship-01",
+ "title": {
+  "uk": "Будова судна для монтажника трубопроводів",
+  "pl": "Budowa statku dla montera rurociągów",
+  "en": "Ship structure for the pipe fitter"
+ },
+ "summary": {
+  "uk": "Корпус, подвійне дно, шпангоути, палуби та перебірки — що це і чому монтажник має це знати.",
+  "pl": "Kadłub, dno podwójne, wręgi, pokłady i grodzie — co to jest i dlaczego monter musi to znać.",
+  "en": "Hull, double bottom, frames, decks and bulkheads — what they are and why a fitter must know them."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "На верфі креслення труб прив'язані не до стін і підлоги, а до елементів корпусу: шпангоутів, палуб, перебірок. Щоб знайти місце монтажу і не пошкодити конструкцію, треба знати, як влаштоване судно.",
+    "pl": "Na stoczni rysunki rurociągów nie odnoszą się do ścian i podłogi, tylko do elementów kadłuba: wręgów, pokładów, grodzi. Żeby znaleźć miejsce montażu i nie uszkodzić konstrukcji, trzeba znać budowę statku.",
+    "en": "On a shipyard, pipe drawings are not tied to walls and floors but to parts of the hull: frames, decks and bulkheads. To find the installation position and not damage the structure, you need to know how a ship is built."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Судно збоку: основні частини",
+    "pl": "Statek z boku: główne części",
+    "en": "The ship from the side: main parts"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-01-profile.svg",
+   "caption": {
+    "uk": "1 — зовнішня обшивка корпусу; 2 — кіль; 3 — настил другого дна (під ним подвійне дно); 4 — головна палуба; 5 — поперечна перебірка; 6 — машинне відділення (сіре); 7 — надбудова; 8 — ніс; 9 — корма. Внизу — шкала шпангоутів від Fr 0 (AP) до носа. BL — основна лінія, AP і FP — кормовий і носовий перпендикуляри.",
+    "pl": "1 — poszycie zewnętrzne kadłuba; 2 — stępka; 3 — dno wewnętrzne (pod nim dno podwójne); 4 — pokład główny; 5 — gródź poprzeczna; 6 — maszynownia (szara); 7 — nadbudówka; 8 — dziób; 9 — rufa. Na dole — skala wręgów od Fr 0 (AP) w stronę dziobu. BL — linia podstawowa, AP i FP — pion rufowy i dziobowy.",
+    "en": "1 — shell plating; 2 — keel; 3 — tank top (double bottom below it); 4 — main deck; 5 — transverse bulkhead; 6 — engine room (grey); 7 — superstructure; 8 — bow; 9 — stern. Bottom: frame scale from Fr 0 (AP) towards the bow. BL — baseline; AP and FP — aft and forward perpendiculars."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Корпус** — це водонепроникна «коробка» з листів (обшивка) і набору (балки, що тримають листи). **Ніс** — передня частина судна, **корма** — задня. **Кіль** — найнижчий поздовжній елемент посередині днища, «хребет» судна.",
+    "pl": "**Kadłub** to wodoszczelna „skrzynia” z blach (poszycie) i wiązań (belki, które usztywniają blachy). **Dziób** to przednia część statku, **rufa** — tylna. **Stępka** to najniższy wzdłużny element w środku dna, „kręgosłup” statku.",
+    "en": "The **hull** is a watertight “box” made of plates (shell plating) and framing (members that stiffen the plates). The **bow** is the front of the ship, the **stern** is the back. The **keel** is the lowest longitudinal member along the middle of the bottom — the ship's backbone."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Машинне відділення** (engine room) зазвичай у кормовій частині. Тут найбільше трубопроводів: охолодження, паливо, мастило, стиснене повітря. **Надбудова** — житлові приміщення і рубка над головною палубою.",
+    "pl": "**Maszynownia** (engine room) jest zwykle w części rufowej. Tam jest najwięcej rurociągów: chłodzenie, paliwo, olej smarowy, sprężone powietrze. **Nadbudówka** to pomieszczenia mieszkalne i sterówka nad pokładem głównym.",
+    "en": "The **engine room** is usually in the aft part of the ship. This is where most of the piping is: cooling, fuel, lube oil, compressed air. The **superstructure** holds the accommodation and the wheelhouse above the main deck."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Поперечний переріз: подвійне дно",
+    "pl": "Przekrój poprzeczny: dno podwójne",
+    "en": "Cross-section: the double bottom"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-01-section.svg",
+   "caption": {
+    "uk": "Переріз судна, вид у ніс. 1 — кіль; 2 — днищева обшивка; 3 — настил другого дна (tank top); 4 — простір подвійного дна (сірий); 5 — вертикальний кіль (центральна поздовжня балка); 6 — днищевий стрингер (бічна поздовжня балка); 7 — шпангоут; 8 — палуба; 9 — бортова обшивка. CL — діаметральна площина, PS — лівий борт, SB — правий борт.",
+    "pl": "Przekrój statku, widok w stronę dziobu. 1 — stępka; 2 — poszycie dna; 3 — dno wewnętrzne (tank top); 4 — przestrzeń dna podwójnego (szara); 5 — wzdłużnik środkowy (stępka pionowa); 6 — wzdłużnik denny boczny; 7 — wręg; 8 — pokład; 9 — poszycie burty. CL — płaszczyzna symetrii, PS — lewa burta, SB — prawa burta.",
+    "en": "Section through the ship, looking forward. 1 — keel; 2 — bottom shell; 3 — tank top; 4 — double-bottom space (grey); 5 — centre girder; 6 — side girder; 7 — frame; 8 — deck; 9 — side shell. CL — centreline, PS — port side, SB — starboard."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Подвійне дно** — простір між днищевою обшивкою і другим, внутрішнім дном. Верхній лист цього простору називають **настилом другого дна** (англ. tank top). На ньому стоять головний двигун і механізми.",
+    "pl": "**Dno podwójne** to przestrzeń między poszyciem dna a drugim, wewnętrznym dnem. Górną blachę tej przestrzeni nazywa się **dnem wewnętrznym** (ang. tank top). Na nim stoją silnik główny i mechanizmy.",
+    "en": "The **double bottom** is the space between the bottom shell and a second, inner bottom. The top plate of this space is called the **tank top**. The main engine and machinery stand on it."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Подвійне дно поділене на відсіки-танки (баласт, паливо, прісна вода). Його ділять поздовжні балки — **вертикальний кіль** і **днищеві стрингери** (girders) — та поперечні листи — **флори** (floors) з отворами для проходу. У ці танки ведуть трубопроводи, і там часто доводиться працювати.",
+    "pl": "Dno podwójne jest podzielone na zbiorniki (balast, paliwo, woda słodka). Dzielą je belki wzdłużne — **wzdłużnik środkowy** i **wzdłużniki denne** (girders) — oraz blachy poprzeczne — **denniki** (floors) z otworami przejściowymi. Do tych zbiorników prowadzą rurociągi i często trzeba tam pracować.",
+    "en": "The double bottom is divided into tanks (ballast, fuel, fresh water). It is divided by longitudinal members — the **centre girder** and **side girders** — and by transverse plates — the **floors**, which have access and lightening holes. Pipes run into these tanks, and you will often work inside them."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Шпангоути і шпація",
+    "pl": "Wręgi i odstęp wręgowy",
+    "en": "Frames and frame spacing"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-01-frames.svg",
+   "caption": {
+    "uk": "Борт зсередини (вгорі) і переріз A-A (внизу). Шпангоути стоять поперек судна з кроком 700 мм — це шпація. 1 — звичайний шпангоут (профіль, приварений до обшивки); 2 — рамний шпангоут (вища і міцніша балка, тут на Fr 55); 3 — обшивка. FWD — напрямок у ніс.",
+    "pl": "Burta od środka (u góry) i przekrój A-A (na dole). Wręgi stoją poprzecznie do statku co 700 mm — to jest odstęp wręgowy. 1 — zwykły wręg (profil przyspawany do poszycia); 2 — wręg ramowy (wyższa i mocniejsza belka, tutaj na Fr 55); 3 — poszycie. FWD — kierunek na dziób.",
+    "en": "Side shell seen from inside (top) and section A-A (bottom). Frames run across the ship at 700 mm pitch — the frame spacing. 1 — ordinary frame (a profile welded to the shell); 2 — web frame (a deeper, stronger member, here at Fr 55); 3 — shell plating. FWD — direction to the bow."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Шпангоути** (frames, позначення Fr) — поперечні балки набору. Зазвичай їх нумерують від корми до носа: Fr 0, Fr 1, Fr 2… (шпангоути в кормі за Fr 0 можуть мати від'ємні номери: Fr −1, Fr −2). Систему нумерації перевір на кресленні. Відстань між сусідніми шпангоутами — **шпація** (frame spacing), наприклад 600, 700 або 800 мм.",
+    "pl": "**Wręgi** (frames, oznaczenie Fr) to poprzeczne wiązania kadłuba. Zwykle numeruje się je od rufy do dziobu: Fr 0, Fr 1, Fr 2… (wręgi na rufie za Fr 0 mogą mieć numery ujemne: Fr −1, Fr −2). System numeracji sprawdź na rysunku. Odległość między sąsiednimi wręgami to **odstęp wręgowy** (frame spacing), np. 600, 700 lub 800 mm.",
+    "en": "**Frames** (marked Fr) are the transverse members of the structure. They are usually numbered from aft to forward: Fr 0, Fr 1, Fr 2… (frames aft of Fr 0 may have negative numbers: Fr −1, Fr −2). Check the numbering system on the drawing. The distance between neighbouring frames is the **frame spacing**, for example 600, 700 or 800 mm."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Шпація не завжди однакова по всій довжині: у краях судна (піках) і в машинному відділенні вона часто менша. Тому відстань між шпангоутами беріть із креслення (таблиця шпацій), а не рахуйте «на око».",
+    "pl": "Odstęp wręgowy nie zawsze jest jednakowy na całej długości: w skrajnikach i w maszynowni bywa mniejszy. Dlatego odległości między wręgami bierz z rysunku (tabela odstępów wręgowych), a nie licz „na oko”.",
+    "en": "Frame spacing is not always the same along the whole ship: in the peaks and in the engine room it is often smaller. So take frame distances from the drawing (frame spacing table), never guess them."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Відстань за номерами шпангоутів",
+    "pl": "Odległość z numerów wręgów",
+    "en": "Distance from frame numbers"
+   },
+   "given": [
+    {
+     "uk": "Шпація в цьому районі — 700 мм (постійна).",
+     "pl": "Odstęp wręgowy w tym rejonie — 700 mm (stały).",
+     "en": "Frame spacing in this area: 700 mm (constant)."
+    },
+    {
+     "uk": "Насос стоїть між Fr 42 і Fr 48.",
+     "pl": "Pompa stoi między Fr 42 a Fr 48.",
+     "en": "A pump stands between Fr 42 and Fr 48."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Кількість шпацій: 48 − 42 = 6.",
+     "pl": "Liczba odstępów: 48 − 42 = 6.",
+     "en": "Number of spacings: 48 − 42 = 6."
+    },
+    {
+     "uk": "Довжина: 6 × 700 = 4200 мм.",
+     "pl": "Długość: 6 × 700 = 4200 mm.",
+     "en": "Length: 6 × 700 = 4200 mm."
+    },
+    {
+     "uk": "Від Fr 0: 48 × 700 = 33 600 мм = 33,6 м.",
+     "pl": "Od Fr 0: 48 × 700 = 33 600 mm = 33,6 m.",
+     "en": "From Fr 0: 48 × 700 = 33 600 mm = 33.6 m."
+    }
+   ],
+   "answer": {
+    "uk": "Між Fr 42 і Fr 48 — 4200 мм; Fr 48 стоїть 33,6 м від Fr 0. Якщо шпація змінюється, сумуйте кожну ділянку окремо.",
+    "pl": "Między Fr 42 a Fr 48 jest 4200 mm; Fr 48 leży 33,6 m od Fr 0. Jeśli odstęp się zmienia, sumuj każdy odcinek osobno.",
+    "en": "Fr 42 to Fr 48 is 4200 mm; Fr 48 is 33.6 m from Fr 0. If the spacing changes, add up each section separately."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Шпангоути, ребра жорсткості, стрингери і флори — це силові елементи. Не можна їх різати, робити вирізи чи приварювати до них опори без дозволу і креслення. Пошкоджений набір послаблює корпус і потребує ремонту за погодженням з класифікаційним товариством.",
+    "pl": "Wręgi, usztywnienia, wzdłużniki i denniki to elementy wytrzymałościowe. Nie wolno ich ciąć, robić w nich wycięć ani przyspawać do nich podpór bez zgody i rysunku. Uszkodzone wiązanie osłabia kadłub i wymaga naprawy uzgodnionej z towarzystwem klasyfikacyjnym.",
+    "en": "Frames, stiffeners, girders and floors are strength members. Do not cut them, notch them or weld supports to them without permission and a drawing. Damaged structure weakens the hull and has to be repaired with the classification society's agreement."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перебірки",
+    "pl": "Grodzie",
+    "en": "Bulkheads"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-01-bulkhead.svg",
+   "caption": {
+    "uk": "Ліворуч — водонепроникна перебірка (WT): суцільний лист без отворів. Праворуч — проникна (NWT) з лазом і отворами. 1 — лист перебірки; 2 — ребро жорсткості (крок 600 мм); 3 — горизонтальна рамна балка (стрингер); 4 — лаз.",
+    "pl": "Z lewej — gródź wodoszczelna (WT): pełna blacha bez otworów. Z prawej — gródź niewodoszczelna (NWT) z włazem i otworami. 1 — blacha grodzi; 2 — usztywnienie (co 600 mm); 3 — wzdłużnik poziomy grodzi; 4 — właz.",
+    "en": "Left — watertight bulkhead (WT): solid plate with no openings. Right — non-watertight bulkhead (NWT) with a manhole and openings. 1 — bulkhead plate; 2 — stiffener (600 mm spacing); 3 — horizontal stringer; 4 — manhole."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Перебірка** (bulkhead) — вертикальна стінка всередині корпусу. **Водонепроникні** (WT) перебірки ділять судно на відсіки: якщо один відсік затопить, інші залишаються сухими. **Проникні** (NWT) лише підсилюють конструкцію або відгороджують приміщення.",
+    "pl": "**Gródź** (bulkhead) to pionowa ściana wewnątrz kadłuba. Grodzie **wodoszczelne** (WT) dzielą statek na przedziały: gdy jeden przedział zostanie zalany, pozostałe są suche. Grodzie **niewodoszczelne** (NWT) tylko usztywniają konstrukcję lub oddzielają pomieszczenia.",
+    "en": "A **bulkhead** is a vertical wall inside the hull. **Watertight** (WT) bulkheads divide the ship into compartments: if one floods, the others stay dry. **Non-watertight** (NWT) bulkheads only stiffen the structure or separate spaces."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Кожна труба, що проходить крізь WT-перебірку або палубу, мусить проходити через схвалений прохідник, щоб перебірка лишалася водонепроникною. Про це — урок «Проходи труб крізь перебірки і палуби».",
+    "pl": "Każda rura przechodząca przez gródź WT lub pokład musi przejść przez zatwierdzone przejście, żeby gródź pozostała wodoszczelna. O tym jest lekcja „Przejścia rur przez grodzie i pokłady”.",
+    "en": "Every pipe passing through a WT bulkhead or deck must go through an approved penetration so the bulkhead stays watertight. This is covered in the lesson “Pipe penetrations through bulkheads and decks”."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Лівий і правий борт",
+    "pl": "Lewa i prawa burta",
+    "en": "Port and starboard"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-01-psb.svg",
+   "caption": {
+    "uk": "Вид згори. Стоячи на судні обличчям до носа (FWD), ліворуч — лівий борт PS (port side, червоний ходовий вогонь), праворуч — правий борт SB (starboard, зелений вогонь). CL — діаметральна площина.",
+    "pl": "Widok z góry. Stojąc na statku twarzą do dziobu (FWD), po lewej jest lewa burta PS (port side, czerwone światło burtowe), po prawej — prawa burta SB (starboard, zielone światło). CL — płaszczyzna symetrii.",
+    "en": "Top view. Standing on board facing the bow (FWD), port side PS is on your left (red side light) and starboard SB is on your right (green side light). CL — centreline."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Лівий і правий борт визначають завжди відносно носа судна, а не того, куди дивитеся ви. Тому на кресленнях пишуть PS/SB, а не «ліво/право». На перерізах зазвичай вказано напрямок погляду (у ніс або в корму) — перевірте його, бо від цього борти на аркуші міняються місцями.",
+    "pl": "Lewą i prawą burtę określa się zawsze względem dziobu statku, a nie tego, gdzie Ty patrzysz. Dlatego na rysunkach pisze się PS/SB (po polsku LB/PB), a nie „lewo/prawo”. Na przekrojach zwykle podany jest kierunek patrzenia (na dziób lub na rufę) — sprawdź go, bo od tego burty na arkuszu zamieniają się miejscami.",
+    "en": "Port and starboard are always defined relative to the ship's bow, not to the direction you are facing. That is why drawings say PS/SB, not “left/right”. Sections usually state the viewing direction (looking forward or looking aft) — check it, because it swaps the sides on the sheet."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Перед початком роботи у новому приміщенні знайдіть два орієнтири: номер найближчого шпангоута (зазвичай написаний фарбою на наборі) і напрямок у ніс. Тоді будь-яке креслення легко «покласти» на місцевість.",
+    "pl": "Przed rozpoczęciem pracy w nowym pomieszczeniu znajdź dwa punkty odniesienia: numer najbliższego wręgu (zwykle napisany farbą na wiązaniu) i kierunek na dziób. Wtedy każdy rysunek łatwo „położyć” na miejsce.",
+    "en": "Before starting work in a new space, find two references: the number of the nearest frame (usually painted on the structure) and the direction to the bow. Then any drawing is easy to match to what you see."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "корпус",
+     "pl": "kadłub",
+     "en": "hull"
+    },
+    {
+     "uk": "обшивка",
+     "pl": "poszycie",
+     "en": "shell plating"
+    },
+    {
+     "uk": "кіль",
+     "pl": "stępka",
+     "en": "keel"
+    },
+    {
+     "uk": "подвійне дно",
+     "pl": "dno podwójne",
+     "en": "double bottom"
+    },
+    {
+     "uk": "настил другого дна",
+     "pl": "dno wewnętrzne",
+     "en": "tank top"
+    },
+    {
+     "uk": "шпангоут / шпація",
+     "pl": "wręg / odstęp wręgowy",
+     "en": "frame / frame spacing"
+    },
+    {
+     "uk": "рамний шпангоут",
+     "pl": "wręg ramowy",
+     "en": "web frame"
+    },
+    {
+     "uk": "стрингер / вертикальний кіль",
+     "pl": "wzdłużnik / wzdłużnik środkowy",
+     "en": "girder / centre girder"
+    },
+    {
+     "uk": "флор",
+     "pl": "dennik",
+     "en": "floor"
+    },
+    {
+     "uk": "ребро жорсткості",
+     "pl": "usztywnienie",
+     "en": "stiffener"
+    },
+    {
+     "uk": "перебірка (WT / NWT)",
+     "pl": "gródź (WT / NWT)",
+     "en": "bulkhead (WT / NWT)"
+    },
+    {
+     "uk": "палуба",
+     "pl": "pokład",
+     "en": "deck"
+    },
+    {
+     "uk": "ніс / корма",
+     "pl": "dziób / rufa",
+     "en": "bow / stern"
+    },
+    {
+     "uk": "лівий / правий борт",
+     "pl": "lewa / prawa burta",
+     "en": "port / starboard (PS / SB)"
+    },
+    {
+     "uk": "машинне відділення",
+     "pl": "maszynownia",
+     "en": "engine room"
+    },
+    {
+     "uk": "надбудова",
+     "pl": "nadbudówka",
+     "en": "superstructure"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що таке настил другого дна (tank top)?",
+    "pl": "Co to jest dno wewnętrzne (tank top)?",
+    "en": "What is the tank top?"
+   },
+   "options": [
+    {
+     "uk": "Найвища палуба судна",
+     "pl": "Najwyższy pokład statku",
+     "en": "The highest deck of the ship"
+    },
+    {
+     "uk": "Верхній лист подвійного дна",
+     "pl": "Górna blacha dna podwójnego",
+     "en": "The top plate of the double bottom"
+    },
+    {
+     "uk": "Днищева обшивка",
+     "pl": "Poszycie dna",
+     "en": "The bottom shell plating"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Tank top — внутрішнє дно, верхній лист подвійного дна. На ньому стоять механізми.",
+    "pl": "Tank top to dno wewnętrzne, górna blacha dna podwójnego. Stoją na nim mechanizmy.",
+    "en": "The tank top is the inner bottom, the top plate of the double bottom. Machinery stands on it."
+   }
+  },
+  {
+   "q": {
+    "uk": "Шпація 600 мм. Яка відстань від Fr 20 до Fr 35?",
+    "pl": "Odstęp wręgowy 600 mm. Jaka jest odległość od Fr 20 do Fr 35?",
+    "en": "Frame spacing is 600 mm. What is the distance from Fr 20 to Fr 35?"
+   },
+   "options": [
+    {
+     "uk": "9000 мм",
+     "pl": "9000 mm",
+     "en": "9000 mm"
+    },
+    {
+     "uk": "21 000 мм",
+     "pl": "21 000 mm",
+     "en": "21 000 mm"
+    },
+    {
+     "uk": "3500 мм",
+     "pl": "3500 mm",
+     "en": "3500 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "35 − 20 = 15 шпацій; 15 × 600 = 9000 мм (за умови постійної шпації).",
+    "pl": "35 − 20 = 15 odstępów; 15 × 600 = 9000 mm (przy stałym odstępie).",
+    "en": "35 − 20 = 15 spacings; 15 × 600 = 9000 mm (assuming constant spacing)."
+   }
+  },
+  {
+   "q": {
+    "uk": "Ви стоїте обличчям до корми. Де правий борт (SB)?",
+    "pl": "Stoisz twarzą do rufy. Gdzie jest prawa burta (SB)?",
+    "en": "You are facing the stern. Where is starboard (SB)?"
+   },
+   "options": [
+    {
+     "uk": "Праворуч від вас",
+     "pl": "Po Twojej prawej",
+     "en": "On your right"
+    },
+    {
+     "uk": "Ліворуч від вас",
+     "pl": "Po Twojej lewej",
+     "en": "On your left"
+    },
+    {
+     "uk": "Залежить від креслення",
+     "pl": "Zależy od rysunku",
+     "en": "It depends on the drawing"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Борти визначають відносно носа. Якщо ви дивитеся в корму, правий борт судна — ліворуч від вас.",
+    "pl": "Burty określa się względem dziobu. Gdy patrzysz na rufę, prawa burta statku jest po Twojej lewej.",
+    "en": "Sides are defined relative to the bow. Facing aft, the ship's starboard side is on your left."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чим водонепроникна перебірка відрізняється від проникної?",
+    "pl": "Czym gródź wodoszczelna różni się od niewodoszczelnej?",
+    "en": "How does a watertight bulkhead differ from a non-watertight one?"
+   },
+   "options": [
+    {
+     "uk": "Вона товща",
+     "pl": "Jest grubsza",
+     "en": "It is thicker"
+    },
+    {
+     "uk": "Вона ділить судно на відсіки і не має відкритих отворів; кожен прохід труби має бути водонепроникним",
+     "pl": "Dzieli statek na przedziały i nie ma otwartych otworów; każde przejście rury musi być wodoszczelne",
+     "en": "It divides the ship into compartments and has no open holes; every pipe penetration must be watertight"
+    },
+    {
+     "uk": "Вона завжди стоїть у машинному відділенні",
+     "pl": "Zawsze stoi w maszynowni",
+     "en": "It is always in the engine room"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "WT-перебірка не дає воді перейти з відсіку у відсік. Тому будь-який отвір у ній закривають схваленим прохідником.",
+    "pl": "Gródź WT nie przepuszcza wody między przedziałami. Dlatego każdy otwór w niej zamyka się zatwierdzonym przejściem.",
+    "en": "A WT bulkhead keeps water from passing between compartments, so any hole in it is closed with an approved penetration."
+   }
+  },
+  {
+   "q": {
+    "uk": "Опора труби заважає ребру жорсткості. Що робити?",
+    "pl": "Podpora rury koliduje z usztywnieniem. Co robić?",
+    "en": "A pipe support clashes with a stiffener. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Вирізати частину ребра",
+     "pl": "Wyciąć część usztywnienia",
+     "en": "Cut away part of the stiffener"
+    },
+    {
+     "uk": "Зупинитися і узгодити рішення з майстром / конструкторами",
+     "pl": "Zatrzymać się i uzgodnić rozwiązanie z mistrzem / biurem konstrukcyjnym",
+     "en": "Stop and agree a solution with the foreman / design office"
+    },
+    {
+     "uk": "Приварити опору до ребра як вийде",
+     "pl": "Przyspawać podporę do usztywnienia jak się da",
+     "en": "Weld the support to the stiffener any way you can"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Ребра, шпангоути і стрингери — силові елементи. Будь-яке втручання — тільки за кресленням і з дозволу.",
+    "pl": "Usztywnienia, wręgi i wzdłużniki to elementy wytrzymałościowe. Każda ingerencja — tylko według rysunku i za zgodą.",
+    "en": "Stiffeners, frames and girders are strength members. Any change only according to a drawing and with permission."
+   }
+  }
+ ]
+}

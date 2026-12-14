@@ -1,0 +1,579 @@
+{
+ "id": "calc-01",
+ "title": {
+  "uk": "Тригонометрія для монтажника без страху",
+  "pl": "Trygonometria dla montera bez strachu",
+  "en": "Trigonometry for fitters without fear"
+ },
+ "summary": {
+  "uk": "Прямокутний трикутник у трубі: зміщення, відступ, коса ділянка, множники для типових кутів і перевірка Піфагором.",
+  "pl": "Trójkąt prostokątny w rurze: odsadzenie, długość wzdłuż osi, odcinek skośny, mnożniki dla typowych kątów i sprawdzenie Pitagorasem.",
+  "en": "The right triangle in a pipe: offset, set-back, travel, multipliers for common angles and the Pythagoras check."
+ },
+ "minutes": 8,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Майже кожен розрахунок монтажника зводиться до одного прямокутного трикутника. Якщо ви навчитеся бачити цей трикутник у трубопроводі, обхід перешкоди, коса ділянка чи ухил перестануть бути загадкою. Тут немає складної математики: три сторони, один кут і кілька готових множників.",
+    "pl": "Niemal każde obliczenie montera sprowadza się do jednego trójkąta prostokątnego. Jeśli nauczysz się widzieć ten trójkąt w rurociągu, obejście przeszkody, odcinek skośny czy spadek przestaną być zagadką. Nie ma tu trudnej matematyki: trzy boki, jeden kąt i kilka gotowych mnożników.",
+    "en": "Almost every fitter's calculation comes down to one right triangle. Once you learn to see that triangle in a pipeline, an offset around an obstacle, an angled run or a slope stops being a mystery. There is no difficult maths here: three sides, one angle and a few ready-made multipliers."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Прямокутний трикутник у трубі",
+    "pl": "Trójkąt prostokątny w rurze",
+    "en": "The right triangle in a pipe"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Прямокутний трикутник має один кут 90°. Дві сторони, що утворюють цей прямий кут, називаються катетами, третя, найдовша, — гіпотенузою. У монтажі кожна сторона має свою назву.",
+    "pl": "Trójkąt prostokątny ma jeden kąt 90°. Dwa boki tworzące kąt prosty to przyprostokątne, trzeci, najdłuższy, to przeciwprostokątna. W montażu każdy bok ma swoją nazwę.",
+    "en": "A right triangle has one 90° angle. The two sides that form the right angle are the legs; the third and longest side is the hypotenuse. In pipe fitting each side has its own name."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-01-triangle.svg",
+   "caption": {
+    "uk": "Трикутник монтажника: O — зміщення (offset), S — відступ уздовж осі (set-back, run), T — довжина косої ділянки (travel), θ — кут відводу.",
+    "pl": "Trójkąt montera: O — odsadzenie (offset), S — długość wzdłuż osi (set-back, run), T — długość odcinka skośnego (travel), θ — kąt kolana.",
+    "en": "The fitter's triangle: O — offset, S — set-back (run), T — travel, θ — fitting angle."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**O — зміщення (offset, rise)**: на скільки зсувається вісь труби вбік або вгору. Вимірюється перпендикулярно до осі.",
+     "pl": "**O — odsadzenie (offset, rise)**: o ile przesuwa się oś rury w bok lub w górę. Mierzy się prostopadle do osi.",
+     "en": "**O — offset (rise)**: how far the pipe centreline moves sideways or up. Measured at right angles to the run."
+    },
+    {
+     "uk": "**S — відступ (set-back, run)**: скільки займає коса ділянка вздовж основного напрямку труби. У калькуляторі зміщення IZO це «Довжина зміщення L».",
+     "pl": "**S — długość wzdłuż osi (set-back, run)**: ile miejsca zajmuje odcinek skośny wzdłuż głównego kierunku rury. W kalkulatorze odsadzki IZO to „Długość odsadzki L”.",
+     "en": "**S — set-back (run)**: how much length the angled section takes along the main direction of the pipe. In the IZO offset calculator this is 'Run L'."
+    },
+    {
+     "uk": "**T — коса ділянка (travel)**: довжина по осі між двома точками перетину осей. Це завжди найдовша сторона. У калькуляторі IZO — «Діагональ T (по осі)».",
+     "pl": "**T — odcinek skośny (travel)**: długość po osi między dwoma punktami przecięcia osi. To zawsze najdłuższy bok. W kalkulatorze IZO — „Przekątna T (po osi)”.",
+     "en": "**T — travel**: the centreline length between the two points where the centrelines intersect. It is always the longest side. In the IZO calculator: 'Travel T (centreline)'."
+    },
+    {
+     "uk": "**θ — кут**: кут відводів, якими зроблено зміщення (45°, 30°, 60° …).",
+     "pl": "**θ — kąt**: kąt kolan, którymi wykonano odsadzenie (45°, 30°, 60° …).",
+     "en": "**θ — angle**: the angle of the fittings used to make the offset (45°, 30°, 60° …)."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-01-offset.svg",
+   "caption": {
+    "uk": "Той самий трикутник у реальній трасі: дві паралельні ділянки, з'єднані косою вставкою. Усі розміри — по осі труби.",
+    "pl": "Ten sam trójkąt w rzeczywistej trasie: dwa równoległe odcinki połączone wstawką skośną. Wszystkie wymiary — po osi rury.",
+    "en": "The same triangle in a real run: two parallel sections joined by an angled piece. All dimensions are taken on the pipe centreline."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Усі розміри в цих розрахунках беруться по осі труби (по центру), а не по зовнішній стінці. Відрізок труби рахуємо лише в кінці, коли відомі розміри по осі.",
+    "pl": "Wszystkie wymiary w tych obliczeniach bierze się po osi rury (po środku), a nie po zewnętrznej ściance. Długość cięcia liczymy dopiero na końcu, gdy znamy wymiary po osi.",
+    "en": "All dimensions in these calculations are centreline dimensions, not outside-wall dimensions. The cut length of the pipe is worked out only at the end, once the centreline sizes are known."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "sin, cos, tan простими словами",
+    "pl": "sin, cos, tan prostymi słowami",
+    "en": "sin, cos and tan in plain words"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Синус, косинус і тангенс — це просто відношення двох сторін трикутника. Для заданого кута вони завжди однакові, тому їх можна взяти з таблиці або з калькулятора.",
+    "pl": "Sinus, cosinus i tangens to po prostu stosunek dwóch boków trójkąta. Dla danego kąta są zawsze takie same, dlatego można je wziąć z tabeli lub z kalkulatora.",
+    "en": "Sine, cosine and tangent are simply ratios of two sides of the triangle. For a given angle they are always the same, so you can take them from a table or a calculator."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-01-trig.svg",
+   "caption": {
+    "uk": "Помаранчевим виділено дві сторони, які входять у кожне відношення.",
+    "pl": "Na pomarańczowo zaznaczono dwa boki, które wchodzą do każdego stosunku.",
+    "en": "The two sides used in each ratio are highlighted in orange."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**sin θ = O / T** — зміщення, поділене на косу ділянку.",
+     "pl": "**sin θ = O / T** — odsadzenie podzielone przez odcinek skośny.",
+     "en": "**sin θ = O / T** — offset divided by travel."
+    },
+    {
+     "uk": "**cos θ = S / T** — відступ, поділений на косу ділянку.",
+     "pl": "**cos θ = S / T** — długość wzdłuż osi podzielona przez odcinek skośny.",
+     "en": "**cos θ = S / T** — set-back divided by travel."
+    },
+    {
+     "uk": "**tan θ = O / S** — зміщення, поділене на відступ.",
+     "pl": "**tan θ = O / S** — odsadzenie podzielone przez długość wzdłuż osi.",
+     "en": "**tan θ = O / S** — offset divided by set-back."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "На практиці майже завжди відоме зміщення O (його дає креслення або рулетка) і кут відводів θ. Тоді потрібні лише дві формули:",
+    "pl": "W praktyce prawie zawsze znane jest odsadzenie O (z rysunku lub z miarki) oraz kąt kolan θ. Wtedy potrzebne są tylko dwa wzory:",
+    "en": "On the job you almost always know the offset O (from the drawing or the tape) and the fitting angle θ. Then you need only two formulas:"
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T = O / sin θ      S = O / tan θ",
+   "where": [
+    {
+     "uk": "O — зміщення по осях, мм",
+     "pl": "O — odsadzenie między osiami, mm",
+     "en": "O — offset between centrelines, mm"
+    },
+    {
+     "uk": "θ — кут відводів",
+     "pl": "θ — kąt kolan",
+     "en": "θ — fitting angle"
+    },
+    {
+     "uk": "T — коса ділянка між точками перетину осей, мм",
+     "pl": "T — odcinek skośny między punktami przecięcia osi, mm",
+     "en": "T — travel between centreline intersection points, mm"
+    },
+    {
+     "uk": "S — відступ уздовж основної осі, мм",
+     "pl": "S — długość wzdłuż głównej osi, mm",
+     "en": "S — set-back along the main run, mm"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Множники для типових кутів",
+    "pl": "Mnożniki dla typowych kątów",
+    "en": "Multipliers for common angles"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Щоб не ділити щоразу на синус, монтажники користуються готовими множниками: 1/sin θ для косої ділянки і 1/tan θ для відступу. Зміщення множиться на число з таблиці — і все.",
+    "pl": "Żeby nie dzielić za każdym razem przez sinus, monterzy używają gotowych mnożników: 1/sin θ dla odcinka skośnego i 1/tan θ dla długości wzdłuż osi. Odsadzenie mnoży się przez liczbę z tabeli — i gotowe.",
+    "en": "To avoid dividing by the sine every time, fitters use ready-made multipliers: 1/sin θ for the travel and 1/tan θ for the set-back. Multiply the offset by the number from the table and you are done."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Кут θ",
+     "pl": "Kąt θ",
+     "en": "Angle θ"
+    },
+    {
+     "uk": "T = O ×",
+     "pl": "T = O ×",
+     "en": "T = O ×"
+    },
+    {
+     "uk": "S = O ×",
+     "pl": "S = O ×",
+     "en": "S = O ×"
+    }
+   ],
+   "rows": [
+    [
+     "11.25°",
+     "5.126",
+     "5.027"
+    ],
+    [
+     "22.5°",
+     "2.613",
+     "2.414"
+    ],
+    [
+     "30°",
+     "2.000",
+     "1.732"
+    ],
+    [
+     "45°",
+     "1.414",
+     "1.000"
+    ],
+    [
+     "60°",
+     "1.155",
+     "0.577"
+    ]
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-01-angles.svg",
+   "caption": {
+    "uk": "Те саме зміщення O, різні кути відводів. Чим менший кут, тим довша коса ділянка і більший відступ.",
+    "pl": "To samo odsadzenie O, różne kąty kolan. Im mniejszy kąt, tym dłuższy odcinek skośny i większa długość wzdłuż osi.",
+    "en": "The same offset O with different fitting angles. The smaller the angle, the longer the travel and the set-back."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Множник 1,414 для 45° варто пам'ятати напам'ять: коса ділянка 45° завжди в 1,414 раза довша за зміщення, а відступ дорівнює зміщенню.",
+    "pl": "Mnożnik 1,414 dla 45° warto znać na pamięć: odcinek skośny 45° jest zawsze 1,414 raza dłuższy od odsadzenia, a długość wzdłuż osi równa się odsadzeniu.",
+    "en": "Learn the 45° multiplier 1.414 by heart: a 45° travel is always 1.414 times the offset, and the set-back equals the offset."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Зміщення 300 мм відводами 45°",
+    "pl": "Odsadzenie 300 mm kolanami 45°",
+    "en": "A 300 mm offset with 45° elbows"
+   },
+   "given": [
+    {
+     "uk": "Зміщення між осями O = 300 мм",
+     "pl": "Odsadzenie między osiami O = 300 mm",
+     "en": "Offset between centrelines O = 300 mm"
+    },
+    {
+     "uk": "Відводи 45°",
+     "pl": "Kolana 45°",
+     "en": "45° elbows"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "T = 300 × 1,414 = 424,3 мм (точно 424,26)",
+     "pl": "T = 300 × 1,414 = 424,3 mm (dokładnie 424,26)",
+     "en": "T = 300 × 1.414 = 424.3 mm (exactly 424.26)"
+    },
+    {
+     "uk": "S = 300 × 1,000 = 300 мм",
+     "pl": "S = 300 × 1,000 = 300 mm",
+     "en": "S = 300 × 1.000 = 300 mm"
+    },
+    {
+     "uk": "Перевірка Піфагором: √(300² + 300²) = √180000 = 424,3 мм — збігається.",
+     "pl": "Sprawdzenie Pitagorasem: √(300² + 300²) = √180000 = 424,3 mm — zgadza się.",
+     "en": "Pythagoras check: √(300² + 300²) = √180000 = 424.3 mm — it matches."
+    }
+   ],
+   "answer": {
+    "uk": "Коса ділянка по осі 424,3 мм, відступ 300 мм.",
+    "pl": "Odcinek skośny po osi 424,3 mm, długość wzdłuż osi 300 mm.",
+    "en": "Travel 424.3 mm on the centreline, set-back 300 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Зміщення 250 мм відводами 30°",
+    "pl": "Odsadzenie 250 mm kolanami 30°",
+    "en": "A 250 mm offset with 30° elbows"
+   },
+   "given": [
+    {
+     "uk": "O = 250 мм, θ = 30°",
+     "pl": "O = 250 mm, θ = 30°",
+     "en": "O = 250 mm, θ = 30°"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "T = 250 × 2,000 = 500 мм",
+     "pl": "T = 250 × 2,000 = 500 mm",
+     "en": "T = 250 × 2.000 = 500 mm"
+    },
+    {
+     "uk": "S = 250 × 1,732 = 433,0 мм",
+     "pl": "S = 250 × 1,732 = 433,0 mm",
+     "en": "S = 250 × 1.732 = 433.0 mm"
+    },
+    {
+     "uk": "Перевірка: √(250² + 433²) = √249989 ≈ 500 мм.",
+     "pl": "Sprawdzenie: √(250² + 433²) = √249989 ≈ 500 mm.",
+     "en": "Check: √(250² + 433²) = √249989 ≈ 500 mm."
+    }
+   ],
+   "answer": {
+    "uk": "T = 500 мм, S = 433 мм. Порівняйте з 45°: коса ділянка довша, і трасі потрібно більше місця вздовж осі.",
+    "pl": "T = 500 mm, S = 433 mm. W porównaniu z 45° odcinek skośny jest dłuższy i trasa potrzebuje więcej miejsca wzdłuż osi.",
+    "en": "T = 500 mm, S = 433 mm. Compared with 45°, the travel is longer and the run needs more room along its axis."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Теорема Піфагора — перевірка всього",
+    "pl": "Twierdzenie Pitagorasa — sprawdzenie wszystkiego",
+    "en": "Pythagoras — the check for everything"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "У прямокутному трикутнику квадрат гіпотенузи дорівнює сумі квадратів катетів: T² = O² + S². Якщо відомі дві сторони, третю можна знайти без жодного кута.",
+    "pl": "W trójkącie prostokątnym kwadrat przeciwprostokątnej równa się sumie kwadratów przyprostokątnych: T² = O² + S². Jeśli znane są dwa boki, trzeci można znaleźć bez żadnego kąta.",
+    "en": "In a right triangle the square of the hypotenuse equals the sum of the squares of the legs: T² = O² + S². If you know two sides, you can find the third without any angle."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "T = √(O² + S²)",
+   "where": [
+    {
+     "uk": "Квадратний корінь із суми квадратів двох катетів",
+     "pl": "Pierwiastek kwadratowy z sumy kwadratów dwóch przyprostokątnych",
+     "en": "Square root of the sum of the squares of the two legs"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/calc-01-pyth.svg",
+   "caption": {
+    "uk": "Класичний трикутник 3-4-5 у міліметрах: 300, 400 і 500. Кут при основі — 36,87°.",
+    "pl": "Klasyczny trójkąt 3-4-5 w milimetrach: 300, 400 i 500. Kąt przy podstawie — 36,87°.",
+    "en": "The classic 3-4-5 triangle in millimetres: 300, 400 and 500. The base angle is 36.87°."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Правило 3-4-5 допомагає перевірити прямий кут на місці: відміряйте 300 мм уздовж однієї лінії, 400 мм уздовж другої — діагональ між мітками має бути рівно 500 мм. Для більших конструкцій беріть 600-800-1000.",
+    "pl": "Reguła 3-4-5 pomaga sprawdzić kąt prosty na miejscu: odmierz 300 mm wzdłuż jednej linii, 400 mm wzdłuż drugiej — przekątna między znakami musi mieć dokładnie 500 mm. Dla większych konstrukcji używaj 600-800-1000.",
+    "en": "The 3-4-5 rule lets you check a right angle on site: measure 300 mm along one line and 400 mm along the other — the diagonal between the marks must be exactly 500 mm. For larger work use 600-800-1000."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Невідомий кут: від зміщення і відступу",
+    "pl": "Nieznany kąt: z odsadzenia i długości wzdłuż osi",
+    "en": "Unknown angle: from offset and set-back"
+   },
+   "given": [
+    {
+     "uk": "На місці виміряно: O = 200 мм, S = 500 мм",
+     "pl": "Zmierzono na miejscu: O = 200 mm, S = 500 mm",
+     "en": "Measured on site: O = 200 mm, S = 500 mm"
+    }
+   ],
+   "steps": [
+    {
+     "uk": "tan θ = O / S = 200 / 500 = 0,4",
+     "pl": "tan θ = O / S = 200 / 500 = 0,4",
+     "en": "tan θ = O / S = 200 / 500 = 0.4"
+    },
+    {
+     "uk": "θ = arctan 0,4 = 21,8° (кнопка tan⁻¹ на калькуляторі)",
+     "pl": "θ = arctan 0,4 = 21,8° (przycisk tan⁻¹ na kalkulatorze)",
+     "en": "θ = arctan 0.4 = 21.8° (the tan⁻¹ key on a calculator)"
+    },
+    {
+     "uk": "T = √(200² + 500²) = √290000 = 538,5 мм",
+     "pl": "T = √(200² + 500²) = √290000 = 538,5 mm",
+     "en": "T = √(200² + 500²) = √290000 = 538.5 mm"
+    }
+   ],
+   "answer": {
+    "uk": "Кут 21,8°, коса ділянка 538,5 мм. Стандартного відводу на 21,8° немає — найближчий 22,5°, тоді розміри перераховують під нього.",
+    "pl": "Kąt 21,8°, odcinek skośny 538,5 mm. Standardowego kolana 21,8° nie ma — najbliższe to 22,5°, wtedy wymiary przelicza się pod nie.",
+    "en": "Angle 21.8°, travel 538.5 mm. There is no standard 21.8° fitting — the nearest is 22.5°, so the dimensions are recalculated for it."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "protractor",
+   "text": {
+    "uk": "Виміряти кут наявної труби чи конструкції камерою телефона",
+    "pl": "Zmierz kąt istniejącej rury lub konstrukcji kamerą telefonu",
+    "en": "Measure the angle of an existing pipe or structure with the phone camera"
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Перш ніж різати, перевірте розрахунок другим способом: множником і теоремою Піфагора. Помилка в одній цифрі коштує труби, а на дорогому матеріалі — ще й часу на повторне замовлення.",
+    "pl": "Zanim zaczniesz ciąć, sprawdź obliczenie drugim sposobem: mnożnikiem i twierdzeniem Pitagorasa. Błąd w jednej cyfrze kosztuje rurę, a przy drogim materiale także czas na ponowne zamówienie.",
+    "en": "Before you cut, check the calculation a second way: with the multiplier and with Pythagoras. One wrong digit costs a length of pipe, and with expensive material also the time to reorder."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "зміщення (офсет)",
+     "pl": "odsadzenie (offset)",
+     "en": "offset"
+    },
+    {
+     "uk": "відступ уздовж осі",
+     "pl": "długość wzdłuż osi",
+     "en": "set-back / run"
+    },
+    {
+     "uk": "коса ділянка",
+     "pl": "odcinek skośny",
+     "en": "travel"
+    },
+    {
+     "uk": "катет / гіпотенуза",
+     "pl": "przyprostokątna / przeciwprostokątna",
+     "en": "leg / hypotenuse"
+    },
+    {
+     "uk": "точка перетину осей",
+     "pl": "punkt przecięcia osi",
+     "en": "work point"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Зміщення 200 мм, відводи 45°. Яка коса ділянка по осі?",
+    "pl": "Odsadzenie 200 mm, kolana 45°. Jaki jest odcinek skośny po osi?",
+    "en": "Offset 200 mm, 45° elbows. What is the travel on the centreline?"
+   },
+   "options": [
+    {
+     "uk": "200 мм",
+     "pl": "200 mm",
+     "en": "200 mm"
+    },
+    {
+     "uk": "282,8 мм",
+     "pl": "282,8 mm",
+     "en": "282.8 mm"
+    },
+    {
+     "uk": "346,4 мм",
+     "pl": "346,4 mm",
+     "en": "346.4 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "T = 200 × 1,414 = 282,8 мм. Відступ при 45° дорівнює зміщенню — 200 мм.",
+    "pl": "T = 200 × 1,414 = 282,8 mm. Długość wzdłuż osi przy 45° równa się odsadzeniu — 200 mm.",
+    "en": "T = 200 × 1.414 = 282.8 mm. At 45° the set-back equals the offset — 200 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яка сторона трикутника монтажника завжди найдовша?",
+    "pl": "Który bok trójkąta montera jest zawsze najdłuższy?",
+    "en": "Which side of the fitter's triangle is always the longest?"
+   },
+   "options": [
+    {
+     "uk": "Зміщення O",
+     "pl": "Odsadzenie O",
+     "en": "Offset O"
+    },
+    {
+     "uk": "Відступ S",
+     "pl": "Długość wzdłuż osi S",
+     "en": "Set-back S"
+    },
+    {
+     "uk": "Коса ділянка T",
+     "pl": "Odcinek skośny T",
+     "en": "Travel T"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "Коса ділянка — гіпотенуза, вона лежить навпроти прямого кута і завжди довша за кожен із катетів.",
+    "pl": "Odcinek skośny to przeciwprostokątna, leży naprzeciw kąta prostego i jest zawsze dłuższy od każdej przyprostokątnej.",
+    "en": "The travel is the hypotenuse, opposite the right angle, and is always longer than either leg."
+   }
+  },
+  {
+   "q": {
+    "uk": "Який множник косої ділянки для відводів 30°?",
+    "pl": "Jaki jest mnożnik odcinka skośnego dla kolan 30°?",
+    "en": "What is the travel multiplier for 30° elbows?"
+   },
+   "options": [
+    {
+     "uk": "1,155",
+     "pl": "1,155",
+     "en": "1.155"
+    },
+    {
+     "uk": "1,414",
+     "pl": "1,414",
+     "en": "1.414"
+    },
+    {
+     "uk": "2,000",
+     "pl": "2,000",
+     "en": "2.000"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "1 / sin 30° = 1 / 0,5 = 2,000. Множник 1,155 — для 60°, 1,414 — для 45°.",
+    "pl": "1 / sin 30° = 1 / 0,5 = 2,000. Mnożnik 1,155 jest dla 60°, 1,414 dla 45°.",
+    "en": "1 / sin 30° = 1 / 0.5 = 2.000. 1.155 is for 60°, 1.414 is for 45°."
+   }
+  },
+  {
+   "q": {
+    "uk": "Ви перевіряєте прямий кут рамки 600 × 800 мм. Якою має бути діагональ?",
+    "pl": "Sprawdzasz kąt prosty ramy 600 × 800 mm. Jaka powinna być przekątna?",
+    "en": "You are checking a 600 × 800 mm frame for square. What should the diagonal be?"
+   },
+   "options": [
+    {
+     "uk": "1000 мм",
+     "pl": "1000 mm",
+     "en": "1000 mm"
+    },
+    {
+     "uk": "1400 мм",
+     "pl": "1400 mm",
+     "en": "1400 mm"
+    },
+    {
+     "uk": "980 мм",
+     "pl": "980 mm",
+     "en": "980 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "√(600² + 800²) = √1 000 000 = 1000 мм. Це той самий трикутник 3-4-5, збільшений у 200 разів.",
+    "pl": "√(600² + 800²) = √1 000 000 = 1000 mm. To ten sam trójkąt 3-4-5 powiększony 200 razy.",
+    "en": "√(600² + 800²) = √1,000,000 = 1000 mm. It is the same 3-4-5 triangle scaled up 200 times."
+   }
+  }
+ ]
+}

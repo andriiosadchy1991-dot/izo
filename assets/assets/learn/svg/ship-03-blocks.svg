@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+
+<rect x="160" y="80.8" width="60" height="44.2" fill="#E5E7EB"/>
+<path d="M22,82 L340,76 Q336,150 300,170 L52,170 Q34,168 30,150 Z" fill="none" stroke="#1F2933" stroke-width="2"/>
+<rect x="44" y="40" width="50" height="40" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="27" y1="125" x2="337" y2="125" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="44" y1="60" x2="94" y2="60" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="100" y1="80.82830188679245" x2="100" y2="170" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="160" y1="79.69622641509433" x2="160" y2="170" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="220" y1="78.56415094339623" x2="220" y2="170" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="280" y1="77.43207547169811" x2="280" y2="170" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="62" y="105" font-size="12" text-anchor="middle" fill="#1F2933">111</text>
+<text x="130" y="105" font-size="12" text-anchor="middle" fill="#1F2933">121</text>
+<text x="190" y="105" font-size="12" text-anchor="middle" fill="#1F2933">131</text>
+<text x="250" y="105" font-size="12" text-anchor="middle" fill="#1F2933">141</text>
+<text x="305" y="105" font-size="12" text-anchor="middle" fill="#1F2933">151</text>
+<text x="70" y="150" font-size="12" text-anchor="middle" fill="#1F2933">112</text>
+<text x="130" y="150" font-size="12" text-anchor="middle" fill="#1F2933">122</text>
+<text x="190" y="150" font-size="12" text-anchor="middle" fill="#1F2933">132</text>
+<text x="250" y="150" font-size="12" text-anchor="middle" fill="#1F2933">142</text>
+<text x="298" y="148" font-size="11" text-anchor="middle" fill="#1F2933">152</text>
+<text x="69" y="56" font-size="12" text-anchor="middle" fill="#1F2933">511</text>
+<text x="69" y="76" font-size="12" text-anchor="middle" fill="#1F2933">512</text>
+<line x1="190" y1="20" x2="190" y2="70" stroke="#1F2933" stroke-width="1.2" stroke-dasharray="2 2"/><path d="M186,72 Q190,80 194,72" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="160" y1="200" x2="220" y2="200" stroke="#1D4ED8" stroke-width="1"/><g transform="translate(160,200) rotate(180) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(220,200) rotate(0) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g>
+<line x1="160" y1="172" x2="160" y2="205" stroke="#1D4ED8" stroke-width="0.7"/><line x1="220" y1="172" x2="220" y2="205" stroke="#1D4ED8" stroke-width="0.7"/>
+<text x="190" y="216" font-size="11" text-anchor="middle" fill="#1D4ED8">Fr 60 - Fr 80</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+<line x1="40" y1="70" x2="320" y2="70" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 3"/>
+<line x1="40" y1="70" x2="320" y2="120" stroke="#1F2933" stroke-width="4" stroke-linecap="round"/>
+<line x1="40" y1="150" x2="320" y2="150" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="40,150 46.5,147.5 46.5,152.5" fill="#1D4ED8"/>
+<polygon points="320,150 313.5,152.5 313.5,147.5" fill="#1D4ED8"/>
+<text x="180" y="146.5" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8">6000</text>
+<line x1="40" y1="76" x2="40" y2="154" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="320" y1="126" x2="320" y2="154" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="320" y1="70" x2="340" y2="70" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="butt"/>
+<line x1="334" y1="70" x2="334" y2="120" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/>
+<polygon points="334,70 336.5,76.5 331.5,76.5" fill="#1D4ED8"/>
+<polygon points="334,120 331.5,113.5 336.5,113.5" fill="#1D4ED8"/>
+<text x="337.5" y="95" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#1D4ED8" transform="rotate(90 337.5 95)">60</text>
+<path d="M100,70 A60,60 0 0,1 99.1,80.5" fill="none" stroke="#1D4ED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="100" font-family="sans-serif" font-size="11" text-anchor="start" fill="#1D4ED8">0.57°</text>
+<text x="180" y="60" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#D97706" font-weight="bold">1:100 = 1% = 10 mm/m</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+<text x="90" y="30" font-size="18" fill="#1F2933" text-anchor="middle" font-weight="bold">CS</text>
+<circle cx="60" cy="86" r="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<circle cx="60" cy="86" r="7" fill="#F7F4EC" stroke="#1F2933" stroke-width="1.2"/>
+<circle cx="60" cy="86" r="30" fill="none" stroke="#1F2933" stroke-width="3"/>
+<rect x="24" y="150" width="70" height="14" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5" rx="3"/>
+<line x1="30" y1="164" x2="30" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="37" y1="164" x2="37" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="44" y1="164" x2="44" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="51" y1="164" x2="51" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="58" y1="164" x2="58" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="65" y1="164" x2="65" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="72" y1="164" x2="72" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="79" y1="164" x2="79" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="86" y1="164" x2="86" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="94" y="153" width="40" height="8" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="3"/>
+<rect x="110" y="66" width="50" height="40" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="3"/>
+<line x1="116" y1="76" x2="154" y2="76" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="116" y1="86" x2="154" y2="86" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<line x1="116" y1="96" x2="140" y2="96" stroke="#1F2933" stroke-width="1" stroke-linecap="round"/>
+<text x="270" y="30" font-size="18" fill="#D97706" text-anchor="middle" font-weight="bold">SS</text>
+<circle cx="240" cy="86" r="26" fill="#E5E7EB" stroke="#1F2933" stroke-width="1.5"/>
+<circle cx="240" cy="86" r="7" fill="#F7F4EC" stroke="#1F2933" stroke-width="1.2"/>
+<circle cx="240" cy="86" r="30" fill="none" stroke="#D97706" stroke-width="3"/>
+<rect x="204" y="150" width="70" height="14" fill="#D97706" stroke="#1F2933" stroke-width="1.5" rx="3"/>
+<line x1="210" y1="164" x2="210" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="217" y1="164" x2="217" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="224" y1="164" x2="224" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="231" y1="164" x2="231" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="238" y1="164" x2="238" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="245" y1="164" x2="245" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="252" y1="164" x2="252" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="259" y1="164" x2="259" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="266" y1="164" x2="266" y2="176" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="274" y="153" width="40" height="8" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.2" rx="3"/>
+<rect x="290" y="66" width="50" height="40" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" rx="3"/>
+<line x1="296" y1="76" x2="334" y2="76" stroke="#D97706" stroke-width="1" stroke-linecap="round"/>
+<line x1="296" y1="86" x2="334" y2="86" stroke="#D97706" stroke-width="1" stroke-linecap="round"/>
+<line x1="296" y1="96" x2="320" y2="96" stroke="#D97706" stroke-width="1" stroke-linecap="round"/>
+<line x1="180" y1="20" x2="180" y2="220" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="180" cy="120" r="16" fill="#F7F4EC" stroke="#DC2626" stroke-width="2"/>
+<line x1="169" y1="109" x2="191" y2="131" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="191" y1="109" x2="169" y2="131" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

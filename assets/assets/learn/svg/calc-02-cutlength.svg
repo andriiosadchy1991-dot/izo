@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+
+<path d="M26,90 A69,69 0 0 0 95,159 L95,121 A31,31 0 0 1 64,90 Z" fill="#E5E7EB" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26,90 A69,69 0 0 0 95,159" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64,90 A31,31 0 0 0 95,121" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,159 A69,69 0 0 0 334,90 L296,90 A31,31 0 0 1 265,121 Z" fill="#E5E7EB" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,159 A69,69 0 0 0 334,90" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M265,121 A31,31 0 0 0 296,90" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="26,86 26,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="64,86 64,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="26" y="30" width="38" height="56" fill="#E5E7EB"/>
+<polyline points="26,86 26,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="64,86 64,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="26" y1="90" x2="64" y2="90" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="26" y1="86" x2="64" y2="86" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="24" y1="88" x2="66" y2="88" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="296,86 296,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="334,86 334,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="296" y="30" width="38" height="56" fill="#E5E7EB"/>
+<polyline points="296,86 296,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="334,86 334,30" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="296" y1="90" x2="334" y2="90" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="296" y1="86" x2="334" y2="86" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="294" y1="88" x2="336" y2="88" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="99,159 261,159 261,121 99,121" fill="#E5E7EB" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="99" y1="159" x2="261" y2="159" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="99" y1="121" x2="261" y2="121" stroke="#1F2933" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="95" y1="121" x2="95" y2="159" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="99" y1="121" x2="99" y2="159" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="265" y1="121" x2="265" y2="159" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="261" y1="121" x2="261" y2="159" stroke="#1F2933" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="97" y1="119" x2="97" y2="161" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="263" y1="119" x2="263" y2="161" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="20" y1="140" x2="340" y2="140" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="6 3 1 3"/>
+<line x1="45" y1="152" x2="45" y2="20" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="6 3 1 3"/>
+<line x1="315" y1="152" x2="315" y2="20" stroke="#6B7280" stroke-width="1" stroke-linecap="butt" stroke-dasharray="6 3 1 3"/>
+<circle cx="45" cy="140" r="3" fill="#D97706"/>
+<circle cx="315" cy="140" r="3" fill="#D97706"/>
+<line x1="45" y1="146" x2="45" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="95" y1="163" x2="95" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="99" y1="163" x2="99" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="261" y1="163" x2="261" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="265" y1="163" x2="265" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="315" y1="146" x2="315" y2="185" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="45" y1="181" x2="95" y2="181" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/><g transform="translate(45,181) rotate(180) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(95,181) rotate(0) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g>
+<text x="70" y="177" font-family="sans-serif" font-size="12" fill="#1D4ED8" text-anchor="middle">A</text>
+<line x1="99" y1="181" x2="261" y2="181" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/><g transform="translate(99,181) rotate(180) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(261,181) rotate(0) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g>
+<text x="180" y="177" font-family="sans-serif" font-size="13" fill="#1D4ED8" text-anchor="middle" font-weight="bold">L</text>
+<line x1="265" y1="181" x2="315" y2="181" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/><g transform="translate(265,181) rotate(180) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(315,181) rotate(0) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g>
+<text x="290" y="177" font-family="sans-serif" font-size="12" fill="#1D4ED8" text-anchor="middle">A</text>
+<text x="97" y="113" font-family="sans-serif" font-size="11" fill="#DC2626" text-anchor="middle">g</text>
+<text x="263" y="113" font-family="sans-serif" font-size="11" fill="#DC2626" text-anchor="middle">g</text>
+<line x1="45" y1="185" x2="45" y2="215" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="315" y1="185" x2="315" y2="215" stroke="#1D4ED8" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="45" y1="211" x2="315" y2="211" stroke="#1D4ED8" stroke-width="1" stroke-linecap="butt"/><g transform="translate(45,211) rotate(180) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(315,211) rotate(0) scale(0.7) translate(-9,-5)"><path d="M0,1 L9,5 L0,9 z" fill="#1D4ED8"/></g>
+<text x="180" y="207" font-family="sans-serif" font-size="13" fill="#1D4ED8" text-anchor="middle">C</text>
+</svg>

@@ -1,0 +1,175 @@
+{
+ "modules": [
+  {
+   "id": "basics",
+   "icon": "school",
+   "color": "#F59E0B",
+   "title": {
+    "uk": "Старт для новачка",
+    "pl": "Start dla początkujących",
+    "en": "Start for beginners"
+   },
+   "summary": {
+    "uk": "Що таке трубопровід, розміри труб, матеріали, вимірювання.",
+    "pl": "Czym jest rurociąg, wymiary rur, materiały, pomiary.",
+    "en": "What a piping system is, pipe sizes, materials, measuring."
+   },
+   "lessons": [
+    "bas-01",
+    "bas-02",
+    "bas-03",
+    "bas-04"
+   ]
+  },
+  {
+   "id": "drawings",
+   "icon": "architecture",
+   "color": "#60A5FA",
+   "title": {
+    "uk": "Як читати креслення",
+    "pl": "Jak czytać rysunki",
+    "en": "Reading drawings"
+   },
+   "summary": {
+    "uk": "Види і проєкції, штамп, ревізії, план проти ізометрії.",
+    "pl": "Widoki i rzuty, tabliczka, rewizje, plan a izometria.",
+    "en": "Views and projections, title block, revisions, plan vs isometric."
+   },
+   "lessons": [
+    "drw-01",
+    "drw-02",
+    "drw-03"
+   ]
+  },
+  {
+   "id": "iso",
+   "icon": "view_in_ar",
+   "color": "#F97316",
+   "title": {
+    "uk": "Ізометрія",
+    "pl": "Izometria",
+    "en": "Isometric drawings"
+   },
+   "summary": {
+    "uk": "Головний модуль: осі, позначення, шви, розміри, відмітки, специфікація, читання від початку до кінця.",
+    "pl": "Moduł główny: osie, symbole, spoiny, wymiary, rzędne, zestawienie materiałów, czytanie krok po kroku.",
+    "en": "Core module: axes, symbols, welds, dimensions, elevations, BOM, reading a full isometric."
+   },
+   "lessons": [
+    "iso-01",
+    "iso-02",
+    "iso-03",
+    "iso-04",
+    "iso-05",
+    "iso-06",
+    "iso-07",
+    "iso-08"
+   ]
+  },
+  {
+   "id": "ship",
+   "icon": "directions_boat",
+   "color": "#22D3EE",
+   "title": {
+    "uk": "Суднобудування",
+    "pl": "Budowa statków",
+    "en": "Shipbuilding"
+   },
+   "summary": {
+    "uk": "Будова судна, координати Fr/ДП/ОЛ, блоки, проходи через перебірки, системи і маркування.",
+    "pl": "Budowa statku, współrzędne wręg/PS/PP, bloki, przejścia przez grodzie, instalacje i oznakowanie.",
+    "en": "Ship structure, Fr/CL/BL coordinates, blocks, penetrations, systems and colour codes."
+   },
+   "lessons": [
+    "ship-01",
+    "ship-02",
+    "ship-03",
+    "ship-04",
+    "ship-05"
+   ]
+  },
+  {
+   "id": "fittings",
+   "icon": "plumbing",
+   "color": "#A78BFA",
+   "title": {
+    "uk": "Фітинги і з'єднання",
+    "pl": "Kształtki i połączenia",
+    "en": "Fittings and connections"
+   },
+   "summary": {
+    "uk": "Відводи і take-out, трійники, переходи, фланці, прокладки, болти, арматура.",
+    "pl": "Kolana i wymiar montażowy, trójniki, zwężki, kołnierze, uszczelki, śruby, armatura.",
+    "en": "Elbows and take-out, tees, reducers, flanges, gaskets, bolts, valves."
+   },
+   "lessons": [
+    "fit-01",
+    "fit-02",
+    "fit-03",
+    "fit-04"
+   ]
+  },
+  {
+   "id": "calc",
+   "icon": "calculate",
+   "color": "#34D399",
+   "title": {
+    "uk": "Розрахунки монтера",
+    "pl": "Obliczenia montera",
+    "en": "Fitter's calculations"
+   },
+   "summary": {
+    "uk": "Тригонометрія, довжина різу, зміщення, просторове зміщення, секторні відводи, врізки, ухил.",
+    "pl": "Trygonometria, długość cięcia, odsadzki, odsadzka przestrzenna, kolana segmentowe, wcięcia, spadek.",
+    "en": "Trigonometry, cut length, offsets, rolling offsets, mitre bends, branch cuts, slope."
+   },
+   "lessons": [
+    "calc-01",
+    "calc-02",
+    "calc-03",
+    "calc-04",
+    "calc-05",
+    "calc-06"
+   ]
+  },
+  {
+   "id": "weld",
+   "icon": "build",
+   "color": "#F87171",
+   "title": {
+    "uk": "Підготовка під зварювання і допуски",
+    "pl": "Przygotowanie do spawania i tolerancje",
+    "en": "Weld prep and tolerances"
+   },
+   "summary": {
+    "uk": "Фаска, притуплення, зазор, прихватки, вирівнювання фланців, контроль спула.",
+    "pl": "Ukosowanie, próg, odstęp, sczepy, ustawianie kołnierzy, kontrola segmentu.",
+    "en": "Bevel, root face, gap, tacking, flange alignment, spool inspection."
+   },
+   "lessons": [
+    "weld-01",
+    "weld-02",
+    "weld-03"
+   ]
+  },
+  {
+   "id": "safety",
+   "icon": "health_and_safety",
+   "color": "#FBBF24",
+   "title": {
+    "uk": "Безпека і випробування",
+    "pl": "Bezpieczeństwo i próby",
+    "en": "Safety and testing"
+   },
+   "summary": {
+    "uk": "ЗІЗ, вогневі роботи, замкнені простори, стропування, гідро- і пневмовипробування.",
+    "pl": "ŚOI, prace pożarowo niebezpieczne, przestrzenie zamknięte, podnoszenie, próby ciśnieniowe.",
+    "en": "PPE, hot work, confined spaces, lifting, hydro and pneumatic testing."
+   },
+   "lessons": [
+    "safe-01",
+    "safe-02"
+   ]
+  }
+ ]
+}

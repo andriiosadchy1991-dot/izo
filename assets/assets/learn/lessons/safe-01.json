@@ -1,0 +1,771 @@
+{
+ "id": "safe-01",
+ "title": {
+  "uk": "Безпека на об'єкті та на верфі",
+  "pl": "Bezpieczeństwo na budowie i stoczni",
+  "en": "Safety on site and in the shipyard"
+ },
+ "summary": {
+  "uk": "ЗІЗ, вогневі роботи, замкнені простори, висота, шліфмашина, стропування, LOTO і порядок на робочому місці.",
+  "pl": "ŚOI, prace gorące, przestrzenie zamknięte, wysokość, szlifierka, zawiesia, LOTO i porządek na stanowisku.",
+  "en": "PPE, hot work, confined spaces, working at height, grinders, rigging, LOTO and housekeeping."
+ },
+ "minutes": 14,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Монтаж трубопроводів — це важкі вироби, гостре обладнання, вогонь, тиск і роботи в тісних місцях. Більшість нещасних випадків стається не через незнання техніки, а через поспіх і «я тільки на хвилинку». Цей урок дає базові правила, які діють на будь-якому об'єкті й верфі. Вони не замінюють вступний інструктаж, наряди-допуски та правила вашого підприємства — ті завжди мають пріоритет.",
+    "pl": "Montaż rurociągów to ciężkie elementy, ostre narzędzia, ogień, ciśnienie i praca w ciasnych miejscach. Większość wypadków nie wynika z braku wiedzy technicznej, lecz z pośpiechu i podejścia „to tylko na minutę”. Ta lekcja podaje podstawowe zasady obowiązujące na każdej budowie i stoczni. Nie zastępują one szkolenia wstępnego, zezwoleń na pracę ani przepisów Twojego zakładu — te zawsze mają pierwszeństwo.",
+    "en": "Pipe fitting means heavy components, sharp tools, fire, pressure and work in tight spaces. Most accidents happen not because people lack technical knowledge, but because of haste and the attitude of \"it's only for a minute\". This lesson gives the basic rules that apply on any site and in any shipyard. They do not replace the site induction, work permits or your company's own rules — those always take precedence."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Засоби індивідуального захисту (ЗІЗ)",
+    "pl": "Środki ochrony indywidualnej (ŚOI)",
+    "en": "Personal protective equipment (PPE)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**ЗІЗ** — це спорядження, яке захищає саме вас, коли інші заходи вже вжиті. Мінімальний комплект на верфі та на будівництві однаковий: каска, окуляри, рукавиці, захисне взуття і закритий робочий одяг. Під час зварювання, шліфування і різання додаються спеціальні щитки та захист слуху.",
+    "pl": "**ŚOI** to wyposażenie, które chroni właśnie Ciebie, gdy inne środki zostały już zastosowane. Minimalny zestaw na stoczni i na budowie jest taki sam: kask, okulary, rękawice, obuwie ochronne i zakryta odzież robocza. Przy spawaniu, szlifowaniu i cięciu dochodzą specjalne osłony twarzy i ochrona słuchu.",
+    "en": "**PPE** is the equipment that protects you personally once other measures are already in place. The minimum set is the same in a shipyard and on a construction site: helmet, glasses, gloves, safety shoes and closed work clothing. For welding, grinding and cutting you add dedicated face protection and hearing protection."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-ppe.svg",
+   "caption": {
+    "uk": "1 — каска з підборідним ременем; 2 — захисні окуляри; 3 — навушники або беруші; 4 — рукавиці (для зварювання — краги); 5 — захисне взуття з металевим носком і стійкою до проколу підошвою; 6 — комбінезон з негорючої тканини; 7 — зварювальна маска зі світлофільтром; 8 — прозорий щиток для шліфування, який надягають поверх окулярів.",
+    "pl": "1 — kask z paskiem podbródkowym; 2 — okulary ochronne; 3 — nauszniki lub zatyczki; 4 — rękawice (do spawania — rękawice spawalnicze); 5 — obuwie ochronne z podnoskiem i wkładką antyprzebiciową; 6 — kombinezon z tkaniny trudnopalnej; 7 — przyłbica spawalnicza z filtrem; 8 — przezroczysta osłona twarzy do szlifowania, zakładana na okulary.",
+    "en": "1 — helmet with chin strap; 2 — safety glasses; 3 — ear defenders or earplugs; 4 — gloves (welding gauntlets for welding); 5 — safety shoes with toe cap and puncture-resistant sole; 6 — flame-retardant coverall; 7 — welding helmet with filter lens; 8 — clear grinding face shield, worn over safety glasses."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**Каска** — носіть завжди, у трюмах і під секціями — обов'язково з підборідним ременем (EN 397).",
+     "pl": "**Kask** — noś zawsze; w ładowniach i pod sekcjami koniecznie z paskiem podbródkowym (EN 397).",
+     "en": "**Helmet** — wear it at all times; in holds and under hull blocks always with the chin strap fastened (EN 397)."
+    },
+    {
+     "uk": "**Окуляри** — навіть коли працює сусід: окалина і уламки диска летять на кілька метрів (EN 166).",
+     "pl": "**Okulary** — nawet gdy pracuje sąsiad: zgorzelina i odłamki tarczy lecą na kilka metrów (EN 166).",
+     "en": "**Glasses** — even when it is your neighbour who is working: scale and disc fragments fly several metres (EN 166)."
+    },
+    {
+     "uk": "**Захист слуху** — у машинному відділенні, під час шліфування та різання. Орієнтир у ЄС: від 85 дБ(А) захист обов'язковий.",
+     "pl": "**Ochrona słuchu** — w maszynowni, przy szlifowaniu i cięciu. Orientacyjnie w UE: od 85 dB(A) ochrona jest obowiązkowa.",
+     "en": "**Hearing protection** — in the engine room, when grinding and cutting. As a guide, in the EU it is mandatory from 85 dB(A)."
+    },
+    {
+     "uk": "**Взуття** — з захисним носком і підошвою проти проколу (EN ISO 20345, зазвичай клас S3).",
+     "pl": "**Obuwie** — z podnoskiem i wkładką antyprzebiciową (EN ISO 20345, zwykle klasa S3).",
+     "en": "**Shoes** — with toe cap and anti-puncture sole (EN ISO 20345, usually class S3)."
+    },
+    {
+     "uk": "**Одяг** — з негорючої тканини, без синтетики, рукави опущені: синтетика плавиться і прилипає до шкіри.",
+     "pl": "**Odzież** — z tkaniny trudnopalnej, bez syntetyków, rękawy opuszczone: syntetyk topi się i przywiera do skóry.",
+     "en": "**Clothing** — flame-retardant fabric, no synthetics, sleeves down: synthetic fabric melts and sticks to the skin."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Щиток для шліфування не замінює окуляри. Коли ви піднімаєте щиток, щоб подивитися на шов, очі мають залишатися захищеними.",
+    "pl": "Osłona do szlifowania nie zastępuje okularów. Gdy podnosisz osłonę, żeby obejrzeć spoinę, oczy nadal muszą być chronione.",
+    "en": "A grinding face shield does not replace safety glasses. When you lift the shield to look at the weld, your eyes must still be protected."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Вогневі роботи: наряд-допуск і пожежний спостерігач",
+    "pl": "Prace pożarowo niebezpieczne: zezwolenie i dozór ppoż.",
+    "en": "Hot work: permit and fire watch"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Вогневі роботи** — це зварювання, газове різання, шліфування, підігрів пальником, тобто все, що дає іскри або полум'я. Їх виконують лише за **нарядом-допуском на вогневі роботи** (hot work permit). У ньому вказано місце, час, результати аналізу газів, заходи безпеки та прізвище пожежного спостерігача.",
+    "pl": "**Prace pożarowo niebezpieczne** (prace gorące) to spawanie, cięcie gazowe, szlifowanie, grzanie palnikiem — wszystko, co daje iskry lub płomień. Wykonuje się je wyłącznie na podstawie **zezwolenia na prace pożarowo niebezpieczne** (hot work permit). Określa ono miejsce, czas, wyniki pomiaru gazów, środki bezpieczeństwa i nazwisko osoby pełniącej dozór ppoż.",
+    "en": "**Hot work** is welding, gas cutting, grinding, torch heating — anything that produces sparks or a flame. It may only be done under a **hot work permit**. The permit states the location, the time window, gas test results, the safety measures and the name of the fire watch."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-hotwork.svg",
+   "caption": {
+    "uk": "1 — місце вогневих робіт; 2 — зона радіусом R, з якої прибрано або накрито горючі матеріали (типово близько 10–11 м, точне значення — у наряді); 3 — пожежний спостерігач з вогнегасником; 4 — спостерігач з іншого боку перебірки або палуби: сталь проводить тепло, і загоряння може початися там, де ви його не бачите; 5 — горючі матеріали винесені за межі зони; 6 — протипожежна ковдра на отворах і під місцем робіт.",
+    "pl": "1 — miejsce prac gorących; 2 — strefa o promieniu R, z której usunięto lub osłonięto materiały palne (typowo ok. 10–11 m, dokładna wartość — w zezwoleniu); 3 — osoba dozorująca z gaśnicą; 4 — dozór po drugiej stronie grodzi lub pokładu: stal przewodzi ciepło i pożar może zacząć się tam, gdzie go nie widzisz; 5 — materiały palne wyniesione poza strefę; 6 — koc gaśniczy na otworach i pod miejscem pracy.",
+    "en": "1 — hot work location; 2 — zone of radius R cleared of combustibles or with them covered (typically about 10–11 m; the exact value is in the permit); 3 — fire watch with extinguisher; 4 — fire watch on the other side of the bulkhead or deck: steel conducts heat and a fire can start where you cannot see it; 5 — combustibles moved outside the zone; 6 — fire blanket over openings and under the work."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перед початком: наряд підписаний, аналіз газів виконано, вогнегасник поруч і справний.",
+     "pl": "Przed rozpoczęciem: zezwolenie podpisane, pomiar gazów wykonany, sprawna gaśnica pod ręką.",
+     "en": "Before starting: permit signed, gas test done, a serviceable extinguisher at hand."
+    },
+    {
+     "uk": "Перевірте, що за перебіркою або під палубою: кабелі, ізоляція, фарба, паливо, люди.",
+     "pl": "Sprawdź, co jest za grodzią lub pod pokładem: kable, izolacja, farba, paliwo, ludzie.",
+     "en": "Check what is behind the bulkhead or under the deck: cables, insulation, paint, fuel, people."
+    },
+    {
+     "uk": "Газові балони — вертикально, закріплені, з вогнеперепинними клапанами; шланги без пошкоджень.",
+     "pl": "Butle gazowe — pionowo, zabezpieczone, z bezpiecznikami przypalnikowymi; węże bez uszkodzeń.",
+     "en": "Gas cylinders upright and secured, with flashback arrestors fitted; hoses undamaged."
+    },
+    {
+     "uk": "Після закінчення спостерігач залишається на місці щонайменше 30 хвилин, часто 60 — як зазначено в наряді. Тліюча ізоляція загоряється не одразу.",
+     "pl": "Po zakończeniu dozór pozostaje na miejscu co najmniej 30 minut, często 60 — zgodnie z zezwoleniem. Tląca się izolacja nie zapala się od razu.",
+     "en": "After finishing, the fire watch stays on station for at least 30 minutes, often 60 — as the permit states. Smouldering insulation does not burst into flame immediately."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Замкнені простори: танки та подвійне дно",
+    "pl": "Przestrzenie zamknięte: zbiorniki i dno podwójne",
+    "en": "Confined and enclosed spaces: tanks and double bottom"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Замкнений простір** — це місце з обмеженим входом і виходом і без нормальної вентиляції: танк, подвійне дно, кофердам, ресивер, велика труба. Там може бракувати кисню або накопичуватися токсичні та горючі гази. Люди гинуть, бо не відчувають нестачі кисню, а напарники кидаються рятувати без захисту і гинуть теж.",
+    "pl": "**Przestrzeń zamknięta** to miejsce z ograniczonym wejściem i wyjściem i bez normalnej wentylacji: zbiornik, dno podwójne, koferdam, zbiornik ciśnieniowy, rura o dużej średnicy. Może tam brakować tlenu albo gromadzić się gazy toksyczne i palne. Ludzie giną, bo nie czują braku tlenu, a koledzy rzucają się na ratunek bez zabezpieczenia i giną również.",
+    "en": "A **confined (enclosed) space** is a place with restricted entry and exit and no normal ventilation: a tank, double bottom, cofferdam, receiver or large-bore pipe. It may lack oxygen or collect toxic and flammable gases. People die because they cannot feel the lack of oxygen, and colleagues who rush in to rescue them without protection die as well."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-confined.svg",
+   "caption": {
+    "uk": "1 — аналіз газів ззовні, до входу, на трьох рівнях: верх, середина, низ (важкі гази збираються внизу, легкі — вгорі); 2 — наглядач біля лазу, який ніколи не заходить усередину і викликає рятувальників; 3 — примусова вентиляція чистим повітрям; 4 — працівник з персональним газоаналізатором. Табло показує нормальні показники повітря.",
+    "pl": "1 — pomiar gazów z zewnątrz, przed wejściem, na trzech poziomach: góra, środek, dół (gazy ciężkie gromadzą się na dole, lekkie — u góry); 2 — obserwator przy włazie, który nigdy nie wchodzi do środka i wzywa ratowników; 3 — wentylacja mechaniczna czystym powietrzem; 4 — pracownik z osobistym detektorem gazów. Wyświetlacz pokazuje prawidłowe wartości powietrza.",
+    "en": "1 — gas test from outside, before entry, at three levels: top, middle and bottom (heavy gases collect low, light gases high); 2 — attendant (hole watch) at the manhole, who never goes in and calls the rescue team; 3 — forced ventilation with clean air; 4 — worker with a personal gas detector. The display shows normal air readings."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Вхід лише за нарядом-допуском на роботу в замкненому просторі, після аналізу газів уповноваженою особою.",
+     "pl": "Wejście tylko na podstawie zezwolenia na pracę w przestrzeni zamkniętej, po pomiarze gazów przez osobę uprawnioną.",
+     "en": "Entry only under a confined space entry permit, after a gas test by an authorised person."
+    },
+    {
+     "uk": "Кисень у звичайному повітрі — 20,9 %. Типові межі для входу — 19,5–23,5 %; горючі гази для входу зазвичай нижче 10 % НКМП (LEL), для вогневих робіт — 0 %. Точні межі задає наряд.",
+     "pl": "Tlen w normalnym powietrzu — 20,9 %. Typowe granice wejścia — 19,5–23,5 %; gazy palne przy wejściu zwykle poniżej 10 % DGW (LEL), przy pracach gorących — 0 %. Dokładne granice określa zezwolenie.",
+     "en": "Oxygen in normal air is 20.9 %. Typical entry limits are 19.5–23.5 %; flammable gas for entry is usually below 10 % LEL, for hot work 0 %. The exact limits are set by the permit."
+    },
+    {
+     "uk": "Безперервний контроль газів під час роботи, а не лише перед входом.",
+     "pl": "Ciągły pomiar gazów w trakcie pracy, a nie tylko przed wejściem.",
+     "en": "Continuous gas monitoring during the work, not only before entry."
+    },
+    {
+     "uk": "Ніколи не вентилюйте простір киснем з балона — це різко підвищує ризик пожежі.",
+     "pl": "Nigdy nie wentyluj przestrzeni tlenem z butli — to gwałtownie zwiększa ryzyko pożaru.",
+     "en": "Never ventilate a space with oxygen from a cylinder — it sharply increases the fire risk."
+    },
+    {
+     "uk": "Якщо людині стало погано — не заходьте самі. Піднімайте тривогу, рятують навчені рятувальники з дихальними апаратами.",
+     "pl": "Jeżeli ktoś zasłabnie — nie wchodź sam. Ogłoś alarm; ratują przeszkoleni ratownicy z aparatami oddechowymi.",
+     "en": "If someone collapses, do not go in yourself. Raise the alarm; rescue is done by trained responders with breathing apparatus."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Аргон для захисту кореня шва (піддув) важчий за повітря і витісняє кисень. Під час зварювання труб великого діаметра, у танках і в подвійному дні він збирається внизу. Без вентиляції та контролю кисню це смертельна пастка.",
+    "pl": "Argon do formowania grani jest cięższy od powietrza i wypiera tlen. Przy spawaniu rur o dużej średnicy, w zbiornikach i w dnie podwójnym gromadzi się na dole. Bez wentylacji i pomiaru tlenu to śmiertelna pułapka.",
+    "en": "Argon used as backing (purge) gas is heavier than air and displaces oxygen. When welding large-bore pipe, in tanks and in the double bottom it collects low down. Without ventilation and oxygen monitoring it is a deadly trap."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Робота на висоті",
+    "pl": "Praca na wysokości",
+    "en": "Working at height"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Падіння з висоти — одна з головних причин смерті на верфях і будівництвах. Поріг, з якого вимагають страхування, залежить від країни та підприємства, часто це близько 2 м. Працюйте з риштування, яке перевірене й позначене допускною біркою, а не з труб, кронштейнів чи випадкових ящиків.",
+    "pl": "Upadki z wysokości to jedna z głównych przyczyn śmierci na stoczniach i budowach. Próg, od którego wymagane jest zabezpieczenie, zależy od kraju i zakładu, często wynosi ok. 2 m. Pracuj z rusztowania sprawdzonego i oznaczonego zawieszką dopuszczenia, a nie z rur, wsporników czy przypadkowych skrzynek.",
+    "en": "Falls from height are one of the main causes of death in shipyards and on construction sites. The height from which fall protection is required depends on the country and the company; it is often about 2 m. Work from a scaffold that has been inspected and carries an approval tag, not from pipes, brackets or improvised boxes."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Страхувальна прив'язь (повна, з плечовими лямками) і строп з амортизатором, закріплений вище за рівень пояса.",
+     "pl": "Szelki bezpieczeństwa (pełne) i linka z amortyzatorem, zaczepiona powyżej poziomu pasa.",
+     "en": "Full-body harness and a lanyard with energy absorber, anchored above waist level."
+    },
+    {
+     "uk": "Відкриті люки та отвори в палубі закриті або огороджені.",
+     "pl": "Otwarte włazy i otwory w pokładzie zakryte lub ogrodzone.",
+     "en": "Open hatches and deck openings covered or guarded."
+    },
+    {
+     "uk": "Інструмент на висоті прив'язаний; під місцем робіт ніхто не стоїть.",
+     "pl": "Narzędzia na wysokości przywiązane; pod miejscem pracy nikt nie stoi.",
+     "en": "Tools at height are tethered; nobody stands below the work."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Кутова шліфмашина",
+    "pl": "Szlifierka kątowa",
+    "en": "Angle grinder"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Кутова шліфмашина (у побуті «болгарка») — найнебезпечніший ручний інструмент монтажника. Диск обертається зі швидкістю 70–80 м/с на краю; якщо він розривається, уламки летять як кулі. Головні правила: захисний кожух на місці і диск, розрахований на оберти машини.",
+    "pl": "Szlifierka kątowa (potocznie „gumówka” lub „flex”) to najniebezpieczniejsze narzędzie ręczne montera. Obwód tarczy porusza się z prędkością 70–80 m/s; gdy tarcza pęka, odłamki lecą jak pociski. Najważniejsze zasady: osłona na miejscu i tarcza dopuszczona do obrotów maszyny.",
+    "en": "The angle grinder is the most dangerous hand tool a fitter uses. The edge of the disc moves at 70–80 m/s; when a disc bursts, the fragments fly like bullets. The key rules: the guard stays on, and the disc must be rated for the grinder's speed."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-grinder.svg",
+   "caption": {
+    "uk": "Вид зверху. 1 — захисний кожух, повернутий так, щоб закривати диск з боку оператора; 2 — бокова рукоятка, тримайте двома руками; 3 — маркування диска: діаметр 125 мм, максимальна колова швидкість 80 м/с, максимальні оберти 12 200 об/хв; 4 — диск, стрілка показує напрямок обертання.",
+    "pl": "Widok z góry. 1 — osłona ustawiona tak, aby zasłaniała tarczę od strony operatora; 2 — uchwyt boczny, trzymaj oburącz; 3 — oznaczenie tarczy: średnica 125 mm, maks. prędkość obwodowa 80 m/s, maks. obroty 12 200 obr/min; 4 — tarcza, strzałka pokazuje kierunek obrotów.",
+    "en": "Top view. 1 — guard, turned so that it covers the disc on the operator's side; 2 — side handle: hold the grinder with both hands; 3 — disc marking: diameter 125 mm, maximum peripheral speed 80 m/s, maximum speed 12,200 rpm; 4 — disc, the arrow shows the direction of rotation."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "v = π · D · n / 60",
+   "where": [
+    {
+     "uk": "v — колова швидкість краю диска, м/с",
+     "pl": "v — prędkość obwodowa tarczy, m/s",
+     "en": "v — peripheral speed of the disc edge, m/s"
+    },
+    {
+     "uk": "D — діаметр диска, м",
+     "pl": "D — średnica tarczy, m",
+     "en": "D — disc diameter, m"
+    },
+    {
+     "uk": "n — оберти шпинделя без навантаження, об/хв (вказані на табличці машини)",
+     "pl": "n — prędkość obrotowa wrzeciona bez obciążenia, obr/min (z tabliczki znamionowej)",
+     "en": "n — no-load spindle speed, rpm (from the grinder's rating plate)"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Чи можна ставити цей диск?",
+    "pl": "Czy można założyć tę tarczę?",
+    "en": "Can this disc be fitted?"
+   },
+   "given": [
+    {
+     "uk": "Шліфмашина 125 мм, на табличці 11 000 об/хв.",
+     "pl": "Szlifierka 125 mm, na tabliczce 11 000 obr/min.",
+     "en": "125 mm grinder, rating plate 11,000 rpm."
+    },
+    {
+     "uk": "Диск 125 мм з маркуванням 80 м/с, 12 200 об/хв.",
+     "pl": "Tarcza 125 mm z oznaczeniem 80 m/s, 12 200 obr/min.",
+     "en": "125 mm disc marked 80 m/s, 12,200 rpm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Порівнюємо оберти: 11 000 ≤ 12 200 об/хв — умова виконана.",
+     "pl": "Porównujemy obroty: 11 000 ≤ 12 200 obr/min — warunek spełniony.",
+     "en": "Compare speeds: 11,000 ≤ 12,200 rpm — condition met."
+    },
+    {
+     "uk": "Перевіряємо швидкість краю: v = 3,14 · 0,125 · 11 000 / 60 ≈ 72 м/с ≤ 80 м/с.",
+     "pl": "Sprawdzamy prędkość obwodową: v = 3,14 · 0,125 · 11 000 / 60 ≈ 72 m/s ≤ 80 m/s.",
+     "en": "Check the edge speed: v = 3.14 · 0.125 · 11,000 / 60 ≈ 72 m/s ≤ 80 m/s."
+    },
+    {
+     "uk": "Для порівняння: диск 230 мм на цій же машині дав би v = 3,14 · 0,230 · 11 000 / 60 ≈ 132 м/с — приблизно в 1,65 раза більше за допустимі 80 м/с. Саме тому великий диск на малу машину (без кожуха) ставити заборонено.",
+     "pl": "Dla porównania: tarcza 230 mm na tej samej maszynie dałaby v = 3,14 · 0,230 · 11 000 / 60 ≈ 132 m/s — około 1,65 raza więcej niż dopuszczalne 80 m/s. Dlatego zakładanie dużej tarczy na małą szlifierkę (bez osłony) jest zabronione.",
+     "en": "For comparison: a 230 mm disc on the same grinder would give v = 3.14 · 0.230 · 11,000 / 60 ≈ 132 m/s — about 1.65 times the permitted 80 m/s. This is why fitting a large disc to a small grinder (without the guard) is forbidden."
+    }
+   ],
+   "answer": {
+    "uk": "Диск 125 мм / 80 м/с підходить: оберти машини менші за допустимі для диска.",
+    "pl": "Tarcza 125 mm / 80 m/s pasuje: obroty maszyny są mniejsze od dopuszczalnych dla tarczy.",
+    "en": "The 125 mm / 80 m/s disc is suitable: the grinder's speed is below the disc's maximum."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Перевірте термін придатності та цілісність диска; тріснутий або вологий диск — у брухт.",
+     "pl": "Sprawdź datę ważności i stan tarczy; pęknięta lub zawilgocona tarcza — do złomu.",
+     "en": "Check the disc's expiry date and condition; a cracked or damp disc goes in the scrap bin."
+    },
+    {
+     "uk": "Відрізним диском не шліфують боковою поверхнею — він тонкий і ламається.",
+     "pl": "Tarczą do cięcia nie szlifuje się boczną powierzchnią — jest cienka i pęka.",
+     "en": "Never grind with the side of a cutting disc — it is thin and breaks."
+    },
+    {
+     "uk": "Перед заміною диска від'єднайте живлення. Не блокуйте вимикач у положенні «увімкнено».",
+     "pl": "Przed wymianą tarczy odłącz zasilanie. Nie blokuj włącznika w pozycji „włączone”.",
+     "en": "Disconnect the power before changing a disc. Never lock the switch in the ON position."
+    },
+    {
+     "uk": "Сніп іскор спрямовуйте від себе, людей, шлангів і балонів.",
+     "pl": "Snop iskier kieruj od siebie, ludzi, węży i butli.",
+     "en": "Direct the spark stream away from yourself, other people, hoses and cylinders."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Підйом і стропування вузлів",
+    "pl": "Podnoszenie i zawiesia",
+    "en": "Lifting and rigging spools"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**Вузол** (spool) — це зварена в цеху частина трубопроводу з фланцями або фасками для монтажу. Вузли піднімають краном, талями або лебідкою, і стропування повинна виконувати навчена людина (стропальник). Монтажник має розуміти основи: вагу вузла, кут стропів і те, що на кожному стропі вказано **WLL** — граничне робоче навантаження.",
+    "pl": "**Spool** (odcinek prefabrykowany) to wykonana w warsztacie część rurociągu z kołnierzami lub ukosowanymi końcami do montażu. Spoole podnosi się suwnicą, wciągnikiem lub wciągarką, a zawiesia zakłada przeszkolona osoba (hakowy). Monter musi rozumieć podstawy: masę spoola, kąt zawiesi i to, że na każdym zawiesiu podane jest **DOR (WLL)** — dopuszczalne obciążenie robocze.",
+    "en": "A **spool** is a shop-welded section of pipe with flanges or bevelled ends, ready for installation. Spools are lifted by crane, chain block or winch, and slinging must be done by a trained person (rigger/slinger). A fitter must understand the basics: the spool's weight, the sling angle, and that every sling is marked with its **WLL** — working load limit."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-lifting.svg",
+   "caption": {
+    "uk": "Вузол 400 кг на двох гілках стропа. Кожна гілка відхилена від вертикалі на 30°, тому навантаження на неї більше за половину ваги — 231 кг. Точки стропування розташовані симетрично відносно центру ваги (CG). 1 — відтяжка: вантаж спрямовують мотузкою, а не руками.",
+    "pl": "Spool 400 kg na zawiesiu dwucięgnowym. Każde cięgno odchylone jest od pionu o 30°, więc obciążenie cięgna jest większe niż połowa masy — 231 kg. Punkty zawieszenia rozmieszczone są symetrycznie względem środka ciężkości (CG). 1 — lina kierunkowa: ładunek prowadzi się liną, a nie rękami.",
+    "en": "A 400 kg spool on a two-leg sling. Each leg is 30° from vertical, so the load in each leg is more than half the weight — 231 kg. The lifting points are symmetrical about the centre of gravity (CG). 1 — tag line: guide the load with a rope, not with your hands."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "F = W / (n · cos α)",
+   "where": [
+    {
+     "uk": "F — навантаження на одну гілку стропа",
+     "pl": "F — obciążenie jednego cięgna",
+     "en": "F — load in one sling leg"
+    },
+    {
+     "uk": "W — вага вантажу",
+     "pl": "W — masa ładunku",
+     "en": "W — weight of the load"
+    },
+    {
+     "uk": "n — кількість несучих гілок (для 2 гілок n = 2)",
+     "pl": "n — liczba cięgien nośnych (dla 2 cięgien n = 2)",
+     "en": "n — number of load-bearing legs (n = 2 for two legs)"
+    },
+    {
+     "uk": "α — кут гілки від вертикалі",
+     "pl": "α — kąt cięgna od pionu",
+     "en": "α — angle of the leg from vertical"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Навантаження на стропи",
+    "pl": "Obciążenie zawiesi",
+    "en": "Load in the sling legs"
+   },
+   "given": [
+    {
+     "uk": "Вузол DN 200 з двома фланцями, вага 400 кг, двогілковий строп.",
+     "pl": "Spool DN 200 z dwoma kołnierzami, masa 400 kg, zawiesie dwucięgnowe.",
+     "en": "DN 200 spool with two flanges, weight 400 kg, two-leg sling."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "α = 30°: F = 400 / (2 · 0,866) ≈ 231 кг.",
+     "pl": "α = 30°: F = 400 / (2 · 0,866) ≈ 231 kg.",
+     "en": "α = 30°: F = 400 / (2 · 0.866) ≈ 231 kg."
+    },
+    {
+     "uk": "α = 45°: F = 400 / (2 · 0,707) ≈ 283 кг.",
+     "pl": "α = 45°: F = 400 / (2 · 0,707) ≈ 283 kg.",
+     "en": "α = 45°: F = 400 / (2 · 0.707) ≈ 283 kg."
+    },
+    {
+     "uk": "α = 60°: F = 400 / (2 · 0,5) = 400 кг — кожна гілка несе всю вагу вузла.",
+     "pl": "α = 60°: F = 400 / (2 · 0,5) = 400 kg — każde cięgno przenosi całą masę spoola.",
+     "en": "α = 60°: F = 400 / (2 · 0.5) = 400 kg — each leg carries the full weight of the spool."
+    }
+   ],
+   "answer": {
+    "uk": "Чим ширше розведені стропи, тим більше навантаження на кожну гілку. Тримайте кут від вертикалі не більше 45° (кут між гілками до 90°), якщо план підйому не вимагає інакше, і вибирайте стропи з WLL з запасом.",
+    "pl": "Im szerzej rozstawione cięgna, tym większe obciążenie każdego z nich. Utrzymuj kąt od pionu nie większy niż 45° (kąt między cięgnami do 90°), jeśli plan podnoszenia nie stanowi inaczej, i dobieraj zawiesia z zapasem DOR.",
+    "en": "The wider the legs are spread, the higher the load in each leg. Keep the angle from vertical at no more than 45° (up to 90° between legs) unless the lift plan says otherwise, and choose slings with WLL to spare."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Не стійте під вантажем і між вантажем та конструкцією.",
+     "pl": "Nie stój pod ładunkiem ani między ładunkiem a konstrukcją.",
+     "en": "Never stand under the load or between the load and a structure."
+    },
+    {
+     "uk": "Не піднімайте за маховики арматури, дренажі, штуцери малого діаметра та тонкі відгалуження.",
+     "pl": "Nie podnoś za pokrętła armatury, odwodnienia, małe króćce ani cienkie odgałężenia.",
+     "en": "Do not lift by valve handwheels, drains, small-bore nozzles or thin branches."
+    },
+    {
+     "uk": "Перед підйомом оглядайте стропи: бірка з WLL, немає порізів, перекручень, обірваних дротів.",
+     "pl": "Przed podnoszeniem obejrzyj zawiesia: zawieszka z DOR, brak przecięć, skręceń, zerwanych drutów.",
+     "en": "Inspect slings before lifting: WLL tag present, no cuts, kinks or broken wires."
+    },
+    {
+     "uk": "Гострі кромки фланців і фасок прикривайте накладками — вони ріжуть текстильні стропи.",
+     "pl": "Ostre krawędzie kołnierzy i ukosów osłaniaj nakładkami — przecinają zawiesia pasowe.",
+     "en": "Protect sharp flange edges and bevels with edge protectors — they cut textile slings."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Блокування і маркування (LOTO)",
+    "pl": "Blokada i oznakowanie (LOTO)",
+    "en": "Lock-out / tag-out (LOTO)"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Коли ви працюєте на діючій системі — розбираєте фланець, вирізаєте ділянку, замінюєте арматуру — у трубі може бути тиск, гаряче середовище або хімікати. **LOTO** (lock-out/tag-out) — це процедура, яка гарантує, що систему відключено і ніхто не ввімкне її, поки ви працюєте.",
+    "pl": "Gdy pracujesz na czynnej instalacji — rozkręcasz kołnierz, wycinasz odcinek, wymieniasz armaturę — w rurze może być ciśnienie, gorące medium lub chemikalia. **LOTO** (lock-out/tag-out) to procedura, która zapewnia, że instalacja jest odcięta i nikt jej nie uruchomi, dopóki pracujesz.",
+    "en": "When you work on an existing system — opening a flange, cutting out a section, replacing a valve — the pipe may contain pressure, hot fluid or chemicals. **LOTO** (lock-out/tag-out) is the procedure that ensures the system is isolated and nobody can put it back into service while you are working."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/safe-01-loto.svg",
+   "caption": {
+    "uk": "P — джерело тиску. 1 — дві закриті засувки, кожна з замком і біркою (подвійне перекриття); 2 — дренаж між ними відкритий, середовище злито; 3 — манометр показує нуль; 4 — тільки тепер можна розбирати фланець у зоні робіт.",
+    "pl": "P — źródło ciśnienia. 1 — dwa zamknięte zawory, każdy z kłódką i zawieszką (podwójne odcięcie); 2 — odwodnienie między nimi otwarte, medium spuszczone; 3 — manometr wskazuje zero; 4 — dopiero teraz można rozkręcać kołnierz w strefie pracy.",
+    "en": "P — pressure source. 1 — two closed valves, each with a lock and a tag (double block); 2 — the bleed between them is open and the fluid drained; 3 — the gauge reads zero; 4 — only now may the flange in the work area be opened."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Визначте всі джерела енергії: тиск, температура, електропривод насоса, хімічне середовище.",
+     "pl": "Określ wszystkie źródła energii: ciśnienie, temperatura, napęd elektryczny pompy, medium chemiczne.",
+     "en": "Identify all energy sources: pressure, temperature, pump electric drive, chemical fluid."
+    },
+    {
+     "uk": "Закрийте арматуру, повісьте свій особистий замок і бірку з прізвищем і датою.",
+     "pl": "Zamknij armaturę, załóż swoją osobistą kłódkę i zawieszkę z nazwiskiem i datą.",
+     "en": "Close the valves, fit your personal lock and a tag with your name and date."
+    },
+    {
+     "uk": "Скиньте тиск і злийте середовище через дренаж, перевірте нуль на манометрі.",
+     "pl": "Zrzuć ciśnienie i spuść medium przez odwodnienie, sprawdź zero na manometrze.",
+     "en": "Depressurise and drain through the bleed, verify zero on the gauge."
+    },
+    {
+     "uk": "Ніколи не знімайте чужий замок і не відкривайте арматуру з чужою біркою.",
+     "pl": "Nigdy nie zdejmuj cudzej kłódki ani nie otwieraj armatury z cudzą zawieszką.",
+     "en": "Never remove someone else's lock or open a valve carrying someone else's tag."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Розбираючи фланець, спершу послабте болти на дальньому від себе боці. Якщо в трубі залишився тиск або рідина, струмінь піде від вас, а не в обличчя.",
+    "pl": "Rozkręcając kołnierz, najpierw poluzuj śruby po stronie dalszej od siebie. Jeśli w rurze zostało ciśnienie lub ciecz, strumień pójdzie od Ciebie, a nie w twarz.",
+    "en": "When breaking a flange, loosen the bolts on the far side first. If pressure or liquid remains in the pipe, the jet will go away from you, not into your face."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Порядок на робочому місці",
+    "pl": "Porządek na stanowisku pracy",
+    "en": "Housekeeping"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Більшість травм на верфі — це не вибухи, а падіння через шланги, обрізки труб і кабелі, порізи об задирки. Порядок — це частина роботи, а не прибирання «потім».",
+    "pl": "Większość urazów na stoczni to nie wybuchy, lecz potknięcia o węże, ścinki rur i kable oraz skaleczenia o zadziory. Porządek to część pracy, a nie sprzątanie „później”.",
+    "en": "Most injuries in a shipyard are not explosions but trips over hoses, pipe off-cuts and cables, and cuts from burrs. Housekeeping is part of the job, not cleaning up \"later\"."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Кабелі та шланги прокладайте вздовж стін або підвішуйте, не через проходи.",
+     "pl": "Kable i węże układaj wzdłuż ścian lub podwieszaj, nie w przejściach.",
+     "en": "Route cables and hoses along walls or overhead, not across walkways."
+    },
+    {
+     "uk": "Труби на стелажах і підкладках — підклинені від скочування; торці закриті заглушками.",
+     "pl": "Rury na regałach i podkładach — zaklinowane przed staczaniem; końce zamknięte zaślepkami.",
+     "en": "Pipes on racks and dunnage are chocked against rolling; ends closed with caps."
+    },
+    {
+     "uk": "Обрізки, електроди, диски — у спеціальні контейнери; розливи масла — одразу прибрати.",
+     "pl": "Ścinki, elektrody, tarcze — do przeznaczonych pojemników; rozlany olej — natychmiast usunąć.",
+     "en": "Off-cuts, electrode stubs and discs go into the proper bins; oil spills are cleaned up immediately."
+    },
+    {
+     "uk": "Шляхи евакуації, вогнегасники та аварійні виходи завжди вільні.",
+     "pl": "Drogi ewakuacyjne, gaśnice i wyjścia awaryjne zawsze wolne.",
+     "en": "Escape routes, extinguishers and emergency exits are always kept clear."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Якщо умови роботи небезпечні або не відповідають наряду — зупиніть роботу і повідомте майстра. Право зупинити небезпечну роботу має кожен працівник.",
+    "pl": "Jeżeli warunki pracy są niebezpieczne lub niezgodne z zezwoleniem — przerwij pracę i zgłoś to brygadziście. Każdy pracownik ma prawo wstrzymać niebezpieczną pracę.",
+    "en": "If working conditions are unsafe or do not match the permit, stop the work and report it to your supervisor. Every worker has the right to stop unsafe work."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "ЗІЗ",
+     "pl": "ŚOI",
+     "en": "PPE"
+    },
+    {
+     "uk": "наряд-допуск на вогневі роботи",
+     "pl": "zezwolenie na prace pożarowo niebezpieczne",
+     "en": "hot work permit"
+    },
+    {
+     "uk": "пожежний спостерігач",
+     "pl": "dozór przeciwpożarowy",
+     "en": "fire watch"
+    },
+    {
+     "uk": "замкнений простір",
+     "pl": "przestrzeń zamknięta",
+     "en": "confined space"
+    },
+    {
+     "uk": "наглядач біля лазу",
+     "pl": "obserwator przy włazie",
+     "en": "attendant / hole watch"
+    },
+    {
+     "uk": "строп",
+     "pl": "zawiesie",
+     "en": "sling"
+    },
+    {
+     "uk": "граничне робоче навантаження",
+     "pl": "dopuszczalne obciążenie robocze (DOR)",
+     "en": "working load limit (WLL)"
+    },
+    {
+     "uk": "відтяжка",
+     "pl": "lina kierunkowa",
+     "en": "tag line"
+    },
+    {
+     "uk": "блокування і маркування",
+     "pl": "blokada i oznakowanie",
+     "en": "lock-out / tag-out"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Шліфмашина має 8 500 об/хв. Диск 230 мм марковано 80 м/с, 6 650 об/хв. Чи можна його ставити?",
+    "pl": "Szlifierka ma 8 500 obr/min. Tarcza 230 mm oznaczona 80 m/s, 6 650 obr/min. Czy można ją założyć?",
+    "en": "A grinder runs at 8,500 rpm. A 230 mm disc is marked 80 m/s, 6,650 rpm. Can it be fitted?"
+   },
+   "options": [
+    {
+     "uk": "Так, якщо працювати обережно",
+     "pl": "Tak, jeśli pracuje się ostrożnie",
+     "en": "Yes, if you work carefully"
+    },
+    {
+     "uk": "Ні: оберти машини більші за допустимі для диска",
+     "pl": "Nie: obroty maszyny są większe niż dopuszczalne dla tarczy",
+     "en": "No: the grinder's speed exceeds the disc's maximum"
+    },
+    {
+     "uk": "Так, бо 80 м/с — стандартний диск",
+     "pl": "Tak, bo 80 m/s to standardowa tarcza",
+     "en": "Yes, because 80 m/s is a standard disc"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Оберти машини (8 500) мають бути не більшими за допустимі для диска (6 650). Тут v = 3,14 · 0,23 · 8 500 / 60 ≈ 102 м/с — більше за 80 м/с, диск може розірватися.",
+    "pl": "Obroty maszyny (8 500) nie mogą przekraczać obrotów dopuszczalnych dla tarczy (6 650). Tu v = 3,14 · 0,23 · 8 500 / 60 ≈ 102 m/s — więcej niż 80 m/s, tarcza może pęknąć.",
+    "en": "The grinder's speed (8,500) must not exceed the disc's maximum (6,650). Here v = 3.14 · 0.23 · 8,500 / 60 ≈ 102 m/s — above 80 m/s, so the disc may burst."
+   }
+  },
+  {
+   "q": {
+    "uk": "Ваш напарник знепритомнів у подвійному дні. Що робить наглядач біля лазу?",
+    "pl": "Twój kolega zasłabł w dnie podwójnym. Co robi obserwator przy włazie?",
+    "en": "Your colleague has collapsed in the double bottom. What does the attendant at the manhole do?"
+   },
+   "options": [
+    {
+     "uk": "Одразу спускається і витягає його",
+     "pl": "Od razu wchodzi i go wyciąga",
+     "en": "Goes straight in and pulls him out"
+    },
+    {
+     "uk": "Піднімає тривогу і викликає рятувальників, сам не заходить",
+     "pl": "Ogłasza alarm i wzywa ratowników, sam nie wchodzi",
+     "en": "Raises the alarm and calls the rescue team without going in"
+    },
+    {
+     "uk": "Подає в танк кисень з балона",
+     "pl": "Podaje do zbiornika tlen z butli",
+     "en": "Feeds oxygen from a cylinder into the tank"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Причина, через яку знепритомнів перший, подіє і на другого. Рятують навчені люди з дихальними апаратами; кисень з балона створює ризик пожежі.",
+    "pl": "Przyczyna, przez którą zasłabł pierwszy, zadziała też na drugiego. Ratują przeszkoleni ludzie z aparatami oddechowymi; tlen z butli stwarza ryzyko pożaru.",
+    "en": "Whatever made the first person collapse will affect the second as well. Rescue is done by trained people with breathing apparatus; oxygen from a cylinder creates a fire risk."
+   }
+  },
+  {
+   "q": {
+    "uk": "Вузол 600 кг піднімають двома гілками, кожна під кутом 45° від вертикалі. Яке навантаження на одну гілку?",
+    "pl": "Spool 600 kg podnoszony jest na dwóch cięgnach, każde pod kątem 45° od pionu. Jakie jest obciążenie jednego cięgna?",
+    "en": "A 600 kg spool is lifted on two legs, each at 45° from vertical. What is the load in one leg?"
+   },
+   "options": [
+    {
+     "uk": "300 кг",
+     "pl": "300 kg",
+     "en": "300 kg"
+    },
+    {
+     "uk": "≈ 424 кг",
+     "pl": "≈ 424 kg",
+     "en": "≈ 424 kg"
+    },
+    {
+     "uk": "600 кг",
+     "pl": "600 kg",
+     "en": "600 kg"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "F = 600 / (2 · cos 45°) = 600 / (2 · 0,707) ≈ 424 кг. Розведення стропів збільшує навантаження на кожну гілку.",
+    "pl": "F = 600 / (2 · cos 45°) = 600 / (2 · 0,707) ≈ 424 kg. Rozstawienie cięgien zwiększa obciążenie każdego z nich.",
+    "en": "F = 600 / (2 · cos 45°) = 600 / (2 · 0.707) ≈ 424 kg. Spreading the legs increases the load in each one."
+   }
+  },
+  {
+   "q": {
+    "uk": "Навіщо пожежний спостерігач лишається після завершення зварювання?",
+    "pl": "Dlaczego dozór ppoż. pozostaje po zakończeniu spawania?",
+    "en": "Why does the fire watch stay on after welding has finished?"
+   },
+   "options": [
+    {
+     "uk": "Щоб прибрати робоче місце",
+     "pl": "Żeby posprzątać stanowisko",
+     "en": "To clean up the work area"
+    },
+    {
+     "uk": "Бо тліюча ізоляція або фарба можуть загорітися пізніше",
+     "pl": "Bo tląca się izolacja lub farba mogą zapalić się później",
+     "en": "Because smouldering insulation or paint can ignite later"
+    },
+    {
+     "uk": "Щоб закрити наряд-допуск",
+     "pl": "Żeby zamknąć zezwolenie",
+     "en": "To close the permit"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Тепло проходить крізь сталь, а ізоляція і фарба можуть тліти непомітно. Тому наряд вимагає спостереження ще щонайменше 30–60 хвилин.",
+    "pl": "Ciepło przechodzi przez stal, a izolacja i farba mogą tlić się niezauważenie. Dlatego zezwolenie wymaga dozoru jeszcze przez co najmniej 30–60 minut.",
+    "en": "Heat passes through steel, and insulation and paint can smoulder unseen. That is why the permit requires the watch to continue for at least 30–60 minutes."
+   }
+  },
+  {
+   "q": {
+    "uk": "Перед розбиранням фланця на діючій лінії арматура закрита. Що ще обов'язково?",
+    "pl": "Przed rozkręceniem kołnierza na czynnej linii armatura jest zamknięta. Co jeszcze jest obowiązkowe?",
+    "en": "Before opening a flange on a live line, the valves are closed. What else is mandatory?"
+   },
+   "options": [
+    {
+     "uk": "Нічого, закритої засувки достатньо",
+     "pl": "Nic, zamknięta zasuwa wystarczy",
+     "en": "Nothing, a closed valve is enough"
+    },
+    {
+     "uk": "Замок і бірка на арматурі, скидання тиску, злив і перевірка нуля",
+     "pl": "Kłódka i zawieszka na armaturze, zrzut ciśnienia, spust i sprawdzenie zera",
+     "en": "Lock and tag on the valves, depressurise, drain and verify zero"
+    },
+    {
+     "uk": "Обмотати фланець ганчіркою",
+     "pl": "Owinąć kołnierz szmatą",
+     "en": "Wrap the flange in a rag"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Засувка може пропускати, а хтось може її відкрити. LOTO означає ізоляцію, замок і бірку, скидання тиску і перевірку, що енергії в системі немає.",
+    "pl": "Zasuwa może przepuszczać, a ktoś może ją otworzyć. LOTO oznacza odcięcie, kłódkę i zawieszkę, zrzut ciśnienia i sprawdzenie, że w instalacji nie ma energii.",
+    "en": "A valve may pass, and someone may open it. LOTO means isolation, a lock and a tag, depressurising, and verifying that no energy remains in the system."
+   }
+  }
+ ]
+}

@@ -1,0 +1,833 @@
+{
+ "id": "iso-08",
+ "title": {
+  "uk": "Читання ізометрії крок за кроком",
+  "pl": "Czytanie izometrii krok po kroku",
+  "en": "Reading an isometric step by step"
+ },
+ "summary": {
+  "uk": "Повний розбір лінії DN100: траса, деталі, вильоти, довжини труб і перевірки до різання.",
+  "pl": "Pełna analiza linii DN100: trasa, elementy, wymiary zabudowy, długości rur i kontrole przed cięciem.",
+  "en": "A full worked example of a DN100 line: route, fittings, take-outs, pipe cut lengths and checks before cutting."
+ },
+ "minutes": 14,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "У цьому уроці ми проходимо одну реальну лінію від початку до кінця: читаємо креслення, складаємо перелік деталей, рахуємо довжину кожного шматка труби і перевіряємо результат. Так само ви будете працювати з будь-якою ізометрією.",
+    "pl": "W tej lekcji przechodzimy jedną rzeczywistą linię od początku do końca: czytamy rysunek, wypisujemy elementy, liczymy długość każdego odcinka rury i sprawdzamy wynik. Tak samo będziesz pracować z każdą izometrią.",
+    "en": "In this lesson we take one realistic line from start to finish: read the drawing, list the components, calculate every pipe piece and check the result. You will work the same way with any isometric."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "1. Штамп: номер лінії, ревізія, діаметр, клас.",
+     "pl": "1. Tabliczka: numer linii, rewizja, średnica, klasa.",
+     "en": "1. Title block: line number, revision, size, class."
+    },
+    {
+     "uk": "2. Стрілка N і початкова точка.",
+     "pl": "2. Strzałka N i punkt początkowy.",
+     "en": "2. N arrow and the starting point."
+    },
+    {
+     "uk": "3. Пройти трасу і назвати напрямки.",
+     "pl": "3. Przejść trasę i nazwać kierunki.",
+     "en": "3. Follow the route and name the directions."
+    },
+    {
+     "uk": "4. Скласти перелік деталей і звірити зі специфікацією.",
+     "pl": "4. Wypisać elementy i porównać z zestawieniem.",
+     "en": "4. List the fittings and check them against the BOM."
+    },
+    {
+     "uk": "5. Виписати вильоти деталей і зазор.",
+     "pl": "5. Wypisać wymiary zabudowy elementów i odstęp grani.",
+     "en": "5. Write down the fitting take-outs and the gap."
+    },
+    {
+     "uk": "6. Порахувати кожен шматок труби.",
+     "pl": "6. Policzyć każdy odcinek rury.",
+     "en": "6. Calculate every pipe piece."
+    },
+    {
+     "uk": "7. Перевірити: розміри, відмітки, кількість, загальну довжину.",
+     "pl": "7. Sprawdzić: wymiary, rzędne, ilości, długość całkowitą.",
+     "en": "7. Check: dimensions, elevations, quantities, total length."
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-08-iso.svg",
+   "caption": {
+    "uk": "Лінія DN100 від фланця A до фланця C (DN80). Розміри в мм до робочих точок і до торців фланців. Відмітки EL — по осі труби. Кружки — номери позицій специфікації.",
+    "pl": "Linia DN100 od kołnierza A do kołnierza C (DN80). Wymiary w mm do punktów roboczych i do lic kołnierzy. Rzędne EL — w osi rury. Kółka — numery pozycji zestawienia.",
+    "en": "A DN100 line from flange A to flange C (DN80). Dimensions in mm to work points and flange faces. Elevations (EL) are at the pipe centreline. Circles are BOM item numbers."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 1–3. Читаємо трасу",
+    "pl": "Krok 1–3. Czytamy trasę",
+    "en": "Steps 1–3. Reading the route"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Стрілка N дивиться вправо вгору. Початок — фланець A на EL +1000. Далі йдемо по лінії, як по дорозі, і на кожному відрізку називаємо напрямок і розмір.",
+    "pl": "Strzałka N wskazuje w prawo w górę. Początek — kołnierz A na EL +1000. Dalej idziemy po linii jak po drodze i na każdym odcinku nazywamy kierunek i wymiar.",
+    "en": "The N arrow points up-right. The start is flange A at EL +1000. We follow the line like a road and name the direction and dimension of every run."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Ділянка",
+     "pl": "Odcinek",
+     "en": "Run"
+    },
+    {
+     "uk": "Напрямок",
+     "pl": "Kierunek",
+     "en": "Direction"
+    },
+    {
+     "uk": "Розмір, мм",
+     "pl": "Wymiar, mm",
+     "en": "Dimension, mm"
+    },
+    {
+     "uk": "Від — до",
+     "pl": "Od — do",
+     "en": "From — to"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     "E",
+     "2000",
+     {
+      "uk": "Торець фланця A — відвід 1",
+      "pl": "Lico kołnierza A — kolano 1",
+      "en": "Face of flange A — elbow 1"
+     }
+    ],
+    [
+     "2",
+     "UP",
+     "1500",
+     {
+      "uk": "Відвід 1 — відвід 2",
+      "pl": "Kolano 1 — kolano 2",
+      "en": "Elbow 1 — elbow 2"
+     }
+    ],
+    [
+     "3",
+     "N",
+     "1200",
+     {
+      "uk": "Відвід 2 — трійник",
+      "pl": "Kolano 2 — trójnik",
+      "en": "Elbow 2 — tee"
+     }
+    ],
+    [
+     "4",
+     "N",
+     "1800",
+     {
+      "uk": "Трійник — відвід 3",
+      "pl": "Trójnik — kolano 3",
+      "en": "Tee — elbow 3"
+     }
+    ],
+    [
+     "5",
+     "E",
+     "900",
+     {
+      "uk": "Відвід 3 — торець фланця C (через перехід)",
+      "pl": "Kolano 3 — lico kołnierza C (przez zwężkę)",
+      "en": "Elbow 3 — face of flange C (through the reducer)"
+     }
+    ],
+    [
+     "6",
+     "DN",
+     "600",
+     {
+      "uk": "Трійник — торець фланця B",
+      "pl": "Trójnik — lico kołnierza B",
+      "en": "Tee — face of flange B"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Перевірка відміток",
+    "pl": "Kontrola rzędnych",
+    "en": "Checking the elevations"
+   },
+   "given": [
+    {
+     "uk": "A: EL +1000. Верхня частина лінії: EL +2500. B: EL +1900.",
+     "pl": "A: EL +1000. Górna część linii: EL +2500. B: EL +1900.",
+     "en": "A: EL +1000. Upper part of the line: EL +2500. B: EL +1900."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Стояк: 1000 + 1500 = 2500 — збігається з EL +2500.",
+     "pl": "Pion: 1000 + 1500 = 2500 — zgadza się z EL +2500.",
+     "en": "Riser: 1000 + 1500 = 2500 — matches EL +2500."
+    },
+    {
+     "uk": "Відгалуження вниз: 2500 − 600 = 1900 — збігається з EL +1900 на фланці B.",
+     "pl": "Odgałęzienie w dół: 2500 − 600 = 1900 — zgadza się z EL +1900 na kołnierzu B.",
+     "en": "Branch down: 2500 − 600 = 1900 — matches EL +1900 at flange B."
+    },
+    {
+     "uk": "Ділянки 3, 4, 5 горизонтальні — весь верх на EL +2500, фланець C теж.",
+     "pl": "Odcinki 3, 4, 5 są poziome — cała górna część na EL +2500, kołnierz C również.",
+     "en": "Runs 3, 4 and 5 are horizontal — the whole top is at EL +2500, flange C as well."
+    }
+   ],
+   "answer": {
+    "uk": "Розміри і відмітки узгоджені, можна рахувати.",
+    "pl": "Wymiary i rzędne są zgodne, można liczyć.",
+    "en": "Dimensions and elevations agree — we can calculate."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 4. Перелік деталей",
+    "pl": "Krok 4. Wykaz elementów",
+    "en": "Step 4. List of fittings"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Рахуємо знаки на кресленні і звіряємо з номерами позицій. Зверніть увагу: фланець C має менший діаметр (DN80), бо перед ним стоїть перехід.",
+    "pl": "Liczymy symbole na rysunku i porównujemy z numerami pozycji. Uwaga: kołnierz C ma mniejszą średnicę (DN80), bo przed nim stoi zwężka.",
+    "en": "Count the symbols on the drawing and match them to the item numbers. Note that flange C is smaller (DN80) because there is a reducer before it."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    "№",
+    {
+     "uk": "Деталь",
+     "pl": "Element",
+     "en": "Component"
+    },
+    {
+     "uk": "К-сть",
+     "pl": "Ilość",
+     "en": "Qty"
+    },
+    {
+     "uk": "Виліт, мм",
+     "pl": "Wymiar zabudowy, mm",
+     "en": "Take-out, mm"
+    }
+   ],
+   "rows": [
+    [
+     "2",
+     {
+      "uk": "Відвід 90° LR DN100 (ASME B16.9)",
+      "pl": "Kolano 90° LR DN100 (ASME B16.9)",
+      "en": "Elbow 90° LR DN100 (ASME B16.9)"
+     },
+     "3",
+     "152.4"
+    ],
+    [
+     "3",
+     {
+      "uk": "Трійник рівнопрохідний DN100 (ASME B16.9)",
+      "pl": "Trójnik równoprzelotowy DN100 (ASME B16.9)",
+      "en": "Equal tee DN100 (ASME B16.9)"
+     },
+     "1",
+     "104.8"
+    ],
+    [
+     "4",
+     {
+      "uk": "Перехід концентричний DN100×80 (ASME B16.9)",
+      "pl": "Zwężka koncentryczna DN100×80 (ASME B16.9)",
+      "en": "Concentric reducer DN100×80 (ASME B16.9)"
+     },
+     "1",
+     "101.6"
+    ],
+    [
+     "5",
+     {
+      "uk": "Фланець WN DN100 Class 150 (ASME B16.5)",
+      "pl": "Kołnierz WN DN100 Class 150 (ASME B16.5)",
+      "en": "WN flange DN100 Class 150 (ASME B16.5)"
+     },
+     "2",
+     "76.2"
+    ],
+    [
+     "6",
+     {
+      "uk": "Фланець WN DN80 Class 150 (ASME B16.5)",
+      "pl": "Kołnierz WN DN80 Class 150 (ASME B16.5)",
+      "en": "WN flange DN80 Class 150 (ASME B16.5)"
+     },
+     "1",
+     "69.9"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 5. Вильоти і зазор",
+    "pl": "Krok 5. Wymiary zabudowy i odstęp",
+    "en": "Step 5. Take-outs and gap"
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "Відвід 90° LR DN100: від робочої точки до торця 152,4 мм.",
+     "pl": "Kolano 90° LR DN100: od punktu roboczego do końca 152,4 mm.",
+     "en": "90° LR elbow DN100: work point to end 152.4 mm."
+    },
+    {
+     "uk": "Трійник DN100: від центру до торця 104,8 мм — і по прохідній частині, і по відгалуженню.",
+     "pl": "Trójnik DN100: od środka do końca 104,8 mm — zarówno na przelocie, jak i na odgałęzieniu.",
+     "en": "Tee DN100: centre to end 104.8 mm — on the run and on the branch."
+    },
+    {
+     "uk": "Перехід DN100×80: повна довжина 101,6 мм.",
+     "pl": "Zwężka DN100×80: długość całkowita 101,6 mm.",
+     "en": "Reducer DN100×80: overall length 101.6 mm."
+    },
+    {
+     "uk": "Фланець WN: від торця до кінця шийки — 76,2 мм (DN100) і 69,9 мм (DN80).",
+     "pl": "Kołnierz WN: od lica do końca szyjki — 76,2 mm (DN100) i 69,9 mm (DN80).",
+     "en": "WN flange: face to end of hub — 76.2 mm (DN100) and 69.9 mm (DN80)."
+    },
+    {
+     "uk": "Зазор під зварювання g = 3 мм на кожному шві (за WPS зазвичай 2–3 мм).",
+     "pl": "Odstęp grani g = 3 mm na każdej spoinie (wg WPS zwykle 2–3 mm).",
+     "en": "Root gap g = 3 mm at every weld (typically 2–3 mm per the WPS)."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ці вильоти — номінальні значення за ASME B16.9 і B16.5. Ваші деталі можуть бути за іншим стандартом (наприклад EN 10253, EN 1092-1) або мати допуск виробника. Перед різанням поміряйте фактичні деталі; зазор беріть з WPS вашого проєкту.",
+    "pl": "Te wymiary zabudowy to wartości nominalne wg ASME B16.9 i B16.5. Twoje elementy mogą być wg innej normy (np. EN 10253, EN 1092-1) albo mieć tolerancję producenta. Przed cięciem zmierz rzeczywiste elementy; odstęp grani bierz z WPS twojego projektu.",
+    "en": "These take-outs are nominal values from ASME B16.9 and B16.5. Your fittings may be to another standard (e.g. EN 10253, EN 1092-1) or have the maker's tolerance. Measure the actual fittings before cutting; take the gap from your project's WPS."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 6. Рахуємо кожен шматок",
+    "pl": "Krok 6. Liczymy każdy odcinek",
+    "en": "Step 6. Calculating each piece"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Для кожної ділянки беремо розмір з креслення, віднімаємо вильоти всіх деталей у межах розміру і по одному зазору на кожен шов. Шматок 1 — від фланця A до відводу 1.",
+    "pl": "Dla każdego odcinka bierzemy wymiar z rysunku, odejmujemy wymiary zabudowy wszystkich elementów w obrębie wymiaru i po jednym odstępie na każdą spoinę. Odcinek 1 — od kołnierza A do kolana 1.",
+    "en": "For every run take the drawing dimension, subtract the take-outs of all fittings within it and one gap per weld. Piece 1 runs from flange A to elbow 1."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-08-p1.svg",
+   "caption": {
+    "uk": "Шматок 1: розмір 2000 від торця фланця до робочої точки відводу = фланець 76,2 + зазор 3 + труба + зазор 3 + відвід 152,4. Звідси труба 1765,4 мм.",
+    "pl": "Odcinek 1: wymiar 2000 od lica kołnierza do punktu roboczego kolana = kołnierz 76,2 + odstęp 3 + rura + odstęp 3 + kolano 152,4. Stąd rura 1765,4 mm.",
+    "en": "Piece 1: the 2000 dimension from flange face to elbow work point = flange 76.2 + gap 3 + pipe + gap 3 + elbow 152.4. So the pipe is 1765.4 mm."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Шматки 1–4",
+    "pl": "Odcinki 1–4",
+    "en": "Pieces 1–4"
+   },
+   "given": [
+    {
+     "uk": "L = C − ΣT − n·g, g = 3 мм.",
+     "pl": "L = C − ΣT − n·g, g = 3 mm.",
+     "en": "L = C − ΣT − n·g, g = 3 mm."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "1: 2000 − 76,2 − 152,4 − 2 × 3 = 1765,4 → 1765 мм (фланець A — відвід 1).",
+     "pl": "1: 2000 − 76,2 − 152,4 − 2 × 3 = 1765,4 → 1765 mm (kołnierz A — kolano 1).",
+     "en": "1: 2000 − 76.2 − 152.4 − 2 × 3 = 1765.4 → 1765 mm (flange A — elbow 1)."
+    },
+    {
+     "uk": "2: 1500 − 152,4 − 152,4 − 2 × 3 = 1189,2 → 1189 мм (стояк між відводами 1 і 2).",
+     "pl": "2: 1500 − 152,4 − 152,4 − 2 × 3 = 1189,2 → 1189 mm (pion między kolanami 1 i 2).",
+     "en": "2: 1500 − 152.4 − 152.4 − 2 × 3 = 1189.2 → 1189 mm (riser between elbows 1 and 2)."
+    },
+    {
+     "uk": "3: 1200 − 152,4 − 104,8 − 2 × 3 = 936,8 → 937 мм (відвід 2 — трійник).",
+     "pl": "3: 1200 − 152,4 − 104,8 − 2 × 3 = 936,8 → 937 mm (kolano 2 — trójnik).",
+     "en": "3: 1200 − 152.4 − 104.8 − 2 × 3 = 936.8 → 937 mm (elbow 2 — tee)."
+    },
+    {
+     "uk": "4: 1800 − 104,8 − 152,4 − 2 × 3 = 1536,8 → 1537 мм (трійник — відвід 3).",
+     "pl": "4: 1800 − 104,8 − 152,4 − 2 × 3 = 1536,8 → 1537 mm (trójnik — kolano 3).",
+     "en": "4: 1800 − 104.8 − 152.4 − 2 × 3 = 1536.8 → 1537 mm (tee — elbow 3)."
+    }
+   ],
+   "answer": {
+    "uk": "1765, 1189, 937, 1537 мм.",
+    "pl": "1765, 1189, 937, 1537 mm.",
+    "en": "1765, 1189, 937, 1537 mm."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Шматок 5 складніший: у межах розміру 900 стоять три деталі — відвід, перехід і фланець DN80. Отже, три вильоти і три шви.",
+    "pl": "Odcinek 5 jest trudniejszy: w obrębie wymiaru 900 są trzy elementy — kolano, zwężka i kołnierz DN80. Zatem trzy wymiary zabudowy i trzy spoiny.",
+    "en": "Piece 5 is harder: three fittings sit within the 900 dimension — elbow, reducer and DN80 flange. So there are three take-outs and three welds."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-08-p5.svg",
+   "caption": {
+    "uk": "Шматок 5: розмір 900 = відвід 152,4 + зазор + труба + зазор + перехід 101,6 + зазор + фланець DN80 69,9. Перехід приварено прямо до фланця, тому труба DN80 тут не потрібна.",
+    "pl": "Odcinek 5: wymiar 900 = kolano 152,4 + odstęp + rura + odstęp + zwężka 101,6 + odstęp + kołnierz DN80 69,9. Zwężka jest przyspawana wprost do kołnierza, więc rura DN80 nie jest tu potrzebna.",
+    "en": "Piece 5: the 900 dimension = elbow 152.4 + gap + pipe + gap + reducer 101.6 + gap + DN80 flange 69.9. The reducer is welded straight to the flange, so no DN80 pipe is needed here."
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Шматки 5 і 6",
+    "pl": "Odcinki 5 i 6",
+    "en": "Pieces 5 and 6"
+   },
+   "given": [
+    {
+     "uk": "Шматок 5: розмір 900, три деталі, три шви. Шматок 6: відгалуження 600 від центру трійника до торця фланця B.",
+     "pl": "Odcinek 5: wymiar 900, trzy elementy, trzy spoiny. Odcinek 6: odgałęzienie 600 od środka trójnika do lica kołnierza B.",
+     "en": "Piece 5: dimension 900, three fittings, three welds. Piece 6: branch 600 from the tee centre to the face of flange B."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "5: 900 − 152,4 − 101,6 − 69,9 − 3 × 3 = 567,1 → 567 мм.",
+     "pl": "5: 900 − 152,4 − 101,6 − 69,9 − 3 × 3 = 567,1 → 567 mm.",
+     "en": "5: 900 − 152.4 − 101.6 − 69.9 − 3 × 3 = 567.1 → 567 mm."
+    },
+    {
+     "uk": "6: 600 − 104,8 − 76,2 − 2 × 3 = 413,0 → 413 мм.",
+     "pl": "6: 600 − 104,8 − 76,2 − 2 × 3 = 413,0 → 413 mm.",
+     "en": "6: 600 − 104.8 − 76.2 − 2 × 3 = 413.0 → 413 mm."
+    }
+   ],
+   "answer": {
+    "uk": "567 і 413 мм, обидва DN100.",
+    "pl": "567 i 413 mm, oba DN100.",
+    "en": "567 and 413 mm, both DN100."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Результат: відомість різання",
+    "pl": "Wynik: lista cięcia",
+    "en": "Result: the cut list"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/iso-08-pieces.svg",
+   "caption": {
+    "uk": "Номери шматків (помаранчеві) і довжини для різання в мм. Кожен шматок — DN100, обидва кінці з фаскою під стикове зварювання.",
+    "pl": "Numery odcinków (pomarańczowe) i długości do cięcia w mm. Każdy odcinek — DN100, oba końce ukosowane do spawania doczołowego.",
+    "en": "Piece numbers (orange) and cut lengths in mm. Every piece is DN100 with both ends bevelled for butt welding."
+   }
+  },
+  {
+   "type": "table",
+   "header": [
+    {
+     "uk": "Шматок",
+     "pl": "Odcinek",
+     "en": "Piece"
+    },
+    "DN",
+    {
+     "uk": "Розмір C",
+     "pl": "Wymiar C",
+     "en": "Dim. C"
+    },
+    {
+     "uk": "Віднімаємо",
+     "pl": "Odejmujemy",
+     "en": "Deduct"
+    },
+    {
+     "uk": "Довжина, мм",
+     "pl": "Długość, mm",
+     "en": "Cut, mm"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     "100",
+     "2000",
+     "76.2 + 152.4 + 6",
+     "1765"
+    ],
+    [
+     "2",
+     "100",
+     "1500",
+     "152.4 + 152.4 + 6",
+     "1189"
+    ],
+    [
+     "3",
+     "100",
+     "1200",
+     "152.4 + 104.8 + 6",
+     "937"
+    ],
+    [
+     "4",
+     "100",
+     "1800",
+     "104.8 + 152.4 + 6",
+     "1537"
+    ],
+    [
+     "5",
+     "100",
+     "900",
+     "152.4 + 101.6 + 69.9 + 9",
+     "567"
+    ],
+    [
+     "6",
+     "100",
+     "600",
+     "104.8 + 76.2 + 6",
+     "413"
+    ],
+    [
+     {
+      "uk": "Разом",
+      "pl": "Razem",
+      "en": "Total"
+     },
+     "",
+     "",
+     "",
+     "6408"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Крок 7. Перевірки перед різанням",
+    "pl": "Krok 7. Kontrole przed cięciem",
+    "en": "Step 7. Checks before cutting"
+   }
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Чи все сходиться",
+    "pl": "Czy wszystko się zgadza",
+    "en": "Does everything add up"
+   },
+   "given": [
+    {
+     "uk": "Відомість різання вище і специфікація лінії.",
+     "pl": "Lista cięcia powyżej i zestawienie materiałów linii.",
+     "en": "The cut list above and the line's BOM."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Зворотна перевірка шматка 1: 76,2 + 3 + 1765 + 3 + 152,4 = 1999,6 ≈ 2000. Різниця 0,4 мм — від округлення.",
+     "pl": "Kontrola odwrotna odcinka 1: 76,2 + 3 + 1765 + 3 + 152,4 = 1999,6 ≈ 2000. Różnica 0,4 mm — z zaokrąglenia.",
+     "en": "Reverse check of piece 1: 76.2 + 3 + 1765 + 3 + 152.4 = 1999.6 ≈ 2000. The 0.4 mm difference is rounding."
+    },
+    {
+     "uk": "Труба DN100 разом 6408 мм ≈ 6,4 м. У специфікації має бути не менше (зазвичай з невеликим запасом).",
+     "pl": "Rura DN100 razem 6408 mm ≈ 6,4 m. W zestawieniu musi być nie mniej (zwykle z małym zapasem).",
+     "en": "DN100 pipe total 6408 mm ≈ 6.4 m. The BOM must show at least this much (usually with a small margin)."
+    },
+    {
+     "uk": "Кількість швів: 13 (фланець A — 1, відводи 3 × 2 = 6, трійник — 3, перехід — 2, включно зі швом до фланця C, фланець B — 1). Перевірка: 6 шматків × 2 кінці = 12 швів + шов перехід — фланець C = 13.",
+     "pl": "Liczba spoin: 13 (kołnierz A — 1, kolana 3 × 2 = 6, trójnik — 3, zwężka — 2, w tym spoina do kołnierza C, kołnierz B — 1). Kontrola: 6 odcinków × 2 końce = 12 spoin + spoina zwężka — kołnierz C = 13.",
+     "en": "Number of welds: 13 (flange A — 1, elbows 3 × 2 = 6, tee — 3, reducer — 2 including the weld to flange C, flange B — 1). Check: 6 pieces × 2 ends = 12 welds + the reducer-to-flange C weld = 13."
+    },
+    {
+     "uk": "Габарит спулу ≈ 2,9 × 3,0 × 1,5 м (без фланців) — перевірте, чи пройде він у ворота і на транспорт. Якщо ні — потрібен монтажний шов.",
+     "pl": "Gabaryt spoolu ≈ 2,9 × 3,0 × 1,5 m (bez kołnierzy) — sprawdź, czy przejdzie przez bramę i zmieści się na transporcie. Jeśli nie — potrzebna jest spoina montażowa.",
+     "en": "Spool envelope ≈ 2.9 × 3.0 × 1.5 m (excluding flanges) — check that it fits through the door and on the transport. If not, a field weld is needed."
+    }
+   ],
+   "answer": {
+    "uk": "6 шматків DN100 загалом 6408 мм, 13 швів. Можна різати.",
+    "pl": "6 odcinków DN100 łącznie 6408 mm, 13 spoin. Można ciąć.",
+    "en": "6 pieces of DN100 totalling 6408 mm, 13 welds. Ready to cut."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Порядок збирання: спочатку збирайте вузли з короткими шматками (трійник з відгалуженням, відвід з переходом і фланцем), потім з'єднуйте їх довгими трубами. Після прихватки кожного вузла перевірте розміри між робочими точками рулеткою і кут — кутником або рівнем.",
+    "pl": "Kolejność składania: najpierw składaj węzły z krótkimi odcinkami (trójnik z odgałęzieniem, kolano ze zwężką i kołnierzem), potem łącz je długimi rurami. Po sczepieniu każdego węzła sprawdź taśmą wymiary między punktami roboczymi, a kąt — kątownikiem lub poziomicą.",
+    "en": "Assembly order: first build the sub-assemblies with short pieces (tee with its branch, elbow with reducer and flange), then join them with the long pipes. After tacking each sub-assembly, check the work-point dimensions with a tape and the angles with a square or level."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Отвори фланців зазвичай розташовують симетрично відносно вертикалі і горизонталі (два отвори симетрично зверху, жоден не лежить на осі), якщо креслення не каже інакше. Перевірте це до прихватки фланця.",
+    "pl": "Otwory kołnierzy ustawia się zwykle symetrycznie względem pionu i poziomu (dwa otwory symetrycznie u góry, żaden nie leży w osi), jeśli rysunek nie mówi inaczej. Sprawdź to przed sczepieniem kołnierza.",
+    "en": "Flange bolt holes normally straddle the vertical and horizontal centrelines (two holes symmetric at the top, none on the centreline) unless the drawing says otherwise. Check this before tacking the flange."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "calc.elbow",
+   "text": {
+    "uk": "Вильоти відводів для інших діаметрів, радіусів і кутів — у калькуляторі IZO.",
+    "pl": "Wymiary zabudowy kolan dla innych średnic, promieni i kątów — w kalkulatorze IZO.",
+    "en": "Take-outs for other sizes, radii and angles are in the IZO calculator."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Вертикальність стояка і горизонтальність верхньої частини перевіряйте рівнем IZO.",
+    "pl": "Pionowość pionu i poziomość górnej części sprawdzaj poziomicą IZO.",
+    "en": "Check the riser is plumb and the top runs are level with the IZO level."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "робоча точка",
+     "pl": "punkt roboczy",
+     "en": "work point"
+    },
+    {
+     "uk": "виліт",
+     "pl": "wymiar zabudowy",
+     "en": "take-out"
+    },
+    {
+     "uk": "зазор під зварювання",
+     "pl": "odstęp grani",
+     "en": "root gap"
+    },
+    {
+     "uk": "відомість різання",
+     "pl": "lista cięcia",
+     "en": "cut list"
+    },
+    {
+     "uk": "вузол",
+     "pl": "węzeł (podzespół)",
+     "en": "sub-assembly"
+    },
+    {
+     "uk": "прихватка",
+     "pl": "sczepienie",
+     "en": "tack weld"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Скільки вильотів віднімають для шматка 5 (відвід — перехід — фланець DN80)?",
+    "pl": "Ile wymiarów zabudowy odejmuje się dla odcinka 5 (kolano — zwężka — kołnierz DN80)?",
+    "en": "How many take-outs are deducted for piece 5 (elbow — reducer — DN80 flange)?"
+   },
+   "options": [
+    {
+     "uk": "Один",
+     "pl": "Jeden",
+     "en": "One"
+    },
+    {
+     "uk": "Два",
+     "pl": "Dwa",
+     "en": "Two"
+    },
+    {
+     "uk": "Три",
+     "pl": "Trzy",
+     "en": "Three"
+    }
+   ],
+   "answer": 2,
+   "explain": {
+    "uk": "У межах розміру 900 три деталі: відвід 152,4, перехід 101,6 і фланець 69,9 — плюс три зазори.",
+    "pl": "W obrębie wymiaru 900 są trzy elementy: kolano 152,4, zwężka 101,6 i kołnierz 69,9 — plus trzy odstępy.",
+    "en": "Three fittings lie within the 900 dimension: elbow 152.4, reducer 101.6 and flange 69.9 — plus three gaps."
+   }
+  },
+  {
+   "q": {
+    "uk": "Якби відгалуження від трійника до фланця B було 800 мм, яка довжина шматка 6?",
+    "pl": "Gdyby odgałęzienie od trójnika do kołnierza B miało 800 mm, jaka byłaby długość odcinka 6?",
+    "en": "If the branch from the tee to flange B were 800 mm, how long would piece 6 be?"
+   },
+   "options": [
+    {
+     "uk": "613 мм",
+     "pl": "613 mm",
+     "en": "613 mm"
+    },
+    {
+     "uk": "619 мм",
+     "pl": "619 mm",
+     "en": "619 mm"
+    },
+    {
+     "uk": "695 мм",
+     "pl": "695 mm",
+     "en": "695 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "800 − 104,8 − 76,2 − 2 × 3 = 613,0 мм.",
+    "pl": "800 − 104,8 − 76,2 − 2 × 3 = 613,0 mm.",
+    "en": "800 − 104.8 − 76.2 − 2 × 3 = 613.0 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Стояк 1500 мм між двома відводами DN100 LR. Зазор 2 мм замість 3. Довжина труби?",
+    "pl": "Pion 1500 mm między dwoma kolanami DN100 LR. Odstęp 2 mm zamiast 3. Długość rury?",
+    "en": "Riser 1500 mm between two DN100 LR elbows. Gap 2 mm instead of 3. Pipe length?"
+   },
+   "options": [
+    {
+     "uk": "1189 мм",
+     "pl": "1189 mm",
+     "en": "1189 mm"
+    },
+    {
+     "uk": "1191 мм",
+     "pl": "1191 mm",
+     "en": "1191 mm"
+    },
+    {
+     "uk": "1195 мм",
+     "pl": "1195 mm",
+     "en": "1195 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "1500 − 2 × 152,4 − 2 × 2 = 1191,2 ≈ 1191 мм.",
+    "pl": "1500 − 2 × 152,4 − 2 × 2 = 1191,2 ≈ 1191 mm.",
+    "en": "1500 − 2 × 152.4 − 2 × 2 = 1191.2 ≈ 1191 mm."
+   }
+  },
+  {
+   "q": {
+    "uk": "Фланець A на EL +1000, стояк 1500, відгалуження вниз 600. Яка відмітка фланця B?",
+    "pl": "Kołnierz A na EL +1000, pion 1500, odgałęzienie w dół 600. Jaka jest rzędna kołnierza B?",
+    "en": "Flange A at EL +1000, riser 1500, branch down 600. What is the elevation of flange B?"
+   },
+   "options": [
+    {
+     "uk": "+1900",
+     "pl": "+1900",
+     "en": "+1900"
+    },
+    {
+     "uk": "+3100",
+     "pl": "+3100",
+     "en": "+3100"
+    },
+    {
+     "uk": "+2500",
+     "pl": "+2500",
+     "en": "+2500"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "1000 + 1500 − 600 = +1900.",
+    "pl": "1000 + 1500 − 600 = +1900.",
+    "en": "1000 + 1500 − 600 = +1900."
+   }
+  },
+  {
+   "q": {
+    "uk": "Відводи з вашої партії мають виліт 150 мм замість 152,4. Що робите?",
+    "pl": "Kolana z twojej partii mają wymiar zabudowy 150 mm zamiast 152,4. Co robisz?",
+    "en": "The elbows in your batch measure 150 mm take-out instead of 152.4. What do you do?"
+   },
+   "options": [
+    {
+     "uk": "Ріжу за таблицею — креслення важливіше",
+     "pl": "Tnę według tabeli — rysunek jest ważniejszy",
+     "en": "Cut to the table — the drawing matters more"
+    },
+    {
+     "uk": "Перераховую шматки з фактичним вильотом",
+     "pl": "Przeliczam odcinki z rzeczywistym wymiarem",
+     "en": "Recalculate the pieces with the actual take-out"
+    },
+    {
+     "uk": "Додаю 5 мм до кожного шматка",
+     "pl": "Dodaję 5 mm do każdego odcinka",
+     "en": "Add 5 mm to every piece"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Розмір між робочими точками з креслення має бути витриманий. Якщо фактичний виліт інший — рахуйте з ним.",
+    "pl": "Wymiar między punktami roboczymi z rysunku musi być zachowany. Jeśli rzeczywisty wymiar zabudowy jest inny — licz z nim.",
+    "en": "The work-point dimension on the drawing must be held. If the actual take-out differs, calculate with the actual value."
+   }
+  }
+ ]
+}

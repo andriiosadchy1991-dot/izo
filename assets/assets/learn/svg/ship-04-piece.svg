@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+
+<rect x="176" y="15" width="8" height="75" fill="#6B7280"/><rect x="176" y="150" width="8" height="75" fill="#6B7280"/>
+<g fill="#1F2933"><rect x="15" y="96" width="125" height="3"/><rect x="15" y="141" width="125" height="3"/><rect x="220" y="96" width="125" height="3"/><rect x="220" y="141" width="125" height="3"/></g>
+<g fill="#1F2933"><rect x="140" y="93" width="80" height="6"/><rect x="140" y="141" width="80" height="6"/></g>
+<polygon points="176,93 169,93 176,86" fill="#DC2626"/>
+<polygon points="184,93 191,93 184,86" fill="#DC2626"/>
+<polygon points="176,147 169,147 176,154" fill="#DC2626"/>
+<polygon points="184,147 191,147 184,154" fill="#DC2626"/>
+<g stroke="#DC2626" stroke-width="3"><line x1="140" y1="90" x2="140" y2="101"/><line x1="140" y1="139" x2="140" y2="150"/><line x1="220" y1="90" x2="220" y2="101"/><line x1="220" y1="139" x2="220" y2="150"/></g>
+<line x1="10" y1="120" x2="350" y2="120" stroke="#6B7280" stroke-width="1" stroke-dasharray="6 3 1 3"/>
+<line x1="140" y1="150" x2="140" y2="200" stroke="#1D4ED8" stroke-width="0.7"/>
+<line x1="220" y1="150" x2="220" y2="200" stroke="#1D4ED8" stroke-width="0.7"/>
+<line x1="140" y1="195" x2="220" y2="195" stroke="#1D4ED8" stroke-width="1"/><g transform="translate(140,195) rotate(180) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><g transform="translate(220,195) rotate(0) scale(0.6) translate(-10,-5)"><path d="M0,1 L10,5 L0,9 z" fill="#1D4ED8"/></g><text x="228" y="199" font-size="11" text-anchor="start" fill="#1D4ED8">200</text>
+<line x1="205" y1="93" x2="250" y2="60" stroke="#D97706" stroke-width="1"/><circle cx="250" cy="60" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="250" y="64" font-size="11" text-anchor="middle" fill="#D97706">1</text>
+<line x1="172" y1="88" x2="110" y2="60" stroke="#D97706" stroke-width="1"/><circle cx="110" cy="60" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="110" y="64" font-size="11" text-anchor="middle" fill="#D97706">2</text>
+<line x1="140" y1="150" x2="110" y2="180" stroke="#D97706" stroke-width="1"/><circle cx="110" cy="180" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="110" y="184" font-size="11" text-anchor="middle" fill="#D97706">3</text>
+</svg>

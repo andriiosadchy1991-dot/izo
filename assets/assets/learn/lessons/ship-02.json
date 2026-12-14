@@ -1,0 +1,465 @@
+{
+ "id": "ship-02",
+ "title": {
+  "uk": "Система координат судна",
+  "pl": "Układ współrzędnych statku",
+  "en": "The ship coordinate system"
+ },
+ "summary": {
+  "uk": "Як читати положення точки на кресленні (Fr, CL, BL) і як знайти її на борту.",
+  "pl": "Jak czytać położenie punktu na rysunku (Fr, CL, BL) i jak znaleźć je na statku.",
+  "en": "How to read a position on a drawing (Fr, CL, BL) and how to find it on board."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Кожна точка на судні задається трьома координатами: уздовж судна (X), поперек від діаметральної площини (Y) і по висоті від основної лінії (Z). Запис на кресленні може виглядати так: **Fr 54 + 300, CL 2400 SB, BL 3150**.",
+    "pl": "Każdy punkt na statku opisują trzy współrzędne: wzdłuż statku (X), w poprzek od płaszczyzny symetrii (Y) i w pionie od linii podstawowej (Z). Na rysunku zapis może wyglądać tak: **Fr 54 + 300, CL 2400 SB, BL 3150**.",
+    "en": "Every point on a ship is given by three coordinates: along the ship (X), across from the centreline (Y) and up from the baseline (Z). On a drawing it may look like this: **Fr 54 + 300, CL 2400 SB, BL 3150**."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "X — уздовж судна, по шпангоутах",
+    "pl": "X — wzdłuż statku, według wręgów",
+    "en": "X — along the ship, by frames"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-02-x.svg",
+   "caption": {
+    "uk": "Вісь X іде вздовж судна від кормового перпендикуляра AP (Fr 0, зазвичай вісь баллера стерна) у ніс. Номери шпангоутів ростуть у ніс; за Fr 0 у корму йдуть від'ємні номери (Fr −5). Z — висота від основної лінії BL. Точка P лежить трохи в ніс від Fr 54.",
+    "pl": "Oś X biegnie wzdłuż statku od pionu rufowego AP (Fr 0, zwykle oś trzonu sterowego) w stronę dziobu. Numery wręgów rosną w stronę dziobu; za Fr 0 w stronę rufy są numery ujemne (Fr −5). Z — wysokość od linii podstawowej BL. Punkt P leży nieco na dziób od Fr 54.",
+    "en": "The X axis runs along the ship from the aft perpendicular AP (Fr 0, usually the rudder stock axis) towards the bow. Frame numbers increase forward; aft of Fr 0 the numbers are negative (Fr −5). Z is the height above the baseline BL. Point P is just forward of Fr 54."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Положення по довжині дають від найближчого шпангоута зі зміщенням у міліметрах. **Fr 54 + 300** — 300 мм у ніс від шпангоута 54. **Fr 54 − 200** — 200 мм у корму від нього. Деякі креслення дають X відразу в міліметрах від AP.",
+    "pl": "Położenie wzdłużne podaje się od najbliższego wręgu z przesunięciem w milimetrach. **Fr 54 + 300** — 300 mm na dziób od wręgu 54. **Fr 54 − 200** — 200 mm na rufę od niego. Niektóre rysunki podają X od razu w milimetrach od AP.",
+    "en": "The position along the ship is given from the nearest frame plus an offset in millimetres. **Fr 54 + 300** means 300 mm forward of frame 54. **Fr 54 − 200** means 200 mm aft of it. Some drawings give X directly in millimetres from AP."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Y — поперек, від діаметральної площини",
+    "pl": "Y — w poprzek, od płaszczyzny symetrii",
+    "en": "Y — across, from the centreline"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-02-yz.svg",
+   "caption": {
+    "uk": "Переріз, вид у ніс. Y вимірюють горизонтально від CL (діаметральна площина) до борту, Z — вертикально від BL. Стрілка Y — додатний напрямок осі в багатьох CAD-системах верфей (до лівого борту). Точка P: 2400 мм до правого борту (SB) і 3150 мм над BL.",
+    "pl": "Przekrój, widok na dziób. Y mierzy się poziomo od CL (płaszczyzna symetrii) w stronę burty, Z — pionowo od BL. Strzałka Y — dodatni kierunek osi w wielu systemach CAD stoczni (na lewą burtę). Punkt P: 2400 mm w stronę prawej burty (SB) i 3150 mm nad BL.",
+    "en": "Section looking forward. Y is measured horizontally from CL (centreline) towards the side, Z vertically from BL. The Y arrow is the positive direction in many shipyard CAD systems (towards port). Point P: 2400 mm to starboard (SB) and 3150 mm above BL."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**CL** (centre line) — діаметральна площина, що ділить судно на ліву й праву половини. До числа Y завжди додають борт: **CL 2400 SB** або **CL 2400 PS**. Без позначки борту координата неповна.",
+    "pl": "**CL** (centre line) to płaszczyzna symetrii, która dzieli statek na lewą i prawą połowę. Do wartości Y zawsze dodaje się burtę: **CL 2400 SB** lub **CL 2400 PS**. Bez oznaczenia burty współrzędna jest niepełna.",
+    "en": "**CL** (centre line) is the plane that divides the ship into port and starboard halves. A Y value always comes with the side: **CL 2400 SB** or **CL 2400 PS**. Without the side, the coordinate is incomplete."
+   }
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "У багатьох CAD-системах верфей +Y означає лівий борт (PS), тоді від'ємне Y — правий (SB). Якщо на кресленні стоїть «Y = −2400» без PS/SB, перевірте умовні позначення в штампі або запитайте.",
+    "pl": "W wielu systemach CAD stoczni +Y oznacza lewą burtę (PS), a ujemne Y — prawą (SB). Jeśli na rysunku jest „Y = −2400” bez PS/SB, sprawdź legendę w tabliczce rysunkowej albo zapytaj.",
+    "en": "In many shipyard CAD systems +Y means port (PS), so a negative Y is starboard (SB). If a drawing shows “Y = −2400” without PS/SB, check the legend in the title block or ask."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Z — висота від основної лінії",
+    "pl": "Z — wysokość od linii podstawowej",
+    "en": "Z — height above the baseline"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "**BL** (base line) — основна лінія: горизонтальна базова лінія на рівні днища посередині судна. Від неї рахують усі висоти: настилу другого дна, палуб, осей труб. **BL 3150** — 3150 мм над основною лінією.",
+    "pl": "**BL** (base line) to linia podstawowa: pozioma linia odniesienia na poziomie dna w środku statku. Od niej liczy się wszystkie wysokości: dna wewnętrznego, pokładów, osi rur. **BL 3150** — 3150 mm nad linią podstawową.",
+    "en": "**BL** (base line) is the horizontal reference line at the level of the bottom at the middle of the ship. All heights are counted from it: tank top, decks, pipe centrelines. **BL 3150** means 3150 mm above the baseline."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Точка на кресленні",
+    "pl": "Punkt na rysunku",
+    "en": "A point on the drawing"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-02-plan.svg",
+   "caption": {
+    "uk": "Вид згори (ніс праворуч). Шпація 700 мм. Точка P: 300 мм у ніс від Fr 54 і 2400 мм від CL до правого борту. Креслення не в масштабі.",
+    "pl": "Widok z góry (dziób po prawej). Odstęp wręgowy 700 mm. Punkt P: 300 mm na dziób od Fr 54 i 2400 mm od CL w stronę prawej burty. Rysunek nie w skali.",
+    "en": "Top view (bow to the right). Frame spacing 700 mm. Point P: 300 mm forward of Fr 54 and 2400 mm from CL to starboard. Not to scale."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "X = Fr × s + a      Z = Z(TT) + h",
+   "where": [
+    {
+     "uk": "s — шпація (якщо постійна від Fr 0), a — зміщення від шпангоута (+ у ніс, − у корму)",
+     "pl": "s — odstęp wręgowy (jeśli stały od Fr 0), a — przesunięcie od wręgu (+ na dziób, − na rufę)",
+     "en": "s — frame spacing (if constant from Fr 0), a — offset from the frame (+ forward, − aft)"
+    },
+    {
+     "uk": "Z(TT) — висота настилу другого дна над BL з креслення, h — висота, яку ви міряєте від настилу",
+     "pl": "Z(TT) — wysokość dna wewnętrznego nad BL z rysunku, h — wysokość mierzona od dna wewnętrznego",
+     "en": "Z(TT) — tank top height above BL from the drawing, h — the height you measure from the tank top"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Розшифрувати координати",
+    "pl": "Odczytać współrzędne",
+    "en": "Decoding a position"
+   },
+   "given": [
+    {
+     "uk": "На кресленні: Fr 54 + 300, CL 2400 SB, BL 3150.",
+     "pl": "Na rysunku: Fr 54 + 300, CL 2400 SB, BL 3150.",
+     "en": "On the drawing: Fr 54 + 300, CL 2400 SB, BL 3150."
+    },
+    {
+     "uk": "Шпація 700 мм, постійна від Fr 0.",
+     "pl": "Odstęp wręgowy 700 mm, stały od Fr 0.",
+     "en": "Frame spacing 700 mm, constant from Fr 0."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "X = 54 × 700 + 300 = 38 100 мм від AP.",
+     "pl": "X = 54 × 700 + 300 = 38 100 mm od AP.",
+     "en": "X = 54 × 700 + 300 = 38 100 mm from AP."
+    },
+    {
+     "uk": "Y = 2400 мм від CL до правого борту.",
+     "pl": "Y = 2400 mm od CL w stronę prawej burty.",
+     "en": "Y = 2400 mm from CL to starboard."
+    },
+    {
+     "uk": "Z = 3150 мм над основною лінією.",
+     "pl": "Z = 3150 mm nad linią podstawową.",
+     "en": "Z = 3150 mm above the baseline."
+    }
+   ],
+   "answer": {
+    "uk": "Точка лежить 38,1 м від AP, 2,4 м до правого борту, 3,15 м над BL. На борту її шукаємо від шпангоута 54, від позначки CL і від настилу другого дна.",
+    "pl": "Punkt leży 38,1 m od AP, 2,4 m w stronę prawej burty, 3,15 m nad BL. Na statku szukamy go od wręgu 54, od znaku CL i od dna wewnętrznego.",
+    "en": "The point is 38.1 m from AP, 2.4 m to starboard and 3.15 m above BL. On board we find it from frame 54, the CL mark and the tank top."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Як виміряти точку на борту",
+    "pl": "Jak wymierzyć punkt na statku",
+    "en": "How to measure the point on board"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/ship-02-measure.svg",
+   "caption": {
+    "uk": "Переріз, вид у ніс. Від позначки CL (трикутник, керн на настилі) рулеткою 2400 мм по настилу (TT). Настил другого дна за кресленням на BL 1500, отже від настилу вгору треба 3150 − 1500 = 1650 мм.",
+    "pl": "Przekrój, widok na dziób. Od znaku CL (trójkąt, znak wybity punktakiem na dnie wewnętrznym) taśmą 2400 mm po dnie wewnętrznym (TT). Dno wewnętrzne według rysunku jest na BL 1500, więc od niego w górę trzeba 3150 − 1500 = 1650 mm.",
+    "en": "Section looking forward. From the CL mark (triangle, centre-punch mark on the tank top) measure 2400 mm along the tank top (TT). The tank top is at BL 1500 on the drawing, so from it you measure up 3150 − 1500 = 1650 mm."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**X:** знайдіть Fr 54 (номер написаний на наборі або перебірці) і відміряйте 300 мм у ніс, паралельно діаметральній площині.",
+     "pl": "**X:** znajdź Fr 54 (numer jest napisany na wiązaniu lub grodzi) i odmierz 300 mm na dziób, równolegle do płaszczyzny symetrii.",
+     "en": "**X:** find Fr 54 (the number is painted on the structure or bulkhead) and measure 300 mm forward, parallel to the centreline."
+    },
+    {
+     "uk": "**Y:** знайдіть позначку CL (керни або лінія на настилі/палубі, вертикальний кіль) і відміряйте 2400 мм до правого борту під прямим кутом до CL.",
+     "pl": "**Y:** znajdź znak CL (znaki wybite punktakiem lub linia na dnie wewnętrznym/pokładzie, wzdłużnik środkowy) i odmierz 2400 mm w stronę prawej burty pod kątem prostym do CL.",
+     "en": "**Y:** find the CL mark (punch marks or a line on the tank top/deck, or the centre girder) and measure 2400 mm to starboard at right angles to CL."
+    },
+    {
+     "uk": "**Z:** не міряйте від днища зовні. Беріть відому висоту з креслення (настил, палуба, контрольні позначки висоти верфі) і рахуйте різницю.",
+     "pl": "**Z:** nie mierz od dna z zewnątrz. Weź znaną wysokość z rysunku (dno wewnętrzne, pokład, znaki kontrolne wysokości stoczni) i licz różnicę.",
+     "en": "**Z:** do not measure from the outside bottom. Take a known height from the drawing (tank top, deck, the yard's height reference marks) and work out the difference."
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Висота під палубою",
+    "pl": "Wysokość pod pokładem",
+    "en": "Height below a deck"
+   },
+   "given": [
+    {
+     "uk": "Вісь труби: BL 8650.",
+     "pl": "Oś rury: BL 8650.",
+     "en": "Pipe centreline: BL 8650."
+    },
+    {
+     "uk": "Палуба над нею за кресленням: BL 9800.",
+     "pl": "Pokład nad nią według rysunku: BL 9800.",
+     "en": "Deck above it on the drawing: BL 9800."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "Різниця: 9800 − 8650 = 1150 мм.",
+     "pl": "Różnica: 9800 − 8650 = 1150 mm.",
+     "en": "Difference: 9800 − 8650 = 1150 mm."
+    },
+    {
+     "uk": "Перевірте, до якої сторони листа палуби дана висота (теоретична лінія). Якщо до верху листа, а ви міряєте від низу — відніміть товщину листа (наприклад, 10 мм): 1140 мм.",
+     "pl": "Sprawdź, do której strony blachy pokładu podano wysokość (linia teoretyczna). Jeśli do góry blachy, a mierzysz od spodu — odejmij grubość blachy (np. 10 mm): 1140 mm.",
+     "en": "Check which side of the deck plate the height refers to (the moulded line). If it is the top of the plate and you measure from the underside, subtract the plate thickness (e.g. 10 mm): 1140 mm."
+    }
+   ],
+   "answer": {
+    "uk": "Від низу палуби до осі труби — 1150 мм (або 1140 мм, якщо висота палуби дана по верху листа).",
+    "pl": "Od spodu pokładu do osi rury — 1150 mm (lub 1140 mm, jeśli wysokość pokładu podano do góry blachy).",
+    "en": "From the underside of the deck to the pipe centreline: 1150 mm (or 1140 mm if the deck height is given to the top of the plate)."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Судно на стапелі чи в доку часто стоїть з нахилом (диферент, крен). Бульбашковий рівень показує горизонт землі, а не судна. Висоти й вертикалі на судні беріть від конструкції і контрольних позначок (BL, CL, шпангоути), а не тільки від рівня.",
+    "pl": "Statek na pochylni lub w doku często stoi z przechyłem (przegłębienie, przechył boczny). Poziomica pokazuje poziom ziemi, a nie statku. Wysokości i piony na statku bierz od konstrukcji i znaków odniesienia (BL, CL, wręgi), a nie tylko z poziomicy.",
+    "en": "A ship on the berth or in dock often stands at an angle (trim, heel). A spirit level shows the earth's horizontal, not the ship's. Take heights and verticals on board from the structure and reference marks (BL, CL, frames), not only from a level."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "level",
+   "text": {
+    "uk": "Інклінометр IZO допоможе виміряти нахил судна і врахувати його при перевірці нахилу труби.",
+    "pl": "Inklinometr IZO pomoże zmierzyć przechył statku i uwzględnić go przy sprawdzaniu spadku rury.",
+    "en": "The IZO inclinometer helps you measure the ship's inclination and allow for it when checking a pipe's slope."
+   }
+  },
+  {
+   "type": "tool",
+   "tool": "distance",
+   "text": {
+    "uk": "Далекомір IZO — для швидкого вимірювання відстаней від CL або від перебірки.",
+    "pl": "Dalmierz IZO — do szybkiego pomiaru odległości od CL lub od grodzi.",
+    "en": "The IZO distance meter — for quick measurements from CL or from a bulkhead."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "діаметральна площина",
+     "pl": "płaszczyzna symetrii",
+     "en": "centreline (CL)"
+    },
+    {
+     "uk": "основна лінія",
+     "pl": "linia podstawowa",
+     "en": "baseline (BL)"
+    },
+    {
+     "uk": "кормовий перпендикуляр",
+     "pl": "pion rufowy",
+     "en": "aft perpendicular (AP)"
+    },
+    {
+     "uk": "носовий перпендикуляр",
+     "pl": "pion dziobowy",
+     "en": "forward perpendicular (FP)"
+    },
+    {
+     "uk": "шпангоут + зміщення",
+     "pl": "wręg + przesunięcie",
+     "en": "frame + offset"
+    },
+    {
+     "uk": "теоретична лінія",
+     "pl": "linia teoretyczna",
+     "en": "moulded line"
+    },
+    {
+     "uk": "диферент / крен",
+     "pl": "przegłębienie / przechył",
+     "en": "trim / heel"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що означає «Fr 120 − 250»?",
+    "pl": "Co oznacza „Fr 120 − 250”?",
+    "en": "What does “Fr 120 − 250” mean?"
+   },
+   "options": [
+    {
+     "uk": "250 мм у ніс від шпангоута 120",
+     "pl": "250 mm na dziób od wręgu 120",
+     "en": "250 mm forward of frame 120"
+    },
+    {
+     "uk": "250 мм у корму від шпангоута 120",
+     "pl": "250 mm na rufę od wręgu 120",
+     "en": "250 mm aft of frame 120"
+    },
+    {
+     "uk": "Шпангоут 120, висота 250",
+     "pl": "Wręg 120, wysokość 250",
+     "en": "Frame 120, height 250"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Номери шпангоутів ростуть у ніс, тому мінус — це зміщення в корму.",
+    "pl": "Numery wręgów rosną w stronę dziobu, więc minus to przesunięcie na rufę.",
+    "en": "Frame numbers increase forward, so minus means an offset aft."
+   }
+  },
+  {
+   "q": {
+    "uk": "Чому запис «CL 1800» неповний?",
+    "pl": "Dlaczego zapis „CL 1800” jest niepełny?",
+    "en": "Why is “CL 1800” incomplete?"
+   },
+   "options": [
+    {
+     "uk": "Бракує борту — PS чи SB",
+     "pl": "Brakuje burty — PS czy SB",
+     "en": "The side is missing — PS or SB"
+    },
+    {
+     "uk": "Бракує одиниць",
+     "pl": "Brakuje jednostek",
+     "en": "The units are missing"
+    },
+    {
+     "uk": "Він повний",
+     "pl": "Jest pełny",
+     "en": "It is complete"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "Від CL можна відміряти 1800 мм в обидва боки. Без PS/SB (або знака Y) точку не знайти однозначно.",
+    "pl": "Od CL można odmierzyć 1800 mm w obie strony. Bez PS/SB (lub znaku Y) punktu nie da się jednoznacznie znaleźć.",
+    "en": "1800 mm can be measured to either side of CL. Without PS/SB (or the sign of Y) the point is ambiguous."
+   }
+  },
+  {
+   "q": {
+    "uk": "Труба на BL 2900, настил другого дна на BL 1350. Скільки міряти від настилу до осі труби?",
+    "pl": "Rura na BL 2900, dno wewnętrzne na BL 1350. Ile mierzyć od dna wewnętrznego do osi rury?",
+    "en": "Pipe at BL 2900, tank top at BL 1350. How far from the tank top to the pipe centreline?"
+   },
+   "options": [
+    {
+     "uk": "2900 мм",
+     "pl": "2900 mm",
+     "en": "2900 mm"
+    },
+    {
+     "uk": "1550 мм",
+     "pl": "1550 mm",
+     "en": "1550 mm"
+    },
+    {
+     "uk": "4250 мм",
+     "pl": "4250 mm",
+     "en": "4250 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "2900 − 1350 = 1550 мм. Обидві висоти рахуються від BL, тому віднімаємо.",
+    "pl": "2900 − 1350 = 1550 mm. Obie wysokości liczone są od BL, więc odejmujemy.",
+    "en": "2900 − 1350 = 1550 mm. Both heights are from BL, so subtract."
+   }
+  },
+  {
+   "q": {
+    "uk": "Шпація 650 мм, постійна від Fr 0. Яке X має точка Fr 30 + 100?",
+    "pl": "Odstęp wręgowy 650 mm, stały od Fr 0. Jakie X ma punkt Fr 30 + 100?",
+    "en": "Frame spacing 650 mm, constant from Fr 0. What is X for Fr 30 + 100?"
+   },
+   "options": [
+    {
+     "uk": "19 600 мм",
+     "pl": "19 600 mm",
+     "en": "19 600 mm"
+    },
+    {
+     "uk": "19 400 мм",
+     "pl": "19 400 mm",
+     "en": "19 400 mm"
+    },
+    {
+     "uk": "3100 мм",
+     "pl": "3100 mm",
+     "en": "3100 mm"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "30 × 650 = 19 500; + 100 = 19 600 мм від AP.",
+    "pl": "30 × 650 = 19 500; + 100 = 19 600 mm od AP.",
+    "en": "30 × 650 = 19 500; + 100 = 19 600 mm from AP."
+   }
+  },
+  {
+   "q": {
+    "uk": "Судно стоїть у доку з диферентом. Як правильно перевірити висоту труби?",
+    "pl": "Statek stoi w doku z przegłębieniem. Jak poprawnie sprawdzić wysokość rury?",
+    "en": "The ship is in dock with a trim. How do you check a pipe's height correctly?"
+   },
+   "options": [
+    {
+     "uk": "Тільки бульбашковим рівнем від підлоги цеху",
+     "pl": "Tylko poziomicą od posadzki hali",
+     "en": "Only with a spirit level from the shop floor"
+    },
+    {
+     "uk": "Від конструкції судна і контрольних позначок (настил, палуба, BL-позначки)",
+     "pl": "Od konstrukcji statku i znaków odniesienia (dno wewnętrzne, pokład, znaki BL)",
+     "en": "From the ship's structure and reference marks (tank top, deck, BL marks)"
+    },
+    {
+     "uk": "Від ватерлінії",
+     "pl": "Od linii wodnej",
+     "en": "From the waterline"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "При диференті горизонт землі і горизонт судна не збігаються. Висоти беруть від конструкції судна.",
+    "pl": "Przy przegłębieniu poziom ziemi i poziom statku się nie pokrywają. Wysokości bierze się od konstrukcji statku.",
+    "en": "With trim, the earth's horizontal and the ship's horizontal differ. Heights are taken from the ship's structure."
+   }
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "drw-01",
+ "title": {
+  "uk": "Види, проєкції, масштаб і лінії",
+  "pl": "Rzuty, skala i rodzaje linii",
+  "en": "Views, projection, scale and lines"
+ },
+ "summary": {
+  "uk": "Як об'ємну трасу показують планом, фасадом і розрізом; перший і третій кут; масштаб і типи ліній.",
+  "pl": "Jak przestrzenną trasę pokazuje się rzutem z góry, widokiem i przekrojem; pierwszy i trzeci kąt; skala i rodzaje linii.",
+  "en": "How a 3D route is shown in plan, elevation and section; first and third angle; scale and line types."
+ },
+ "minutes": 9,
+ "blocks": [
+  {
+   "type": "text",
+   "text": {
+    "uk": "Креслення — це мова, якою проєктувальник пояснює монтажнику, що і де зробити. Щоб читати будь-яке креслення, треба розуміти три речі: як об'ємний предмет показують плоскими видами, у якому масштабі він намальований і що означають різні лінії.",
+    "pl": "Rysunek to język, którym projektant mówi monterowi, co i gdzie zrobić. Aby czytać dowolny rysunek, trzeba rozumieć trzy rzeczy: jak przestrzenny przedmiot pokazuje się płaskimi widokami, w jakiej skali jest narysowany i co oznaczają różne linie.",
+    "en": "A drawing is the language a designer uses to tell the fitter what to build and where. To read any drawing you need three things: how a 3D object is shown in flat views, what scale it is drawn to, and what the different lines mean."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Ортогональні види",
+    "pl": "Rzuty prostokątne",
+    "en": "Orthographic views"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Предмет уявно розглядають строго з різних сторін — зверху, спереду, збоку — і кожен погляд малюють окремо. Кожен вид показує тільки дві з трьох вимірів: план — довжину і ширину, фасад — довжину і висоту.",
+    "pl": "Przedmiot ogląda się w myślach dokładnie z różnych stron — z góry, z przodu, z boku — i każdy widok rysuje się osobno. Każdy rzut pokazuje tylko dwa z trzech wymiarów: rzut z góry — długość i szerokość, widok z przodu — długość i wysokość.",
+    "en": "The object is viewed strictly from different sides — from above, from the front, from the side — and each view is drawn separately. Each view shows only two of the three dimensions: the plan shows length and width, the elevation shows length and height."
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-01-views.svg",
+   "caption": {
+    "uk": "Труба йде горизонтально і відводом повертає вгору до фланця (праворуч — об'ємний ескіз зі стрілками напрямків погляду). A — план, вид зверху: вертикальна труба і фланець видно як кола. B — фасад, вид спереду: видно поворот угору. C — вид збоку (справа): горизонтальна труба йде від нас і видна як коло. Розташування видів тут — за третім кутом.",
+    "pl": "Rura biegnie poziomo i kolanem skręca w górę do kołnierza (po prawej szkic przestrzenny ze strzałkami kierunków patrzenia). A — rzut z góry: pionowa rura i kołnierz widać jako okręgi. B — widok z przodu: widać skręt w górę. C — widok z boku (z prawej): pozioma rura biegnie od nas i widać ją jako okrąg. Układ widoków — metoda trzeciego kąta.",
+    "en": "The pipe runs horizontally and turns up through an elbow to a flange (right: a 3D sketch with arrows for each viewing direction). A — plan, seen from above: the vertical pipe and flange appear as circles. B — elevation, seen from the front: the turn upwards is visible. C — side view (from the right): the horizontal pipe runs away from you and appears as a circle. The views are arranged in third-angle projection."
+   }
+  },
+  {
+   "type": "bullets",
+   "items": [
+    {
+     "uk": "**План** (вид зверху) — основний вид на кресленнях розташування обладнання і трубопроводів.",
+     "pl": "**Rzut z góry (plan)** — podstawowy widok na rysunkach rozmieszczenia urządzeń i rurociągów.",
+     "en": "**Plan** (top view) — the main view on equipment and piping layout drawings."
+    },
+    {
+     "uk": "**Фасад** (вид спереду або збоку) — показує висоти: відмітки, підйоми, спуски.",
+     "pl": "**Widok (elewacja)** z przodu lub z boku — pokazuje wysokości: rzędne, wzniesienia, spadki.",
+     "en": "**Elevation** (front or side view) — shows heights: elevations, rises, drops."
+    },
+    {
+     "uk": "**Розріз** — вид предмета, ніби розрізаного площиною; показує те, що всередині.",
+     "pl": "**Przekrój** — widok przedmiotu jakby przeciętego płaszczyzną; pokazuje to, co w środku.",
+     "en": "**Section** — a view of the object as if cut by a plane; it shows what is inside."
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": {
+    "uk": "Труба, що йде прямо на тебе або від тебе, на виді виглядає колом. Якщо на плані бачиш коло на кінці труби — там вона повертає вгору або вниз. Куди саме — дивись на фасаді або на відмітках.",
+    "pl": "Rura biegnąca prosto do ciebie lub od ciebie wygląda w rzucie jak okrąg. Jeśli na planie widzisz okrąg na końcu rury — tam skręca w górę albo w dół. Dokąd dokładnie — sprawdź na widoku z boku albo w rzędnych.",
+    "en": "A pipe running straight towards or away from you appears as a circle. If the plan shows a circle at the end of a pipe, it turns up or down there. Which way — check the elevation or the levels."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Перший і третій кут",
+    "pl": "Pierwszy i trzeci kąt",
+    "en": "First and third angle"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-01-angle.svg",
+   "caption": {
+    "uk": "Знаки методу проєкції за ISO 128 / ISO 5456-2 (зрізаний конус). Зліва — перший кут (1st): кола праворуч від конуса, вузький кінець конуса дивиться від кіл; план A під фасадом B, вид справа C — ліворуч від B. Справа — третій кут (3rd): кола ліворуч, вузький кінець конуса вказує на кола; план над фасадом, вид справа — праворуч.",
+    "pl": "Symbole metody rzutowania wg ISO 128 / ISO 5456-2 (stożek ścięty). Po lewej — pierwszy kąt (1st): okręgi na prawo od stożka, węższy koniec stożka skierowany od okręgów; rzut z góry A pod widokiem B, widok z prawej C — na lewo od B. Po prawej — trzeci kąt (3rd): okręgi po lewej, węższy koniec stożka wskazuje na okręgi; rzut z góry nad widokiem B, widok z prawej — po prawej.",
+    "en": "Projection method symbols per ISO 128 / ISO 5456-2 (a truncated cone). Left — first angle (1st): circles to the right of the cone, the narrow end of the cone points away from them; plan A below elevation B, the view from the right C placed to the left of B. Right — third angle (3rd): circles on the left, the narrow end points at them; plan above the elevation, the view from the right on the right."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "У Європі традиційно використовують **перший кут** (за ISO 5456-2 — метод E), у США і на багатьох міжнародних проєктах — **третій кут** (метод A). Знак методу стоїть у штампі. Якщо переплутати метод, можна змонтувати деталь дзеркально.",
+    "pl": "W Europie tradycyjnie stosuje się **pierwszy kąt** (wg ISO 5456-2 — metoda E), w USA i w wielu projektach międzynarodowych — **trzeci kąt** (metoda A). Symbol metody jest w tabliczce rysunkowej. Pomylenie metody może dać element zamontowany lustrzanie.",
+    "en": "Europe traditionally uses **first angle** (ISO 5456-2 method E); the USA and many international projects use **third angle** (method A). The symbol is in the title block. Confusing the methods can lead to a part being installed as a mirror image."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Масштаб",
+    "pl": "Skala",
+    "en": "Scale"
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Масштаб показує, у скільки разів зменшено предмет. **1:50** означає: 1 мм на папері = 50 мм у натурі. Плани трубопроводів зазвичай 1:20, 1:25, 1:50 або 1:100; деталі — 1:5, 1:10.",
+    "pl": "Skala pokazuje, ile razy pomniejszono przedmiot. **1:50** oznacza: 1 mm na papierze = 50 mm w rzeczywistości. Plany rurociągów są zwykle w skali 1:20, 1:25, 1:50 lub 1:100; detale — 1:5, 1:10.",
+    "en": "Scale tells you how much the object has been reduced. **1:50** means 1 mm on paper = 50 mm in reality. Piping plans are usually 1:20, 1:25, 1:50 or 1:100; details 1:5 or 1:10."
+   }
+  },
+  {
+   "type": "formula",
+   "expr": "L = l × M",
+   "where": [
+    {
+     "uk": "L — справжній розмір, мм",
+     "pl": "L — wymiar rzeczywisty, mm",
+     "en": "L — real size, mm"
+    },
+    {
+     "uk": "l — розмір, виміряний на папері, мм",
+     "pl": "l — wymiar zmierzony na papierze, mm",
+     "en": "l — size measured on paper, mm"
+    },
+    {
+     "uk": "M — знаменник масштабу (для 1:50 це 50)",
+     "pl": "M — mianownik skali (dla 1:50 to 50)",
+     "en": "M — the scale denominator (50 for 1:50)"
+    }
+   ]
+  },
+  {
+   "type": "example",
+   "title": {
+    "uk": "Оцінити відстань за масштабом",
+    "pl": "Oszacować odległość ze skali",
+    "en": "Estimate a distance from the scale"
+   },
+   "given": [
+    {
+     "uk": "План у масштабі 1:50. Між осями двох труб на папері 37 мм. Розмір не проставлений.",
+     "pl": "Plan w skali 1:50. Między osiami dwóch rur na papierze 37 mm. Wymiar nie jest podany.",
+     "en": "Plan at 1:50. The distance between two pipe centrelines on paper is 37 mm. No dimension is given."
+    }
+   ],
+   "steps": [
+    {
+     "uk": "L = 37 × 50 = 1850 мм.",
+     "pl": "L = 37 × 50 = 1850 mm.",
+     "en": "L = 37 × 50 = 1850 mm."
+    },
+    {
+     "uk": "Це лише оцінка: папір міг деформуватися, а копія — бути зменшеною.",
+     "pl": "To tylko szacunek: papier mógł się odkształcić, a kopia mogła być pomniejszona.",
+     "en": "This is only an estimate: paper can stretch and a copy may have been reduced."
+    }
+   ],
+   "answer": {
+    "uk": "Близько 1850 мм. Для різання такий розмір не використовують — питають точний розмір у майстра або інженера.",
+    "pl": "Około 1850 mm. Do cięcia takiego wymiaru się nie używa — dokładny wymiar trzeba uzyskać od mistrza lub inżyniera.",
+    "en": "About 1850 mm. Such a value is never used for cutting — ask the foreman or engineer for the exact dimension."
+   }
+  },
+  {
+   "type": "warning",
+   "text": {
+    "uk": "Ніколи не міряй креслення лінійкою, щоб отримати розмір для різання. Працюй тільки з проставленими розмірами. На ізометріях масштабу немає взагалі.",
+    "pl": "Nigdy nie mierz rysunku linijką, aby uzyskać wymiar do cięcia. Pracuj tylko z podanymi wymiarami. Izometrie w ogóle nie mają skali.",
+    "en": "Never measure a drawing with a rule to get a cutting length. Work only from written dimensions. Isometrics have no scale at all."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Типи ліній",
+    "pl": "Rodzaje linii",
+    "en": "Line types"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-01-lines.svg",
+   "caption": {
+    "uk": "A — суцільна товста: видимі контури. B — суцільна тонка: розмірні та виносні лінії, виноски. C — штрихова: невидимі (приховані) контури. D — тонка штрих-пунктирна: осьові лінії. E — штрих-пунктирна з товстими кінцями: площина розрізу A–A. F — тонка зі зламом: лінія обриву.",
+    "pl": "A — ciągła gruba: widoczne krawędzie. B — ciągła cienka: linie wymiarowe i pomocnicze, odnośniki. C — kreskowa: krawędzie niewidoczne. D — cienka punktowa (kreska-kropka): osie. E — punktowa z grubymi końcami: płaszczyzna przekroju A–A. F — cienka z zygzakiem: linia urwania.",
+    "en": "A — thick continuous: visible outlines. B — thin continuous: dimension and extension lines, leaders. C — dashed: hidden outlines. D — thin chain: centrelines. E — chain with thick ends: cutting plane A–A. F — thin with a zigzag: break line."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Типи ліній визначено в ISO 128. На трубопровідних кресленнях можуть бути додаткові умовні лінії (наприклад, для існуючих труб або труб іншого підрядника); їх пояснюють у легенді креслення.",
+    "pl": "Rodzaje linii określa ISO 128. Na rysunkach rurociągów mogą być dodatkowe linie umowne (np. dla rur istniejących lub innego wykonawcy); wyjaśnia je legenda rysunku.",
+    "en": "Line types are defined in ISO 128. Piping drawings may use extra conventional lines (for example for existing pipes or another contractor's pipes); these are explained in the drawing legend."
+   }
+  },
+  {
+   "type": "heading",
+   "text": {
+    "uk": "Розріз",
+    "pl": "Przekrój",
+    "en": "Section"
+   }
+  },
+  {
+   "type": "image",
+   "src": "svg/drw-01-section.svg",
+   "caption": {
+    "uk": "Зліва: площина розрізу A–A проходить через фланець; стрілки показують напрямок погляду. Справа: розріз A–A — заштрихований метал фланця з отворами під болти.",
+    "pl": "Po lewej: płaszczyzna przekroju A–A przechodzi przez kołnierz; strzałki pokazują kierunek patrzenia. Po prawej: przekrój A–A — zakreskowany metal kołnierza z otworami na śruby.",
+    "en": "Left: cutting plane A–A passes through the flange; the arrows show the viewing direction. Right: section A–A — the flange metal hatched, with the bolt holes."
+   }
+  },
+  {
+   "type": "text",
+   "text": {
+    "uk": "Штрихування позначає поверхню, по якій пройшла площина розрізу. Розрізи використовують, щоб показати проходи крізь перебірки, внутрішню будову арматури або розташування отворів.",
+    "pl": "Kreskowanie oznacza powierzchnię, przez którą przeszła płaszczyzna przekroju. Przekroje stosuje się, aby pokazać przejścia przez grodzie, budowę wewnętrzną armatury lub rozmieszczenie otworów.",
+    "en": "Hatching marks the surface the cutting plane passed through. Sections are used to show penetrations through bulkheads, the inside of valves or the position of holes."
+   }
+  },
+  {
+   "type": "terms",
+   "items": [
+    {
+     "uk": "план (вид зверху)",
+     "pl": "rzut z góry (plan)",
+     "en": "plan view"
+    },
+    {
+     "uk": "фасад",
+     "pl": "widok (elewacja)",
+     "en": "elevation"
+    },
+    {
+     "uk": "розріз",
+     "pl": "przekrój",
+     "en": "section"
+    },
+    {
+     "uk": "масштаб",
+     "pl": "skala",
+     "en": "scale"
+    },
+    {
+     "uk": "осьова лінія",
+     "pl": "oś",
+     "en": "centreline"
+    },
+    {
+     "uk": "штрихування",
+     "pl": "kreskowanie",
+     "en": "hatching"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "uk": "Що показує план?",
+    "pl": "Co pokazuje rzut z góry?",
+    "en": "What does a plan view show?"
+   },
+   "options": [
+    {
+     "uk": "Предмет, видимий зверху",
+     "pl": "Przedmiot widziany z góry",
+     "en": "The object seen from above"
+    },
+    {
+     "uk": "Предмет, видимий спереду",
+     "pl": "Przedmiot widziany z przodu",
+     "en": "The object seen from the front"
+    },
+    {
+     "uk": "Внутрішню будову предмета",
+     "pl": "Wewnętrzną budowę przedmiotu",
+     "en": "The inside of the object"
+    }
+   ],
+   "answer": 0,
+   "explain": {
+    "uk": "План — вид зверху. Висоти на ньому не видно; їх беруть з фасаду або з відміток.",
+    "pl": "Rzut z góry nie pokazuje wysokości; bierze się je z widoku lub z rzędnych.",
+    "en": "A plan is a top view. It shows no heights; those come from the elevation or the levels."
+   }
+  },
+  {
+   "q": {
+    "uk": "На плані 1:25 відстань 48 мм. Скільки це в натурі?",
+    "pl": "Na planie 1:25 odległość 48 mm. Ile to w rzeczywistości?",
+    "en": "On a 1:25 plan a distance is 48 mm. What is it in reality?"
+   },
+   "options": [
+    {
+     "uk": "480 мм",
+     "pl": "480 mm",
+     "en": "480 mm"
+    },
+    {
+     "uk": "1200 мм",
+     "pl": "1200 mm",
+     "en": "1200 mm"
+    },
+    {
+     "uk": "2400 мм",
+     "pl": "2400 mm",
+     "en": "2400 mm"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "48 × 25 = 1200 мм. Але для різання беруть тільки проставлені розміри.",
+    "pl": "48 × 25 = 1200 mm. Do cięcia bierze się jednak tylko podane wymiary.",
+    "en": "48 × 25 = 1200 mm. For cutting, use only written dimensions."
+   }
+  },
+  {
+   "q": {
+    "uk": "Яка лінія позначає вісь труби?",
+    "pl": "Która linia oznacza oś rury?",
+    "en": "Which line marks a pipe centreline?"
+   },
+   "options": [
+    {
+     "uk": "Штрихова",
+     "pl": "Kreskowa",
+     "en": "Dashed"
+    },
+    {
+     "uk": "Тонка штрих-пунктирна",
+     "pl": "Cienka punktowa (kreska-kropka)",
+     "en": "Thin chain (dash-dot)"
+    },
+    {
+     "uk": "Суцільна товста",
+     "pl": "Ciągła gruba",
+     "en": "Thick continuous"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "Осьові лінії — тонкі штрих-пунктирні. Штрихова — невидимий контур, товста суцільна — видимий контур.",
+    "pl": "Osie to cienkie linie punktowe. Kreskowa — krawędź niewidoczna, ciągła gruba — widoczna.",
+    "en": "Centrelines are thin chain lines. Dashed lines are hidden outlines; thick continuous lines are visible outlines."
+   }
+  },
+  {
+   "q": {
+    "uk": "Знак проєкції: вузький кінець конуса вказує на кола. Який це метод?",
+    "pl": "Symbol rzutowania: węższy koniec stożka wskazuje na okręgi. Jaka to metoda?",
+    "en": "Projection symbol: the narrow end of the cone points at the circles. Which method is it?"
+   },
+   "options": [
+    {
+     "uk": "Перший кут",
+     "pl": "Pierwszy kąt",
+     "en": "First angle"
+    },
+    {
+     "uk": "Третій кут",
+     "pl": "Trzeci kąt",
+     "en": "Third angle"
+    },
+    {
+     "uk": "Це ізометрія",
+     "pl": "To izometria",
+     "en": "It is an isometric"
+    }
+   ],
+   "answer": 1,
+   "explain": {
+    "uk": "У третьому куті вид з певного боку кладуть з того ж боку. Кола — вид з вузького кінця, тому вони стоять біля вузького кінця.",
+    "pl": "W trzecim kącie widok z danej strony umieszcza się po tej samej stronie. Okręgi to widok od węższego końca, więc leżą przy węższym końcu.",
+    "en": "In third angle a view from one side is placed on that same side. The circles are the view from the narrow end, so they sit next to it."
+   }
+  }
+ ]
+}

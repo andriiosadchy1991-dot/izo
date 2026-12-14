@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif">
+  <!-- double bottom space -->
+  <path d="M61,170 L299,170 L299,185 Q299,204 280,204 L80,204 Q61,204 61,185 Z" fill="#E5E7EB"/>
+  <!-- hull shell -->
+  <path d="M60,40 L60,185 Q60,205 80,205 L280,205 Q300,205 300,185 L300,40" fill="none" stroke="#1F2933" stroke-width="2.5"/>
+  <!-- deck with camber -->
+  <path d="M60,40 Q180,32 300,40" fill="none" stroke="#1F2933" stroke-width="2"/>
+  <!-- tank top -->
+  <line x1="60" y1="170" x2="300" y2="170" stroke="#1F2933" stroke-width="2"/>
+  <!-- keel plate -->
+  <line x1="160" y1="205" x2="200" y2="205" stroke="#1F2933" stroke-width="5"/>
+  <!-- girders -->
+  <line x1="180" y1="170" x2="180" y2="205" stroke="#1F2933" stroke-width="2"/>
+  <line x1="125" y1="170" x2="125" y2="205" stroke="#1F2933" stroke-width="1.5"/>
+  <line x1="235" y1="170" x2="235" y2="205" stroke="#1F2933" stroke-width="1.5"/>
+  <!-- lightening holes in floor -->
+  <ellipse cx="152" cy="188" rx="9" ry="6" fill="none" stroke="#1F2933" stroke-width="1"/>
+  <ellipse cx="208" cy="188" rx="9" ry="6" fill="none" stroke="#1F2933" stroke-width="1"/>
+  <ellipse cx="100" cy="188" rx="9" ry="6" fill="none" stroke="#1F2933" stroke-width="1"/>
+  <ellipse cx="260" cy="188" rx="9" ry="6" fill="none" stroke="#1F2933" stroke-width="1"/>
+  <!-- side frames -->
+  <line x1="66" y1="48" x2="66" y2="170" stroke="#1F2933" stroke-width="3"/>
+  <line x1="294" y1="48" x2="294" y2="170" stroke="#1F2933" stroke-width="3"/>
+  <!-- brackets -->
+  <polygon points="66,48 80,39.3 66,62" fill="#1F2933"/>
+  <polygon points="294,48 280,39.3 294,62" fill="#1F2933"/>
+  <polygon points="66,170 66,156 80,170" fill="#1F2933"/>
+  <polygon points="294,170 294,156 280,170" fill="#1F2933"/>
+  <!-- deck longitudinals -->
+  <g fill="#1F2933"><rect x="105" y="37" width="3" height="8"/><rect x="145" y="35.5" width="3" height="8"/><rect x="212" y="35.5" width="3" height="8"/><rect x="252" y="37" width="3" height="8"/></g>
+  <!-- CL and BL -->
+  <line x1="180" y1="18" x2="180" y2="230" stroke="#6B7280" stroke-width="1" stroke-dasharray="6 3 1 3"/>
+  <text x="184" y="20" font-size="11" fill="#6B7280">CL</text>
+  <line x1="30" y1="205" x2="335" y2="205" stroke="#6B7280" stroke-width="1" stroke-dasharray="6 3 1 3"/>
+  <text x="318" y="220" font-size="11" fill="#6B7280">BL</text>
+  <text x="20" y="110" font-size="13" font-weight="bold" fill="#1F2933">PS</text>
+  <text x="318" y="110" font-size="13" font-weight="bold" fill="#1F2933">SB</text>
+  <!-- callouts -->
+  <g stroke="#D97706" stroke-width="1">
+    <line x1="180" y1="207" x2="150" y2="222"/>
+    <line x1="250" y1="205" x2="262" y2="222"/>
+    <line x1="270" y1="170" x2="270" y2="150"/>
+    <line x1="208" y1="196" x2="215" y2="150"/>
+    <line x1="180" y1="180" x2="196" y2="132"/>
+    <line x1="125" y1="178" x2="110" y2="150"/>
+    <line x1="66" y1="110" x2="90" y2="110"/>
+    <line x1="230" y1="37" x2="236" y2="20"/>
+    <line x1="300" y1="140" x2="318" y2="140"/>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#D97706">
+    <circle cx="144" cy="226" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="144" y="230">1</text>
+    <circle cx="266" cy="228" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="266" y="232">2</text>
+    <circle cx="270" cy="143" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="270" y="147">3</text>
+    <circle cx="216" cy="143" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="216" y="147">4</text>
+    <circle cx="198" cy="125" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="198" y="129">5</text>
+    <circle cx="106" cy="143" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="106" y="147">6</text>
+    <circle cx="97" cy="110" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="97" y="114">7</text>
+    <circle cx="240" cy="14" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="240" y="18">8</text>
+    <circle cx="325" cy="140" r="7" fill="#F7F4EC" stroke="#D97706"/><text x="325" y="144">9</text>
+  </g>
+</svg>
