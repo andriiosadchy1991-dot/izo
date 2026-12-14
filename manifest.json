@@ -6,7 +6,7 @@
     "background_color": "#16181d",
     "theme_color": "#16181d",
     "description": "Poziomica i dalmierz w telefonie / Рівень і далекомір у телефоні",
-    "orientation": "portrait-primary",
+    "orientation": "portrait",
     "prefer_related_applications": false,
     "icons": [
         {
