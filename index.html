@@ -99,5 +99,27 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // Notifications for finished photo readings (used by the app).
+    window.izoNotify = {
+      ask: function () {
+        try {
+          if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission();
+          if ('serviceWorker' in navigator) navigator.serviceWorker.register('izo_sw.js', { scope: 'izo_notify/' }).catch(function () {});
+        } catch (e) {}
+      },
+      show: function (title, body) {
+        try {
+          if (!('Notification' in window) || Notification.permission !== 'granted' || !document.hidden) return;
+          var opts = { body: body, icon: 'icons/Icon-192.png', tag: 'izofoto' };
+          var plain = function () { try { new Notification(title, opts); } catch (e) {} };
+          if (!('serviceWorker' in navigator)) return plain();
+          navigator.serviceWorker.getRegistration('izo_notify/').then(function (r) {
+            if (r) r.showNotification(title, opts); else plain();
+          }).catch(plain);
+        } catch (e) {}
+      }
+    };
+  </script>
 </body>
 </html>
