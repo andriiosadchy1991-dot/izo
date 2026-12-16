@@ -2,12 +2,12 @@
  "id": "calc-03",
  "title": {
   "uk": "Просте зміщення двома відводами",
-  "pl": "Proste odsadzenie dwoma kolanami",
+  "pl": "Prosta odsadzka dwoma kolanami",
   "en": "Simple offset with two elbows"
  },
  "summary": {
   "uk": "Зміщення, коса ділянка і відступ, take-out відводу будь-якого кута та довжина відрізка косої ділянки.",
-  "pl": "Odsadzenie, odcinek skośny i długość wzdłuż osi, take-out kolana o dowolnym kącie i długość cięcia odcinka skośnego.",
+  "pl": "Odsadzka, odcinek skośny i długość wzdłuż osi, take-out kolana o dowolnym kącie i długość cięcia odcinka skośnego.",
   "en": "Offset, travel and set-back, the take-out of an elbow of any angle, and the cut length of the travel piece."
  },
  "minutes": 9,
@@ -16,7 +16,7 @@
    "type": "text",
    "text": {
     "uk": "Просте зміщення (offset) — найчастіший обхід на трасі: труба зсувається вбік або вгору двома однаковими відводами і далі йде паралельно до свого початкового напрямку. Нижче — повний розрахунок від виміру на місці до довжини відрізка.",
-    "pl": "Proste odsadzenie (offset) to najczęstsze obejście na trasie: rura przesuwa się w bok lub w górę dwoma jednakowymi kolanami i dalej biegnie równolegle do pierwotnego kierunku. Poniżej pełne obliczenie od pomiaru na miejscu do długości cięcia.",
+    "pl": "Prosta odsadzka (offset) to najczęstsze obejście na trasie: rura przesuwa się w bok lub w górę dwoma jednakowymi kolanami i dalej biegnie równolegle do pierwotnego kierunku. Poniżej pełne obliczenie od pomiaru na miejscu do długości cięcia.",
     "en": "A simple offset is the most common detour in a pipe run: the pipe moves sideways or up with two identical elbows and then continues parallel to its original direction. Below is the full calculation, from the site measurement to the cut length."
    }
   },
@@ -24,7 +24,7 @@
    "type": "heading",
    "text": {
     "uk": "Елементи зміщення",
-    "pl": "Elementy odsadzenia",
+    "pl": "Elementy odsadzki",
     "en": "Parts of an offset"
    }
   },
@@ -33,7 +33,7 @@
    "src": "svg/calc-03-offset.svg",
    "caption": {
     "uk": "Зміщення двома відводами 45°: O — зміщення між осями, S — відступ уздовж осі, T — коса ділянка між точками перетину осей (помаранчеві точки).",
-    "pl": "Odsadzenie dwoma kolanami 45°: O — odsadzenie między osiami, S — długość wzdłuż osi, T — odcinek skośny między punktami przecięcia osi (pomarańczowe punkty).",
+    "pl": "Odsadzka dwoma kolanami 45°: O — odsadzka między osiami, S — długość wzdłuż osi, T — odcinek skośny między punktami przecięcia osi (pomarańczowe punkty).",
     "en": "Offset with two 45° elbows: O — offset between centrelines, S — set-back along the run, T — travel between the centreline intersection points (orange dots)."
    }
   },
@@ -70,7 +70,7 @@
    "type": "heading",
    "text": {
     "uk": "Як виміряти зміщення на місці",
-    "pl": "Jak zmierzyć odsadzenie na miejscu",
+    "pl": "Jak zmierzyć odsadzkę na miejscu",
     "en": "How to measure the offset on site"
    }
   },
@@ -79,7 +79,7 @@
    "src": "svg/calc-03-measure.svg",
    "caption": {
     "uk": "Зміщення між осями двох труб однакового діаметра дорівнює відстані «верх — верх». Рівень, покладений на верхню трубу, дає базу для виміру до верху нижньої.",
-    "pl": "Odsadzenie między osiami dwóch rur tej samej średnicy równa się odległości „góra — góra”. Poziomica położona na górnej rurze daje bazę do pomiaru do góry dolnej.",
+    "pl": "Odsadzka między osiami dwóch rur tej samej średnicy równa się odległości „góra — góra”. Poziomica położona na górnej rurze daje bazę do pomiaru do góry dolnej.",
     "en": "For two pipes of the same size, the centreline offset equals the top-to-top distance. A level laid on the upper pipe gives the reference to measure down to the top of the lower pipe."
    }
   },
@@ -96,7 +96,7 @@
    "tool": "distance",
    "text": {
     "uk": "Орієнтовно оцінити відстань телефоном (інструмент «Відстань»). Для розрахунку зміщення міряйте рулеткою.",
-    "pl": "Orientacyjnie oszacuj odległość telefonem (narzędzie „Odległość”). Do obliczenia odsadzenia mierz taśmą.",
+    "pl": "Orientacyjnie oszacuj odległość telefonem (narzędzie „Odległość”). Do obliczenia odsadzki mierz taśmą.",
     "en": "Get a rough distance with the phone (the Distance tool). For the offset calculation, measure with a tape."
    }
   },
@@ -194,7 +194,7 @@
    "type": "example",
    "title": {
     "uk": "Зміщення 400 мм, DN100, відводи LR 45°",
-    "pl": "Odsadzenie 400 mm, DN100, kolana LR 45°",
+    "pl": "Odsadzka 400 mm, DN100, kolana LR 45°",
     "en": "400 mm offset, DN100, LR 45° elbows"
    },
    "given": [
@@ -251,7 +251,7 @@
    "type": "example",
    "title": {
     "uk": "Зміщення 250 мм, DN50, відводи 30° (вирізані з 90°)",
-    "pl": "Odsadzenie 250 mm, DN50, kolana 30° (wycięte z 90°)",
+    "pl": "Odsadzka 250 mm, DN50, kolana 30° (wycięte z 90°)",
     "en": "250 mm offset, DN50, 30° elbows (cut from 90°)"
    },
    "given": [
@@ -302,7 +302,7 @@
    "type": "warning",
    "text": {
     "uk": "Обидва відводи мають бути повернуті точно в одній площині. Навіть кілька градусів повороту одного відводу перетворюють просте зміщення на просторове (rolling offset) і зсувають кінець труби вбік. Перевіряйте площину рівнем на торцях відводів.",
-    "pl": "Oba kolana muszą leżeć dokładnie w jednej płaszczyźnie. Nawet kilka stopni obrotu jednego kolana zmienia proste odsadzenie w przestrzenne (rolling offset) i przesuwa koniec rury w bok. Sprawdzaj płaszczyznę poziomicą na czołach kolan.",
+    "pl": "Oba kolana muszą leżeć dokładnie w jednej płaszczyźnie. Nawet kilka stopni obrotu jednego kolana zmienia prostą odsadzkę w przestrzenną (rolling offset) i przesuwa koniec rury w bok. Sprawdzaj płaszczyznę poziomicą na czołach kolan.",
     "en": "Both elbows must lie exactly in one plane. Even a few degrees of twist on one elbow turns a simple offset into a rolling one and moves the pipe end sideways. Check the plane with a level on the elbow ends."
    }
   },
@@ -311,7 +311,7 @@
    "items": [
     {
      "uk": "просте зміщення",
-     "pl": "proste odsadzenie",
+     "pl": "prosta odsadzka",
      "en": "simple offset"
     },
     {
@@ -341,7 +341,7 @@
   {
    "q": {
     "uk": "Зміщення 300 мм відводами 45°. Який відступ S?",
-    "pl": "Odsadzenie 300 mm kolanami 45°. Ile wynosi długość wzdłuż osi S?",
+    "pl": "Odsadzka 300 mm kolanami 45°. Ile wynosi długość wzdłuż osi S?",
     "en": "A 300 mm offset with 45° elbows. What is the set-back S?"
    },
    "options": [
@@ -364,7 +364,7 @@
    "answer": 0,
    "explain": {
     "uk": "Для 45° tan θ = 1, тому відступ дорівнює зміщенню. 424,3 мм — це коса ділянка.",
-    "pl": "Dla 45° tan θ = 1, więc długość wzdłuż osi równa się odsadzeniu. 424,3 mm to odcinek skośny.",
+    "pl": "Dla 45° tan θ = 1, więc długość wzdłuż osi równa się odsadzce. 424,3 mm to odcinek skośny.",
     "en": "At 45° tan θ = 1, so the set-back equals the offset. 424.3 mm is the travel."
    }
   },
@@ -431,7 +431,7 @@
   {
    "q": {
     "uk": "Що станеться, якщо один із відводів зміщення повернути на кілька градусів?",
-    "pl": "Co się stanie, jeśli jedno z kolan odsadzenia obróci się o kilka stopni?",
+    "pl": "Co się stanie, jeśli jedno z kolan odsadzki obróci się o kilka stopni?",
     "en": "What happens if one elbow of the offset is twisted by a few degrees?"
    },
    "options": [
@@ -447,14 +447,14 @@
     },
     {
      "uk": "Зміщення збільшиться вдвічі",
-     "pl": "Odsadzenie wzrośnie dwukrotnie",
+     "pl": "Odsadzka wzrośnie dwukrotnie",
      "en": "The offset doubles"
     }
    ],
    "answer": 1,
    "explain": {
     "uk": "Відводи виходять з однієї площини, і зміщення стає просторовим. Кінець труби не потрапить у задану точку.",
-    "pl": "Kolana wychodzą z jednej płaszczyzny i odsadzenie staje się przestrzenne. Koniec rury nie trafi w zadany punkt.",
+    "pl": "Kolana wychodzą z jednej płaszczyzny i odsadzka staje się przestrzenna. Koniec rury nie trafi w zadany punkt.",
     "en": "The elbows leave the common plane and the offset becomes a rolling one. The pipe end will miss its target point."
    }
   }

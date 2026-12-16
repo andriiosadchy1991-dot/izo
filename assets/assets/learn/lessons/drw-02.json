@@ -6,7 +6,7 @@
   "en": "Title block, revisions and line number"
  },
  "summary": {
-  "uk": "Що написано в штампі, як читати номер лінії, примітки і посилання, і як переконатися, що в тебе остання ревізія.",
+  "uk": "Що написано в штампі, як читати номер лінії, примітки і посилання, і як переконатися, що у вас остання ревізія.",
   "pl": "Co jest w tabliczce rysunkowej, jak czytać numer linii, uwagi i odniesienia oraz jak upewnić się, że masz ostatnią rewizję.",
   "en": "What the title block says, how to read the line number, notes and references, and how to make sure you have the latest revision."
  },
@@ -15,7 +15,7 @@
   {
    "type": "text",
    "text": {
-    "uk": "Перш ніж читати трасу, прочитай «паспорт» креслення: що це за креслення, до якої лінії воно належить, яка ревізія і які примітки до нього додані. Хвилина на штамп економить години переробки.",
+    "uk": "Перш ніж читати трасу, прочитайте «паспорт» креслення: що це за креслення, до якої лінії воно належить, яка ревізія і які примітки до нього додані. Хвилина на штамп економить години переробки.",
     "pl": "Zanim zaczniesz czytać trasę, przeczytaj „metrykę” rysunku: co to za rysunek, do jakiej linii należy, jaka jest rewizja i jakie są uwagi. Minuta na tabliczkę oszczędza godziny poprawek.",
     "en": "Before you read the route, read the drawing's \"passport\": what drawing it is, which line it belongs to, which revision it is and what notes come with it. A minute on the title block saves hours of rework."
    }
@@ -46,7 +46,7 @@
      "en": "**Drawing number** — the unique code of the document, used to find it in the register."
     },
     {
-     "uk": "**Аркуш 1/2** — у лінії два аркуші. Перевір, що в тебе є обидва.",
+     "uk": "**Аркуш 1/2** — у лінії два аркуші. Перевірте, що у вас є обидва.",
      "pl": "**Arkusz 1/2** — linia ma dwa arkusze. Sprawdź, czy masz oba.",
      "en": "**Sheet 1/2** — the line has two sheets. Make sure you have both."
     },
@@ -124,7 +124,7 @@
    "type": "image",
    "src": "svg/drw-02-check-rev.svg",
    "caption": {
-    "uk": "Твоя копія — ревізія B, а в реєстрі вже ревізія C. Стара копія недійсна (VOID), працювати можна тільки за C, випущеною для будівництва (IFC).",
+    "uk": "Ваша копія — ревізія B, а в реєстрі вже ревізія C. Стара копія недійсна (VOID), працювати можна тільки за C, випущеною для будівництва (IFC).",
     "pl": "Twoja kopia to rewizja B, a w rejestrze jest już rewizja C. Stara kopia jest nieważna (VOID), pracować można tylko według C, wydanej do budowy (IFC).",
     "en": "Your copy is revision B but the register already shows revision C. The old copy is void; work only to C, issued for construction (IFC)."
    }
@@ -133,22 +133,22 @@
    "type": "bullets",
    "items": [
     {
-     "uk": "Порівняй ревізію на своєму аркуші з реєстром креслень (drawing register) або з системою документів проєкту.",
+     "uk": "Порівняйте ревізію на своєму аркуші з реєстром креслень (drawing register) або з системою документів проєкту.",
      "pl": "Porównaj rewizję na swoim arkuszu z rejestrem rysunków lub z systemem dokumentów projektu.",
      "en": "Compare the revision on your sheet with the drawing register or the project's document system."
     },
     {
-     "uk": "Перевір статус: працюють тільки за кресленнями «для будівництва» (IFC або аналогічний статус проєкту). Креслення «для погодження» або «попереднє» — не для виготовлення.",
+     "uk": "Перевірте статус: працюють тільки за кресленнями «для будівництва» (IFC або аналогічний статус проєкту). Креслення «для погодження» або «попереднє» — не для виготовлення.",
      "pl": "Sprawdź status: pracuje się tylko według rysunków „do budowy” (IFC lub odpowiedni status projektu). Rysunek „do zatwierdzenia” lub „wstępny” nie jest do wykonania.",
      "en": "Check the status: work only from drawings issued for construction (IFC or the project's equivalent). Drawings for approval or preliminary drawings are not for fabrication."
     },
     {
-     "uk": "Шукай штамп контрольованої копії, якщо його використовують на проєкті.",
+     "uk": "Шукайте штамп контрольованої копії, якщо його використовують на проєкті.",
      "pl": "Szukaj pieczątki kopii kontrolowanej, jeśli jest stosowana w projekcie.",
      "en": "Look for a controlled-copy stamp if the project uses one."
     },
     {
-     "uk": "Старі копії здавай або перекреслюй, щоб ніхто не взяв їх помилково.",
+     "uk": "Старі копії здавайте або перекреслюйте, щоб ніхто не взяв їх помилково.",
      "pl": "Stare kopie oddawaj lub przekreślaj, aby nikt nie wziął ich przez pomyłkę.",
      "en": "Hand in or cross out old copies so nobody uses them by mistake."
     }
@@ -163,14 +163,14 @@
    },
    "given": [
     {
-     "uk": "Ти почав спул за ревізією B: прямий відрізок 1300 мм. Майстер видав ревізію C.",
+     "uk": "Ви почали спул за ревізією B: прямий відрізок 1300 мм. Майстер видав ревізію C.",
      "pl": "Zacząłeś segment według rewizji B: odcinek prosty 1300 mm. Mistrz wydał rewizję C.",
      "en": "You started a spool from revision B: a straight piece of 1300 mm. The foreman issues revision C."
     }
    ],
    "steps": [
     {
-     "uk": "Знайди трикутник «C» і хмарку на аркуші.",
+     "uk": "Знайдіть трикутник «C» і хмарку на аркуші.",
      "pl": "Znajdź trójkąt „C” i chmurkę na arkuszu.",
      "en": "Find triangle \"C\" and the cloud on the sheet."
     },
@@ -186,7 +186,7 @@
     }
    ],
    "answer": {
-    "uk": "Відрізок треба зробити 1320 мм. Повідом майстру, що частину вже виготовлено за ревізією B.",
+    "uk": "Відрізок треба зробити 1320 мм. Повідомте майстру, що частину вже виготовлено за ревізією B.",
     "pl": "Odcinek trzeba wykonać na 1320 mm. Zgłoś mistrzowi, że część wykonano już według rewizji B.",
     "en": "The piece must be 1320 mm. Tell the foreman that part was already made to revision B."
    }
@@ -194,7 +194,7 @@
   {
    "type": "warning",
    "text": {
-    "uk": "Робота за старою ревізією — одна з найчастіших причин переробок. Перевіряй ревізію щоразу перед початком нового спула, а не раз на тиждень.",
+    "uk": "Робота за старою ревізією — одна з найчастіших причин переробок. Перевіряйте ревізію щоразу перед початком нового спула, а не раз на тиждень.",
     "pl": "Praca według starej rewizji to jedna z najczęstszych przyczyn poprawek. Sprawdzaj rewizję przed każdym nowym segmentem, a nie raz w tygodniu.",
     "en": "Working to an old revision is one of the most common causes of rework. Check the revision before every new spool, not once a week."
    }
@@ -202,7 +202,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Переглядаючи нову ревізію, читай не тільки хмарки, а й примітки та специфікацію: іноді змінюється матеріал або клас, а малюнок залишається тим самим.",
+    "uk": "Переглядаючи нову ревізію, читайте не тільки хмарки, а й примітки та специфікацію: іноді змінюється матеріал або клас, а малюнок залишається тим самим.",
     "pl": "Przeglądając nową rewizję, czytaj nie tylko chmurki, ale też uwagi i zestawienie: czasem zmienia się materiał lub klasa, a rysunek zostaje ten sam.",
     "en": "When reviewing a new revision, read not only the clouds but the notes and the BOM too: sometimes the material or class changes while the picture stays the same."
    }
@@ -316,7 +316,7 @@
   },
   {
    "q": {
-    "uk": "У тебе ревізія B, у реєстрі — C. Що робиш?",
+    "uk": "У вас ревізія B, у реєстрі — C. Що робите?",
     "pl": "Masz rewizję B, w rejestrze jest C. Co robisz?",
     "en": "You have revision B, the register shows C. What do you do?"
    },

@@ -174,22 +174,22 @@
    "type": "bullets",
    "items": [
     {
-     "uk": "**Креслення.** Ізометрія показує трасу, розміри, деталі і шви. Перевір номер ревізії.",
+     "uk": "**Креслення.** Ізометрія показує трасу, розміри, деталі і шви. Перевірте номер ревізії.",
      "pl": "**Rysunek.** Izometria pokazuje trasę, wymiary, elementy i spoiny. Sprawdź numer rewizji.",
      "en": "**Drawing.** The isometric shows the route, dimensions, components and welds. Check the revision."
     },
     {
-     "uk": "**Матеріал.** Бери тільки те, що в специфікації (BOM): діаметр, товщина стінки, марка сталі.",
+     "uk": "**Матеріал.** Беріть тільки те, що в специфікації (BOM): діаметр, товщина стінки, марка сталі.",
      "pl": "**Materiał.** Bierz tylko to, co jest w zestawieniu materiałów: średnica, grubość ścianki, gatunek.",
      "en": "**Material.** Take only what is on the bill of materials (BOM): size, wall thickness, grade."
     },
     {
-     "uk": "**Різання і фаска.** Відріж по розмітці під прямим кутом, зніми фаску під зварювання.",
+     "uk": "**Різання і фаска.** Відріжте по розмітці під прямим кутом, зніміть фаску під зварювання.",
      "pl": "**Cięcie i ukosowanie.** Utnij pod kątem prostym wg trasowania, wykonaj ukosowanie pod spawanie.",
      "en": "**Cut and bevel.** Cut square to the mark and bevel the end for welding."
     },
     {
-     "uk": "**Збирання (fit-up).** Вистав деталі по осях, витримай зазор і кут.",
+     "uk": "**Збирання (fit-up).** Виставте деталі по осях, витримайте зазор і кут.",
      "pl": "**Składanie (fit-up).** Ustaw elementy w osiach, zachowaj szczelinę i kąt.",
      "en": "**Fit-up.** Align the parts on their centrelines, keep the gap and the angle."
     },
@@ -245,7 +245,7 @@
   {
    "type": "warning",
    "text": {
-    "uk": "Якщо креслення і матеріал не збігаються (інший діаметр, товщина, марка), не підганяй «на око». Зупинись і запитай майстра. Неправильна деталь у лінії під тиском — це небезпека для людей.",
+    "uk": "Якщо креслення і матеріал не збігаються (інший діаметр, товщина, марка), не підганяйте «на око». Зупиніться і запитайте майстра. Неправильна деталь у лінії під тиском — це небезпека для людей.",
     "pl": "Jeśli rysunek i materiał się nie zgadzają (inna średnica, grubość, gatunek), nie dopasowuj „na oko”. Zatrzymaj się i zapytaj mistrza. Zły element w linii pod ciśnieniem to zagrożenie dla ludzi.",
     "en": "If the drawing and the material do not match (different size, wall or grade), do not improvise. Stop and ask the foreman. A wrong component in a pressurised line is a danger to people."
    }

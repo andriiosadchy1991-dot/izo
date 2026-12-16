@@ -7,7 +7,7 @@
  },
  "summary": {
   "uk": "Прямокутний трикутник у трубі: зміщення, відступ, коса ділянка, множники для типових кутів і перевірка Піфагором.",
-  "pl": "Trójkąt prostokątny w rurze: odsadzenie, długość wzdłuż osi, odcinek skośny, mnożniki dla typowych kątów i sprawdzenie Pitagorasem.",
+  "pl": "Trójkąt prostokątny w rurze: odsadzka, długość wzdłuż osi, odcinek skośny, mnożniki dla typowych kątów i sprawdzenie Pitagorasem.",
   "en": "The right triangle in a pipe: offset, set-back, travel, multipliers for common angles and the Pythagoras check."
  },
  "minutes": 8,
@@ -41,7 +41,7 @@
    "src": "svg/calc-01-triangle.svg",
    "caption": {
     "uk": "Трикутник монтажника: O — зміщення (offset), S — відступ уздовж осі (set-back, run), T — довжина косої ділянки (travel), θ — кут відводу.",
-    "pl": "Trójkąt montera: O — odsadzenie (offset), S — długość wzdłuż osi (set-back, run), T — długość odcinka skośnego (travel), θ — kąt kolana.",
+    "pl": "Trójkąt montera: O — odsadzka (offset), S — długość wzdłuż osi (set-back, run), T — długość odcinka skośnego (travel), θ — kąt kolana.",
     "en": "The fitter's triangle: O — offset, S — set-back (run), T — travel, θ — fitting angle."
    }
   },
@@ -50,7 +50,7 @@
    "items": [
     {
      "uk": "**O — зміщення (offset, rise)**: на скільки зсувається вісь труби вбік або вгору. Вимірюється перпендикулярно до осі.",
-     "pl": "**O — odsadzenie (offset, rise)**: o ile przesuwa się oś rury w bok lub w górę. Mierzy się prostopadle do osi.",
+     "pl": "**O — odsadzka (offset, rise)**: o ile przesuwa się oś rury w bok lub w górę. Mierzy się prostopadle do osi.",
      "en": "**O — offset (rise)**: how far the pipe centreline moves sideways or up. Measured at right angles to the run."
     },
     {
@@ -65,7 +65,7 @@
     },
     {
      "uk": "**θ — кут**: кут відводів, якими зроблено зміщення (45°, 30°, 60° …).",
-     "pl": "**θ — kąt**: kąt kolan, którymi wykonano odsadzenie (45°, 30°, 60° …).",
+     "pl": "**θ — kąt**: kąt kolan, którymi wykonano odsadzkę (45°, 30°, 60° …).",
      "en": "**θ — angle**: the angle of the fittings used to make the offset (45°, 30°, 60° …)."
     }
    ]
@@ -117,7 +117,7 @@
    "items": [
     {
      "uk": "**sin θ = O / T** — зміщення, поділене на косу ділянку.",
-     "pl": "**sin θ = O / T** — odsadzenie podzielone przez odcinek skośny.",
+     "pl": "**sin θ = O / T** — odsadzka podzielona przez odcinek skośny.",
      "en": "**sin θ = O / T** — offset divided by travel."
     },
     {
@@ -127,7 +127,7 @@
     },
     {
      "uk": "**tan θ = O / S** — зміщення, поділене на відступ.",
-     "pl": "**tan θ = O / S** — odsadzenie podzielone przez długość wzdłuż osi.",
+     "pl": "**tan θ = O / S** — odsadzka podzielona przez długość wzdłuż osi.",
      "en": "**tan θ = O / S** — offset divided by set-back."
     }
    ]
@@ -136,7 +136,7 @@
    "type": "text",
    "text": {
     "uk": "На практиці майже завжди відоме зміщення O (його дає креслення або рулетка) і кут відводів θ. Тоді потрібні лише дві формули:",
-    "pl": "W praktyce prawie zawsze znane jest odsadzenie O (z rysunku lub z miarki) oraz kąt kolan θ. Wtedy potrzebne są tylko dwa wzory:",
+    "pl": "W praktyce prawie zawsze znana jest odsadzka O (z rysunku lub z miarki) oraz kąt kolan θ. Wtedy potrzebne są tylko dwa wzory:",
     "en": "On the job you almost always know the offset O (from the drawing or the tape) and the fitting angle θ. Then you need only two formulas:"
    }
   },
@@ -146,7 +146,7 @@
    "where": [
     {
      "uk": "O — зміщення по осях, мм",
-     "pl": "O — odsadzenie między osiami, mm",
+     "pl": "O — odsadzka między osiami, mm",
      "en": "O — offset between centrelines, mm"
     },
     {
@@ -178,7 +178,7 @@
    "type": "text",
    "text": {
     "uk": "Щоб не ділити щоразу на синус, монтажники користуються готовими множниками: 1/sin θ для косої ділянки і 1/tan θ для відступу. Зміщення множиться на число з таблиці — і все.",
-    "pl": "Żeby nie dzielić za każdym razem przez sinus, monterzy używają gotowych mnożników: 1/sin θ dla odcinka skośnego i 1/tan θ dla długości wzdłuż osi. Odsadzenie mnoży się przez liczbę z tabeli — i gotowe.",
+    "pl": "Żeby nie dzielić za każdym razem przez sinus, monterzy używają gotowych mnożników: 1/sin θ dla odcinka skośnego i 1/tan θ dla długości wzdłuż osi. Odsadzkę mnoży się przez liczbę z tabeli — i gotowe.",
     "en": "To avoid dividing by the sine every time, fitters use ready-made multipliers: 1/sin θ for the travel and 1/tan θ for the set-back. Multiply the offset by the number from the table and you are done."
    }
   },
@@ -234,7 +234,7 @@
    "src": "svg/calc-01-angles.svg",
    "caption": {
     "uk": "Те саме зміщення O, різні кути відводів. Чим менший кут, тим довша коса ділянка і більший відступ.",
-    "pl": "To samo odsadzenie O, różne kąty kolan. Im mniejszy kąt, tym dłuższy odcinek skośny i większa długość wzdłuż osi.",
+    "pl": "Ta sama odsadzka O, różne kąty kolan. Im mniejszy kąt, tym dłuższy odcinek skośny i większa długość wzdłuż osi.",
     "en": "The same offset O with different fitting angles. The smaller the angle, the longer the travel and the set-back."
    }
   },
@@ -242,7 +242,7 @@
    "type": "tip",
    "text": {
     "uk": "Множник 1,414 для 45° варто пам'ятати напам'ять: коса ділянка 45° завжди в 1,414 раза довша за зміщення, а відступ дорівнює зміщенню.",
-    "pl": "Mnożnik 1,414 dla 45° warto znać na pamięć: odcinek skośny 45° jest zawsze 1,414 raza dłuższy od odsadzenia, a długość wzdłuż osi równa się odsadzeniu.",
+    "pl": "Mnożnik 1,414 dla 45° warto znać na pamięć: odcinek skośny 45° jest zawsze 1,414 raza dłuższy od odsadzki, a długość wzdłuż osi równa się odsadzce.",
     "en": "Learn the 45° multiplier 1.414 by heart: a 45° travel is always 1.414 times the offset, and the set-back equals the offset."
    }
   },
@@ -250,13 +250,13 @@
    "type": "example",
    "title": {
     "uk": "Зміщення 300 мм відводами 45°",
-    "pl": "Odsadzenie 300 mm kolanami 45°",
+    "pl": "Odsadzka 300 mm kolanami 45°",
     "en": "A 300 mm offset with 45° elbows"
    },
    "given": [
     {
      "uk": "Зміщення між осями O = 300 мм",
-     "pl": "Odsadzenie między osiami O = 300 mm",
+     "pl": "Odsadzka między osiami O = 300 mm",
      "en": "Offset between centrelines O = 300 mm"
     },
     {
@@ -292,7 +292,7 @@
    "type": "example",
    "title": {
     "uk": "Зміщення 250 мм відводами 30°",
-    "pl": "Odsadzenie 250 mm kolanami 30°",
+    "pl": "Odsadzka 250 mm kolanami 30°",
     "en": "A 250 mm offset with 30° elbows"
    },
    "given": [
@@ -373,7 +373,7 @@
    "type": "example",
    "title": {
     "uk": "Невідомий кут: від зміщення і відступу",
-    "pl": "Nieznany kąt: z odsadzenia i długości wzdłuż osi",
+    "pl": "Nieznany kąt: z odsadzki i długości wzdłuż osi",
     "en": "Unknown angle: from offset and set-back"
    },
    "given": [
@@ -428,7 +428,7 @@
    "items": [
     {
      "uk": "зміщення (офсет)",
-     "pl": "odsadzenie (offset)",
+     "pl": "odsadzka (offset)",
      "en": "offset"
     },
     {
@@ -458,7 +458,7 @@
   {
    "q": {
     "uk": "Зміщення 200 мм, відводи 45°. Яка коса ділянка по осі?",
-    "pl": "Odsadzenie 200 mm, kolana 45°. Jaki jest odcinek skośny po osi?",
+    "pl": "Odsadzka 200 mm, kolana 45°. Jaki jest odcinek skośny po osi?",
     "en": "Offset 200 mm, 45° elbows. What is the travel on the centreline?"
    },
    "options": [
@@ -481,7 +481,7 @@
    "answer": 1,
    "explain": {
     "uk": "T = 200 × 1,414 = 282,8 мм. Відступ при 45° дорівнює зміщенню — 200 мм.",
-    "pl": "T = 200 × 1,414 = 282,8 mm. Długość wzdłuż osi przy 45° równa się odsadzeniu — 200 mm.",
+    "pl": "T = 200 × 1,414 = 282,8 mm. Długość wzdłuż osi przy 45° równa się odsadzce — 200 mm.",
     "en": "T = 200 × 1.414 = 282.8 mm. At 45° the set-back equals the offset — 200 mm."
    }
   },
@@ -494,7 +494,7 @@
    "options": [
     {
      "uk": "Зміщення O",
-     "pl": "Odsadzenie O",
+     "pl": "Odsadzka O",
      "en": "Offset O"
     },
     {

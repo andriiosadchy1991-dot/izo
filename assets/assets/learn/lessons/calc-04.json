@@ -2,12 +2,12 @@
  "id": "calc-04",
  "title": {
   "uk": "Просторове зміщення",
-  "pl": "Odsadzenie przestrzenne",
+  "pl": "Odsadzka przestrzenna",
   "en": "Rolling offset"
  },
  "summary": {
   "uk": "Зміщення у двох площинах: справжнє зміщення, коса ділянка, відступ, кут повороту відводів і повний приклад із коробкою.",
-  "pl": "Odsadzenie w dwóch płaszczyznach: rzeczywiste odsadzenie, odcinek skośny, długość wzdłuż osi, kąt obrotu kolan i pełny przykład z pudełkiem.",
+  "pl": "Odsadzka w dwóch płaszczyznach: rzeczywista odsadzka, odcinek skośny, długość wzdłuż osi, kąt obrotu kolan i pełny przykład z pudełkiem.",
   "en": "An offset in two planes: true offset, travel, set-back, elbow roll angle and a full worked example with the box."
  },
  "minutes": 10,
@@ -16,7 +16,7 @@
    "type": "text",
    "text": {
     "uk": "Просторове зміщення — rolling offset — це зміщення одночасно у двох площинах: труба має піднятися і водночас зсунутися вбік. Новачків воно лякає, але насправді зводиться до двох трикутників, розв'язаних один за одним.",
-    "pl": "Odsadzenie przestrzenne — rolling offset — to odsadzenie jednocześnie w dwóch płaszczyznach: rura musi się podnieść i jednocześnie przesunąć w bok. Początkujących ono przeraża, ale w rzeczywistości sprowadza się do dwóch trójkątów rozwiązanych jeden po drugim.",
+    "pl": "Odsadzka przestrzenna — rolling offset — to odsadzka jednocześnie w dwóch płaszczyznach: rura musi się podnieść i jednocześnie przesunąć w bok. Początkujących ona przeraża, ale w rzeczywistości sprowadza się do dwóch trójkątów rozwiązanych jeden po drugim.",
     "en": "A rolling offset is an offset in two planes at once: the pipe has to rise and move sideways at the same time. It scares newcomers, but it really comes down to two triangles solved one after the other."
    }
   },
@@ -24,7 +24,7 @@
    "type": "heading",
    "text": {
     "uk": "Коробка просторового зміщення",
-    "pl": "Pudełko odsadzenia przestrzennego",
+    "pl": "Pudełko odsadzki przestrzennej",
     "en": "The rolling offset box"
    }
   },
@@ -33,7 +33,7 @@
    "src": "svg/calc-04-box.svg",
    "caption": {
     "uk": "Ізометрична «коробка»: труба входить в один кут і виходить із протилежного. V — підйом, H — бічне зміщення (roll), S — відступ уздовж осі, O — справжнє зміщення (діагональ торця), T — коса ділянка.",
-    "pl": "Izometryczne „pudełko”: rura wchodzi w jeden narożnik i wychodzi z przeciwległego. V — wzniesienie, H — przesunięcie boczne (roll), S — długość wzdłuż osi, O — rzeczywiste odsadzenie (przekątna czoła), T — odcinek skośny.",
+    "pl": "Izometryczne „pudełko”: rura wchodzi w jeden narożnik i wychodzi z przeciwległego. V — wzniesienie, H — przesunięcie boczne (roll), S — długość wzdłuż osi, O — rzeczywista odsadzka (przekątna czoła), T — odcinek skośny.",
     "en": "The isometric 'box': the pipe enters at one corner and leaves at the opposite one. V — rise, H — roll (sideways shift), S — set-back along the run, O — true offset (diagonal of the end face), T — travel."
    }
   },
@@ -52,12 +52,12 @@
     },
     {
      "uk": "**Справжнє зміщення O (true offset)** — діагональ торця коробки. Саме воно працює як O у простому зміщенні.",
-     "pl": "**Rzeczywiste odsadzenie O (true offset)** — przekątna czoła pudełka. To ono działa jak O w prostym odsadzeniu.",
+     "pl": "**Rzeczywista odsadzka O (true offset)** — przekątna czoła pudełka. To ona działa jak O w prostej odsadzce.",
      "en": "**True offset O** — the diagonal of the end of the box. This is what acts as O in a simple offset."
     },
     {
      "uk": "**Відступ S і коса ділянка T** — як у простому зміщенні, але в похилій площині.",
-     "pl": "**Długość wzdłuż osi S i odcinek skośny T** — jak w prostym odsadzeniu, ale w płaszczyźnie pochyłej.",
+     "pl": "**Długość wzdłuż osi S i odcinek skośny T** — jak w prostej odsadzce, ale w płaszczyźnie pochyłej.",
      "en": "**Set-back S and travel T** — as in a simple offset, but in a tilted plane."
     }
    ]
@@ -66,7 +66,7 @@
    "type": "heading",
    "text": {
     "uk": "Крок 1: справжнє зміщення",
-    "pl": "Krok 1: rzeczywiste odsadzenie",
+    "pl": "Krok 1: rzeczywista odsadzka",
     "en": "Step 1: the true offset"
    }
   },
@@ -74,7 +74,7 @@
    "type": "text",
    "text": {
     "uk": "Подивіться на коробку вздовж труби. Підйом і бічне зміщення утворюють прямокутник, а справжнє зміщення — його діагональ. Її знаходимо теоремою Піфагора.",
-    "pl": "Spójrz na pudełko wzdłuż rury. Wzniesienie i przesunięcie boczne tworzą prostokąt, a rzeczywiste odsadzenie jest jego przekątną. Znajdujemy ją twierdzeniem Pitagorasa.",
+    "pl": "Spójrz na pudełko wzdłuż rury. Wzniesienie i przesunięcie boczne tworzą prostokąt, a rzeczywista odsadzka jest jego przekątną. Znajdujemy ją twierdzeniem Pitagorasa.",
     "en": "Look at the box along the pipe. The rise and the roll form a rectangle, and the true offset is its diagonal. Find it with Pythagoras."
    }
   },
@@ -94,7 +94,7 @@
    "src": "svg/calc-04-end.svg",
    "caption": {
     "uk": "Вид уздовж труби: підйом 300, бічне зміщення 400, справжнє зміщення 500. Кут 53,13° від вертикалі — на стільки повертають площину відводів.",
-    "pl": "Widok wzdłuż rury: wzniesienie 300, przesunięcie boczne 400, rzeczywiste odsadzenie 500. Kąt 53,13° od pionu — o tyle obraca się płaszczyznę kolan.",
+    "pl": "Widok wzdłuż rury: wzniesienie 300, przesunięcie boczne 400, rzeczywista odsadzka 500. Kąt 53,13° od pionu — o tyle obraca się płaszczyzna kolan.",
     "en": "View along the pipe: rise 300, roll 400, true offset 500. The angle of 53.13° from vertical is how far the plane of the elbows is rolled."
    }
   },
@@ -110,7 +110,7 @@
    "type": "text",
    "text": {
     "uk": "Далі все як у простому зміщенні, тільки замість O беремо справжнє зміщення. Обираємо кут відводів і рахуємо T та S тими самими множниками.",
-    "pl": "Dalej wszystko jak w prostym odsadzeniu, tylko zamiast O bierzemy rzeczywiste odsadzenie. Wybieramy kąt kolan i liczymy T oraz S tymi samymi mnożnikami.",
+    "pl": "Dalej wszystko jak w prostej odsadzce, tylko zamiast O bierzemy rzeczywistą odsadzkę. Wybieramy kąt kolan i liczymy T oraz S tymi samymi mnożnikami.",
     "en": "From here it is a simple offset, only using the true offset as O. Choose the fitting angle and work out T and S with the same multipliers."
    }
   },
@@ -120,7 +120,7 @@
    "where": [
     {
      "uk": "O — справжнє зміщення з кроку 1",
-     "pl": "O — rzeczywiste odsadzenie z kroku 1",
+     "pl": "O — rzeczywista odsadzka z kroku 1",
      "en": "O — true offset from step 1"
     },
     {
@@ -140,7 +140,7 @@
    "src": "svg/calc-04-plane.svg",
    "caption": {
     "uk": "Похила площина зміщення: справжнє зміщення 500 і відступ 500 при відводах 45° дають косу ділянку 707,1.",
-    "pl": "Pochyła płaszczyzna odsadzenia: rzeczywiste odsadzenie 500 i długość wzdłuż osi 500 przy kolanach 45° dają odcinek skośny 707,1.",
+    "pl": "Pochyła płaszczyzna odsadzki: rzeczywista odsadzka 500 i długość wzdłuż osi 500 przy kolanach 45° dają odcinek skośny 707,1.",
     "en": "The tilted plane of the offset: a true offset of 500 and a set-back of 500 with 45° elbows give a travel of 707.1."
    }
   },
@@ -157,7 +157,7 @@
    "src": "svg/calc-04-box-num.svg",
    "caption": {
     "uk": "Коробка з розмірами прикладу: підйом 300, бічне зміщення 400, відступ 500, справжнє зміщення 500, коса ділянка 707,1 (усе в мм, по осях).",
-    "pl": "Pudełko z wymiarami przykładu: wzniesienie 300, przesunięcie boczne 400, długość wzdłuż osi 500, rzeczywiste odsadzenie 500, odcinek skośny 707,1 (wszystko w mm, po osiach).",
+    "pl": "Pudełko z wymiarami przykładu: wzniesienie 300, przesunięcie boczne 400, długość wzdłuż osi 500, rzeczywista odsadzka 500, odcinek skośny 707,1 (wszystko w mm, po osiach).",
     "en": "The box with the example dimensions: rise 300, roll 400, set-back 500, true offset 500, travel 707.1 (all mm, on centrelines)."
    }
   },
@@ -165,7 +165,7 @@
    "type": "example",
    "title": {
     "uk": "Просторове зміщення DN80, відводи LR 45°",
-    "pl": "Odsadzenie przestrzenne DN80, kolana LR 45°",
+    "pl": "Odsadzka przestrzenna DN80, kolana LR 45°",
     "en": "Rolling offset, DN80, LR 45° elbows"
    },
    "given": [
@@ -188,7 +188,7 @@
    "steps": [
     {
      "uk": "Справжнє зміщення: O = √(300² + 400²) = √250000 = 500 мм",
-     "pl": "Rzeczywiste odsadzenie: O = √(300² + 400²) = √250000 = 500 mm",
+     "pl": "Rzeczywista odsadzka: O = √(300² + 400²) = √250000 = 500 mm",
      "en": "True offset: O = √(300² + 400²) = √250000 = 500 mm"
     },
     {
@@ -266,7 +266,7 @@
    "tool": "calc.rolling",
    "text": {
     "uk": "Порахувати просторове зміщення (у калькуляторі — «Роллінг-зміщення»): справжнє зміщення O, діагональ T, довжину зміщення L (= S), поворот відводів і довжину різу. Увага: калькулятор показує поворот відводів від горизонталі — для цього прикладу 36,87°, тобто 90° − 36,87° = 53,13° від вертикалі.",
-    "pl": "Oblicz odsadzenie przestrzenne (w kalkulatorze — „Odsadzka przestrzenna”): rzeczywiste odsadzenie O, przekątną T, długość odsadzki L (= S), obrót kolan i długość cięcia. Uwaga: kalkulator podaje obrót kolan od poziomu — w tym przykładzie 36,87°, czyli 90° − 36,87° = 53,13° od pionu.",
+    "pl": "Oblicz odsadzkę przestrzenną (w kalkulatorze — „Odsadzka przestrzenna”): rzeczywistą odsadzkę O, przekątną T, długość odsadzki L (= S), obrót kolan i długość cięcia. Uwaga: kalkulator podaje obrót kolan od poziomu — w tym przykładzie 36,87°, czyli 90° − 36,87° = 53,13° od pionu.",
     "en": "Calculate a rolling offset: true offset O, travel T, run L (= S), elbow roll and cut length. Note: the calculator gives the elbow roll from horizontal — 36.87° in this example, i.e. 90° − 36.87° = 53.13° from vertical."
    }
   },
@@ -274,7 +274,7 @@
    "type": "warning",
    "text": {
     "uk": "Найчастіша помилка — рахувати T окремо від підйому і від бічного зміщення. Спочатку завжди знаходять справжнє зміщення, і лише його множать на множник кута.",
-    "pl": "Najczęstszy błąd to liczenie T osobno od wzniesienia i od przesunięcia bocznego. Najpierw zawsze wyznacza się rzeczywiste odsadzenie i dopiero je mnoży przez mnożnik kąta.",
+    "pl": "Najczęstszy błąd to liczenie T osobno od wzniesienia i od przesunięcia bocznego. Najpierw zawsze wyznacza się rzeczywistą odsadzkę i dopiero ją mnoży przez mnożnik kąta.",
     "en": "The most common mistake is working out T separately from the rise and from the roll. Always find the true offset first, and only then multiply it by the angle multiplier."
    }
   },
@@ -283,7 +283,7 @@
    "items": [
     {
      "uk": "просторове зміщення",
-     "pl": "odsadzenie przestrzenne",
+     "pl": "odsadzka przestrzenna",
      "en": "rolling offset"
     },
     {
@@ -298,7 +298,7 @@
     },
     {
      "uk": "справжнє зміщення",
-     "pl": "rzeczywiste odsadzenie",
+     "pl": "rzeczywista odsadzka",
      "en": "true offset"
     },
     {
@@ -313,7 +313,7 @@
   {
    "q": {
     "uk": "Підйом 600 мм, бічне зміщення 800 мм. Яке справжнє зміщення?",
-    "pl": "Wzniesienie 600 mm, przesunięcie boczne 800 mm. Ile wynosi rzeczywiste odsadzenie?",
+    "pl": "Wzniesienie 600 mm, przesunięcie boczne 800 mm. Ile wynosi rzeczywista odsadzka?",
     "en": "Rise 600 mm, roll 800 mm. What is the true offset?"
    },
    "options": [
@@ -343,7 +343,7 @@
   {
    "q": {
     "uk": "Справжнє зміщення 500 мм, відводи 30°. Яка коса ділянка?",
-    "pl": "Rzeczywiste odsadzenie 500 mm, kolana 30°. Jaki jest odcinek skośny?",
+    "pl": "Rzeczywista odsadzka 500 mm, kolana 30°. Jaki jest odcinek skośny?",
     "en": "True offset 500 mm, 30° elbows. What is the travel?"
    },
    "options": [
@@ -373,7 +373,7 @@
   {
    "q": {
     "uk": "Як перевірити розрахунок просторового зміщення?",
-    "pl": "Jak sprawdzić obliczenie odsadzenia przestrzennego?",
+    "pl": "Jak sprawdzić obliczenie odsadzki przestrzennej?",
     "en": "How do you check a rolling offset calculation?"
    },
    "options": [
@@ -403,7 +403,7 @@
   {
    "q": {
     "uk": "Підйом 300 мм, бічне зміщення 400 мм. На який кут від вертикалі повертають площину відводів?",
-    "pl": "Wzniesienie 300 mm, przesunięcie boczne 400 mm. O jaki kąt od pionu obraca się płaszczyznę kolan?",
+    "pl": "Wzniesienie 300 mm, przesunięcie boczne 400 mm. O jaki kąt od pionu obraca się płaszczyzna kolan?",
     "en": "Rise 300 mm, roll 400 mm. By what angle from vertical is the elbow plane rolled?"
    },
    "options": [

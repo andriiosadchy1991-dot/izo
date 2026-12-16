@@ -15,7 +15,7 @@
   {
    "type": "text",
    "text": {
-    "uk": "Перше, що треба вміти, — правильно прочитати розмір труби. На кресленні і в специфікації він записаний умовно (DN 100 або 4\"), а в руках ти тримаєш трубу з реальним зовнішнім діаметром 114,3 мм. Ці два числа не збігаються, і це нормально.",
+    "uk": "Перше, що треба вміти, — правильно прочитати розмір труби. На кресленні і в специфікації він записаний умовно (DN 100 або 4\"), а в руках ви тримаєте трубу з реальним зовнішнім діаметром 114,3 мм. Ці два числа не збігаються, і це нормально.",
     "pl": "Pierwsza umiejętność to poprawne odczytanie rozmiaru rury. Na rysunku i w zestawieniu jest on zapisany umownie (DN 100 lub 4\"), a w ręku trzymasz rurę o rzeczywistej średnicy zewnętrznej 114,3 mm. Te dwie liczby się nie zgadzają i to jest normalne.",
     "en": "The first skill is reading a pipe size correctly. On the drawing and the BOM it is written as a nominal size (DN 100 or 4\"), but the pipe in your hands has a real outside diameter of 114.3 mm. The two numbers are different, and that is normal."
    }
@@ -327,7 +327,7 @@
   {
    "type": "text",
    "text": {
-    "uk": "У Європі і на верфях трубу часто записують саме так: **OD × t** у міліметрах, наприклад 168,3 × 7,1 або 60,3 × 3,9. Це DN 150 і DN 50 відповідно. Читай перше число як зовнішній діаметр, друге — як стінку.",
+    "uk": "У Європі і на верфях трубу часто записують саме так: **OD × t** у міліметрах, наприклад 168,3 × 7,1 або 60,3 × 3,9. Це DN 150 і DN 50 відповідно. Читайте перше число як зовнішній діаметр, друге — як стінку.",
     "pl": "W Europie i na stoczniach rurę często zapisuje się właśnie tak: **OD × t** w milimetrach, np. 168,3 × 7,1 albo 60,3 × 3,9. To odpowiednio DN 150 i DN 50. Pierwszą liczbę czytaj jako średnicę zewnętrzną, drugą jako ściankę.",
     "en": "In Europe and in shipyards a pipe is often written exactly like this: **OD × t** in millimetres, for example 168.3 × 7.1 or 60.3 × 3.9. These are DN 150 and DN 50. Read the first number as the outside diameter and the second as the wall."
    }
@@ -397,7 +397,7 @@
   {
    "type": "warning",
    "text": {
-    "uk": "Труби з міді, мідно-нікелевого сплаву і деякі суднові труби мають власні ряди зовнішніх діаметрів. Перед різанням рулеткою або штангенциркулем перевір реальний OD труби і фітинга, а не тільки бирку.",
+    "uk": "Труби з міді, мідно-нікелевого сплаву і деякі суднові труби мають власні ряди зовнішніх діаметрів. Перед різанням рулеткою або штангенциркулем перевірте реальний OD труби і фітинга, а не тільки бирку.",
     "pl": "Rury miedziane, z miedzionikla i niektóre rury okrętowe mają własne szeregi średnic zewnętrznych. Przed cięciem zmierz taśmą lub suwmiarką rzeczywistą OD rury i kształtki, nie tylko etykietę.",
     "en": "Copper, copper-nickel and some marine pipes have their own OD series. Before cutting, measure the real OD of the pipe and the fitting with a tape or calliper — do not rely on the label alone."
    }
@@ -405,7 +405,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Швидка перевірка OD рулеткою: обмотай трубу і виміряй довжину кола, потім поділи на 3,14. Для DN 100: 359 мм ÷ 3,14 ≈ 114,3 мм.",
+    "uk": "Швидка перевірка OD рулеткою: обмотайте трубу і виміряйте довжину кола, потім поділіть на 3,14. Для DN 100: 359 мм ÷ 3,14 ≈ 114,3 мм.",
     "pl": "Szybkie sprawdzenie OD taśmą: owiń rurę, zmierz obwód i podziel przez 3,14. Dla DN 100: 359 mm ÷ 3,14 ≈ 114,3 mm.",
     "en": "Quick OD check with a tape: wrap it round the pipe, read the circumference and divide by 3.14. For DN 100: 359 mm ÷ 3.14 ≈ 114.3 mm."
    }

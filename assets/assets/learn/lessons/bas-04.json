@@ -96,7 +96,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Не округлюй проміжні результати. Переводь у міліметри одним рахунком наприкінці, а не кожну частину окремо.",
+    "uk": "Не округлюйте проміжні результати. Переводьте у міліметри одним рахунком наприкінці, а не кожну частину окремо.",
     "pl": "Nie zaokrąglaj wyników pośrednich. Przeliczaj na milimetry jednym rachunkiem na końcu, a nie każdą część osobno.",
     "en": "Do not round intermediate results. Convert to millimetres in one step at the end, not part by part."
    }
@@ -154,7 +154,7 @@
   {
    "type": "warning",
    "text": {
-    "uk": "Пиши на трубі тільки остаточний розмір різу, а не показ рулетки. Напис «1350» на трубі, яку треба різати на 1250, — готова помилка для наступної людини.",
+    "uk": "Пишіть на трубі тільки остаточний розмір різу, а не показ рулетки. Напис «1350» на трубі, яку треба різати на 1250, — готова помилка для наступної людини.",
     "pl": "Na rurze pisz tylko ostateczny wymiar cięcia, a nie odczyt z taśmy. Napis „1350” na rurze, którą trzeba uciąć na 1250, to gotowy błąd dla następnej osoby.",
     "en": "Write only the final cut length on the pipe, never the tape reading. \"1350\" on a pipe that must be cut to 1250 is a mistake waiting for the next person."
    }
@@ -180,12 +180,12 @@
    "type": "bullets",
    "items": [
     {
-     "uk": "Перевіряй торець кутником у двох-чотирьох місцях по колу, бо труба може бути відрізана косо лише з одного боку.",
+     "uk": "Перевіряйте торець кутником у двох-чотирьох місцях по колу, бо труба може бути відрізана косо лише з одного боку.",
      "pl": "Sprawdzaj czoło kątownikiem w dwóch–czterech miejscach na obwodzie, bo rura może być ucięta krzywo tylko z jednej strony.",
      "en": "Check the end with the square at two to four places around the pipe: it may be off on one side only."
     },
     {
-     "uk": "Рівень став на чисту поверхню труби, не на шов чи бруд.",
+     "uk": "Рівень ставте на чисту поверхню труби, не на шов чи бруд.",
      "pl": "Poziomicę stawiaj na czystą powierzchnię rury, nie na spoinę ani brud.",
      "en": "Put the level on clean pipe surface, not on a weld or dirt."
     },
@@ -200,7 +200,7 @@
    "type": "tool",
    "tool": "level",
    "text": {
-    "uk": "Електронний рівень IZO показує нахил труби в градусах і в мм/м. Перед роботою відкалібруй його на рівній поверхні.",
+    "uk": "Електронний рівень IZO показує нахил труби в градусах і в мм/м. Перед роботою відкалібруйте його на рівній поверхні.",
     "pl": "Elektroniczna poziomica IZO pokazuje nachylenie rury w stopniach i w mm/m. Przed pracą skalibruj ją na płaskiej powierzchni.",
     "en": "The IZO digital level shows pipe inclination in degrees and in mm/m. Calibrate it on a flat surface before use."
    }
@@ -209,7 +209,7 @@
    "type": "tool",
    "tool": "distance",
    "text": {
-    "uk": "Інструмент «Відстань» допомагає оцінити великі відстані на об'єкті. Для розмірів різу завжди перевіряй рулеткою.",
+    "uk": "Інструмент «Відстань» допомагає оцінити великі відстані на об'єкті. Для розмірів різу завжди перевіряйте рулеткою.",
     "pl": "Narzędzie „Odległość” pomaga oszacować duże odległości na obiekcie. Wymiary cięcia zawsze sprawdzaj taśmą.",
     "en": "The Distance tool helps estimate long distances on site. Always confirm cut lengths with a tape."
    }
@@ -226,27 +226,27 @@
    "type": "bullets",
    "items": [
     {
-     "uk": "**Міряй двічі, ріж один раз.** Другий вимір роби з іншого боку або іншою рулеткою.",
+     "uk": "**Міряйте двічі, ріжте один раз.** Другий вимір робіть з іншого боку або іншою рулеткою.",
      "pl": "**Dwa razy mierz, raz tnij.** Drugi pomiar wykonaj z drugiej strony albo inną taśmą.",
      "en": "**Measure twice, cut once.** Take the second measurement from the other end or with another tape."
     },
     {
-     "uk": "Тримай рулетку натягнутою і паралельно осі труби; провисання на 3 м дає кілька міліметрів похибки.",
+     "uk": "Тримайте рулетку натягнутою і паралельно осі труби; провисання на 3 м дає кілька міліметрів похибки.",
      "pl": "Trzymaj taśmę napiętą i równolegle do osi rury; ugięcie na 3 m daje kilka milimetrów błędu.",
      "en": "Keep the tape tight and parallel to the pipe axis; sag over 3 m adds several millimetres."
     },
     {
-     "uk": "Дивись на шкалу прямо, а не збоку, щоб не помилитися на риску.",
+     "uk": "Дивіться на шкалу прямо, а не збоку, щоб не помилитися на риску.",
      "pl": "Patrz na skalę prosto, nie z boku, aby nie pomylić się o kreskę.",
      "en": "Read the scale straight on, not from the side, so you do not misread by a tick."
     },
     {
-     "uk": "Розмічай тонким маркером або рисувалкою (чертилкою) і ріж по одній стороні лінії, завжди по тій самій.",
+     "uk": "Розмічайте тонким маркером або рисувалкою (чертилкою) і ріжте по одній стороні лінії, завжди по тій самій.",
      "pl": "Trasuj cienkim markerem lub rysikiem i tnij po jednej stronie linii, zawsze tej samej.",
      "en": "Mark with a fine marker or scriber and always cut on the same side of the line."
     },
     {
-     "uk": "Звіряй рулетки бригади між собою: дві різні рулетки можуть розходитися на 1–2 мм на 5 м.",
+     "uk": "Звіряйте рулетки бригади між собою: дві різні рулетки можуть розходитися на 1–2 мм на 5 м.",
      "pl": "Porównuj taśmy w brygadzie: dwie różne taśmy mogą się różnić o 1–2 mm na 5 m.",
      "en": "Compare the crew's tapes: two tapes can differ by 1–2 mm over 5 m."
     }
@@ -255,7 +255,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Допуски на довжину і положення задає креслення, специфікація або стандарт верфі. Типово для спулів дають ±3 мм на розмір, але орієнтуйся тільки на документи свого проєкту.",
+    "uk": "Допуски на довжину і положення задає креслення, специфікація або стандарт верфі. Типово для спулів дають ±3 мм на розмір, але орієнтуйтеся тільки на документи свого проєкту.",
     "pl": "Tolerancje długości i położenia podaje rysunek, specyfikacja lub norma stoczni. Typowo dla segmentów jest ±3 mm na wymiar, ale kieruj się wyłącznie dokumentami swojego projektu.",
     "en": "Length and position tolerances come from the drawing, the specification or the yard standard. A typical spool tolerance is ±3 mm per dimension, but always follow your own project documents."
    }
@@ -334,7 +334,7 @@
   },
   {
    "q": {
-    "uk": "Ти міряєш «від 100», рулетка показує 862 мм. Яка справжня довжина?",
+    "uk": "Ви міряєте «від 100», рулетка показує 862 мм. Яка справжня довжина?",
     "pl": "Mierzysz „od 100”, taśma pokazuje 862 mm. Jaka jest rzeczywista długość?",
     "en": "You burn 100 mm and the tape reads 862 mm. What is the real length?"
    },
@@ -417,7 +417,7 @@
    ],
    "answer": 0,
    "explain": {
-    "uk": "1,5 × 25,4 = 38,1 мм. Пам'ятай: це довжина, а не розмір труби NPS 1 1/2 (у неї OD 48,3 мм).",
+    "uk": "1,5 × 25,4 = 38,1 мм. Пам'ятайте: це довжина, а не розмір труби NPS 1 1/2 (у неї OD 48,3 мм).",
     "pl": "1,5 × 25,4 = 38,1 mm. Pamiętaj: to długość, a nie rozmiar rury NPS 1 1/2 (jej OD to 48,3 mm).",
     "en": "1.5 × 25.4 = 38.1 mm. Remember: this is a length, not the NPS 1 1/2 pipe size (whose OD is 48.3 mm)."
    }

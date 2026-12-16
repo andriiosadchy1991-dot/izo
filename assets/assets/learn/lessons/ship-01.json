@@ -106,7 +106,7 @@
   {
    "type": "text",
    "text": {
-    "uk": "**Шпангоути** (frames, позначення Fr) — поперечні балки набору. Зазвичай їх нумерують від корми до носа: Fr 0, Fr 1, Fr 2… (шпангоути в кормі за Fr 0 можуть мати від'ємні номери: Fr −1, Fr −2). Систему нумерації перевір на кресленні. Відстань між сусідніми шпангоутами — **шпація** (frame spacing), наприклад 600, 700 або 800 мм.",
+    "uk": "**Шпангоути** (frames, позначення Fr) — поперечні балки набору. Зазвичай їх нумерують від корми до носа: Fr 0, Fr 1, Fr 2… (шпангоути в кормі за Fr 0 можуть мати від'ємні номери: Fr −1, Fr −2). Систему нумерації перевірте на кресленні. Відстань між сусідніми шпангоутами — **шпація** (frame spacing), наприклад 600, 700 або 800 мм.",
     "pl": "**Wręgi** (frames, oznaczenie Fr) to poprzeczne wiązania kadłuba. Zwykle numeruje się je od rufy do dziobu: Fr 0, Fr 1, Fr 2… (wręgi na rufie za Fr 0 mogą mieć numery ujemne: Fr −1, Fr −2). System numeracji sprawdź na rysunku. Odległość między sąsiednimi wręgami to **odstęp wręgowy** (frame spacing), np. 600, 700 lub 800 mm.",
     "en": "**Frames** (marked Fr) are the transverse members of the structure. They are usually numbered from aft to forward: Fr 0, Fr 1, Fr 2… (frames aft of Fr 0 may have negative numbers: Fr −1, Fr −2). Check the numbering system on the drawing. The distance between neighbouring frames is the **frame spacing**, for example 600, 700 or 800 mm."
    }

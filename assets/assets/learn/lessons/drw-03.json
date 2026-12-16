@@ -170,33 +170,33 @@
    ],
    "steps": [
     {
-     "uk": "Намалюй стрілку півночі і три осі.",
+     "uk": "Намалюйте стрілку півночі і три осі.",
      "pl": "Narysuj strzałkę północy i trzy osie.",
      "en": "Draw the north arrow and the three axes."
     },
     {
-     "uk": "Від A проведи лінію вздовж осі схід–захід, підпиши 2000.",
+     "uk": "Від A проведіть лінію вздовж осі схід–захід, підпишіть 2000.",
      "pl": "Od A poprowadź linię wzdłuż osi wschód–zachód, opisz 2000.",
      "en": "From A draw a line along the east–west axis and write 2000."
     },
     {
-     "uk": "З її кінця — вертикально вгору, підпиши 1000.",
+     "uk": "З її кінця — вертикально вгору, підпишіть 1000.",
      "pl": "Z jej końca — pionowo w górę, opisz 1000.",
      "en": "From its end go straight up and write 1000."
     },
     {
-     "uk": "Звідти — вздовж осі північ–південь у бік N, підпиши 1500, познач B.",
+     "uk": "Звідти — вздовж осі північ–південь у бік N, підпишіть 1500, позначте B.",
      "pl": "Stamtąd — wzdłuż osi północ–południe w stronę N, opisz 1500, oznacz B.",
      "en": "From there go along the north–south axis towards N, write 1500, mark B."
     },
     {
-     "uk": "Перевір загальні габарити: схід 2000, північ 1500, висота 1000 — ті самі, що на плані й фасаді.",
+     "uk": "Перевірте загальні габарити: схід 2000, північ 1500, висота 1000 — ті самі, що на плані й фасаді.",
      "pl": "Sprawdź wymiary całkowite: wschód 2000, północ 1500, wysokość 1000 — takie same jak w rzucie i widoku.",
      "en": "Check the overall sizes: east 2000, north 1500, height 1000 — the same as on the plan and elevation."
     }
    ],
    "answer": {
-    "uk": "Отримуєш ізометрію, як на малюнку вище: три ділянки, два відводи, три розміри.",
+    "uk": "Отримуєте ізометрію, як на малюнку вище: три ділянки, два відводи, три розміри.",
     "pl": "Otrzymujesz izometrię jak na rysunku wyżej: trzy odcinki, dwa kolana, trzy wymiary.",
     "en": "You get the isometric shown above: three runs, two elbows, three dimensions."
    }
@@ -204,7 +204,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Щоб «прочитати» ізометрію на місці, стань так, щоб стрілка N на кресленні показувала на справжню північ (або на ніс судна, якщо так прийнято на проєкті). Тоді ліве і праве на папері збігаються з лівим і правим навколо тебе.",
+    "uk": "Щоб «прочитати» ізометрію на місці, станьте так, щоб стрілка N на кресленні показувала на справжню північ (або на ніс судна, якщо так прийнято на проєкті). Тоді ліве і праве на папері збігаються з лівим і правим навколо вас.",
     "pl": "Aby „odczytać” izometrię na miejscu, stań tak, aby strzałka N na rysunku wskazywała rzeczywistą północ (albo dziób statku, jeśli tak przyjęto w projekcie). Wtedy lewo i prawo na papierze zgadzają się z lewym i prawym wokół ciebie.",
     "en": "To read an isometric on site, stand so that the drawing's N arrow points to true north (or to the bow of the ship, if the project uses that convention). Then left and right on paper match left and right around you."
    }
@@ -286,7 +286,7 @@
   },
   {
    "q": {
-    "uk": "На ізометрії не вистачає одного розміру. Що робиш?",
+    "uk": "На ізометрії не вистачає одного розміру. Що робите?",
     "pl": "Na izometrii brakuje jednego wymiaru. Co robisz?",
     "en": "One dimension is missing on the isometric. What do you do?"
    },

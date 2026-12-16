@@ -7,7 +7,7 @@
  },
  "summary": {
   "uk": "Як позначають і рахують ухил, косі ділянки з заштрихованими трикутниками і просторові зміщення.",
-  "pl": "Jak oznacza się i oblicza spadek, odcinki ukośne z zakreskowanymi trójkątami i odsadzenia przestrzenne.",
+  "pl": "Jak oznacza się i oblicza spadek, odcinki ukośne z zakreskowanymi trójkątami i odsadzki przestrzenne.",
   "en": "How slope is shown and calculated, skewed runs with hatched triangles, and rolling offsets."
  },
  "minutes": 11,
@@ -287,7 +287,7 @@
    "tool": "calc.offset",
    "text": {
     "uk": "Задайте зміщення і кут відводів — калькулятор зміщення IZO порахує довжину косої ділянки по осі і довжину труби між відводами.",
-    "pl": "Podaj przesunięcie i kąt kolan — kalkulator odsadzenia IZO obliczy długość odcinka ukośnego w osi i długość rury między kolanami.",
+    "pl": "Podaj przesunięcie i kąt kolan — kalkulator odsadzki IZO obliczy długość odcinka ukośnego w osi i długość rury między kolanami.",
     "en": "Enter the offset and the elbow angle — the IZO offset calculator gives the travel and the pipe cut length between the elbows."
    }
   },
@@ -303,7 +303,7 @@
    "type": "heading",
    "text": {
     "uk": "Просторове зміщення (rolling offset)",
-    "pl": "Odsadzenie przestrzenne (rolling offset)",
+    "pl": "Odsadzka przestrzenna (rolling offset)",
     "en": "Rolling offset"
    }
   },
@@ -311,7 +311,7 @@
    "type": "text",
    "text": {
     "uk": "Просторове зміщення — коли труба зміщується одразу по трьох осях: наприклад на схід, на північ і вгору. На ізометрії його показують коробкою або двома заштрихованими трикутниками: горизонтальним і вертикальним.",
-    "pl": "Odsadzenie przestrzenne to sytuacja, gdy rura przesuwa się jednocześnie wzdłuż trzech osi: np. na wschód, na północ i w górę. Na izometrii pokazuje się je prostopadłościanem albo dwoma zakreskowanymi trójkątami: poziomym i pionowym.",
+    "pl": "Odsadzka przestrzenna to sytuacja, gdy rura przesuwa się jednocześnie wzdłuż trzech osi: np. na wschód, na północ i w górę. Na izometrii pokazuje się ją prostopadłościanem albo dwoma zakreskowanymi trójkątami: poziomym i pionowym.",
     "en": "A rolling offset is when the pipe moves along all three axes at once — for example east, north and up. On the iso it is shown with a box or with two hatched triangles: one horizontal and one vertical."
    }
   },
@@ -320,7 +320,7 @@
    "src": "svg/iso-06-rolling.svg",
    "caption": {
     "uk": "Просторове зміщення: 600 мм на схід, 800 мм на північ, 500 мм вгору. Горизонтальний трикутник дає зміщення в плані, вертикальний — підйом. Помаранчева лінія — реальна довжина ділянки 1118 мм.",
-    "pl": "Odsadzenie przestrzenne: 600 mm na wschód, 800 mm na północ, 500 mm w górę. Trójkąt poziomy daje przesunięcie w rzucie, pionowy — wzniesienie. Pomarańczowa linia — rzeczywista długość odcinka 1118 mm.",
+    "pl": "Odsadzka przestrzenna: 600 mm na wschód, 800 mm na północ, 500 mm w górę. Trójkąt poziomy daje przesunięcie w rzucie, pionowy — wzniesienie. Pomarańczowa linia — rzeczywista długość odcinka 1118 mm.",
     "en": "Rolling offset: 600 mm east, 800 mm north, 500 mm up. The horizontal triangle gives the offset in plan, the vertical one the rise. The orange line is the true length of the run, 1118 mm."
    }
   },
@@ -356,7 +356,7 @@
     },
     {
      "uk": "Труба до і після зміщення йде на схід, тому кут відводів: arccos(600 / 1118) ≈ 57,5°.",
-     "pl": "Rura przed i za odsadzeniem biegnie na wschód, więc kąt kolan: arccos(600 / 1118) ≈ 57,5°.",
+     "pl": "Rura przed i za odsadzką biegnie na wschód, więc kąt kolan: arccos(600 / 1118) ≈ 57,5°.",
      "en": "The pipe runs east before and after the offset, so the elbow angle is arccos(600 / 1118) ≈ 57.5°."
     }
    ],
@@ -371,7 +371,7 @@
    "tool": "calc.rolling",
    "text": {
     "uk": "Задайте зміщення по вертикалі V, по горизонталі H і кут відводів — калькулятор просторового зміщення IZO порахує справжнє зміщення, довжину по осі, довжину труби і поворот відводів (roll).",
-    "pl": "Podaj przesunięcie pionowe V, poziome H i kąt kolan — kalkulator odsadzenia przestrzennego IZO obliczy rzeczywiste przesunięcie, długość w osi, długość rury i obrót kolan (roll).",
+    "pl": "Podaj przesunięcie pionowe V, poziome H i kąt kolan — kalkulator odsadzki przestrzennej IZO obliczy rzeczywiste przesunięcie, długość w osi, długość rury i obrót kolan (roll).",
     "en": "Enter the vertical offset V, the horizontal offset H and the elbow angle — the IZO rolling offset calculator gives the true offset, travel, pipe cut length and the roll of the elbows."
    }
   },
@@ -400,7 +400,7 @@
     },
     {
      "uk": "просторове зміщення",
-     "pl": "odsadzenie przestrzenne",
+     "pl": "odsadzka przestrzenna",
      "en": "rolling offset"
     },
     {
@@ -535,7 +535,7 @@
   {
    "q": {
     "uk": "Просторове зміщення: E 300, N 400, UP 1200. Реальна довжина?",
-    "pl": "Odsadzenie przestrzenne: E 300, N 400, UP 1200. Długość rzeczywista?",
+    "pl": "Odsadzka przestrzenna: E 300, N 400, UP 1200. Długość rzeczywista?",
     "en": "Rolling offset: E 300, N 400, UP 1200. True length?"
    },
    "options": [

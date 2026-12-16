@@ -68,7 +68,7 @@
   {
    "type": "tip",
    "text": {
-    "uk": "Труба, що йде прямо на тебе або від тебе, на виді виглядає колом. Якщо на плані бачиш коло на кінці труби — там вона повертає вгору або вниз. Куди саме — дивись на фасаді або на відмітках.",
+    "uk": "Труба, що йде прямо на вас або від вас, на виді виглядає колом. Якщо на плані ви бачите коло на кінці труби — там вона повертає вгору або вниз. Куди саме — дивіться на фасаді або на відмітках.",
     "pl": "Rura biegnąca prosto do ciebie lub od ciebie wygląda w rzucie jak okrąg. Jeśli na planie widzisz okrąg na końcu rury — tam skręca w górę albo w dół. Dokąd dokładnie — sprawdź na widoku z boku albo w rzędnych.",
     "en": "A pipe running straight towards or away from you appears as a circle. If the plan shows a circle at the end of a pipe, it turns up or down there. Which way — check the elevation or the levels."
    }
@@ -170,7 +170,7 @@
   {
    "type": "warning",
    "text": {
-    "uk": "Ніколи не міряй креслення лінійкою, щоб отримати розмір для різання. Працюй тільки з проставленими розмірами. На ізометріях масштабу немає взагалі.",
+    "uk": "Ніколи не міряйте креслення лінійкою, щоб отримати розмір для різання. Працюйте тільки з проставленими розмірами. На ізометріях масштабу немає взагалі.",
     "pl": "Nigdy nie mierz rysunku linijką, aby uzyskać wymiar do cięcia. Pracuj tylko z podanymi wymiarami. Izometrie w ogóle nie mają skali.",
     "en": "Never measure a drawing with a rule to get a cutting length. Work only from written dimensions. Isometrics have no scale at all."
    }
