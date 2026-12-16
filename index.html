@@ -43,8 +43,53 @@
 
   <title>IZO Рівень і Далекомір</title>
   <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0D131C">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0D131C; }
+    #izo-splash {
+      position: fixed; inset: 0; z-index: 10;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 42%, rgba(245,165,36,.10), rgba(13,19,28,0) 60%), #0D131C;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: opacity .45s ease;
+    }
+    #izo-splash.out { opacity: 0; pointer-events: none; }
+    #izo-splash .ring { position: relative; width: 96px; height: 96px; }
+    #izo-splash .ring svg { position: absolute; inset: 0; }
+    #izo-splash .spin { animation: izo-spin 1.1s linear infinite; transform-origin: 50% 50%; }
+    #izo-splash .pipe { stroke-dasharray: 150; stroke-dashoffset: 150; animation: izo-draw 1.2s .1s cubic-bezier(.65,0,.35,1) forwards; }
+    #izo-splash .word { margin-top: 18px; color: #E9EBEF; font-size: 34px; font-weight: 800; letter-spacing: 3px;
+      opacity: 0; transform: translateY(12px); animation: izo-up .6s .5s ease-out forwards; }
+    #izo-splash .word b { color: #F5A524; }
+    @keyframes izo-spin { to { transform: rotate(360deg); } }
+    @keyframes izo-draw { to { stroke-dashoffset: 0; } }
+    @keyframes izo-up { to { opacity: 1; transform: none; } }
+  </style>
 </head>
 <body>
+  <!-- Shown while the app downloads and starts; removed on the first frame. -->
+  <div id="izo-splash">
+    <div class="ring">
+      <svg viewBox="0 0 96 96">
+        <circle cx="48" cy="48" r="44" fill="none" stroke="#233044" stroke-width="3"/>
+        <circle class="spin" cx="48" cy="48" r="44" fill="none" stroke="#F5A524" stroke-width="3"
+          stroke-linecap="round" stroke-dasharray="80 200"/>
+      </svg>
+      <svg viewBox="-34 -34 188 188">
+        <path class="pipe" d="M16 94 L55.8 71 L55.8 29 L95.6 52" fill="none" stroke="#F5A524"
+          stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="word">IZO<b>.</b></div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('izo-splash');
+      if (!s) return;
+      s.classList.add('out');
+      setTimeout(function () { s.remove(); }, 500);
+    });
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
