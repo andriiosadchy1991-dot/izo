@@ -1,6 +1,6 @@
 {
-    "name": "IZO Poziomica i Dalmierz / Рівень і Далекомір",
-    "short_name": "IZO Рівень",
+    "name": "IZO Level",
+    "short_name": "IZO Level",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0D131C",
